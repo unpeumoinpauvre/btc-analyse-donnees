@@ -1,48 +1,40 @@
 {
- "at": 1796659294,
+ "at": 1796670489,
  "direction": "neutre",
  "prix_estime": 46800,
  "confiance": "faible",
  "raisons": [
-  "Les ETF Bitcoin américains ont perdu 1,8 milliard $ sur la semaine close le 4 décembre, sixième semaine de retraits de suite (7,8 milliards $ en six semaines) : cela pèse sur le cours.",
-  "La Fed doit relever ses taux de 0,25 point mercredi 9 décembre (déjà attendu à environ 95 %), puis l'inflation américaine sort jeudi 10 : le risque est dans ses projections pour 2027, cela freine les achats.",
-  "Les entreprises d'IA disent que les failles trouvées en cryptographie ne sont pas une menace immédiate, et neuf développeurs de Bitcoin promettent des propositions d'ici fin janvier 2027 : cela soutient le rebond.",
-  "Le rebond depuis 40 800 $ vient surtout de vendeurs qui rachètent leurs positions, pas de nouveaux acheteurs ; RSI à 26, peur extrême et financement négatif : un rebond reste possible mais fragile.",
-  "Neuf semaines de baisse d'affilée, un cours sous toutes ses moyennes, des ordres de vente entre 48 000 et 49 800 $ et des liquidations possibles vers 42 000 $ : cela limite la hausse."
+  "Les ETF Bitcoin américains ont perdu 1,8 milliard $ sur la semaine close le 4 décembre, dont 535,7 millions vendredi, sixième semaine de retraits de suite : cela pèse sur le cours.",
+  "La Fed doit relever ses taux de 0,25 point mercredi 9 décembre (attendu à environ 95 %), puis l'inflation américaine sort jeudi 10 : le risque est dans ses projections pour 2027, cela freine les achats.",
+  "Les positions ouvertes sur les contrats à terme sont tombées à 14,5 milliards $ le 7 décembre, niveau de décembre 2024 : moins d'effet de levier, donc moins de chutes en cascade, mais peu de nouveaux acheteurs.",
+  "L'indice de peur est à 6 sur 100 le 7 décembre (peur extrême) après un rebond de 40 800 $ vers 47 500 $ : le marché est très survendu, un rebond reste possible mais fragile.",
+  "Le cours bute sur 48 400 $ puis 50 000 $, avec un appui vers 45 000 $, après neuf semaines de baisse d'affilée : cela limite la hausse."
  ],
- "analyse": "Le Bitcoin a rebondi de 40 800 $ à environ 47 700 $ après une chute de près de 30 % en quatre jours, quand les craintes sur sa cryptographie se sont calmées. Mais ce rebond repose sur des rachats de positions vendeuses, alors que l'argent continue de sortir des ETF et que la Fed doit relever ses taux mercredi. Entre un marché très survendu et des vendeurs toujours présents, le prix le plus probable dans 7 jours reste proche du cours actuel, avec de forts écarts possibles mercredi et jeudi.",
+ "analyse": "Le Bitcoin se stabilise autour de 47 500 $ après son rebond depuis 40 800 $, quand les craintes sur sa cryptographie se sont calmées. L'effet de levier a beaucoup fondu, ce qui réduit le risque de chute en cascade, mais l'argent continue de sortir des ETF et la Fed doit relever ses taux mercredi. Entre un marché très survendu et des vendeurs toujours présents, le prix le plus probable dans 7 jours reste proche du cours actuel, avec de forts écarts possibles mercredi et jeudi.",
  "changement": "Rien de nouveau depuis la dernière analyse.",
  "sources": [
   {
-   "t": "Bitcoin rebondit avant la décision de la Fed",
-   "u": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
+   "t": "Marché crypto du 7 décembre 2026",
+   "u": "https://cryptoticker.io/en/crypto-market-december-7-2026/"
   },
   {
-   "t": "ETF Bitcoin : 1,8 Md$ de sorties sur la semaine",
-   "u": "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/"
+   "t": "Rebond du Bitcoin et baisse de l'effet de levier",
+   "u": "https://bitcoinworld.co.in/bitcoin-rebounds-47k-derivatives-unwind-etf-outflows/"
   },
   {
-   "t": "Flux quotidiens des ETF Bitcoin",
-   "u": "https://www.theblock.co/data/etfs/bitcoin-etf/spot-bitcoin-etf-flows"
+   "t": "Rapport quotidien du 7 décembre 2026",
+   "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-7-2026"
   },
   {
-   "t": "Décision de la Fed du 9 décembre 2026",
-   "u": "https://interestratedecision.com/fed/december-2026/"
-  },
-  {
-   "t": "Propositions post-quantiques d'ici janvier 2027",
-   "u": "https://forklog.com/en/?p=107854"
+   "t": "Réunion de la Fed des 8 et 9 décembre",
+   "u": "https://gomarkets.com/en-eu/articles/another-25-bps-fed-hike-how-decembers-fomc-dot-plot-could-reshape-wall-street-into-2027"
   },
   {
    "t": "Cours du Bitcoin au 7 décembre 2026",
    "u": "https://fortune.com/article/price-of-bitcoin-12-07-2026/"
-  },
-  {
-   "t": "Bitcoin, rebond technique après la chute",
-   "u": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-bitcoin-ripple-crypto-european-wrap-7-december-202612071204"
   }
  ],
- "recherches": 8,
+ "recherches": 5,
  "fond": {
   "at": 1796659294,
   "points": [
@@ -54,5 +46,87 @@
    "Le 4 décembre, le Bitcoin a clôturé sous son prix réalisé (le prix moyen d'achat de toutes les pièces) pour la première fois depuis janvier 2023 ; neuf semaines de baisse d'affilée, record égalé de 2022.",
    "Bourse : le Nasdaq a perdu 2,4 % vendredi 4 décembre après un rapport sur l'emploi américain décevant ; le marché reste nerveux avant la Fed."
   ]
+ },
+ "i18n": {
+  "en": {
+   "analyse": "Bitcoin is steadying around 47 500 $ after bouncing from 40 800 $, once fears about its cryptography eased. Leverage has shrunk a lot, which lowers the risk of a cascading drop, but money keeps leaving the ETFs and the Fed is due to raise rates on Wednesday. Between a heavily oversold market and sellers who are still there, the most likely price in 7 days stays close to the current one, with big swings possible on Wednesday and Thursday.",
+   "raisons": [
+    "US Bitcoin ETFs lost 1.8 billion $ in the week ending December 4, including 535.7 million on Friday, the sixth straight week of withdrawals: this weighs on the price.",
+    "The Fed is due to raise rates by 0.25 point on Wednesday December 9 (about 95% expected), then US inflation comes out on Thursday 10: the risk lies in its 2027 projections, which holds buyers back.",
+    "Open positions on futures fell to 14.5 billion $ on December 7, the level of December 2024: less leverage, so fewer cascading drops, but few new buyers.",
+    "The fear index stands at 6 out of 100 on December 7 (extreme fear) after a bounce from 40 800 $ to around 47 500 $: the market is heavily oversold, a rebound remains possible but fragile.",
+    "The price is stalling at 48 400 $ then 50 000 $, with support near 45 000 $, after nine straight weeks of decline: this caps the upside."
+   ],
+   "changement": "Nothing new since the last analysis.",
+   "fond": [
+    "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024, then bounced back to around 47 000 $ on December 7.",
+    "Trigger: on December 2, US agencies (NSA, CISA) called for a faster move to quantum-resistant cryptography; an unverified rumor deepened the fall on the 4th. No attack on Bitcoin has been demonstrated.",
+    "Nine Bitcoin developers promised on December 3 to deliver quantum-resistant signature proposals by the end of January 2027; no activation date is set and the migration will take time.",
+    "The Fed is raising rates: 3.75–4.00% since the September 2026 hike, and another 0.25-point hike is expected on December 9; PCE inflation was 3.8% in October, against a 2% target.",
+    "US Bitcoin ETFs have seen six straight weeks of withdrawals (7.8 billion $); the week ending December 4 is the second worst on record (1.8 billion $).",
+    "On December 4, Bitcoin closed below its realized price (the average purchase price of all coins) for the first time since January 2023; nine straight weeks of decline, matching the 2022 record.",
+    "Stocks: the Nasdaq lost 2.4% on Friday December 4 after a disappointing US jobs report; the market remains nervous ahead of the Fed."
+   ]
+  },
+  "es": {
+   "analyse": "El Bitcoin se estabiliza en torno a 47 500 $ tras rebotar desde 40 800 $, cuando se calmaron los temores sobre su criptografía. El apalancamiento se ha reducido mucho, lo que disminuye el riesgo de caídas en cadena, pero el dinero sigue saliendo de los ETF y la Fed debe subir sus tipos el miércoles. Entre un mercado muy sobrevendido y vendedores que siguen presentes, el precio más probable dentro de 7 días se mantiene cerca del actual, con fuertes movimientos posibles el miércoles y el jueves.",
+   "raisons": [
+    "Los ETF de Bitcoin estadounidenses perdieron 1,8 mil millones $ en la semana cerrada el 4 de diciembre, de ellos 535,7 millones el viernes, sexta semana seguida de retiradas: esto pesa sobre el precio.",
+    "La Fed debe subir sus tipos 0,25 puntos el miércoles 9 de diciembre (esperado en torno al 95 %), y el jueves 10 sale la inflación de EE. UU.: el riesgo está en sus proyecciones para 2027, lo que frena las compras.",
+    "Las posiciones abiertas en futuros cayeron a 14,5 mil millones $ el 7 de diciembre, nivel de diciembre de 2024: menos apalancamiento, por tanto menos caídas en cadena, pero pocos compradores nuevos.",
+    "El índice de miedo está en 6 sobre 100 el 7 de diciembre (miedo extremo) tras un rebote de 40 800 $ hacia 47 500 $: el mercado está muy sobrevendido, un rebote sigue siendo posible pero frágil.",
+    "El precio choca con 48 400 $ y luego 50 000 $, con un apoyo cerca de 45 000 $, tras nueve semanas seguidas de caída: esto limita la subida."
+   ],
+   "changement": "Nada nuevo desde el último análisis.",
+   "fond": [
+    "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su nivel más bajo desde enero de 2024, y luego rebotó hacia 47 000 $ el 7 de diciembre.",
+    "Detonante: el 2 de diciembre, agencias estadounidenses (NSA, CISA) pidieron acelerar el paso a una criptografía resistente a la computación cuántica; un rumor no verificado agravó la caída el día 4. No se ha demostrado ningún ataque contra Bitcoin.",
+    "Nueve desarrolladores de Bitcoin prometieron el 3 de diciembre propuestas de firmas resistentes a la computación cuántica antes de finales de enero de 2027; no hay fecha de activación y la migración llevará tiempo.",
+    "La Fed está subiendo sus tipos: 3,75–4,00 % desde la subida de septiembre de 2026, y se espera otra subida de 0,25 puntos el 9 de diciembre; la inflación PCE fue del 3,8 % en octubre, frente a un objetivo del 2 %.",
+    "Los ETF de Bitcoin estadounidenses encadenan seis semanas de retiradas (7,8 mil millones $); la semana cerrada el 4 de diciembre es la segunda peor de la historia (1,8 mil millones $).",
+    "El 4 de diciembre, el Bitcoin cerró por debajo de su precio realizado (el precio medio de compra de todas las monedas) por primera vez desde enero de 2023; nueve semanas seguidas de caída, igualando el récord de 2022.",
+    "Bolsa: el Nasdaq perdió un 2,4 % el viernes 4 de diciembre tras un informe de empleo estadounidense decepcionante; el mercado sigue nervioso antes de la Fed."
+   ]
+  },
+  "pt": {
+   "analyse": "O Bitcoin se estabiliza em torno de 47 500 $ depois de se recuperar dos 40 800 $, quando os temores sobre sua criptografia se acalmaram. A alavancagem diminuiu bastante, o que reduz o risco de quedas em cascata, mas o dinheiro continua saindo dos ETFs e o Fed deve subir os juros na quarta-feira. Entre um mercado muito sobrevendido e vendedores ainda presentes, o preço mais provável daqui a 7 dias fica perto do atual, com fortes oscilações possíveis na quarta e na quinta-feira.",
+   "raisons": [
+    "Os ETFs de Bitcoin dos EUA perderam 1,8 bilhão $ na semana encerrada em 4 de dezembro, sendo 535,7 milhões na sexta-feira, sexta semana seguida de saques: isso pesa sobre o preço.",
+    "O Fed deve subir os juros em 0,25 ponto na quarta-feira, 9 de dezembro (esperado em cerca de 95 %), e a inflação dos EUA sai na quinta, dia 10: o risco está nas projeções para 2027, o que freia as compras.",
+    "As posições abertas em contratos futuros caíram para 14,5 bilhões $ em 7 de dezembro, nível de dezembro de 2024: menos alavancagem, portanto menos quedas em cascata, mas poucos compradores novos.",
+    "O índice de medo está em 6 de 100 em 7 de dezembro (medo extremo) após uma recuperação de 40 800 $ para cerca de 47 500 $: o mercado está muito sobrevendido, uma alta continua possível, mas frágil.",
+    "O preço esbarra em 48 400 $ e depois em 50 000 $, com suporte perto de 45 000 $, após nove semanas seguidas de queda: isso limita a alta."
+   ],
+   "changement": "Nada de novo desde a última análise.",
+   "fond": [
+    "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024, e depois se recuperou para perto de 47 000 $ em 7 de dezembro.",
+    "Gatilho: em 2 de dezembro, agências americanas (NSA, CISA) pediram para acelerar a adoção de criptografia resistente à computação quântica; um boato não verificado agravou a queda no dia 4. Nenhum ataque ao Bitcoin foi demonstrado.",
+    "Nove desenvolvedores do Bitcoin prometeram em 3 de dezembro propostas de assinaturas resistentes à computação quântica até o fim de janeiro de 2027; não há data de ativação e a migração levará tempo.",
+    "O Fed está subindo os juros: 3,75–4,00 % desde a alta de setembro de 2026, e outra alta de 0,25 ponto é esperada em 9 de dezembro; a inflação PCE foi de 3,8 % em outubro, para uma meta de 2 %.",
+    "Os ETFs de Bitcoin dos EUA acumulam seis semanas seguidas de saques (7,8 bilhões $); a semana encerrada em 4 de dezembro é a segunda pior da história (1,8 bilhão $).",
+    "Em 4 de dezembro, o Bitcoin fechou abaixo do seu preço realizado (o preço médio de compra de todas as moedas) pela primeira vez desde janeiro de 2023; nove semanas seguidas de queda, igualando o recorde de 2022.",
+    "Bolsa: o Nasdaq perdeu 2,4 % na sexta-feira, 4 de dezembro, após um relatório de emprego americano decepcionante; o mercado segue nervoso antes do Fed."
+   ]
+  },
+  "zh": {
+   "analyse": "随着对其密码学安全的担忧缓解，比特币从 40 800 $ 反弹后在 47 500 $ 附近企稳。杠杆已大幅下降，连环下跌的风险随之减小，但资金仍在流出 ETF，美联储也将在周三加息。市场严重超卖，而卖方依然存在，7 天后最可能的价格仍接近当前水平，周三和周四可能出现剧烈波动。",
+   "raisons": [
+    "截至 12 月 4 日当周，美国比特币 ETF 流出 18 亿 $，其中周五流出 5.357 亿，已连续第六周净流出：这对价格构成压力。",
+    "美联储预计在 12 月 9 日周三加息 0.25 个百分点（预期概率约 95%），10 日周四公布美国通胀数据：风险在于其对 2027 年的预测，这抑制了买盘。",
+    "12 月 7 日期货未平仓合约降至 145 亿 $，为 2024 年 12 月的水平：杠杆减少，连环下跌因此减少，但新买家也很少。",
+    "12 月 7 日恐惧指数为 6（满分 100，极度恐惧），此前价格从 40 800 $ 反弹至约 47 500 $：市场严重超卖，反弹仍有可能，但很脆弱。",
+    "价格先后受阻于 48 400 $ 和 50 000 $，支撑位在 45 000 $ 附近，此前已连续九周下跌：这限制了上涨空间。"
+   ],
+   "changement": "自上次分析以来没有新变化。",
+   "fond": [
+    "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低，随后在 12 月 7 日反弹至 47 000 $ 附近。",
+    "导火索：12 月 2 日，美国机构（NSA、CISA）要求加快转向抗量子密码；4 日一则未经证实的传言加剧了跌势。目前没有任何针对比特币的攻击被证实。",
+    "九名比特币开发者于 12 月 3 日承诺在 2027 年 1 月底前提出抗量子签名方案；尚无激活日期，迁移需要时间。",
+    "美联储正在加息：自 2026 年 9 月加息后利率为 3.75–4.00%，预计 12 月 9 日再加息 0.25 个百分点；10 月 PCE 通胀率为 3.8%，目标为 2%。",
+    "美国比特币 ETF 已连续六周净流出（78 亿 $）；截至 12 月 4 日当周为史上第二差（18 亿 $）。",
+    "12 月 4 日，比特币收盘价自 2023 年 1 月以来首次低于其已实现价格（所有比特币的平均买入价）；连续九周下跌，追平 2022 年的纪录。",
+    "股市：12 月 4 日周五，美国就业报告令人失望，纳斯达克指数下跌 2.4%；美联储会议前市场依然紧张。"
+   ]
+  }
  }
 }
