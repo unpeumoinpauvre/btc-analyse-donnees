@@ -1,2 +1,4 @@
 # btc-analyse-donnees
-Analyses Bitcoin a 7 jours publiees par UPMP (donnee lues par gominingupmp.fr)
+
+Analyses du Bitcoin à 7 jours publiées par UPMP, lues par [gominingupmp.fr](https://www.gominingupmp.fr).
+Ce n'est pas un conseil en investissement. La méthode est décrite dans `METHODE.md`.

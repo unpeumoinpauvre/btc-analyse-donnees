@@ -1,0 +1,58 @@
+{
+ "at": 1796659294,
+ "direction": "neutre",
+ "prix_estime": 46800,
+ "confiance": "faible",
+ "raisons": [
+  "Les ETF Bitcoin américains ont perdu 1,8 milliard $ sur la semaine close le 4 décembre, sixième semaine de retraits de suite (7,8 milliards $ en six semaines) : cela pèse sur le cours.",
+  "La Fed doit relever ses taux de 0,25 point mercredi 9 décembre (déjà attendu à environ 95 %), puis l'inflation américaine sort jeudi 10 : le risque est dans ses projections pour 2027, cela freine les achats.",
+  "Les entreprises d'IA disent que les failles trouvées en cryptographie ne sont pas une menace immédiate, et neuf développeurs de Bitcoin promettent des propositions d'ici fin janvier 2027 : cela soutient le rebond.",
+  "Le rebond depuis 40 800 $ vient surtout de vendeurs qui rachètent leurs positions, pas de nouveaux acheteurs ; RSI à 26, peur extrême et financement négatif : un rebond reste possible mais fragile.",
+  "Neuf semaines de baisse d'affilée, un cours sous toutes ses moyennes, des ordres de vente entre 48 000 et 49 800 $ et des liquidations possibles vers 42 000 $ : cela limite la hausse."
+ ],
+ "analyse": "Le Bitcoin a rebondi de 40 800 $ à environ 47 700 $ après une chute de près de 30 % en quatre jours, quand les craintes sur sa cryptographie se sont calmées. Mais ce rebond repose sur des rachats de positions vendeuses, alors que l'argent continue de sortir des ETF et que la Fed doit relever ses taux mercredi. Entre un marché très survendu et des vendeurs toujours présents, le prix le plus probable dans 7 jours reste proche du cours actuel, avec de forts écarts possibles mercredi et jeudi.",
+ "changement": "Rien de nouveau depuis la dernière analyse.",
+ "sources": [
+  {
+   "t": "Bitcoin rebondit avant la décision de la Fed",
+   "u": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
+  },
+  {
+   "t": "ETF Bitcoin : 1,8 Md$ de sorties sur la semaine",
+   "u": "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/"
+  },
+  {
+   "t": "Flux quotidiens des ETF Bitcoin",
+   "u": "https://www.theblock.co/data/etfs/bitcoin-etf/spot-bitcoin-etf-flows"
+  },
+  {
+   "t": "Décision de la Fed du 9 décembre 2026",
+   "u": "https://interestratedecision.com/fed/december-2026/"
+  },
+  {
+   "t": "Propositions post-quantiques d'ici janvier 2027",
+   "u": "https://forklog.com/en/?p=107854"
+  },
+  {
+   "t": "Cours du Bitcoin au 7 décembre 2026",
+   "u": "https://fortune.com/article/price-of-bitcoin-12-07-2026/"
+  },
+  {
+   "t": "Bitcoin, rebond technique après la chute",
+   "u": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-bitcoin-ripple-crypto-european-wrap-7-december-202612071204"
+  }
+ ],
+ "recherches": 8,
+ "fond": {
+  "at": 1796659294,
+  "points": [
+   "Krach du 2 au 5 décembre 2026 : le Bitcoin est passé d'environ 58 900 $ à 40 800 $, son plus bas depuis janvier 2024, puis a rebondi vers 47 000 $ le 7 décembre.",
+   "Déclencheur : le 2 décembre, des agences américaines (NSA, CISA) ont demandé d'accélérer le passage à une cryptographie résistante au quantique ; une rumeur non vérifiée a aggravé la chute le 4. Aucune attaque contre Bitcoin n'a été démontrée.",
+   "Neuf développeurs de Bitcoin ont promis le 3 décembre des propositions de signatures résistantes au quantique d'ici fin janvier 2027 ; aucune date d'activation n'est fixée et la migration prendra du temps.",
+   "La Fed remonte ses taux : 3,75–4,00 % depuis la hausse de septembre 2026, une nouvelle hausse de 0,25 point est attendue le 9 décembre ; l'inflation PCE était de 3,8 % en octobre, pour un objectif de 2 %.",
+   "Les ETF Bitcoin américains enchaînent six semaines de retraits (7,8 milliards $) ; la semaine close le 4 décembre est la deuxième pire jamais vue (1,8 milliard $).",
+   "Le 4 décembre, le Bitcoin a clôturé sous son prix réalisé (le prix moyen d'achat de toutes les pièces) pour la première fois depuis janvier 2023 ; neuf semaines de baisse d'affilée, record égalé de 2022.",
+   "Bourse : le Nasdaq a perdu 2,4 % vendredi 4 décembre après un rapport sur l'emploi américain décevant ; le marché reste nerveux avant la Fed."
+  ]
+ }
+}
