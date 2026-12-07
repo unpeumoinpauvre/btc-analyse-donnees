@@ -41,8 +41,19 @@ Une tâche planifiée l'écrit toutes les 4 heures. Le site revérifie tout (for
   "changement": "une phrase de 25 mots au plus ; sinon exactement : Rien de nouveau depuis la dernière analyse.",
   "sources": [{"t": "titre court", "u": "https://…"}],
   "recherches": 6,
-  "fond": {"at": 1796659000, "points": ["5 à 8 faits de fond, 260 caractères au plus chacun"]}
+  "fond": {"at": 1796659000, "points": ["5 à 8 faits de fond, 260 caractères au plus chacun"]},
+  "i18n": {
+    "en": {"analyse": "…", "raisons": ["…"], "changement": "…", "fond": ["…"]},
+    "es": {"analyse": "…", "raisons": ["…"], "changement": "…", "fond": ["…"]},
+    "pt": {"analyse": "…", "raisons": ["…"], "changement": "…", "fond": ["…"]},
+    "zh": {"analyse": "…", "raisons": ["…"], "changement": "…", "fond": ["…"]}
+  }
 }
 ```
+
+`i18n` : la traduction fidèle des textes français en anglais, espagnol, portugais du Brésil et chinois simplifié —
+mêmes faits, mêmes chiffres, même nombre de `raisons` et de points de `fond`, dans le même ordre (sinon le site ignore
+la traduction et affiche le français). Phrases naturelles dans chaque langue, pas du mot à mot. Prix écrits comme en français
+(« 42 900 $ »). Pour « Rien de nouveau depuis la dernière analyse. », traduire la phrase.
 
 `at` est l'heure Unix (secondes) de l'écriture : `date +%s`. Le site ignore une analyse de plus de 5 heures.
