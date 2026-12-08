@@ -1,29 +1,25 @@
 {
- "at": 1796685164,
+ "at": 1796699549,
  "direction": "neutre",
  "prix_estime": 46800,
  "confiance": "faible",
  "raisons": [
   "Les ETF Bitcoin américains ont perdu 1,8 milliard $ sur la semaine close le 4 décembre, sixième semaine de retraits de suite (7,8 milliards $ au total) : cela pèse sur le cours.",
-  "La Fed doit relever ses taux de 0,25 point mercredi 9 décembre (attendu à environ 97 %), puis l'inflation américaine sort jeudi 10 : le risque est dans ses projections pour 2027, cela freine les achats.",
-  "Le Nasdaq a perdu 1,5 % lundi 7 décembre (Tesla −10,4 %, Nvidia −5,7 %, puces −4 %) : la nervosité de la Bourse avant la Fed pèse sur les actifs risqués, dont le Bitcoin.",
-  "Le 7 décembre, les taux de financement des contrats à terme sont négatifs : les vendeurs à découvert dominent, ce qui peut amplifier un rebond si le cours monte, mais montre un marché encore méfiant.",
-  "Le cours a touché 48 600 $ lundi avant de revenir vers 47 200 $ ; la clôture hebdomadaire de 46 400 $ sert de repère, après neuf semaines de baisse d'affilée : la hausse reste bloquée sous 50 000 $."
+  "La Fed a ouvert mardi 8 décembre sa réunion de deux jours : une hausse de 0,25 point est jugée très probable mercredi 9, puis l'inflation américaine sort jeudi 10. Cela freine les achats d'ici là.",
+  "Mardi 8 décembre, les Bourses d'Asie reculent encore (Nikkei −1,4 % en début de séance) après la chute du Nasdaq lundi (−1,5 %) : les doutes sur l'IA pèsent sur les actifs risqués, dont le Bitcoin.",
+  "Le taux américain à 10 ans reste proche de 5 % (4,99 % le 8 décembre) et le dollar près de son sommet de 21 mois : un argent cher rend le Bitcoin moins attirant.",
+  "Le cours est revenu vers 46 800 $ mardi matin en Asie (−1,9 %), après un pic à 48 600 $ lundi : il reste loin du plus bas de 40 800 $, mais la hausse bute toujours sous 50 000 $."
  ],
- "analyse": "Le Bitcoin tient autour de 47 000 $ après son rebond depuis 40 800 $, malgré une nouvelle baisse de la Bourse américaine lundi. Les vendeurs à découvert dominent, ce qui peut amplifier un rebond, mais l'argent continue de sortir des ETF et la Fed doit relever ses taux mercredi. Entre un marché très survendu et des vendeurs toujours présents, le prix le plus probable dans 7 jours reste proche du cours actuel, avec de forts écarts possibles mercredi et jeudi.",
- "changement": "Le Nasdaq a perdu 1,5 % lundi 7 décembre, mais le Bitcoin a tenu autour de 47 000 $.",
+ "analyse": "Le Bitcoin recule un peu, vers 46 800 $, pendant que les Bourses d'Asie baissent à leur tour mardi. Il tient pourtant bien au-dessus de son plus bas de 40 800 $. L'argent continue de sortir des ETF et la Fed, réunie depuis mardi, doit relever ses taux mercredi. Entre un marché très survendu et des vendeurs toujours présents, le prix le plus probable dans 7 jours reste proche du cours actuel, avec de forts écarts possibles mercredi et jeudi.",
+ "changement": "Les Bourses d'Asie baissent mardi 8 décembre et le Bitcoin est revenu vers 46 800 $.",
  "sources": [
   {
-   "t": "Le Bitcoin touche 48 000 $ après neuf semaines de baisse",
-   "u": "https://news.bitcoin.com/market-updates/bitcoin-price-taps-48k-after-9-red-weeks-tie-the-2022-record/"
+   "t": "Bourses d'Asie du 8 décembre 2026 (Reuters)",
+   "u": "https://kfgo.com/2026/12/07/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall/"
   },
   {
-   "t": "Clôture de Wall Street du 7 décembre 2026",
-   "u": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
-  },
-  {
-   "t": "Marché crypto du 7 décembre 2026",
-   "u": "https://www.coingabbar.com/en/why-is-crypto-market-up-today-santa-rally-2026-hopes"
+   "t": "Le Bitcoin remonte à 48 300 $ avant la Fed",
+   "u": "https://www.kucoin.com/news/flash/bitcoin-rises-to-48-300-after-ai-security-statement-fed-decision-looms"
   },
   {
    "t": "ETF Bitcoin : 1,8 milliard $ de retraits sur la semaine",
@@ -32,9 +28,13 @@
   {
    "t": "ETF Bitcoin : 7,8 milliards $ de retraits en six semaines",
    "u": "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/"
+  },
+  {
+   "t": "Flux quotidiens des ETF Bitcoin en décembre 2026",
+   "u": "https://www.tftc.io/bitcoin-etf-flows/december-2026"
   }
  ],
- "recherches": 5,
+ "recherches": 7,
  "fond": {
   "at": 1796659294,
   "points": [
@@ -49,15 +49,15 @@
  },
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is holding around 47 000 $ after bouncing from 40 800 $, despite another drop in US stocks on Monday. Short sellers dominate, which can amplify a rebound, but money keeps leaving the ETFs and the Fed is due to raise rates on Wednesday. Between a heavily oversold market and sellers who are still there, the most likely price in 7 days stays close to the current one, with big swings possible on Wednesday and Thursday.",
+   "analyse": "Bitcoin is slipping a little, to around 46 800 $, as Asian stock markets fall in turn on Tuesday. It is still holding well above its low of 40 800 $. Money keeps leaving the ETFs and the Fed, meeting since Tuesday, is due to raise rates on Wednesday. Between a heavily oversold market and sellers who are still there, the most likely price in 7 days stays close to the current one, with big swings possible on Wednesday and Thursday.",
    "raisons": [
     "US Bitcoin ETFs lost 1.8 billion $ in the week ending December 4, the sixth straight week of withdrawals (7.8 billion $ in total): this weighs on the price.",
-    "The Fed is due to raise rates by 0.25 point on Wednesday December 9 (about 97% expected), then US inflation comes out on Thursday 10: the risk lies in its 2027 projections, which holds buyers back.",
-    "The Nasdaq lost 1.5% on Monday December 7 (Tesla −10.4%, Nvidia −5.7%, chips −4%): stock market nerves ahead of the Fed weigh on risky assets, Bitcoin included.",
-    "On December 7, funding rates on futures are negative: short sellers dominate, which can amplify a rebound if the price rises, but shows a market that is still wary.",
-    "The price touched 48 600 $ on Monday before slipping back to around 47 200 $; the weekly close of 46 400 $ is the reference point, after nine straight weeks of decline: the upside remains capped below 50 000 $."
+    "The Fed opened its two-day meeting on Tuesday December 8: a 0.25-point hike is seen as very likely on Wednesday 9, then US inflation comes out on Thursday 10. This holds buyers back until then.",
+    "On Tuesday December 8, Asian stock markets are falling again (Nikkei −1.4% in early trading) after the Nasdaq's drop on Monday (−1.5%): doubts about AI weigh on risky assets, Bitcoin included.",
+    "The US 10-year yield remains close to 5% (4.99% on December 8) and the dollar near its 21-month high: expensive money makes Bitcoin less attractive.",
+    "The price slipped back to around 46 800 $ on Tuesday morning in Asia (−1.9%), after peaking at 48 600 $ on Monday: it remains far from the 40 800 $ low, but the upside is still capped below 50 000 $."
    ],
-   "changement": "The Nasdaq lost 1.5% on Monday December 7, but Bitcoin held around 47 000 $.",
+   "changement": "Asian stock markets are falling on Tuesday December 8 and Bitcoin has slipped back to around 46 800 $.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024, then bounced back to around 47 000 $ on December 7.",
     "Trigger: on December 2, US agencies (NSA, CISA) called for a faster move to quantum-resistant cryptography; an unverified rumor deepened the fall on the 4th. No attack on Bitcoin has been demonstrated.",
@@ -69,15 +69,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin se mantiene en torno a 47 000 $ tras rebotar desde 40 800 $, pese a una nueva caída de la bolsa estadounidense el lunes. Dominan los vendedores en corto, lo que puede amplificar un rebote, pero el dinero sigue saliendo de los ETF y la Fed debe subir sus tipos el miércoles. Entre un mercado muy sobrevendido y vendedores que siguen presentes, el precio más probable dentro de 7 días se mantiene cerca del actual, con fuertes movimientos posibles el miércoles y el jueves.",
+   "analyse": "El Bitcoin retrocede un poco, hacia 46 800 $, mientras las Bolsas de Asia bajan a su vez el martes. Aun así se mantiene muy por encima de su mínimo de 40 800 $. El dinero sigue saliendo de los ETF y la Fed, reunida desde el martes, debe subir sus tipos el miércoles. Entre un mercado muy sobrevendido y vendedores que siguen presentes, el precio más probable dentro de 7 días sigue cerca del actual, con fuertes vaivenes posibles el miércoles y el jueves.",
    "raisons": [
-    "Los ETF de Bitcoin estadounidenses perdieron 1,8 mil millones $ en la semana cerrada el 4 de diciembre, sexta semana seguida de retiradas (7,8 mil millones $ en total): esto pesa sobre el precio.",
-    "La Fed debe subir sus tipos 0,25 puntos el miércoles 9 de diciembre (esperado en torno al 97 %), y el jueves 10 sale la inflación de EE. UU.: el riesgo está en sus proyecciones para 2027, lo que frena las compras.",
-    "El Nasdaq perdió un 1,5 % el lunes 7 de diciembre (Tesla −10,4 %, Nvidia −5,7 %, chips −4 %): el nerviosismo de la bolsa antes de la Fed pesa sobre los activos de riesgo, entre ellos el Bitcoin.",
-    "El 7 de diciembre, las tasas de financiación de los futuros son negativas: dominan los vendedores en corto, lo que puede amplificar un rebote si el precio sube, pero muestra un mercado todavía desconfiado.",
-    "El precio tocó 48 600 $ el lunes antes de volver hacia 47 200 $; el cierre semanal de 46 400 $ sirve de referencia, tras nueve semanas seguidas de caída: la subida sigue bloqueada por debajo de 50 000 $."
+    "Los ETF de Bitcoin estadounidenses perdieron 1,8 mil millones $ en la semana cerrada el 4 de diciembre, sexta semana seguida de retiradas (7,8 mil millones $ en total): eso pesa sobre el precio.",
+    "La Fed abrió el martes 8 de diciembre su reunión de dos días: una subida de 0,25 puntos se considera muy probable el miércoles 9, y la inflación de EE. UU. sale el jueves 10. Eso frena las compras hasta entonces.",
+    "El martes 8 de diciembre, las Bolsas de Asia vuelven a caer (Nikkei −1,4 % al inicio de la sesión) tras la caída del Nasdaq el lunes (−1,5 %): las dudas sobre la IA pesan sobre los activos de riesgo, incluido el Bitcoin.",
+    "El tipo estadounidense a 10 años sigue cerca del 5 % (4,99 % el 8 de diciembre) y el dólar cerca de su máximo de 21 meses: un dinero caro hace al Bitcoin menos atractivo.",
+    "El precio volvió hacia 46 800 $ el martes por la mañana en Asia (−1,9 %), tras un pico de 48 600 $ el lunes: sigue lejos del mínimo de 40 800 $, pero la subida sigue topando por debajo de 50 000 $."
    ],
-   "changement": "El Nasdaq perdió un 1,5 % el lunes 7 de diciembre, pero el Bitcoin se mantuvo en torno a 47 000 $.",
+   "changement": "Las Bolsas de Asia bajan el martes 8 de diciembre y el Bitcoin ha vuelto hacia 46 800 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su nivel más bajo desde enero de 2024, y luego rebotó hacia 47 000 $ el 7 de diciembre.",
     "Detonante: el 2 de diciembre, agencias estadounidenses (NSA, CISA) pidieron acelerar el paso a una criptografía resistente a la computación cuántica; un rumor no verificado agravó la caída el día 4. No se ha demostrado ningún ataque contra Bitcoin.",
@@ -89,15 +89,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin se mantém em torno de 47 000 $ depois de se recuperar dos 40 800 $, apesar de mais uma queda da bolsa americana na segunda-feira. Os vendedores a descoberto dominam, o que pode ampliar uma alta, mas o dinheiro continua saindo dos ETFs e o Fed deve subir os juros na quarta-feira. Entre um mercado muito sobrevendido e vendedores ainda presentes, o preço mais provável daqui a 7 dias fica perto do atual, com fortes oscilações possíveis na quarta e na quinta-feira.",
+   "analyse": "O Bitcoin recua um pouco, para perto de 46 800 $, enquanto as Bolsas da Ásia também caem na terça-feira. Mesmo assim, segue bem acima da mínima de 40 800 $. O dinheiro continua saindo dos ETFs e o Fed, reunido desde terça, deve subir os juros na quarta-feira. Entre um mercado muito sobrevendido e vendedores ainda presentes, o preço mais provável em 7 dias segue perto do atual, com fortes oscilações possíveis na quarta e na quinta-feira.",
    "raisons": [
-    "Os ETFs de Bitcoin dos EUA perderam 1,8 bilhão $ na semana encerrada em 4 de dezembro, sexta semana seguida de saques (7,8 bilhões $ no total): isso pesa sobre o preço.",
-    "O Fed deve subir os juros em 0,25 ponto na quarta-feira, 9 de dezembro (esperado em cerca de 97 %), e a inflação dos EUA sai na quinta, dia 10: o risco está nas projeções para 2027, o que freia as compras.",
-    "O Nasdaq perdeu 1,5 % na segunda-feira, 7 de dezembro (Tesla −10,4 %, Nvidia −5,7 %, chips −4 %): o nervosismo da bolsa antes do Fed pesa sobre os ativos de risco, entre eles o Bitcoin.",
-    "Em 7 de dezembro, as taxas de financiamento dos contratos futuros estão negativas: os vendedores a descoberto dominam, o que pode ampliar uma alta se o preço subir, mas mostra um mercado ainda desconfiado.",
-    "O preço tocou 48 600 $ na segunda-feira antes de voltar para perto de 47 200 $; o fechamento semanal de 46 400 $ serve de referência, após nove semanas seguidas de queda: a alta segue travada abaixo de 50 000 $."
+    "Os ETFs de Bitcoin americanos perderam 1,8 bilhão $ na semana encerrada em 4 de dezembro, sexta semana seguida de saques (7,8 bilhões $ no total): isso pesa sobre o preço.",
+    "O Fed abriu na terça-feira, 8 de dezembro, sua reunião de dois dias: uma alta de 0,25 ponto é vista como muito provável na quarta, dia 9, e a inflação americana sai na quinta, dia 10. Isso segura as compras até lá.",
+    "Na terça-feira, 8 de dezembro, as Bolsas da Ásia caem de novo (Nikkei −1,4 % no início do pregão) após a queda da Nasdaq na segunda (−1,5 %): as dúvidas sobre a IA pesam sobre os ativos de risco, incluindo o Bitcoin.",
+    "O juro americano de 10 anos segue perto de 5 % (4,99 % em 8 de dezembro) e o dólar perto da máxima de 21 meses: dinheiro caro torna o Bitcoin menos atraente.",
+    "O preço voltou para perto de 46 800 $ na manhã de terça na Ásia (−1,9 %), após um pico de 48 600 $ na segunda: segue longe da mínima de 40 800 $, mas a alta continua travada abaixo de 50 000 $."
    ],
-   "changement": "O Nasdaq perdeu 1,5 % na segunda-feira, 7 de dezembro, mas o Bitcoin se manteve em torno de 47 000 $.",
+   "changement": "As Bolsas da Ásia caem na terça-feira, 8 de dezembro, e o Bitcoin voltou para perto de 46 800 $.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024, e depois se recuperou para perto de 47 000 $ em 7 de dezembro.",
     "Gatilho: em 2 de dezembro, agências americanas (NSA, CISA) pediram para acelerar a adoção de criptografia resistente à computação quântica; um boato não verificado agravou a queda no dia 4. Nenhum ataque ao Bitcoin foi demonstrado.",
@@ -109,15 +109,15 @@
    ]
   },
   "zh": {
-   "analyse": "尽管周一美国股市再度下跌，比特币从 40 800 $ 反弹后仍守在 47 000 $ 附近。空头占主导，这可能放大反弹，但资金仍在流出 ETF，美联储也将在周三加息。市场严重超卖，而卖方依然存在，7 天后最可能的价格仍接近当前水平，周三和周四可能出现剧烈波动。",
+   "analyse": "周二亚洲股市也跟着下跌，比特币小幅回落至 46 800 $ 附近，但仍远高于 40 800 $ 的低点。资金继续流出 ETF，美联储周二开始开会，预计周三加息。市场严重超卖，但卖方依然存在，7 天后最可能的价格仍接近当前水平，周三和周四可能出现大幅波动。",
    "raisons": [
-    "截至 12 月 4 日当周，美国比特币 ETF 流出 18 亿 $，已连续第六周净流出（累计 78 亿 $）：这对价格构成压力。",
-    "美联储预计在 12 月 9 日周三加息 0.25 个百分点（预期概率约 97%），10 日周四公布美国通胀数据：风险在于其对 2027 年的预测，这抑制了买盘。",
-    "12 月 7 日周一纳斯达克指数下跌 1.5%（特斯拉 −10.4%，英伟达 −5.7%，芯片股 −4%）：美联储会议前股市的紧张情绪拖累包括比特币在内的风险资产。",
-    "12 月 7 日期货资金费率为负：空头占主导，如果价格上涨可能放大反弹，但也说明市场仍然谨慎。",
-    "价格周一触及 48 600 $ 后回落至 47 200 $ 附近；46 400 $ 的周收盘价是参考位，此前已连续九周下跌：上涨空间仍被压制在 50 000 $ 下方。"
+    "截至 12 月 4 日当周，美国比特币 ETF 流出 18 亿 $，连续第六周资金流出（合计 78 亿 $）：这对价格构成压力。",
+    "美联储于 12 月 8 日周二开始为期两天的会议：市场认为 9 日周三加息 0.25 个百分点的可能性很大，美国通胀数据将于 10 日周四公布。在此之前买盘受到抑制。",
+    "12 月 8 日周二，亚洲股市继续下跌（日经指数早盘 −1.4%），此前纳斯达克周一下跌 1.5%：对人工智能的疑虑拖累包括比特币在内的风险资产。",
+    "美国 10 年期国债收益率仍接近 5%（12 月 8 日为 4.99%），美元接近 21 个月高点：资金成本高使比特币吸引力下降。",
+    "周二亚洲早盘价格回落至 46 800 $ 附近（−1.9%），周一曾触及 48 600 $：仍远高于 40 800 $ 的低点，但上涨依然受阻于 50 000 $ 下方。"
    ],
-   "changement": "12 月 7 日周一纳斯达克指数下跌 1.5%，但比特币守在 47 000 $ 附近。",
+   "changement": "12 月 8 日周二亚洲股市下跌，比特币回落至 46 800 $ 附近。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低，随后在 12 月 7 日反弹至 47 000 $ 附近。",
     "导火索：12 月 2 日，美国机构（NSA、CISA）要求加快转向抗量子密码；4 日一则未经证实的传言加剧了跌势。目前没有任何针对比特币的攻击被证实。",
