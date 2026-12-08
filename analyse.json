@@ -120,5 +120,12 @@
     "股市：12 月 4 日周五，美国就业报告令人失望，纳斯达克指数下跌 2.4%；美联储会议前市场依然紧张。"
    ]
   }
- }
+ },
+ "etf": [
+  {
+   "date": "2026-12-07",
+   "flux_musd": 214.0,
+   "source": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+  }
+ ]
 }
