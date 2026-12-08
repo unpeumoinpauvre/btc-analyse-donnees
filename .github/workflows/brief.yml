@@ -7,8 +7,9 @@ on:
   push:
     branches: [demande]
   workflow_dispatch:
-  schedule:
-    - cron: "20,50 * * * *"
+  # Relevé automatique toutes les 30 minutes : en pause tant que le relais n'est pas en service.
+  # schedule:
+  #   - cron: "20,50 * * * *"
 permissions:
   contents: write
 concurrency:
