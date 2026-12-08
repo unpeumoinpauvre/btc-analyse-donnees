@@ -1,15 +1,14 @@
 # Relais des chiffres du moment pour la tâche planifiée qui écrit analyse.json.
-# Lit la page privée du site (adresse dans le secret BTC_BRIEF_URL), chiffre le texte et le dépose
-# sur la branche « brief » (fichier brief.enc). Rien n'est écrit en clair, ni ici ni dans les journaux.
-# Déclenché par la tâche (elle recrée la branche « demande »), et toutes les 30 minutes en secours.
+# Le site sert ces chiffres déjà chiffrés (adresse publique, illisible sans la clé que seule la tâche connaît).
+# Cette action les recopie tels quels sur la branche « brief » (fichier brief.enc). Aucun secret ici, rien en clair.
+# Déclenchée par la tâche (elle avance la branche « demande »), et toutes les 30 minutes en secours.
 name: Chiffres du moment (relais chiffré)
 on:
   push:
     branches: [demande]
   workflow_dispatch:
-  # Relevé automatique toutes les 30 minutes : en pause tant que le relais n'est pas en service.
-  # schedule:
-  #   - cron: "20,50 * * * *"
+  schedule:
+    - cron: "20,50 * * * *"
 permissions:
   contents: write
 concurrency:
@@ -20,28 +19,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Lire, chiffrer, déposer
+      - name: Recopier les chiffres chiffrés
         env:
-          BRIEF_URL: ${{ secrets.BTC_BRIEF_URL }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          BRIEF_URL="$(printf %s "$BRIEF_URL" | tr -d '[:space:]')"
-          test -n "$BRIEF_URL" || { echo "Secret BTC_BRIEF_URL absent"; exit 1; }
-          KEY="${BRIEF_URL##*/}"; export KEY
-          curl -fsS --retry 3 --retry-delay 5 -m 40 -A "upmp-btc-relais" "$BRIEF_URL" -o page.html
-          python3 - <<'PY'
-          import re, html
-          t = open('page.html', encoding='utf-8').read()
-          m = re.search(r'<pre>(.*)</pre>', t, re.S)
-          if not m: raise SystemExit("page inattendue")
-          s = html.unescape(m.group(1))
-          if 'horodatage_unix' not in s: raise SystemExit("chiffres absents")
-          open('brief.txt', 'w', encoding='utf-8').write(s + "\n")
-          PY
           mkdir out
-          openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -a -pass env:KEY -in brief.txt -out out/brief.enc
-          rm -f page.html brief.txt
+          curl -fsS --retry 3 --retry-delay 5 -m 40 -A "upmp-btc-relais" "https://www.gominingupmp.fr/btc-brief.enc" -o out/brief.enc
+          head -c 10 out/brief.enc | grep -q '^U2FsdGVkX1' || { echo "réponse inattendue du site"; exit 1; }
           cd out
           git init -q -b brief
           git config user.name "github-actions[bot]"

@@ -7,7 +7,7 @@ Une tâche planifiée l'écrit toutes les 4 heures. Le site revérifie tout (for
 
 1. Lire les chiffres du moment (texte : cours, technique, effet de levier, liquidations estimées, gros ordres, sentiment,
    calendrier, analyse précédente). Ils sont déposés chiffrés sur la branche `brief` de ce dépôt (fichier `brief.enc`) par
-   l'action GitHub `.github/workflows/brief.yml`, qui lit la page privée du site. La consigne de la tâche donne la commande
+   l'action GitHub `.github/workflows/brief.yml`, qui recopie la version chiffrée servie par le site. La consigne de la tâche donne la commande
    et la clé (privée : ne jamais l'écrire dans ce dépôt). Vérifier `horodatage_unix` : au-delà de 90 minutes, les chiffres
    sont périmés. S'ils sont illisibles ou périmés, continuer avec les recherches web seules (chercher le cours du moment)
    et rester prudent sur le prix.
