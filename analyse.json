@@ -1,5 +1,5 @@
 {
- "at": 1796742807,
+ "at": 1796743074,
  "direction": "neutre",
  "prix_estime": 46400,
  "confiance": "faible",
@@ -11,15 +11,15 @@
   "Le cours a glissé vers 46 800 $ mardi après-midi (−1,6 % en 24 heures) et reste sous 48 800 $, niveau qui le bloque depuis lundi : les vendeurs gardent un léger avantage à court terme."
  ],
  "analyse": "Le Bitcoin glisse vers 46 800 $ mardi après-midi, toujours au-dessus de son plus bas de 40 800 $. Les ETF ont retrouvé une journée d'entrées lundi, mais la Fed doit relever ses taux mercredi soir, avant l'inflation américaine jeudi. Entre un marché très survendu et des paris à effet de levier au plus haut d'un an, le prix le plus probable dans 7 jours reste proche du cours actuel, vers 46 400 $, avec de forts écarts possibles mercredi et jeudi.",
- "changement": "Les ETF Bitcoin ont retrouvé 214 millions $ d'entrées lundi selon Farside, et le cours a glissé vers 46 800 $.",
+ "changement": "Rien de nouveau depuis la dernière analyse.",
  "sources": [
   {
    "t": "ETF Bitcoin : 214 millions $ d'entrées nettes, fin de trois séances de retraits",
    "u": "https://en.bloomingbit.io/feed/news/126145"
   },
   {
-   "t": "ETF Bitcoin : détail des flux par fonds (Farside)",
-   "u": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-214m-net-inflow-ethereum-etfs-record-33-6m-net-outflow-on-dec-8"
+   "t": "ETF Bitcoin : 214 millions $ d'entrées, détail par fonds (Farside)",
+   "u": "https://coinpaper.com/40061/bitcoin-et-fs-see-214-million-rebound-but-black-rock-investors-keep-selling"
   },
   {
    "t": "Bitcoin : contrats à terme, pertes latentes et avis partagés au 8 décembre",
@@ -30,7 +30,7 @@
    "u": "https://www.schwab.com/learn/story/stock-market-update-open"
   }
  ],
- "recherches": 5,
+ "recherches": 6,
  "fond": {
   "at": 1796659294,
   "points": [
@@ -53,7 +53,7 @@
     "The market remains heavily oversold: the fear and greed index stands at 7 out of 100 on December 8, and holders showed 177 billion $ in paper losses on Saturday according to Glassnode. This may slow the decline.",
     "The price slipped toward 46 800 $ on Tuesday afternoon (−1.6% in 24 hours) and remains below 48 800 $, the level that has capped it since Monday: sellers keep a slight edge in the short term."
    ],
-   "changement": "Bitcoin ETFs saw 214 million $ of inflows again on Monday according to Farside, and the price slipped toward 46 800 $.",
+   "changement": "Nothing new since the last analysis.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024, then bounced back to around 47 000 $ on December 7.",
     "Trigger: on December 2, US agencies (NSA, CISA) called for a faster move to quantum-resistant cryptography; an unverified rumor deepened the fall on the 4th. No attack on Bitcoin has been demonstrated.",
@@ -73,7 +73,7 @@
     "El mercado sigue muy sobrevendido: el índice de miedo y codicia está en 7 sobre 100 el 8 de diciembre y los tenedores acumulaban el sábado 177 000 millones $ de pérdidas latentes según Glassnode. Esto puede frenar la caída.",
     "El precio cedió hacia 46 800 $ el martes por la tarde (−1,6 % en 24 horas) y sigue por debajo de 48 800 $, nivel que lo frena desde el lunes: los vendedores conservan una ligera ventaja a corto plazo."
    ],
-   "changement": "Los ETF de Bitcoin volvieron a recibir 214 millones $ de entradas el lunes según Farside, y el precio cedió hacia 46 800 $.",
+   "changement": "Nada nuevo desde el último análisis.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su nivel más bajo desde enero de 2024, y luego rebotó hacia 47 000 $ el 7 de diciembre.",
     "Detonante: el 2 de diciembre, agencias estadounidenses (NSA, CISA) pidieron acelerar el paso a una criptografía resistente a la computación cuántica; un rumor no verificado agravó la caída el día 4. No se ha demostrado ningún ataque contra Bitcoin.",
@@ -93,7 +93,7 @@
     "O mercado segue muito sobrevendido: o índice de medo e ganância está em 7 de 100 em 8 de dezembro e os detentores tinham no sábado 177 bilhões $ em perdas não realizadas, segundo a Glassnode. Isso pode frear a queda.",
     "O preço recuou para perto de 46 800 $ na tarde de terça-feira (−1,6 % em 24 horas) e segue abaixo de 48 800 $, nível que o trava desde segunda-feira: os vendedores mantêm uma leve vantagem no curto prazo."
    ],
-   "changement": "Os ETFs de Bitcoin voltaram a ter 214 milhões $ de entradas na segunda-feira, segundo a Farside, e o preço recuou para perto de 46 800 $.",
+   "changement": "Nada de novo desde a última análise.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024, e depois se recuperou para perto de 47 000 $ em 7 de dezembro.",
     "Gatilho: em 2 de dezembro, agências americanas (NSA, CISA) pediram para acelerar a adoção de criptografia resistente à computação quântica; um boato não verificado agravou a queda no dia 4. Nenhum ataque ao Bitcoin foi demonstrado.",
@@ -113,7 +113,7 @@
     "市场仍严重超卖：12 月 8 日恐惧与贪婪指数为 7（满分 100），据 Glassnode 数据，周六持有者的账面亏损达 1770 亿 $。这可能减缓跌势。",
     "周二下午价格回落至 46 800 $ 附近（24 小时内 −1.6%），仍低于自周一以来一直压制它的 48 800 $：短期内卖方略占上风。"
    ],
-   "changement": "据 Farside 数据，周一比特币 ETF 重新流入 2.14 亿 $，价格回落至 46 800 $ 附近。",
+   "changement": "自上次分析以来没有新变化。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低，随后在 12 月 7 日反弹至 47 000 $ 附近。",
     "导火索：12 月 2 日，美国机构（NSA、CISA）要求加快转向抗量子密码；4 日一则未经证实的传言加剧了跌势。目前没有任何针对比特币的攻击被证实。",
