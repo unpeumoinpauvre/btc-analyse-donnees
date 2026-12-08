@@ -1,33 +1,29 @@
 {
- "at": 1796743074,
+ "at": 1796756910,
  "direction": "neutre",
- "prix_estime": 46400,
+ "prix_estime": 47000,
  "confiance": "faible",
  "raisons": [
-  "Les ETF Bitcoin américains ont reçu 214 millions $ nets lors de la séance du 7 décembre selon Farside, première entrée après trois séances de retraits : la pression vendeuse se relâche un peu.",
-  "La Fed rend sa décision mercredi 9 décembre à 20 h (heure de Paris) : une hausse de 0,25 point, à 4,00–4,25 %, est attendue, puis l'inflation américaine sort jeudi 10 à 14 h 30. Cela freine les achats d'ici là.",
-  "Les positions ouvertes sur les contrats à terme, comptées en bitcoins, sont au plus haut d'un an selon Bitfinex le 8 décembre, malgré la chute : un mouvement brusque peut être amplifié dans les deux sens.",
-  "Le marché reste très survendu : l'indice de peur et d'avidité est à 7 sur 100 le 8 décembre et les détenteurs affichaient samedi 177 milliards $ de pertes latentes selon Glassnode. Cela peut freiner la baisse.",
-  "Le cours a glissé vers 46 800 $ mardi après-midi (−1,6 % en 24 heures) et reste sous 48 800 $, niveau qui le bloque depuis lundi : les vendeurs gardent un léger avantage à court terme."
+  "Les ETF Bitcoin américains ont reçu 214 millions $ nets le 7 décembre selon Farside (Fidelity +340 millions $, BlackRock −120 millions $), première entrée depuis mercredi : la pression vendeuse se relâche un peu.",
+  "La Fed rend sa décision mercredi 9 décembre à 20 h (heure de Paris) : la hausse de 0,25 point, à 4,00–4,25 %, est attendue à plus de 95 % ; l'inflation américaine suit jeudi à 14 h 30. Cela freine les achats d'ici là.",
+  "Sur les contrats à terme, les positions ouvertes ont encore grossi de 8,2 % et 70 % des comptes parient sur la hausse mardi soir : si le cours recule vers 45 800 $, des ventes forcées peuvent accélérer la baisse.",
+  "Sur les options, la volatilité attendue à court terme dépasse 80 % et les protections contre la baisse coûtent plus cher que les paris à la hausse, selon CoinDesk le 8 décembre : le marché craint de forts écarts.",
+  "Le cours tient vers 47 600 $ mardi soir (stable sur 24 heures), sous 48 800 $ qui le bloque depuis lundi ; l'indice de peur et d'avidité reste à 7 sur 100 : un marché très survendu, ce qui peut freiner la baisse."
  ],
- "analyse": "Le Bitcoin glisse vers 46 800 $ mardi après-midi, toujours au-dessus de son plus bas de 40 800 $. Les ETF ont retrouvé une journée d'entrées lundi, mais la Fed doit relever ses taux mercredi soir, avant l'inflation américaine jeudi. Entre un marché très survendu et des paris à effet de levier au plus haut d'un an, le prix le plus probable dans 7 jours reste proche du cours actuel, vers 46 400 $, avec de forts écarts possibles mercredi et jeudi.",
- "changement": "Rien de nouveau depuis la dernière analyse.",
+ "analyse": "Le Bitcoin tient vers 47 600 $ mardi soir, stable sur 24 heures et toujours sous 48 800 $. Les ETF ont retrouvé une journée d'entrées lundi, mais la Fed doit relever ses taux mercredi soir, une hausse attendue à plus de 95 %, avant l'inflation américaine jeudi. Entre un marché très survendu et des paris à effet de levier qui grossissent encore, le prix le plus probable dans 7 jours reste proche du cours actuel, vers 47 000 $, avec de forts écarts possibles mercredi et jeudi.",
+ "changement": "Le cours est remonté vers 47 600 $ ; l'estimation passe de 46 400 $ à 47 000 $, toujours neutre.",
  "sources": [
   {
-   "t": "ETF Bitcoin : 214 millions $ d'entrées nettes, fin de trois séances de retraits",
-   "u": "https://en.bloomingbit.io/feed/news/126145"
+   "t": "Bitcoin stable, retour des entrées dans les ETF, peur sur les options avant la Fed",
+   "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+  },
+  {
+   "t": "Hausse de la Fed attendue à 97 % : le point pour le Bitcoin",
+   "u": "https://crypto.news/bitcoin-fed-rate-hike-preview/"
   },
   {
    "t": "ETF Bitcoin : 214 millions $ d'entrées, détail par fonds (Farside)",
    "u": "https://coinpaper.com/40061/bitcoin-et-fs-see-214-million-rebound-but-black-rock-investors-keep-selling"
-  },
-  {
-   "t": "Bitcoin : contrats à terme, pertes latentes et avis partagés au 8 décembre",
-   "u": "https://www.theblock.co/news/markets/2026-12-08-analysts-split-on-bitcoin-outlook-as-year-end-rally-hopes-meet-warnings-of-further-losses-451245"
-  },
-  {
-   "t": "Point marchés avant la Fed : taux, dollar, attentes de hausse",
-   "u": "https://www.schwab.com/learn/story/stock-market-update-open"
   }
  ],
  "recherches": 6,
@@ -45,15 +41,15 @@
  },
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is slipping toward 46 800 $ on Tuesday afternoon, still above its low of 40 800 $. ETFs saw a day of inflows again on Monday, but the Fed is due to raise rates on Wednesday evening, ahead of US inflation data on Thursday. Between a heavily oversold market and leveraged bets at a one-year high, the most likely price in 7 days stays close to the current level, around 46 400 $, with sharp swings possible on Wednesday and Thursday.",
+   "analyse": "Bitcoin is holding around 47 600 $ on Tuesday evening, flat over 24 hours and still below 48 800 $. ETFs saw a day of inflows again on Monday, but the Fed is due to raise rates on Wednesday evening, a hike expected with more than 95% probability, ahead of US inflation data on Thursday. Between a heavily oversold market and leveraged bets that keep growing, the most likely price in 7 days stays close to the current level, around 47 000 $, with sharp swings possible on Wednesday and Thursday.",
    "raisons": [
-    "US Bitcoin ETFs took in a net 214 million $ in the December 7 session according to Farside, the first inflow after three sessions of withdrawals: selling pressure is easing a little.",
-    "The Fed announces its decision on Wednesday, December 9 at 8 pm Paris time: a 0.25-point hike, to 4.00–4.25%, is expected, then US inflation comes out on Thursday 10 at 2:30 pm. This holds back buying until then.",
-    "Open positions on futures, counted in bitcoins, are at a one-year high according to Bitfinex on December 8, despite the fall: a sudden move can be amplified in either direction.",
-    "The market remains heavily oversold: the fear and greed index stands at 7 out of 100 on December 8, and holders showed 177 billion $ in paper losses on Saturday according to Glassnode. This may slow the decline.",
-    "The price slipped toward 46 800 $ on Tuesday afternoon (−1.6% in 24 hours) and remains below 48 800 $, the level that has capped it since Monday: sellers keep a slight edge in the short term."
+    "US Bitcoin ETFs took in a net 214 million $ on December 7 according to Farside (Fidelity +340 million $, BlackRock −120 million $), the first inflow since Wednesday: selling pressure is easing a little.",
+    "The Fed announces its decision on Wednesday, December 9 at 8 pm Paris time: the 0.25-point hike, to 4.00–4.25%, is expected with more than 95% probability; US inflation follows on Thursday at 2:30 pm. This holds back buying until then.",
+    "On futures, open positions grew by a further 8.2% and 70% of accounts are betting on a rise on Tuesday evening: if the price falls back toward 45 800 $, forced selling could speed up the decline.",
+    "On options, expected short-term volatility is above 80% and protection against a fall costs more than bets on a rise, according to CoinDesk on December 8: the market fears sharp swings.",
+    "The price is holding around 47 600 $ on Tuesday evening (flat over 24 hours), below 48 800 $, the level that has capped it since Monday; the fear and greed index remains at 7 out of 100: a heavily oversold market, which may slow the decline."
    ],
-   "changement": "Nothing new since the last analysis.",
+   "changement": "The price has climbed back to around 47 600 $; the estimate moves from 46 400 $ to 47 000 $, still neutral.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024, then bounced back to around 47 000 $ on December 7.",
     "Trigger: on December 2, US agencies (NSA, CISA) called for a faster move to quantum-resistant cryptography; an unverified rumor deepened the fall on the 4th. No attack on Bitcoin has been demonstrated.",
@@ -65,15 +61,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin cede hacia 46 800 $ el martes por la tarde, todavía por encima de su mínimo de 40 800 $. Los ETF volvieron a registrar un día de entradas el lunes, pero la Fed debe subir sus tipos el miércoles por la noche, antes del dato de inflación de EE. UU. del jueves. Entre un mercado muy sobrevendido y apuestas con apalancamiento en máximos de un año, el precio más probable dentro de 7 días sigue cerca del nivel actual, hacia 46 400 $, con fuertes vaivenes posibles el miércoles y el jueves.",
+   "analyse": "El Bitcoin se mantiene hacia 47 600 $ el martes por la noche, estable en 24 horas y todavía por debajo de 48 800 $. Los ETF volvieron a registrar un día de entradas el lunes, pero la Fed debe subir sus tipos el miércoles por la noche, una subida esperada con más del 95 % de probabilidad, antes de la inflación de EE. UU. del jueves. Entre un mercado muy sobrevendido y apuestas con apalancamiento que siguen creciendo, el precio más probable dentro de 7 días sigue cerca del nivel actual, hacia 47 000 $, con fuertes vaivenes posibles el miércoles y el jueves.",
    "raisons": [
-    "Los ETF de Bitcoin estadounidenses recibieron 214 millones $ netos en la sesión del 7 de diciembre según Farside, primera entrada tras tres sesiones de retiradas: la presión vendedora afloja un poco.",
-    "La Fed anuncia su decisión el miércoles 9 de diciembre a las 20 h (hora de París): se espera una subida de 0,25 puntos, hasta 4,00–4,25 %, y la inflación de EE. UU. sale el jueves 10 a las 14:30. Esto frena las compras hasta entonces.",
-    "Las posiciones abiertas en futuros, contadas en bitcoins, están en máximos de un año según Bitfinex el 8 de diciembre, pese a la caída: un movimiento brusco puede amplificarse en ambos sentidos.",
-    "El mercado sigue muy sobrevendido: el índice de miedo y codicia está en 7 sobre 100 el 8 de diciembre y los tenedores acumulaban el sábado 177 000 millones $ de pérdidas latentes según Glassnode. Esto puede frenar la caída.",
-    "El precio cedió hacia 46 800 $ el martes por la tarde (−1,6 % en 24 horas) y sigue por debajo de 48 800 $, nivel que lo frena desde el lunes: los vendedores conservan una ligera ventaja a corto plazo."
+    "Los ETF de Bitcoin estadounidenses recibieron 214 millones $ netos el 7 de diciembre según Farside (Fidelity +340 millones $, BlackRock −120 millones $), primera entrada desde el miércoles: la presión vendedora afloja un poco.",
+    "La Fed anuncia su decisión el miércoles 9 de diciembre a las 20 h (hora de París): la subida de 0,25 puntos, hasta 4,00–4,25 %, se espera con más del 95 % de probabilidad; la inflación de EE. UU. llega el jueves a las 14:30. Esto frena las compras hasta entonces.",
+    "En los futuros, las posiciones abiertas crecieron otro 8,2 % y el 70 % de las cuentas apuesta por la subida el martes por la noche: si el precio retrocede hacia 45 800 $, las ventas forzadas pueden acelerar la caída.",
+    "En las opciones, la volatilidad esperada a corto plazo supera el 80 % y las protecciones contra la caída cuestan más que las apuestas al alza, según CoinDesk el 8 de diciembre: el mercado teme fuertes vaivenes.",
+    "El precio se mantiene hacia 47 600 $ el martes por la noche (estable en 24 horas), por debajo de 48 800 $, nivel que lo frena desde el lunes; el índice de miedo y codicia sigue en 7 sobre 100: un mercado muy sobrevendido, lo que puede frenar la caída."
    ],
-   "changement": "Nada nuevo desde el último análisis.",
+   "changement": "El precio ha vuelto a subir hacia 47 600 $; la estimación pasa de 46 400 $ a 47 000 $, todavía neutral.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su nivel más bajo desde enero de 2024, y luego rebotó hacia 47 000 $ el 7 de diciembre.",
     "Detonante: el 2 de diciembre, agencias estadounidenses (NSA, CISA) pidieron acelerar el paso a una criptografía resistente a la computación cuántica; un rumor no verificado agravó la caída el día 4. No se ha demostrado ningún ataque contra Bitcoin.",
@@ -85,15 +81,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin recua para perto de 46 800 $ na tarde de terça-feira, ainda acima da mínima de 40 800 $. Os ETFs voltaram a ter um dia de entradas na segunda-feira, mas o Fed deve subir os juros na quarta-feira à noite, antes da inflação americana na quinta-feira. Entre um mercado muito sobrevendido e apostas alavancadas no maior nível em um ano, o preço mais provável em 7 dias continua perto do nível atual, em torno de 46 400 $, com fortes oscilações possíveis na quarta e na quinta-feira.",
+   "analyse": "O Bitcoin se mantém perto de 47 600 $ na noite de terça-feira, estável em 24 horas e ainda abaixo de 48 800 $. Os ETFs voltaram a ter um dia de entradas na segunda-feira, mas o Fed deve subir os juros na quarta-feira à noite, uma alta esperada com mais de 95 % de probabilidade, antes da inflação americana na quinta-feira. Entre um mercado muito sobrevendido e apostas alavancadas que continuam crescendo, o preço mais provável em 7 dias continua perto do nível atual, em torno de 47 000 $, com fortes oscilações possíveis na quarta e na quinta-feira.",
    "raisons": [
-    "Os ETFs de Bitcoin americanos receberam 214 milhões $ líquidos na sessão de 7 de dezembro, segundo a Farside, a primeira entrada após três sessões de saques: a pressão vendedora alivia um pouco.",
-    "O Fed anuncia sua decisão na quarta-feira, 9 de dezembro, às 20 h (horário de Paris): espera-se uma alta de 0,25 ponto, para 4,00–4,25 %, e a inflação americana sai na quinta-feira, 10, às 14h30. Isso segura as compras até lá.",
-    "As posições abertas em contratos futuros, contadas em bitcoins, estão no maior nível em um ano, segundo a Bitfinex em 8 de dezembro, apesar da queda: um movimento brusco pode ser amplificado nos dois sentidos.",
-    "O mercado segue muito sobrevendido: o índice de medo e ganância está em 7 de 100 em 8 de dezembro e os detentores tinham no sábado 177 bilhões $ em perdas não realizadas, segundo a Glassnode. Isso pode frear a queda.",
-    "O preço recuou para perto de 46 800 $ na tarde de terça-feira (−1,6 % em 24 horas) e segue abaixo de 48 800 $, nível que o trava desde segunda-feira: os vendedores mantêm uma leve vantagem no curto prazo."
+    "Os ETFs de Bitcoin americanos receberam 214 milhões $ líquidos em 7 de dezembro, segundo a Farside (Fidelity +340 milhões $, BlackRock −120 milhões $), a primeira entrada desde quarta-feira: a pressão vendedora alivia um pouco.",
+    "O Fed anuncia sua decisão na quarta-feira, 9 de dezembro, às 20 h (horário de Paris): a alta de 0,25 ponto, para 4,00–4,25 %, é esperada com mais de 95 % de probabilidade; a inflação americana sai na quinta-feira às 14h30. Isso segura as compras até lá.",
+    "Nos contratos futuros, as posições abertas cresceram mais 8,2 % e 70 % das contas apostam na alta na noite de terça-feira: se o preço recuar para perto de 45 800 $, vendas forçadas podem acelerar a queda.",
+    "Nas opções, a volatilidade esperada no curto prazo passa de 80 % e as proteções contra a queda custam mais do que as apostas na alta, segundo a CoinDesk em 8 de dezembro: o mercado teme fortes oscilações.",
+    "O preço se mantém perto de 47 600 $ na noite de terça-feira (estável em 24 horas), abaixo de 48 800 $, nível que o trava desde segunda-feira; o índice de medo e ganância segue em 7 de 100: um mercado muito sobrevendido, o que pode frear a queda."
    ],
-   "changement": "Nada de novo desde a última análise.",
+   "changement": "O preço voltou a subir para perto de 47 600 $; a estimativa passa de 46 400 $ para 47 000 $, ainda neutra.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024, e depois se recuperou para perto de 47 000 $ em 7 de dezembro.",
     "Gatilho: em 2 de dezembro, agências americanas (NSA, CISA) pediram para acelerar a adoção de criptografia resistente à computação quântica; um boato não verificado agravou a queda no dia 4. Nenhum ataque ao Bitcoin foi demonstrado.",
@@ -105,15 +101,15 @@
    ]
   },
   "zh": {
-   "analyse": "周二下午比特币回落至 46 800 $ 附近，仍高于 40 800 $ 的低点。周一 ETF 重新出现单日资金流入，但美联储将于周三晚间加息，周四还将公布美国通胀数据。市场严重超卖，而杠杆押注处于一年来最高水平，7 天后最可能的价格仍接近当前水平，约 46 400 $，周三和周四可能出现剧烈波动。",
+   "analyse": "周二晚间比特币守在 47 600 $ 附近，24 小时内基本持平，仍低于 48 800 $。周一 ETF 重新出现单日资金流入，但美联储将于周三晚间加息，市场预期的概率超过 95%，周四还将公布美国通胀数据。市场严重超卖，而杠杆押注仍在增加，7 天后最可能的价格仍接近当前水平，约 47 000 $，周三和周四可能出现剧烈波动。",
    "raisons": [
-    "据 Farside 数据，美国比特币 ETF 在 12 月 7 日交易日净流入 2.14 亿 $，是连续三个交易日流出后的首次流入：抛售压力略有缓解。",
-    "美联储将于 12 月 9 日周三巴黎时间 20 点公布决定：市场预期加息 0.25 个百分点至 4.00–4.25%，美国通胀数据随后于 10 日周四 14 点 30 分公布。在此之前买盘受到抑制。",
-    "据 Bitfinex 12 月 8 日的数据，尽管价格下跌，以比特币计的期货未平仓头寸仍处于一年来最高水平：突然的行情可能在两个方向上被放大。",
-    "市场仍严重超卖：12 月 8 日恐惧与贪婪指数为 7（满分 100），据 Glassnode 数据，周六持有者的账面亏损达 1770 亿 $。这可能减缓跌势。",
-    "周二下午价格回落至 46 800 $ 附近（24 小时内 −1.6%），仍低于自周一以来一直压制它的 48 800 $：短期内卖方略占上风。"
+    "据 Farside 数据，美国比特币 ETF 在 12 月 7 日净流入 2.14 亿 $（富达 +3.40 亿 $，贝莱德 −1.20 亿 $），是上周三以来的首次流入：抛售压力略有缓解。",
+    "美联储将于 12 月 9 日周三巴黎时间 20 点公布决定：加息 0.25 个百分点至 4.00–4.25% 的预期概率超过 95%；美国通胀数据随后于周四 14 点 30 分公布。在此之前买盘受到抑制。",
+    "期货方面，未平仓头寸又增加了 8.2%，周二晚间 70% 的账户押注上涨：如果价格回落至 45 800 $ 附近，强制平仓可能加速下跌。",
+    "期权方面，据 CoinDesk 12 月 8 日报道，短期预期波动率超过 80%，防范下跌的保护比押注上涨更贵：市场担心出现剧烈波动。",
+    "周二晚间价格守在 47 600 $ 附近（24 小时内持平），低于自周一以来一直压制它的 48 800 $；恐惧与贪婪指数仍为 7（满分 100）：市场严重超卖，这可能减缓跌势。"
    ],
-   "changement": "自上次分析以来没有新变化。",
+   "changement": "价格回升至 47 600 $ 附近；预估价从 46 400 $ 调整为 47 000 $，观点仍为中性。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低，随后在 12 月 7 日反弹至 47 000 $ 附近。",
     "导火索：12 月 2 日，美国机构（NSA、CISA）要求加快转向抗量子密码；4 日一则未经证实的传言加剧了跌势。目前没有任何针对比特币的攻击被证实。",
