@@ -1,46 +1,63 @@
 {
- "at": 1796814544,
+ "at": 1796829048,
  "direction": "neutre",
- "prix_estime": 47800,
+ "prix_estime": 49500,
  "confiance": "faible",
  "raisons": [
-  "Les ETF Bitcoin américains ont reçu 418 millions $ mardi 8 décembre selon SoSoValue (Fidelity +298 millions $, BlackRock +136 millions $), après 214 millions $ lundi : deux séances d'achats, ce qui soutient le cours.",
-  "La Fed rend sa décision ce mercredi 9 décembre à 20 h (heure de Paris) : la hausse de 0,25 point, à 4,00–4,25 %, est jugée quasi certaine (98 % sur Polymarket) ; l'inflation américaine suit jeudi. Cela freine les achats.",
-  "Le ministère américain du Travail a finalisé le 8 décembre une règle qui protège les plans de retraite 401(k) proposant des fonds contenant du Bitcoin ; elle s'applique 65 jours après sa publication : un soutien lent.",
-  "Binance a reçu 115 353 bitcoins la première semaine de décembre, soit 16 479 par jour contre 6 600 en novembre, selon CryptoQuant : des pièces qui peuvent être vendues, ce qui pèse sur le cours.",
-  "Le cours est à 48 600 $ (+1,4 % en 24 h), au-dessus de 48 200 $ ; des ventes forcées attendent vers 45 800 $, des rachats forcés vers 49 300 $, et la peur reste extrême (5 sur 100) : des écarts brusques sont possibles."
+  "Le cours est à 50 600 $ (+8,3 % en 24 h), repassé au-dessus de 50 000 $ et 25 % au-dessus du creux du 5 décembre ; les paris à crédit ont grossi de 7,5 % : un rebond rapide, donc fragile.",
+  "Les ETF Bitcoin américains ont reçu 418 millions $ mardi 8 décembre (SoSoValue) après 214 millions $ lundi : deux séances d'achats après une semaine à 1,8 milliard $ de retraits, ce qui soutient le cours.",
+  "La Fed rend sa décision ce mercredi 9 décembre à 20 h (heure de Paris) : hausse de 0,25 point quasi certaine, les marchés guettent ses prévisions pour 2027 ; l'inflation américaine suit jeudi à 14 h 30. Cela freine.",
+  "Une étude de Google Quantum AI révélée le 9 décembre estime que 13 ordinateurs quantiques reliés retrouveraient une clé Bitcoin en 21 secondes ; aucune de ces machines n'existe, mais cela entretient l'inquiétude.",
+  "Binance a reçu 115 353 bitcoins en sept jours (CryptoQuant), qui peuvent être vendus ; des ventes forcées attendent vers 45 800 $, des rachats forcés vers 52 300–53 000 $, et la peur reste extrême (5 sur 100)."
  ],
- "analyse": "Le Bitcoin est à 48 600 $ ce mercredi midi, en hausse de 1,4 % sur 24 heures, repassé au-dessus de 48 200 $. Les ETF américains ont reçu de l'argent deux séances de suite, mais beaucoup de bitcoins arrivent sur Binance et la Fed rend sa décision ce soir à 20 h, avant l'inflation américaine jeudi. Entre ces forces contraires, le prix le plus probable dans 7 jours reste proche du cours actuel, vers 47 800 $, avec de forts écarts possibles ce soir et jeudi.",
- "changement": "Le cours a franchi 48 200 $ ; une règle américaine finalisée le 8 décembre ouvre l'épargne retraite aux fonds contenant du Bitcoin.",
+ "analyse": "Le Bitcoin est à 50 600 $ ce mercredi après-midi, en hausse de 8,3 % sur 24 heures, repassé au-dessus de 50 000 $. Les ETF américains ont reçu de l'argent deux séances de suite, mais ce rebond rapide arrive juste avant la décision de la Fed ce soir à 20 h et l'inflation américaine jeudi, et beaucoup de bitcoins sont arrivés sur Binance. Le prix le plus probable dans 7 jours reste proche du cours actuel, vers 49 500 $, avec de forts écarts possibles ce soir et jeudi.",
+ "changement": "Le cours a repassé 50 000 $ (+8,3 % en 24 h) ; une étude de Google sur le risque quantique n'a pas pesé.",
  "sources": [
   {
-   "t": "ETF Bitcoin : 418 millions $ d'entrées le 8 décembre (SoSoValue)",
-   "u": "https://wisevoter.com/world/2026/12/09/us-spot-bitcoin-etfs-418m-inflows"
+   "t": "En direct : le Bitcoin repasse 50 000 $ avant la Fed",
+   "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
   },
   {
-   "t": "ETF Bitcoin : 632 millions $ en deux séances",
-   "u": "https://www.altcoinbuzz.io/bitcoin-etfs-632-million-inflows-fidelity-blackrock"
+   "t": "ETF Bitcoin : 214 puis 418 millions $ d'entrées, dépôts sur Binance",
+   "u": "https://finwire.io/news/crypto-news/bitcoin-price-eyes-50k-as-etf-inflows-surge-ahead-of-fed-decision"
   },
   {
-   "t": "Jour de Fed : règle sur l'épargne retraite 401(k), Binance, cours",
-   "u": "https://que.com/fed-day-arrives-with-bitcoin-at-47500-and-retirement-money-just-got-the-green-light/"
+   "t": "Étude Google : 13 ordinateurs quantiques, aucun n'existe",
+   "u": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum"
   },
   {
-   "t": "ETF Bitcoin : 214 millions $ d'entrées le 7 décembre (Farside)",
-   "u": "https://en.bloomingbit.io/feed/news/126145"
+   "t": "Fed de décembre : hausse attendue, prévisions 2027",
+   "u": "https://www.cestriancapitalresearch.com/the-december-2026-fomc-preview/"
+  },
+  {
+   "t": "Strategy achète 500 bitcoins, 853 000 détenus",
+   "u": "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+  },
+  {
+   "t": "Un consortium soutient les signatures post-quantiques",
+   "u": "https://cryptobriefing.com/bitcoin-consortium-backs-post-quantum-signatures/"
+  },
+  {
+   "t": "Inflation américaine de novembre : ce qui est attendu",
+   "u": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
+  },
+  {
+   "t": "Bourse du 8 décembre : rebond de la tech avant la Fed",
+   "u": "https://financefeeds.com/stock-market-today-nasdaq-and-sp-500-rise-as-nvidia-rebounds-ahead-of-fed-decision/"
   }
  ],
- "recherches": 6,
+ "recherches": 13,
  "fond": {
-  "at": 1796659294,
+  "at": 1796829048,
   "points": [
-   "Krach du 2 au 5 décembre 2026 : le Bitcoin est passé d'environ 58 900 $ à 40 800 $, son plus bas depuis janvier 2024, puis a rebondi vers 47 000 $ le 7 décembre.",
-   "Déclencheur : le 2 décembre, des agences américaines (NSA, CISA) ont demandé d'accélérer le passage à une cryptographie résistante au quantique ; une rumeur non vérifiée a aggravé la chute le 4. Aucune attaque contre Bitcoin n'a été démontrée.",
-   "Neuf développeurs de Bitcoin ont promis le 3 décembre des propositions de signatures résistantes au quantique d'ici fin janvier 2027 ; aucune date d'activation n'est fixée et la migration prendra du temps.",
-   "La Fed remonte ses taux : 3,75–4,00 % depuis la hausse de septembre 2026, une nouvelle hausse de 0,25 point est attendue le 9 décembre ; l'inflation PCE était de 3,8 % en octobre, pour un objectif de 2 %.",
-   "Les ETF Bitcoin américains enchaînent six semaines de retraits (7,8 milliards $) ; la semaine close le 4 décembre est la deuxième pire jamais vue (1,8 milliard $).",
-   "Le 4 décembre, le Bitcoin a clôturé sous son prix réalisé (le prix moyen d'achat de toutes les pièces) pour la première fois depuis janvier 2023 ; neuf semaines de baisse d'affilée, record égalé de 2022.",
-   "Bourse : le Nasdaq a perdu 2,4 % vendredi 4 décembre après un rapport sur l'emploi américain décevant ; le marché reste nerveux avant la Fed."
+   "Krach du 2 au 5 décembre 2026 : le Bitcoin est passé d'environ 58 900 $ à 40 800 $, son plus bas depuis janvier 2024. Il est repassé au-dessus de 50 000 $ le 9 décembre, environ 60 % sous son record d'octobre 2025 (126 000 $).",
+   "Risque quantique : une alerte d'agences américaines le 2 décembre a déclenché la chute. Le 9 décembre, une étude de Google Quantum AI estime que 13 machines reliées retrouveraient une clé Bitcoin en 21 secondes ; aucune de ces machines n'existe.",
+   "Neuf développeurs de Bitcoin ont promis le 3 décembre des propositions de signatures résistantes au quantique d'ici fin janvier 2027 ; le 7 décembre, un consortium (BlackRock, Coinbase, Fidelity, Strategy) a promis des moyens pour les financer et les tester.",
+   "La Fed remonte ses taux : 3,75–4,00 % avant sa décision du 9 décembre, où une hausse de 0,25 point était attendue ; au 8 décembre, les marchés prévoyaient encore environ deux hausses en 2027. L'inflation PCE était de 3,8 % en octobre.",
+   "Économie américaine : 6 000 emplois détruits en novembre, chômage à 4,0 %, croissance de 4,3 % au troisième trimestre ; le taux des emprunts d'État à 10 ans tourne autour de 5,0 % (8 décembre), ce qui concurrence les placements risqués.",
+   "ETF Bitcoin américains : six semaines de retraits (7,8 milliards $), dont 1,8 milliard $ la semaine close le 4 décembre, puis deux séances d'entrées les 7 et 8 décembre (214 et 418 millions $).",
+   "Strategy détient 853 000 bitcoins au coût moyen de 75 409 $, soit environ 24 milliards $ de perte latente au 6 décembre ; elle n'a acheté que 500 bitcoins du 30 novembre au 6 décembre.",
+   "Bourse : le Nasdaq a perdu 2,4 % le 4 décembre (Nvidia −7 %) puis 1,5 % le 7, avant un rebond le 8. Le 9 décembre, la Banque du Canada a relevé son taux à 2,75 % : la Fed n'est pas la seule à resserrer."
   ]
  },
  "etf": [
@@ -57,83 +74,87 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin stands at 48 600 $ this Wednesday at midday, up 1.4% over 24 hours and back above 48 200 $. US ETFs have taken in money two sessions in a row, but many bitcoins are arriving on Binance and the Fed announces its decision tonight at 8 pm Paris time, ahead of US inflation data on Thursday. Between these opposing forces, the most likely price in 7 days stays close to the current level, around 47 800 $, with sharp swings possible tonight and on Thursday.",
+   "analyse": "Bitcoin is at 50 600 $ this Wednesday afternoon, up 8.3% in 24 hours and back above 50 000 $. US ETFs have taken in money two sessions in a row, but this quick rebound comes just before the Fed's decision tonight at 8 pm Paris time and US inflation on Thursday, and a lot of bitcoin has arrived on Binance. The most likely price in 7 days stays close to the current one, around 49 500 $, with sharp swings possible tonight and Thursday.",
    "raisons": [
-    "US Bitcoin ETFs took in 418 million $ on Tuesday, December 8 according to SoSoValue (Fidelity +298 million $, BlackRock +136 million $), after 214 million $ on Monday: two sessions of buying, which supports the price.",
-    "The Fed announces its decision this Wednesday, December 9 at 8 pm Paris time: the 0.25-point hike, to 4.00–4.25%, is seen as near certain (98% on Polymarket); US inflation follows on Thursday. This holds back buying.",
-    "The US Labor Department finalized on December 8 a rule protecting 401(k) retirement plans that offer funds containing Bitcoin; it takes effect 65 days after publication: slow support.",
-    "Binance received 115 353 bitcoins in the first week of December, or 16 479 a day versus 6 600 in November, according to CryptoQuant: coins that may be sold, which weighs on the price.",
-    "The price is at 48 600 $ (+1.4% in 24 hours), above 48 200 $; forced selling waits near 45 800 $, forced buybacks near 49 300 $, and fear remains extreme (5 out of 100): sudden swings are possible."
+    "The price is at 50 600 $ (+8.3% in 24 h), back above 50 000 $ and 25% above the 5 December low; leveraged bets have grown by 7.5%: a fast rebound, and therefore a fragile one.",
+    "US Bitcoin ETFs took in 418 million $ on Tuesday 8 December (SoSoValue) after 214 million $ on Monday: two sessions of buying after a week of 1.8 billion $ in withdrawals, which supports the price.",
+    "The Fed announces its decision this Wednesday 9 December at 8 pm (Paris time): a 0.25-point hike is seen as near certain, markets are watching its 2027 forecasts; US inflation follows Thursday at 2:30 pm. This holds buyers back.",
+    "A Google Quantum AI study revealed on 9 December estimates that 13 linked quantum computers could recover a Bitcoin key in 21 seconds; none of these machines exists, but it keeps the worry alive.",
+    "Binance received 115,353 bitcoins in seven days (CryptoQuant), coins that can be sold; forced selling waits near 45 800 $, forced buying near 52 300–53 000 $, and fear remains extreme (5 out of 100)."
    ],
-   "changement": "The price has moved above 48 200 $; a US rule finalized on December 8 opens retirement savings to funds containing Bitcoin.",
+   "changement": "The price is back above 50 000 $ (+8.3% in 24 h); a Google study on quantum risk did not push the market down.",
    "fond": [
-    "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024, then bounced back to around 47 000 $ on December 7.",
-    "Trigger: on December 2, US agencies (NSA, CISA) called for a faster move to quantum-resistant cryptography; an unverified rumor deepened the fall on the 4th. No attack on Bitcoin has been demonstrated.",
-    "Nine Bitcoin developers promised on December 3 to deliver quantum-resistant signature proposals by the end of January 2027; no activation date is set and the migration will take time.",
-    "The Fed is raising rates: 3.75–4.00% since the September 2026 hike, and another 0.25-point hike is expected on December 9; PCE inflation was 3.8% in October, against a 2% target.",
-    "US Bitcoin ETFs have seen six straight weeks of withdrawals (7.8 billion $); the week ending December 4 is the second worst on record (1.8 billion $).",
-    "On December 4, Bitcoin closed below its realized price (the average purchase price of all coins) for the first time since January 2023; nine straight weeks of decline, matching the 2022 record.",
-    "Stocks: the Nasdaq lost 2.4% on Friday December 4 after a disappointing US jobs report; the market remains nervous ahead of the Fed."
+    "Crash of 2–5 December 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024. It climbed back above 50 000 $ on 9 December, about 60% below its October 2025 record (126 000 $).",
+    "Quantum risk: a warning from US agencies on 2 December triggered the fall. On 9 December, a Google Quantum AI study estimates that 13 linked machines could recover a Bitcoin key in 21 seconds; none of these machines exists.",
+    "Nine Bitcoin developers promised on 3 December to deliver quantum-resistant signature proposals by the end of January 2027; on 7 December, a consortium (BlackRock, Coinbase, Fidelity, Strategy) pledged resources to fund and test them.",
+    "The Fed is raising rates: 3.75–4.00% before its 9 December decision, where a 0.25-point hike was expected; as of 8 December, markets still expected about two hikes in 2027. PCE inflation was 3.8% in October.",
+    "US economy: 6,000 jobs lost in November, unemployment at 4.0%, growth of 4.3% in the third quarter; the 10-year government bond yield is around 5.0% (8 December), which competes with risky investments.",
+    "US Bitcoin ETFs: six weeks of withdrawals (7.8 billion $), including 1.8 billion $ in the week ending 4 December, then two sessions of inflows on 7 and 8 December (214 and 418 million $).",
+    "Strategy holds 853,000 bitcoins at an average cost of 75 409 $, about 24 billion $ in unrealised losses as of 6 December; it bought only 500 bitcoins between 30 November and 6 December.",
+    "Stocks: the Nasdaq lost 2.4% on 4 December (Nvidia −7%) then 1.5% on the 7th, before a rebound on the 8th. On 9 December, the Bank of Canada raised its rate to 2.75%: the Fed is not the only one tightening."
    ]
   },
   "es": {
-   "analyse": "El Bitcoin está en 48 600 $ este miércoles al mediodía, con una subida del 1,4 % en 24 horas y de nuevo por encima de 48 200 $. Los ETF estadounidenses han recibido dinero dos sesiones seguidas, pero muchos bitcoins están llegando a Binance y la Fed anuncia su decisión esta noche a las 20 h (hora de París), antes de la inflación de EE. UU. del jueves. Entre estas fuerzas opuestas, el precio más probable dentro de 7 días sigue cerca del nivel actual, hacia 47 800 $, con fuertes vaivenes posibles esta noche y el jueves.",
+   "analyse": "El Bitcoin está en 50 600 $ este miércoles por la tarde, con una subida del 8,3 % en 24 horas y de nuevo por encima de 50 000 $. Los ETF estadounidenses han recibido dinero dos sesiones seguidas, pero este rebote rápido llega justo antes de la decisión de la Fed esta noche a las 20 h (hora de París) y de la inflación estadounidense del jueves, y han llegado muchos bitcoins a Binance. El precio más probable dentro de 7 días sigue cerca del actual, hacia 49 500 $, con fuertes vaivenes posibles esta noche y el jueves.",
    "raisons": [
-    "Los ETF de Bitcoin estadounidenses recibieron 418 millones $ el martes 8 de diciembre según SoSoValue (Fidelity +298 millones $, BlackRock +136 millones $), tras 214 millones $ el lunes: dos sesiones de compras, lo que sostiene el precio.",
-    "La Fed anuncia su decisión este miércoles 9 de diciembre a las 20 h (hora de París): la subida de 0,25 puntos, hasta 4,00–4,25 %, se considera casi segura (98 % en Polymarket); la inflación de EE. UU. llega el jueves. Esto frena las compras.",
-    "El Departamento de Trabajo de EE. UU. finalizó el 8 de diciembre una norma que protege a los planes de jubilación 401(k) que ofrecen fondos con Bitcoin; se aplica 65 días después de su publicación: un apoyo lento.",
-    "Binance recibió 115 353 bitcoins en la primera semana de diciembre, es decir, 16 479 al día frente a 6 600 en noviembre, según CryptoQuant: monedas que pueden venderse, lo que pesa sobre el precio.",
-    "El precio está en 48 600 $ (+1,4 % en 24 horas), por encima de 48 200 $; hay ventas forzadas pendientes hacia 45 800 $, recompras forzadas hacia 49 300 $, y el miedo sigue siendo extremo (5 sobre 100): son posibles movimientos bruscos."
+    "El precio está en 50 600 $ (+8,3 % en 24 h), de nuevo por encima de 50 000 $ y un 25 % sobre el mínimo del 5 de diciembre; las apuestas a crédito han crecido un 7,5 %: un rebote rápido y, por tanto, frágil.",
+    "Los ETF de Bitcoin estadounidenses recibieron 418 millones $ el martes 8 de diciembre (SoSoValue) tras 214 millones $ el lunes: dos sesiones de compras después de una semana con 1,8 mil millones $ de retiradas, lo que sostiene el precio.",
+    "La Fed anuncia su decisión este miércoles 9 de diciembre a las 20 h (hora de París): la subida de 0,25 puntos se da por casi segura y los mercados vigilan sus previsiones para 2027; la inflación de EE. UU. llega el jueves a las 14:30. Esto frena.",
+    "Un estudio de Google Quantum AI conocido el 9 de diciembre calcula que 13 ordenadores cuánticos conectados recuperarían una clave de Bitcoin en 21 segundos; ninguna de esas máquinas existe, pero mantiene viva la inquietud.",
+    "Binance recibió 115 353 bitcoins en siete días (CryptoQuant), monedas que pueden venderse; hay ventas forzadas esperando hacia 45 800 $, recompras forzadas hacia 52 300–53 000 $, y el miedo sigue siendo extremo (5 sobre 100)."
    ],
-   "changement": "El precio ha superado 48 200 $; una norma estadounidense finalizada el 8 de diciembre abre el ahorro para la jubilación a los fondos con Bitcoin.",
+   "changement": "El precio volvió a superar 50 000 $ (+8,3 % en 24 h); un estudio de Google sobre el riesgo cuántico no hizo bajar el mercado.",
    "fond": [
-    "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su nivel más bajo desde enero de 2024, y luego rebotó hacia 47 000 $ el 7 de diciembre.",
-    "Detonante: el 2 de diciembre, agencias estadounidenses (NSA, CISA) pidieron acelerar el paso a una criptografía resistente a la computación cuántica; un rumor no verificado agravó la caída el día 4. No se ha demostrado ningún ataque contra Bitcoin.",
-    "Nueve desarrolladores de Bitcoin prometieron el 3 de diciembre propuestas de firmas resistentes a la computación cuántica antes de finales de enero de 2027; no hay fecha de activación y la migración llevará tiempo.",
-    "La Fed está subiendo sus tipos: 3,75–4,00 % desde la subida de septiembre de 2026, y se espera otra subida de 0,25 puntos el 9 de diciembre; la inflación PCE fue del 3,8 % en octubre, frente a un objetivo del 2 %.",
-    "Los ETF de Bitcoin estadounidenses encadenan seis semanas de retiradas (7,8 mil millones $); la semana cerrada el 4 de diciembre es la segunda peor de la historia (1,8 mil millones $).",
-    "El 4 de diciembre, el Bitcoin cerró por debajo de su precio realizado (el precio medio de compra de todas las monedas) por primera vez desde enero de 2023; nueve semanas seguidas de caída, igualando el récord de 2022.",
-    "Bolsa: el Nasdaq perdió un 2,4 % el viernes 4 de diciembre tras un informe de empleo estadounidense decepcionante; el mercado sigue nervioso antes de la Fed."
+    "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo desde enero de 2024. Volvió a superar 50 000 $ el 9 de diciembre, alrededor de un 60 % por debajo de su récord de octubre de 2025 (126 000 $).",
+    "Riesgo cuántico: una alerta de agencias estadounidenses el 2 de diciembre desencadenó la caída. El 9 de diciembre, un estudio de Google Quantum AI calcula que 13 máquinas conectadas recuperarían una clave de Bitcoin en 21 segundos; ninguna de esas máquinas existe.",
+    "Nueve desarrolladores de Bitcoin prometieron el 3 de diciembre propuestas de firmas resistentes a la computación cuántica antes de finales de enero de 2027; el 7 de diciembre, un consorcio (BlackRock, Coinbase, Fidelity, Strategy) prometió medios para financiarlas y probarlas.",
+    "La Fed está subiendo los tipos: 3,75–4,00 % antes de su decisión del 9 de diciembre, en la que se esperaba una subida de 0,25 puntos; al 8 de diciembre, los mercados aún preveían unas dos subidas en 2027. La inflación PCE fue del 3,8 % en octubre.",
+    "Economía estadounidense: 6 000 empleos destruidos en noviembre, paro en el 4,0 %, crecimiento del 4,3 % en el tercer trimestre; el tipo de la deuda pública a 10 años ronda el 5,0 % (8 de diciembre), lo que compite con las inversiones de riesgo.",
+    "ETF de Bitcoin estadounidenses: seis semanas de retiradas (7,8 mil millones $), de ellos 1,8 mil millones $ en la semana cerrada el 4 de diciembre, y luego dos sesiones de entradas el 7 y el 8 de diciembre (214 y 418 millones $).",
+    "Strategy posee 853 000 bitcoins a un coste medio de 75 409 $, es decir, unos 24 mil millones $ de pérdida latente al 6 de diciembre; solo compró 500 bitcoins del 30 de noviembre al 6 de diciembre.",
+    "Bolsa: el Nasdaq perdió un 2,4 % el 4 de diciembre (Nvidia −7 %) y un 1,5 % el 7, antes de rebotar el 8. El 9 de diciembre, el Banco de Canadá subió su tipo al 2,75 %: la Fed no es la única que endurece su política."
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin está em 48 600 $ nesta quarta-feira ao meio-dia, em alta de 1,4 % em 24 horas e de volta acima de 48 200 $. Os ETFs americanos receberam dinheiro por dois pregões seguidos, mas muitos bitcoins estão chegando à Binance e o Fed anuncia sua decisão hoje às 20 h (horário de Paris), antes da inflação americana na quinta-feira. Entre essas forças opostas, o preço mais provável em 7 dias continua perto do nível atual, em torno de 47 800 $, com fortes oscilações possíveis hoje à noite e na quinta-feira.",
+   "analyse": "O Bitcoin está em 50 600 $ nesta quarta-feira à tarde, em alta de 8,3 % em 24 horas e de volta acima de 50 000 $. Os ETFs americanos receberam dinheiro por duas sessões seguidas, mas essa recuperação rápida chega logo antes da decisão do Fed hoje às 20 h (horário de Paris) e da inflação americana na quinta-feira, e muitos bitcoins chegaram à Binance. O preço mais provável em 7 dias continua perto do atual, por volta de 49 500 $, com fortes oscilações possíveis hoje à noite e na quinta-feira.",
    "raisons": [
-    "Os ETFs de Bitcoin americanos receberam 418 milhões $ na terça-feira, 8 de dezembro, segundo a SoSoValue (Fidelity +298 milhões $, BlackRock +136 milhões $), após 214 milhões $ na segunda: dois pregões de compras, o que sustenta o preço.",
-    "O Fed anuncia sua decisão nesta quarta-feira, 9 de dezembro, às 20 h (horário de Paris): a alta de 0,25 ponto, para 4,00–4,25 %, é vista como quase certa (98 % na Polymarket); a inflação americana sai na quinta-feira. Isso segura as compras.",
-    "O Departamento do Trabalho dos EUA finalizou em 8 de dezembro uma regra que protege os planos de aposentadoria 401(k) que oferecem fundos com Bitcoin; ela vale 65 dias após a publicação: um apoio lento.",
-    "A Binance recebeu 115 353 bitcoins na primeira semana de dezembro, ou 16 479 por dia contra 6 600 em novembro, segundo a CryptoQuant: moedas que podem ser vendidas, o que pesa sobre o preço.",
-    "O preço está em 48 600 $ (+1,4 % em 24 horas), acima de 48 200 $; há vendas forçadas à espera perto de 45 800 $, recompras forçadas perto de 49 300 $, e o medo segue extremo (5 de 100): movimentos bruscos são possíveis."
+    "O preço está em 50 600 $ (+8,3 % em 24 h), de volta acima de 50 000 $ e 25 % acima do fundo de 5 de dezembro; as apostas alavancadas cresceram 7,5 %: uma recuperação rápida e, portanto, frágil.",
+    "Os ETFs de Bitcoin americanos receberam 418 milhões $ na terça-feira, 8 de dezembro (SoSoValue), depois de 214 milhões $ na segunda: duas sessões de compras após uma semana com 1,8 bilhão $ em saques, o que sustenta o preço.",
+    "O Fed anuncia sua decisão nesta quarta-feira, 9 de dezembro, às 20 h (horário de Paris): a alta de 0,25 ponto é vista como quase certa e os mercados observam suas projeções para 2027; a inflação americana sai na quinta às 14h30. Isso freia as compras.",
+    "Um estudo do Google Quantum AI revelado em 9 de dezembro estima que 13 computadores quânticos interligados recuperariam uma chave de Bitcoin em 21 segundos; nenhuma dessas máquinas existe, mas isso mantém a preocupação.",
+    "A Binance recebeu 115 353 bitcoins em sete dias (CryptoQuant), moedas que podem ser vendidas; há vendas forçadas à espera perto de 45 800 $, recompras forçadas perto de 52 300–53 000 $, e o medo continua extremo (5 em 100)."
    ],
-   "changement": "O preço superou 48 200 $; uma regra americana finalizada em 8 de dezembro abre a poupança para aposentadoria aos fundos com Bitcoin.",
+   "changement": "O preço voltou a superar 50 000 $ (+8,3 % em 24 h); um estudo do Google sobre o risco quântico não derrubou o mercado.",
    "fond": [
-    "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024, e depois se recuperou para perto de 47 000 $ em 7 de dezembro.",
-    "Gatilho: em 2 de dezembro, agências americanas (NSA, CISA) pediram para acelerar a adoção de criptografia resistente à computação quântica; um boato não verificado agravou a queda no dia 4. Nenhum ataque ao Bitcoin foi demonstrado.",
-    "Nove desenvolvedores do Bitcoin prometeram em 3 de dezembro propostas de assinaturas resistentes à computação quântica até o fim de janeiro de 2027; não há data de ativação e a migração levará tempo.",
-    "O Fed está subindo os juros: 3,75–4,00 % desde a alta de setembro de 2026, e outra alta de 0,25 ponto é esperada em 9 de dezembro; a inflação PCE foi de 3,8 % em outubro, para uma meta de 2 %.",
-    "Os ETFs de Bitcoin dos EUA acumulam seis semanas seguidas de saques (7,8 bilhões $); a semana encerrada em 4 de dezembro é a segunda pior da história (1,8 bilhão $).",
-    "Em 4 de dezembro, o Bitcoin fechou abaixo do seu preço realizado (o preço médio de compra de todas as moedas) pela primeira vez desde janeiro de 2023; nove semanas seguidas de queda, igualando o recorde de 2022.",
-    "Bolsa: o Nasdaq perdeu 2,4 % na sexta-feira, 4 de dezembro, após um relatório de emprego americano decepcionante; o mercado segue nervoso antes do Fed."
+    "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Voltou a ficar acima de 50 000 $ em 9 de dezembro, cerca de 60 % abaixo do recorde de outubro de 2025 (126 000 $).",
+    "Risco quântico: um alerta de agências americanas em 2 de dezembro desencadeou a queda. Em 9 de dezembro, um estudo do Google Quantum AI estima que 13 máquinas interligadas recuperariam uma chave de Bitcoin em 21 segundos; nenhuma dessas máquinas existe.",
+    "Nove desenvolvedores do Bitcoin prometeram em 3 de dezembro propostas de assinaturas resistentes à computação quântica até o fim de janeiro de 2027; em 7 de dezembro, um consórcio (BlackRock, Coinbase, Fidelity, Strategy) prometeu recursos para financiá-las e testá-las.",
+    "O Fed está subindo os juros: 3,75–4,00 % antes da decisão de 9 de dezembro, em que se esperava uma alta de 0,25 ponto; em 8 de dezembro, os mercados ainda previam cerca de duas altas em 2027. A inflação PCE foi de 3,8 % em outubro.",
+    "Economia americana: 6 000 empregos perdidos em novembro, desemprego em 4,0 %, crescimento de 4,3 % no terceiro trimestre; o juro dos títulos públicos de 10 anos gira em torno de 5,0 % (8 de dezembro), o que concorre com os investimentos de risco.",
+    "ETFs de Bitcoin americanos: seis semanas de saques (7,8 bilhões $), sendo 1,8 bilhão $ na semana encerrada em 4 de dezembro, e depois duas sessões de entradas em 7 e 8 de dezembro (214 e 418 milhões $).",
+    "A Strategy detém 853 000 bitcoins a um custo médio de 75 409 $, ou seja, cerca de 24 bilhões $ de perda não realizada em 6 de dezembro; ela comprou apenas 500 bitcoins de 30 de novembro a 6 de dezembro.",
+    "Bolsa: o Nasdaq perdeu 2,4 % em 4 de dezembro (Nvidia −7 %) e 1,5 % no dia 7, antes de se recuperar no dia 8. Em 9 de dezembro, o Banco do Canadá elevou sua taxa para 2,75 %: o Fed não é o único a apertar."
    ]
   },
   "zh": {
-   "analyse": "本周三中午，比特币报 48 600 $，24 小时上涨 1.4%，重新站上 48 200 $。美国 ETF 已连续两个交易日获得资金流入，但大量比特币正流入币安，美联储将于今晚巴黎时间 20 点公布决定，周四还将公布美国通胀数据。在这些相反力量之间，7 天后最可能的价格仍接近当前水平，约 47 800 $，今晚和周四可能出现剧烈波动。",
+   "analyse": "本周三下午比特币报 50 600 $，24 小时上涨 8.3%，重新站上 50 000 $。美国 ETF 已连续两个交易日有资金流入，但这波快速反弹恰好出现在美联储今晚（巴黎时间 20 点）公布决议和周四美国通胀数据之前，而且有大量比特币转入币安。7 天后最可能的价格仍接近当前水平，约 49 500 $，今晚和周四可能出现剧烈波动。",
    "raisons": [
-    "据 SoSoValue 数据，美国比特币 ETF 在 12 月 8 日周二流入 4.18 亿 $（富达 +2.98 亿 $，贝莱德 +1.36 亿 $），周一为 2.14 亿 $：连续两个交易日买入，对币价有支撑。",
-    "美联储将于本周三 12 月 9 日巴黎时间 20 点公布决定：加息 0.25 个百分点至 4.00–4.25% 被视为几乎确定（Polymarket 上为 98%）；美国通胀数据随后于周四公布。这抑制了买盘。",
-    "美国劳工部于 12 月 8 日敲定一项规则，保护提供含比特币基金的 401(k) 退休计划；规则在公布 65 天后生效：这是一种缓慢的支撑。",
-    "据 CryptoQuant 数据，币安在 12 月第一周收到 115 353 枚比特币，即每天 16 479 枚，而 11 月为每天 6 600 枚：这些币可能被卖出，对币价构成压力。",
-    "价格为 48 600 $（24 小时 +1.4%），高于 48 200 $；45 800 $ 附近有待触发的强制卖出，49 300 $ 附近有强制回补，恐惧情绪仍处于极端水平（5，满分 100）：可能出现剧烈波动。"
+    "价格报 50 600 $（24 小时 +8.3%），重新站上 50 000 $，比 12 月 5 日的低点高出 25%；杠杆押注增加了 7.5%：反弹很快，因此也很脆弱。",
+    "美国比特币 ETF 在 12 月 8 日周二流入 4.18 亿 $（SoSoValue），周一流入 2.14 亿 $：在此前一周流出 18 亿 $ 之后连续两个交易日买入，对价格形成支撑。",
+    "美联储将于 12 月 9 日周三巴黎时间 20 点公布决议：加息 0.25 个百分点几乎已成定局，市场关注其对 2027 年的预测；美国通胀数据将于周四 14 点 30 分公布。这抑制了买盘。",
+    "12 月 9 日曝光的一项 Google Quantum AI 研究估计，13 台联网的量子计算机可在 21 秒内算出一把比特币密钥；这样的机器目前都不存在，但这让担忧持续。",
+    "币安在七天内收到 115 353 枚比特币（CryptoQuant），这些币可能被卖出；45 800 $ 附近有强制卖单，52 300–53 000 $ 附近有强制买单，恐慌情绪仍处于极端水平（100 分中的 5 分）。"
    ],
-   "changement": "价格已突破 48 200 $；美国 12 月 8 日敲定的一项规则允许退休储蓄投向含比特币的基金。",
+   "changement": "价格重新站上 50 000 $（24 小时 +8.3%）；谷歌一项关于量子风险的研究并未使市场下跌。",
    "fond": [
-    "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低，随后在 12 月 7 日反弹至 47 000 $ 附近。",
-    "导火索：12 月 2 日，美国机构（NSA、CISA）要求加快转向抗量子密码；4 日一则未经证实的传言加剧了跌势。目前没有任何针对比特币的攻击被证实。",
-    "九名比特币开发者于 12 月 3 日承诺在 2027 年 1 月底前提出抗量子签名方案；尚无激活日期，迁移需要时间。",
-    "美联储正在加息：自 2026 年 9 月加息后利率为 3.75–4.00%，预计 12 月 9 日再加息 0.25 个百分点；10 月 PCE 通胀率为 3.8%，目标为 2%。",
-    "美国比特币 ETF 已连续六周净流出（78 亿 $）；截至 12 月 4 日当周为史上第二差（18 亿 $）。",
-    "12 月 4 日，比特币收盘价自 2023 年 1 月以来首次低于其已实现价格（所有比特币的平均买入价）；连续九周下跌，追平 2022 年的纪录。",
-    "股市：12 月 4 日周五，美国就业报告令人失望，纳斯达克指数下跌 2.4%；美联储会议前市场依然紧张。"
+    "2026 年 12 月 2 日至 5 日的暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 9 日重新站上 50 000 $，比 2025 年 10 月的纪录（126 000 $）低约 60%。",
+    "量子风险：12 月 2 日美国机构发出的警告引发了下跌。12 月 9 日，一项 Google Quantum AI 研究估计，13 台联网机器可在 21 秒内算出一把比特币密钥；这样的机器目前都不存在。",
+    "九名比特币开发者于 12 月 3 日承诺在 2027 年 1 月底前提出抗量子签名方案；12 月 7 日，一个联盟（贝莱德、Coinbase、富达、Strategy）承诺提供资源来资助和测试这些方案。",
+    "美联储正在加息：12 月 9 日决议前利率为 3.75–4.00%，当时预期加息 0.25 个百分点；截至 12 月 8 日，市场仍预计 2027 年约有两次加息。10 月 PCE 通胀率为 3.8%。",
+    "美国经济：11 月减少 6 000 个就业岗位，失业率 4.0%，第三季度增长 4.3%；10 年期国债收益率在 5.0% 左右（12 月 8 日），与风险投资形成竞争。",
+    "美国比特币 ETF：连续六周资金流出（78 亿 $），其中截至 12 月 4 日当周流出 18 亿 $，随后 12 月 7 日和 8 日连续两个交易日流入（2.14 亿 $ 和 4.18 亿 $）。",
+    "Strategy 持有 853 000 枚比特币，平均成本 75 409 $，截至 12 月 6 日账面亏损约 240 亿 $；11 月 30 日至 12 月 6 日它只买入了 500 枚比特币。",
+    "股市：纳斯达克指数 12 月 4 日下跌 2.4%（英伟达 −7%），7 日再跌 1.5%，8 日反弹。12 月 9 日，加拿大央行将利率上调至 2.75%：收紧政策的不只是美联储。"
    ]
   }
  }
