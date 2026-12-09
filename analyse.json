@@ -1,48 +1,44 @@
 {
- "at": 1796843416,
+ "at": 1796857708,
  "direction": "neutre",
- "prix_estime": 49500,
+ "prix_estime": 49800,
  "confiance": "faible",
  "raisons": [
-  "Le cours était à 50 900 $ quelques minutes avant la décision de la Fed (+6,9 % en 24 h) ; les paris à crédit ont grossi de 8,1 % : un rebond rapide, donc fragile.",
-  "La Fed a relevé ses taux de 0,25 point, à 4,00–4,25 %, ce mercredi 9 décembre à 20 h (heure de Paris), à l'unanimité (12-0) ; ses prévisions annoncent d'autres hausses en 2027 : l'argent reste cher, cela freine.",
-  "Les ETF Bitcoin américains ont reçu 418 millions $ mardi 8 décembre (SoSoValue) après 214 millions $ lundi : deux séances d'achats après une semaine à 1,8 milliard $ de retraits, ce qui soutient le cours.",
-  "L'inflation américaine de novembre sort jeudi 10 décembre à 14 h 30 (heure de Paris), attendue à 3,7 % sur un an : un chiffre plus haut pèserait sur le cours, un chiffre plus bas le soulagerait.",
-  "Des ventes forcées attendent vers 45 800 $ et des rachats forcés vers 52 300–53 000 $ ; Binance a reçu 115 353 bitcoins en sept jours (CryptoQuant) et la peur reste extrême (5 sur 100)."
+  "Le cours est à 50 400 $ (+6,0 % en 24 h). Après la hausse de la Fed, il a glissé vers 49 600 $ puis est revenu au-dessus de 50 000 $ : le marché a encaissé la nouvelle sans décrocher, ce qui soutient.",
+  "La Fed a porté ses taux à 4,00–4,25 % le 9 décembre (12-0) et prévoit 0,50 point de hausse en 2027, près de la moitié de ses membres en voyant 0,75 : l'argent reste cher, cela freine.",
+  "L'inflation américaine de novembre sort ce jeudi 10 décembre à 14 h 30 (heure de Paris), attendue à 3,7 % sur un an : un chiffre plus haut pèserait sur le cours, un chiffre plus bas le soulagerait.",
+  "Les ETF Bitcoin américains ont reçu 418 millions $ le 8 décembre après 214 millions $ le 7 ; le 9, le ministère du Travail a présenté des changements pouvant ouvrir l'épargne retraite 401(k) aux cryptos : deux soutiens.",
+  "Les paris à crédit ont grossi de 5,8 % en 24 h et 59 % des comptes parient à la hausse ; des ventes forcées attendent vers 45 800 $, des rachats forcés vers 52 300–53 000 $. La peur reste extrême (5 sur 100)."
  ],
- "analyse": "La Fed a relevé ses taux ce mercredi à 20 h, à 4,00–4,25 %, comme prévu, et annonce d'autres hausses en 2027. Le Bitcoin était à 50 900 $ juste avant, en hausse de 6,9 % sur 24 heures ; sa réaction complète n'est pas encore connue. Les ETF américains ont reçu de l'argent deux séances de suite, mais l'inflation américaine sort jeudi à 14 h 30. Le prix le plus probable dans 7 jours reste proche du cours actuel, vers 49 500 $, avec de forts écarts possibles.",
- "changement": "La Fed a relevé ses taux à 4,00–4,25 %, à l'unanimité, et annonce d'autres hausses en 2027.",
+ "analyse": "La Fed a relevé ses taux mercredi à 4,00–4,25 % et prévoit d'autres hausses en 2027. Le Bitcoin a brièvement glissé sous 50 000 $, puis est revenu vers 50 400 $ ; Wall Street a fini presque à l'équilibre. Les ETF américains ont reçu de l'argent deux séances de suite, mais l'inflation américaine sort ce jeudi à 14 h 30 et les paris à crédit grossissent. Le prix le plus probable dans 7 jours reste proche du cours actuel, vers 49 800 $, avec de forts écarts possibles.",
+ "changement": "Après la Fed, le Bitcoin a tenu : bref passage sous 50 000 $, puis retour vers 50 400 $.",
  "sources": [
   {
-   "t": "En direct : la Fed relève ses taux à 4,00–4,25 %",
+   "t": "En direct : le Bitcoin après la hausse de la Fed",
    "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+  },
+  {
+   "t": "Bitcoin sous 50 000 $ après la Fed, 471 millions $ liquidés",
+   "u": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/"
+  },
+  {
+   "t": "Retraite 401(k) et SEC : deux mesures favorables aux cryptos",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/09/1-crypto-market-today-dec-9-bitcoin-climbs-past-usd50-000-as-fed-raises-rates-and-wall-street-gets-a-major-crypto-policy-boost/"
+  },
+  {
+   "t": "Wall Street le 9 décembre : la Fed annonce d'autres hausses",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
   },
   {
    "t": "ETF Bitcoin : 418 millions $ d'entrées le 8 décembre",
    "u": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
   },
   {
-   "t": "ETF Bitcoin : entrées de la semaine, dépôts sur Binance",
-   "u": "https://finwire.io/news/crypto-news/bitcoin-price-eyes-50k-as-etf-inflows-surge-ahead-of-fed-decision"
-  },
-  {
    "t": "Inflation américaine de novembre : ce qui est attendu",
    "u": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
-  },
-  {
-   "t": "Fed de décembre : hausse attendue, prévisions 2027",
-   "u": "https://www.cestriancapitalresearch.com/the-december-2026-fomc-preview/"
-  },
-  {
-   "t": "Étude Google : 13 ordinateurs quantiques, aucun n'existe",
-   "u": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum"
-  },
-  {
-   "t": "Strategy achète 500 bitcoins, 853 000 détenus",
-   "u": "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
   }
  ],
- "recherches": 6,
+ "recherches": 5,
  "fond": {
   "at": 1796829048,
   "points": [
@@ -70,15 +66,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "The Fed raised rates this Wednesday at 8 pm Paris time, to 4.00–4.25%, as expected, and signals more hikes in 2027. Bitcoin was at 50 900 $ just before, up 6.9% in 24 hours; its full reaction is not yet known. US ETFs have taken in money two sessions in a row, but US inflation comes out on Thursday at 2:30 pm. The most likely price in 7 days stays close to the current one, around 49 500 $, with sharp swings possible.",
+   "analyse": "The Fed raised rates on Wednesday to 4.00–4.25% and expects more hikes in 2027. Bitcoin briefly slipped below 50 000 $, then came back to around 50 400 $; Wall Street ended almost flat. US ETFs have taken in money two sessions in a row, but US inflation comes out this Thursday at 2:30 pm Paris time and leveraged bets are growing. The most likely price in 7 days stays close to the current one, around 49 800 $, with sharp swings possible.",
    "raisons": [
-    "The price was at 50 900 $ a few minutes before the Fed's decision (+6.9% in 24 h); leveraged bets have grown by 8.1%: a fast rebound, and therefore a fragile one.",
-    "The Fed raised rates by 0.25 point, to 4.00–4.25%, this Wednesday 9 December at 8 pm (Paris time), unanimously (12-0); its forecasts signal more hikes in 2027: money stays expensive, which holds the price back.",
-    "US Bitcoin ETFs took in 418 million $ on Tuesday 8 December (SoSoValue) after 214 million $ on Monday: two sessions of buying after a week of 1.8 billion $ in withdrawals, which supports the price.",
-    "US inflation for November comes out on Thursday 10 December at 2:30 pm (Paris time), expected at 3.7% year on year: a higher figure would weigh on the price, a lower one would ease the pressure.",
-    "Forced selling waits near 45 800 $ and forced buying near 52 300–53 000 $; Binance received 115,353 bitcoins in seven days (CryptoQuant) and fear remains extreme (5 out of 100)."
+    "The price is at 50 400 $ (+6.0% in 24 h). After the Fed's hike it slipped to about 49 600 $, then climbed back above 50 000 $: the market absorbed the news without breaking down, which is supportive.",
+    "The Fed raised rates to 4.00–4.25% on 9 December (12-0) and expects 0.50 point of hikes in 2027, with nearly half of its members seeing 0.75: money stays expensive, which holds the price back.",
+    "US inflation for November comes out this Thursday 10 December at 2:30 pm (Paris time), expected at 3.7% year on year: a higher figure would weigh on the price, a lower one would ease the pressure.",
+    "US Bitcoin ETFs took in 418 million $ on 8 December after 214 million $ on the 7th; on the 9th, the Labor Department presented changes that could open 401(k) retirement savings to crypto: two supports.",
+    "Leveraged bets grew by 5.8% in 24 h and 59% of accounts are betting on a rise; forced selling waits near 45 800 $, forced buying near 52 300–53 000 $. Fear remains extreme (5 out of 100)."
    ],
-   "changement": "The Fed raised rates to 4.00–4.25%, unanimously, and signals more hikes in 2027.",
+   "changement": "After the Fed, Bitcoin held up: a brief dip below 50 000 $, then back to around 50 400 $.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024. It climbed back above 50 000 $ on 9 December, about 60% below its October 2025 record (126 000 $).",
     "Quantum risk: a warning from US agencies on 2 December triggered the fall. On 9 December, a Google Quantum AI study estimates that 13 linked machines could recover a Bitcoin key in 21 seconds; none of these machines exists.",
@@ -91,15 +87,15 @@
    ]
   },
   "es": {
-   "analyse": "La Fed subió los tipos este miércoles a las 20 h (hora de París), al 4,00–4,25 %, como se esperaba, y anuncia más subidas en 2027. El Bitcoin estaba en 50 900 $ justo antes, con una subida del 6,9 % en 24 horas; su reacción completa aún no se conoce. Los ETF estadounidenses han recibido dinero dos sesiones seguidas, pero la inflación de EE. UU. sale el jueves a las 14:30. El precio más probable dentro de 7 días sigue cerca del actual, hacia 49 500 $, con fuertes vaivenes posibles.",
+   "analyse": "La Fed subió los tipos el miércoles al 4,00–4,25 % y prevé más subidas en 2027. El Bitcoin cayó brevemente por debajo de 50 000 $ y luego volvió hacia 50 400 $; Wall Street cerró casi plano. Los ETF estadounidenses han recibido dinero dos sesiones seguidas, pero la inflación de EE. UU. sale este jueves a las 14:30 (hora de París) y las apuestas a crédito crecen. El precio más probable dentro de 7 días sigue cerca del actual, hacia 49 800 $, con fuertes vaivenes posibles.",
    "raisons": [
-    "El precio estaba en 50 900 $ unos minutos antes de la decisión de la Fed (+6,9 % en 24 h); las apuestas a crédito han crecido un 8,1 %: un rebote rápido y, por tanto, frágil.",
-    "La Fed subió los tipos 0,25 puntos, al 4,00–4,25 %, este miércoles 9 de diciembre a las 20 h (hora de París), por unanimidad (12-0); sus previsiones anuncian más subidas en 2027: el dinero sigue caro, y eso frena.",
-    "Los ETF de Bitcoin estadounidenses recibieron 418 millones $ el martes 8 de diciembre (SoSoValue) tras 214 millones $ el lunes: dos sesiones de compras después de una semana con 1,8 mil millones $ de retiradas, lo que sostiene el precio.",
-    "La inflación estadounidense de noviembre sale el jueves 10 de diciembre a las 14:30 (hora de París) y se espera en el 3,7 % anual: una cifra más alta pesaría sobre el precio, una más baja lo aliviaría.",
-    "Hay ventas forzadas esperando hacia 45 800 $ y recompras forzadas hacia 52 300–53 000 $; Binance recibió 115 353 bitcoins en siete días (CryptoQuant) y el miedo sigue siendo extremo (5 sobre 100)."
+    "El precio está en 50 400 $ (+6,0 % en 24 h). Tras la subida de la Fed bajó hacia 49 600 $ y luego volvió a superar 50 000 $: el mercado encajó la noticia sin hundirse, lo que sostiene el precio.",
+    "La Fed llevó los tipos al 4,00–4,25 % el 9 de diciembre (12-0) y prevé 0,50 puntos de subida en 2027, con casi la mitad de sus miembros esperando 0,75: el dinero sigue caro, y eso frena.",
+    "La inflación estadounidense de noviembre sale este jueves 10 de diciembre a las 14:30 (hora de París) y se espera en el 3,7 % anual: una cifra más alta pesaría sobre el precio, una más baja lo aliviaría.",
+    "Los ETF de Bitcoin estadounidenses recibieron 418 millones $ el 8 de diciembre tras 214 millones $ el 7; el 9, el Departamento de Trabajo presentó cambios que podrían abrir los planes de jubilación 401(k) a las criptomonedas: dos apoyos.",
+    "Las apuestas a crédito crecieron un 5,8 % en 24 h y el 59 % de las cuentas apuesta al alza; hay ventas forzadas esperando hacia 45 800 $ y recompras forzadas hacia 52 300–53 000 $. El miedo sigue siendo extremo (5 sobre 100)."
    ],
-   "changement": "La Fed subió los tipos al 4,00–4,25 %, por unanimidad, y anuncia más subidas en 2027.",
+   "changement": "Tras la Fed, el Bitcoin aguantó: breve caída por debajo de 50 000 $ y vuelta hacia 50 400 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo desde enero de 2024. Volvió a superar 50 000 $ el 9 de diciembre, alrededor de un 60 % por debajo de su récord de octubre de 2025 (126 000 $).",
     "Riesgo cuántico: una alerta de agencias estadounidenses el 2 de diciembre desencadenó la caída. El 9 de diciembre, un estudio de Google Quantum AI calcula que 13 máquinas conectadas recuperarían una clave de Bitcoin en 21 segundos; ninguna de esas máquinas existe.",
@@ -112,15 +108,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Fed subiu os juros nesta quarta-feira às 20 h (horário de Paris), para 4,00–4,25 %, como esperado, e sinaliza novas altas em 2027. O Bitcoin estava em 50 900 $ pouco antes, em alta de 6,9 % em 24 horas; sua reação completa ainda não é conhecida. Os ETFs americanos receberam dinheiro por duas sessões seguidas, mas a inflação americana sai na quinta-feira às 14h30. O preço mais provável em 7 dias continua perto do atual, por volta de 49 500 $, com fortes oscilações possíveis.",
+   "analyse": "O Fed subiu os juros na quarta-feira para 4,00–4,25 % e prevê novas altas em 2027. O Bitcoin caiu brevemente abaixo de 50 000 $ e depois voltou para perto de 50 400 $; Wall Street fechou quase estável. Os ETFs americanos receberam dinheiro por duas sessões seguidas, mas a inflação americana sai nesta quinta-feira às 14h30 (horário de Paris) e as apostas alavancadas estão crescendo. O preço mais provável em 7 dias continua perto do atual, por volta de 49 800 $, com fortes oscilações possíveis.",
    "raisons": [
-    "O preço estava em 50 900 $ alguns minutos antes da decisão do Fed (+6,9 % em 24 h); as apostas alavancadas cresceram 8,1 %: uma recuperação rápida e, portanto, frágil.",
-    "O Fed subiu os juros em 0,25 ponto, para 4,00–4,25 %, nesta quarta-feira, 9 de dezembro, às 20 h (horário de Paris), por unanimidade (12-0); suas projeções indicam novas altas em 2027: o dinheiro segue caro, o que freia o preço.",
-    "Os ETFs de Bitcoin americanos receberam 418 milhões $ na terça-feira, 8 de dezembro (SoSoValue), depois de 214 milhões $ na segunda: duas sessões de compras após uma semana com 1,8 bilhão $ em saques, o que sustenta o preço.",
-    "A inflação americana de novembro sai na quinta-feira, 10 de dezembro, às 14h30 (horário de Paris), esperada em 3,7 % em um ano: um número mais alto pesaria sobre o preço, um mais baixo traria alívio.",
-    "Há vendas forçadas à espera perto de 45 800 $ e recompras forçadas perto de 52 300–53 000 $; a Binance recebeu 115 353 bitcoins em sete dias (CryptoQuant) e o medo continua extremo (5 em 100)."
+    "O preço está em 50 400 $ (+6,0 % em 24 h). Depois da alta do Fed, caiu para perto de 49 600 $ e voltou a ficar acima de 50 000 $: o mercado absorveu a notícia sem desabar, o que sustenta o preço.",
+    "O Fed levou os juros a 4,00–4,25 % em 9 de dezembro (12-0) e prevê 0,50 ponto de alta em 2027, com quase metade de seus membros esperando 0,75: o dinheiro segue caro, o que freia o preço.",
+    "A inflação americana de novembro sai nesta quinta-feira, 10 de dezembro, às 14h30 (horário de Paris), esperada em 3,7 % em um ano: um número mais alto pesaria sobre o preço, um mais baixo traria alívio.",
+    "Os ETFs de Bitcoin americanos receberam 418 milhões $ em 8 de dezembro, depois de 214 milhões $ no dia 7; no dia 9, o Departamento do Trabalho apresentou mudanças que podem abrir os planos de aposentadoria 401(k) às criptomoedas: dois apoios.",
+    "As apostas alavancadas cresceram 5,8 % em 24 h e 59 % das contas apostam na alta; há vendas forçadas à espera perto de 45 800 $ e recompras forçadas perto de 52 300–53 000 $. O medo continua extremo (5 em 100)."
    ],
-   "changement": "O Fed subiu os juros para 4,00–4,25 %, por unanimidade, e sinaliza novas altas em 2027.",
+   "changement": "Depois do Fed, o Bitcoin resistiu: breve queda abaixo de 50 000 $ e retorno para perto de 50 400 $.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Voltou a ficar acima de 50 000 $ em 9 de dezembro, cerca de 60 % abaixo do recorde de outubro de 2025 (126 000 $).",
     "Risco quântico: um alerta de agências americanas em 2 de dezembro desencadeou a queda. Em 9 de dezembro, um estudo do Google Quantum AI estima que 13 máquinas interligadas recuperariam uma chave de Bitcoin em 21 segundos; nenhuma dessas máquinas existe.",
@@ -133,15 +129,15 @@
    ]
   },
   "zh": {
-   "analyse": "美联储于本周三巴黎时间 20 点如期加息至 4.00–4.25%，并预示 2027 年还将继续加息。决议公布前比特币报 50 900 $，24 小时上涨 6.9%；市场的完整反应尚不清楚。美国 ETF 已连续两个交易日有资金流入，但美国通胀数据将于周四 14 点 30 分公布。7 天后最可能的价格仍接近当前水平，约 49 500 $，可能出现剧烈波动。",
+   "analyse": "美联储周三加息至 4.00–4.25%，并预计 2027 年还将继续加息。比特币一度跌破 50 000 $，随后回到 50 400 $ 附近；华尔街收盘基本持平。美国 ETF 已连续两个交易日有资金流入，但美国通胀数据将于本周四巴黎时间 14 点 30 分公布，杠杆押注也在增加。7 天后最可能的价格仍接近当前水平，约 49 800 $，可能出现剧烈波动。",
    "raisons": [
-    "美联储决议公布前几分钟，价格报 50 900 $（24 小时 +6.9%）；杠杆押注增加了 8.1%：反弹很快，因此也很脆弱。",
-    "美联储于 12 月 9 日周三巴黎时间 20 点一致（12 比 0）决定加息 0.25 个百分点至 4.00–4.25%；其预测显示 2027 年还将加息：资金成本依然偏高，对价格形成压制。",
-    "美国比特币 ETF 在 12 月 8 日周二流入 4.18 亿 $（SoSoValue），周一流入 2.14 亿 $：在此前一周流出 18 亿 $ 之后连续两个交易日买入，对价格形成支撑。",
-    "美国 11 月通胀数据将于 12 月 10 日周四巴黎时间 14 点 30 分公布，预期同比为 3.7%：数据偏高会压低价格，数据偏低则会缓解压力。",
-    "45 800 $ 附近有强制卖单，52 300–53 000 $ 附近有强制买单；币安在七天内收到 115 353 枚比特币（CryptoQuant），恐慌情绪仍处于极端水平（100 分中的 5 分）。"
+    "价格报 50 400 $（24 小时 +6.0%）。美联储加息后一度滑落至 49 600 $ 附近，随后重新站上 50 000 $：市场消化了这一消息而没有失守，对价格形成支撑。",
+    "美联储于 12 月 9 日（12 比 0）将利率上调至 4.00–4.25%，并预计 2027 年再加息 0.50 个百分点，近半数委员预计加息 0.75 个百分点：资金成本依然偏高，对价格形成压制。",
+    "美国 11 月通胀数据将于本周四 12 月 10 日巴黎时间 14 点 30 分公布，预期同比为 3.7%：数据偏高会压低价格，数据偏低则会缓解压力。",
+    "美国比特币 ETF 在 12 月 8 日流入 4.18 亿 $，7 日流入 2.14 亿 $；9 日，美国劳工部提出了可能让 401(k) 退休储蓄计划投资加密货币的调整：这是两项支撑。",
+    "杠杆押注在 24 小时内增加了 5.8%，59% 的账户押注上涨；45 800 $ 附近有强制卖单，52 300–53 000 $ 附近有强制买单。恐慌情绪仍处于极端水平（100 分中的 5 分）。"
    ],
-   "changement": "美联储一致决定加息至 4.00–4.25%，并预示 2027 年还将继续加息。",
+   "changement": "美联储加息后比特币守住了：一度跌破 50 000 $，随后回到 50 400 $ 附近。",
    "fond": [
     "2026 年 12 月 2 日至 5 日的暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 9 日重新站上 50 000 $，比 2025 年 10 月的纪录（126 000 $）低约 60%。",
     "量子风险：12 月 2 日美国机构发出的警告引发了下跌。12 月 9 日，一项 Google Quantum AI 研究估计，13 台联网机器可在 21 秒内算出一把比特币密钥；这样的机器目前都不存在。",
