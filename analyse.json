@@ -1,33 +1,33 @@
 {
- "at": 1796771298,
+ "at": 1796785735,
  "direction": "neutre",
  "prix_estime": 47000,
  "confiance": "faible",
  "raisons": [
   "Les ETF Bitcoin américains ont reçu 214 millions $ nets le 7 décembre selon Farside (Fidelity +340 millions $, BlackRock −120 millions $) ; celui du 8 n'est pas encore publié : la pression vendeuse se relâche un peu.",
-  "La Fed rend sa décision ce mercredi 9 décembre à 20 h (heure de Paris) : la hausse de 0,25 point, à 4,00–4,25 %, est attendue à plus de 95 % ; l'inflation américaine suit jeudi à 14 h 30. Cela freine les achats d'ici là.",
-  "Sur les contrats à terme, les positions ouvertes grossissent encore (+6,8 %) et 68 % des comptes parient sur la hausse : si le cours recule vers 45 800 $, des ventes forcées peuvent accélérer la baisse.",
-  "Sur les options, la volatilité attendue à court terme dépasse 80 % et les protections contre la baisse coûtent plus cher que les paris à la hausse, selon CoinDesk le 8 décembre : le marché craint de forts écarts.",
-  "Le cours tient vers 47 500 $ cette nuit (−0,3 % en 24 heures), sous 48 800 $ qui le bloque depuis lundi ; l'indice de peur et d'avidité reste à 7 sur 100 : ce marché très survendu peut freiner la baisse."
+  "La Fed rend sa décision ce mercredi 9 décembre à 20 h (heure de Paris) : la hausse de 0,25 point, à 4,00–4,25 %, est attendue à 95 % ; l'inflation américaine suit jeudi à 14 h 30. Cela freine les achats d'ici là.",
+  "Sur les contrats à terme, les positions ouvertes grossissent encore (+6,6 %) et 67 % des comptes parient sur la hausse : si le cours recule vers 45 800 $, des ventes forcées peuvent accélérer la baisse.",
+  "À Wall Street, le S&P 500 a repris 0,5 % mardi 8 décembre, avec Microsoft en hausse de 4 %, après deux séances de baisse des valeurs technologiques : un climat un peu plus calme, qui soutient le cours.",
+  "Le cours tient vers 47 000 $ cette nuit (−0,1 % en 24 heures), sous 48 200 $ qui le bloque ; l'indice de peur et d'avidité descend à 5 sur 100 : ce marché très survendu peut freiner la baisse."
  ],
- "analyse": "Le Bitcoin tient vers 47 500 $ dans la nuit de mardi à mercredi, presque inchangé sur 24 heures et toujours sous 48 800 $. La Fed rend sa décision ce mercredi à 20 h, une hausse des taux attendue à plus de 95 %, avant l'inflation américaine jeudi. Entre un marché très survendu et des paris à effet de levier qui grossissent encore, le prix le plus probable dans 7 jours reste proche du cours actuel, vers 47 000 $, avec de forts écarts possibles mercredi et jeudi.",
+ "analyse": "Le Bitcoin tient vers 47 000 $ ce mercredi avant l'aube, inchangé sur 24 heures et toujours sous 48 200 $. La Fed rend sa décision ce soir à 20 h, une hausse des taux attendue à 95 %, avant l'inflation américaine jeudi. Entre un marché très survendu et des paris à effet de levier qui grossissent encore, le prix le plus probable dans 7 jours reste proche du cours actuel, vers 47 000 $, avec de forts écarts possibles ce soir et jeudi.",
  "changement": "Rien de nouveau depuis la dernière analyse.",
  "sources": [
   {
-   "t": "Bitcoin stable, retour des entrées dans les ETF, peur sur les options avant la Fed",
-   "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+   "t": "Le Bitcoin se stabilise vers 47 000 $ avant la décision de la Fed",
+   "u": "https://cryptobriefing.com/bitcoin-consolidates-47k-fed-decision/"
   },
   {
-   "t": "Hausse de la Fed attendue à 97 % : le point pour le Bitcoin",
-   "u": "https://crypto.news/bitcoin-fed-rate-hike-preview/"
+   "t": "ETF Bitcoin : 214 millions $ d'entrées le 7 décembre (Farside)",
+   "u": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-214m-net-inflow-ethereum-etfs-record-33-6m-net-outflow-on-dec-8"
   },
   {
-   "t": "ETF Bitcoin : 214 millions $ d'entrées, détail par fonds (Farside)",
-   "u": "https://coinpaper.com/40061/bitcoin-et-fs-see-214-million-rebound-but-black-rock-investors-keep-selling"
+   "t": "Wall Street : le S&P 500 gagne 0,5 %, Microsoft bondit de 4 %",
+   "u": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-5-percent-microsoft-4-percent-chips-fall-december-8-2026"
   },
   {
-   "t": "Le Bitcoin peut-il reprendre 50 000 $ après la décision de la Fed ?",
-   "u": "https://crypto.news/can-bitcoin-reclaim-50000-after-the-december-fed-decision/"
+   "t": "Les nouvelles de la nuit du 8 au 9 décembre",
+   "u": "https://panews.io/articles/01a25887-6e85-72b3-b9ff-123b89a0fe49"
   }
  ],
  "recherches": 6,
@@ -45,13 +45,13 @@
  },
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is holding around 47 500 $ overnight from Tuesday to Wednesday, almost unchanged over 24 hours and still below 48 800 $. The Fed announces its decision this Wednesday at 8 pm Paris time, a rate hike expected with more than 95% probability, ahead of US inflation data on Thursday. Between a heavily oversold market and leveraged bets that keep growing, the most likely price in 7 days stays close to the current level, around 47 000 $, with sharp swings possible on Wednesday and Thursday.",
+   "analyse": "Bitcoin is holding around 47 000 $ before dawn this Wednesday, unchanged over 24 hours and still below 48 200 $. The Fed announces its decision tonight at 8 pm Paris time, a rate hike expected with 95% probability, ahead of US inflation data on Thursday. Between a heavily oversold market and leveraged bets that keep growing, the most likely price in 7 days stays close to the current level, around 47 000 $, with sharp swings possible tonight and on Thursday.",
    "raisons": [
     "US Bitcoin ETFs took in a net 214 million $ on December 7 according to Farside (Fidelity +340 million $, BlackRock −120 million $); the figure for the 8th is not published yet: selling pressure is easing a little.",
-    "The Fed announces its decision this Wednesday, December 9 at 8 pm Paris time: the 0.25-point hike, to 4.00–4.25%, is expected with more than 95% probability; US inflation follows on Thursday at 2:30 pm. This holds back buying until then.",
-    "On futures, open positions are still growing (+6.8%) and 68% of accounts are betting on a rise: if the price falls back toward 45 800 $, forced selling could speed up the decline.",
-    "On options, expected short-term volatility is above 80% and protection against a fall costs more than bets on a rise, according to CoinDesk on December 8: the market fears sharp swings.",
-    "The price is holding around 47 500 $ overnight from Tuesday to Wednesday (−0.3% over 24 hours), below 48 800 $, the level that has capped it since Monday; the fear and greed index remains at 7 out of 100: a heavily oversold market, which may slow the decline."
+    "The Fed announces its decision this Wednesday, December 9 at 8 pm Paris time: the 0.25-point hike, to 4.00–4.25%, is expected with 95% probability; US inflation follows on Thursday at 2:30 pm. This holds back buying until then.",
+    "On futures, open positions are still growing (+6.6%) and 67% of accounts are betting on a rise: if the price falls back toward 45 800 $, forced selling could speed up the decline.",
+    "On Wall Street, the S&P 500 regained 0.5% on Tuesday, December 8, with Microsoft up 4%, after two sessions of falling tech stocks: a slightly calmer mood, which supports the price.",
+    "The price is holding around 47 000 $ overnight (−0.1% over 24 hours), below 48 200 $, the level capping it; the fear and greed index slips to 5 out of 100: a heavily oversold market, which may slow the decline."
    ],
    "changement": "Nothing new since the last analysis.",
    "fond": [
@@ -65,13 +65,13 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin se mantiene hacia 47 500 $ en la noche del martes al miércoles, casi sin cambios en 24 horas y todavía por debajo de 48 800 $. La Fed anuncia su decisión este miércoles a las 20 h (hora de París), una subida de tipos esperada con más del 95 % de probabilidad, antes de la inflación de EE. UU. del jueves. Entre un mercado muy sobrevendido y apuestas con apalancamiento que siguen creciendo, el precio más probable dentro de 7 días sigue cerca del nivel actual, hacia 47 000 $, con fuertes vaivenes posibles el miércoles y el jueves.",
+   "analyse": "El Bitcoin se mantiene hacia 47 000 $ este miércoles antes del amanecer, sin cambios en 24 horas y todavía por debajo de 48 200 $. La Fed anuncia su decisión esta noche a las 20 h (hora de París), una subida de tipos esperada con un 95 % de probabilidad, antes de la inflación de EE. UU. del jueves. Entre un mercado muy sobrevendido y apuestas con apalancamiento que siguen creciendo, el precio más probable dentro de 7 días sigue cerca del nivel actual, hacia 47 000 $, con fuertes vaivenes posibles esta noche y el jueves.",
    "raisons": [
     "Los ETF de Bitcoin estadounidenses recibieron 214 millones $ netos el 7 de diciembre según Farside (Fidelity +340 millones $, BlackRock −120 millones $); la cifra del día 8 aún no se ha publicado: la presión vendedora afloja un poco.",
-    "La Fed anuncia su decisión este miércoles 9 de diciembre a las 20 h (hora de París): la subida de 0,25 puntos, hasta 4,00–4,25 %, se espera con más del 95 % de probabilidad; la inflación de EE. UU. llega el jueves a las 14:30. Esto frena las compras hasta entonces.",
-    "En los futuros, las posiciones abiertas siguen creciendo (+6,8 %) y el 68 % de las cuentas apuesta por la subida: si el precio retrocede hacia 45 800 $, las ventas forzadas pueden acelerar la caída.",
-    "En las opciones, la volatilidad esperada a corto plazo supera el 80 % y las protecciones contra la caída cuestan más que las apuestas al alza, según CoinDesk el 8 de diciembre: el mercado teme fuertes vaivenes.",
-    "El precio se mantiene hacia 47 500 $ en la noche del martes al miércoles (−0,3 % en 24 horas), por debajo de 48 800 $, nivel que lo frena desde el lunes; el índice de miedo y codicia sigue en 7 sobre 100: un mercado muy sobrevendido, lo que puede frenar la caída."
+    "La Fed anuncia su decisión este miércoles 9 de diciembre a las 20 h (hora de París): la subida de 0,25 puntos, hasta 4,00–4,25 %, se espera con un 95 % de probabilidad; la inflación de EE. UU. llega el jueves a las 14:30. Esto frena las compras hasta entonces.",
+    "En los futuros, las posiciones abiertas siguen creciendo (+6,6 %) y el 67 % de las cuentas apuesta por la subida: si el precio retrocede hacia 45 800 $, las ventas forzadas pueden acelerar la caída.",
+    "En Wall Street, el S&P 500 recuperó un 0,5 % el martes 8 de diciembre, con Microsoft subiendo un 4 %, tras dos sesiones de caídas de las tecnológicas: un clima algo más tranquilo, que sostiene el precio.",
+    "El precio se mantiene hacia 47 000 $ esta noche (−0,1 % en 24 horas), por debajo de 48 200 $, nivel que lo frena; el índice de miedo y codicia baja a 5 sobre 100: un mercado muy sobrevendido, lo que puede frenar la caída."
    ],
    "changement": "Nada nuevo desde el último análisis.",
    "fond": [
@@ -85,13 +85,13 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin se mantém perto de 47 500 $ na madrugada de terça para quarta-feira, quase sem variação em 24 horas e ainda abaixo de 48 800 $. O Fed anuncia sua decisão nesta quarta-feira às 20 h (horário de Paris), uma alta dos juros esperada com mais de 95 % de probabilidade, antes da inflação americana na quinta-feira. Entre um mercado muito sobrevendido e apostas alavancadas que continuam crescendo, o preço mais provável em 7 dias continua perto do nível atual, em torno de 47 000 $, com fortes oscilações possíveis na quarta e na quinta-feira.",
+   "analyse": "O Bitcoin se mantém perto de 47 000 $ nesta quarta-feira antes do amanhecer, sem variação em 24 horas e ainda abaixo de 48 200 $. O Fed anuncia sua decisão hoje às 20 h (horário de Paris), uma alta dos juros esperada com 95 % de probabilidade, antes da inflação americana na quinta-feira. Entre um mercado muito sobrevendido e apostas alavancadas que continuam crescendo, o preço mais provável em 7 dias continua perto do nível atual, em torno de 47 000 $, com fortes oscilações possíveis hoje à noite e na quinta-feira.",
    "raisons": [
     "Os ETFs de Bitcoin americanos receberam 214 milhões $ líquidos em 7 de dezembro, segundo a Farside (Fidelity +340 milhões $, BlackRock −120 milhões $); o número do dia 8 ainda não foi publicado: a pressão vendedora alivia um pouco.",
-    "O Fed anuncia sua decisão nesta quarta-feira, 9 de dezembro, às 20 h (horário de Paris): a alta de 0,25 ponto, para 4,00–4,25 %, é esperada com mais de 95 % de probabilidade; a inflação americana sai na quinta-feira às 14h30. Isso segura as compras até lá.",
-    "Nos contratos futuros, as posições abertas continuam crescendo (+6,8 %) e 68 % das contas apostam na alta: se o preço recuar para perto de 45 800 $, vendas forçadas podem acelerar a queda.",
-    "Nas opções, a volatilidade esperada no curto prazo passa de 80 % e as proteções contra a queda custam mais do que as apostas na alta, segundo a CoinDesk em 8 de dezembro: o mercado teme fortes oscilações.",
-    "O preço se mantém perto de 47 500 $ na madrugada de terça para quarta-feira (−0,3 % em 24 horas), abaixo de 48 800 $, nível que o trava desde segunda-feira; o índice de medo e ganância segue em 7 de 100: um mercado muito sobrevendido, o que pode frear a queda."
+    "O Fed anuncia sua decisão nesta quarta-feira, 9 de dezembro, às 20 h (horário de Paris): a alta de 0,25 ponto, para 4,00–4,25 %, é esperada com 95 % de probabilidade; a inflação americana sai na quinta-feira às 14h30. Isso segura as compras até lá.",
+    "Nos contratos futuros, as posições abertas continuam crescendo (+6,6 %) e 67 % das contas apostam na alta: se o preço recuar para perto de 45 800 $, vendas forçadas podem acelerar a queda.",
+    "Em Wall Street, o S&P 500 recuperou 0,5 % na terça-feira, 8 de dezembro, com a Microsoft em alta de 4 %, após dois pregões de queda das ações de tecnologia: um clima um pouco mais calmo, que sustenta o preço.",
+    "O preço se mantém perto de 47 000 $ nesta madrugada (−0,1 % em 24 horas), abaixo de 48 200 $, nível que o trava; o índice de medo e ganância cai para 5 de 100: um mercado muito sobrevendido, o que pode frear a queda."
    ],
    "changement": "Nada de novo desde a última análise.",
    "fond": [
@@ -105,13 +105,13 @@
    ]
   },
   "zh": {
-   "analyse": "周二深夜至周三凌晨，比特币守在 47 500 $ 附近，24 小时内几乎没有变化，仍低于 48 800 $。美联储将于本周三巴黎时间 20 点公布决定，市场预期加息的概率超过 95%，周四还将公布美国通胀数据。市场严重超卖，而杠杆押注仍在增加，7 天后最可能的价格仍接近当前水平，约 47 000 $，周三和周四可能出现剧烈波动。",
+   "analyse": "本周三黎明前，比特币守在 47 000 $ 附近，24 小时内没有变化，仍低于 48 200 $。美联储将于今晚巴黎时间 20 点公布决定，市场预期加息的概率为 95%，周四还将公布美国通胀数据。市场严重超卖，而杠杆押注仍在增加，7 天后最可能的价格仍接近当前水平，约 47 000 $，今晚和周四可能出现剧烈波动。",
    "raisons": [
     "据 Farside 数据，美国比特币 ETF 在 12 月 7 日净流入 2.14 亿 $（富达 +3.40 亿 $，贝莱德 −1.20 亿 $）；8 日的数据尚未公布：抛售压力略有缓解。",
-    "美联储将于本周三 12 月 9 日巴黎时间 20 点公布决定：加息 0.25 个百分点至 4.00–4.25% 的预期概率超过 95%；美国通胀数据随后于周四 14 点 30 分公布。在此之前买盘受到抑制。",
-    "期货方面，未平仓头寸仍在增加（+6.8%），68% 的账户押注上涨：如果价格回落至 45 800 $ 附近，强制平仓可能加速下跌。",
-    "期权方面，据 CoinDesk 12 月 8 日报道，短期预期波动率超过 80%，防范下跌的保护比押注上涨更贵：市场担心出现剧烈波动。",
-    "周二深夜至周三凌晨，价格守在 47 500 $ 附近（24 小时内 −0.3%），低于自周一以来一直压制它的 48 800 $；恐惧与贪婪指数仍为 7（满分 100）：市场严重超卖，这可能减缓跌势。"
+    "美联储将于本周三 12 月 9 日巴黎时间 20 点公布决定：加息 0.25 个百分点至 4.00–4.25% 的预期概率为 95%；美国通胀数据随后于周四 14 点 30 分公布。在此之前买盘受到抑制。",
+    "期货方面，未平仓头寸仍在增加（+6.6%），67% 的账户押注上涨：如果价格回落至 45 800 $ 附近，强制平仓可能加速下跌。",
+    "华尔街方面，12 月 8 日周二标普 500 指数回升 0.5%，微软上涨 4%，此前科技股连跌两个交易日：气氛略为平静，对币价有支撑。",
+    "今夜价格守在 47 000 $ 附近（24 小时内 −0.1%），低于压制它的 48 200 $；恐惧与贪婪指数降至 5（满分 100）：市场严重超卖，这可能减缓跌势。"
    ],
    "changement": "自上次分析以来没有新变化。",
    "fond": [
