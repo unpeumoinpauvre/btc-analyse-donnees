@@ -1,52 +1,48 @@
 {
- "at": 1796829048,
+ "at": 1796843416,
  "direction": "neutre",
  "prix_estime": 49500,
  "confiance": "faible",
  "raisons": [
-  "Le cours est à 50 600 $ (+8,3 % en 24 h), repassé au-dessus de 50 000 $ et 25 % au-dessus du creux du 5 décembre ; les paris à crédit ont grossi de 7,5 % : un rebond rapide, donc fragile.",
+  "Le cours était à 50 900 $ quelques minutes avant la décision de la Fed (+6,9 % en 24 h) ; les paris à crédit ont grossi de 8,1 % : un rebond rapide, donc fragile.",
+  "La Fed a relevé ses taux de 0,25 point, à 4,00–4,25 %, ce mercredi 9 décembre à 20 h (heure de Paris), à l'unanimité (12-0) ; ses prévisions annoncent d'autres hausses en 2027 : l'argent reste cher, cela freine.",
   "Les ETF Bitcoin américains ont reçu 418 millions $ mardi 8 décembre (SoSoValue) après 214 millions $ lundi : deux séances d'achats après une semaine à 1,8 milliard $ de retraits, ce qui soutient le cours.",
-  "La Fed rend sa décision ce mercredi 9 décembre à 20 h (heure de Paris) : hausse de 0,25 point quasi certaine, les marchés guettent ses prévisions pour 2027 ; l'inflation américaine suit jeudi à 14 h 30. Cela freine.",
-  "Une étude de Google Quantum AI révélée le 9 décembre estime que 13 ordinateurs quantiques reliés retrouveraient une clé Bitcoin en 21 secondes ; aucune de ces machines n'existe, mais cela entretient l'inquiétude.",
-  "Binance a reçu 115 353 bitcoins en sept jours (CryptoQuant), qui peuvent être vendus ; des ventes forcées attendent vers 45 800 $, des rachats forcés vers 52 300–53 000 $, et la peur reste extrême (5 sur 100)."
+  "L'inflation américaine de novembre sort jeudi 10 décembre à 14 h 30 (heure de Paris), attendue à 3,7 % sur un an : un chiffre plus haut pèserait sur le cours, un chiffre plus bas le soulagerait.",
+  "Des ventes forcées attendent vers 45 800 $ et des rachats forcés vers 52 300–53 000 $ ; Binance a reçu 115 353 bitcoins en sept jours (CryptoQuant) et la peur reste extrême (5 sur 100)."
  ],
- "analyse": "Le Bitcoin est à 50 600 $ ce mercredi après-midi, en hausse de 8,3 % sur 24 heures, repassé au-dessus de 50 000 $. Les ETF américains ont reçu de l'argent deux séances de suite, mais ce rebond rapide arrive juste avant la décision de la Fed ce soir à 20 h et l'inflation américaine jeudi, et beaucoup de bitcoins sont arrivés sur Binance. Le prix le plus probable dans 7 jours reste proche du cours actuel, vers 49 500 $, avec de forts écarts possibles ce soir et jeudi.",
- "changement": "Le cours a repassé 50 000 $ (+8,3 % en 24 h) ; une étude de Google sur le risque quantique n'a pas pesé.",
+ "analyse": "La Fed a relevé ses taux ce mercredi à 20 h, à 4,00–4,25 %, comme prévu, et annonce d'autres hausses en 2027. Le Bitcoin était à 50 900 $ juste avant, en hausse de 6,9 % sur 24 heures ; sa réaction complète n'est pas encore connue. Les ETF américains ont reçu de l'argent deux séances de suite, mais l'inflation américaine sort jeudi à 14 h 30. Le prix le plus probable dans 7 jours reste proche du cours actuel, vers 49 500 $, avec de forts écarts possibles.",
+ "changement": "La Fed a relevé ses taux à 4,00–4,25 %, à l'unanimité, et annonce d'autres hausses en 2027.",
  "sources": [
   {
-   "t": "En direct : le Bitcoin repasse 50 000 $ avant la Fed",
+   "t": "En direct : la Fed relève ses taux à 4,00–4,25 %",
    "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
   },
   {
-   "t": "ETF Bitcoin : 214 puis 418 millions $ d'entrées, dépôts sur Binance",
+   "t": "ETF Bitcoin : 418 millions $ d'entrées le 8 décembre",
+   "u": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
+  },
+  {
+   "t": "ETF Bitcoin : entrées de la semaine, dépôts sur Binance",
    "u": "https://finwire.io/news/crypto-news/bitcoin-price-eyes-50k-as-etf-inflows-surge-ahead-of-fed-decision"
-  },
-  {
-   "t": "Étude Google : 13 ordinateurs quantiques, aucun n'existe",
-   "u": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum"
-  },
-  {
-   "t": "Fed de décembre : hausse attendue, prévisions 2027",
-   "u": "https://www.cestriancapitalresearch.com/the-december-2026-fomc-preview/"
-  },
-  {
-   "t": "Strategy achète 500 bitcoins, 853 000 détenus",
-   "u": "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
-  },
-  {
-   "t": "Un consortium soutient les signatures post-quantiques",
-   "u": "https://cryptobriefing.com/bitcoin-consortium-backs-post-quantum-signatures/"
   },
   {
    "t": "Inflation américaine de novembre : ce qui est attendu",
    "u": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
   },
   {
-   "t": "Bourse du 8 décembre : rebond de la tech avant la Fed",
-   "u": "https://financefeeds.com/stock-market-today-nasdaq-and-sp-500-rise-as-nvidia-rebounds-ahead-of-fed-decision/"
+   "t": "Fed de décembre : hausse attendue, prévisions 2027",
+   "u": "https://www.cestriancapitalresearch.com/the-december-2026-fomc-preview/"
+  },
+  {
+   "t": "Étude Google : 13 ordinateurs quantiques, aucun n'existe",
+   "u": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum"
+  },
+  {
+   "t": "Strategy achète 500 bitcoins, 853 000 détenus",
+   "u": "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
   }
  ],
- "recherches": 13,
+ "recherches": 6,
  "fond": {
   "at": 1796829048,
   "points": [
@@ -74,15 +70,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is at 50 600 $ this Wednesday afternoon, up 8.3% in 24 hours and back above 50 000 $. US ETFs have taken in money two sessions in a row, but this quick rebound comes just before the Fed's decision tonight at 8 pm Paris time and US inflation on Thursday, and a lot of bitcoin has arrived on Binance. The most likely price in 7 days stays close to the current one, around 49 500 $, with sharp swings possible tonight and Thursday.",
+   "analyse": "The Fed raised rates this Wednesday at 8 pm Paris time, to 4.00–4.25%, as expected, and signals more hikes in 2027. Bitcoin was at 50 900 $ just before, up 6.9% in 24 hours; its full reaction is not yet known. US ETFs have taken in money two sessions in a row, but US inflation comes out on Thursday at 2:30 pm. The most likely price in 7 days stays close to the current one, around 49 500 $, with sharp swings possible.",
    "raisons": [
-    "The price is at 50 600 $ (+8.3% in 24 h), back above 50 000 $ and 25% above the 5 December low; leveraged bets have grown by 7.5%: a fast rebound, and therefore a fragile one.",
+    "The price was at 50 900 $ a few minutes before the Fed's decision (+6.9% in 24 h); leveraged bets have grown by 8.1%: a fast rebound, and therefore a fragile one.",
+    "The Fed raised rates by 0.25 point, to 4.00–4.25%, this Wednesday 9 December at 8 pm (Paris time), unanimously (12-0); its forecasts signal more hikes in 2027: money stays expensive, which holds the price back.",
     "US Bitcoin ETFs took in 418 million $ on Tuesday 8 December (SoSoValue) after 214 million $ on Monday: two sessions of buying after a week of 1.8 billion $ in withdrawals, which supports the price.",
-    "The Fed announces its decision this Wednesday 9 December at 8 pm (Paris time): a 0.25-point hike is seen as near certain, markets are watching its 2027 forecasts; US inflation follows Thursday at 2:30 pm. This holds buyers back.",
-    "A Google Quantum AI study revealed on 9 December estimates that 13 linked quantum computers could recover a Bitcoin key in 21 seconds; none of these machines exists, but it keeps the worry alive.",
-    "Binance received 115,353 bitcoins in seven days (CryptoQuant), coins that can be sold; forced selling waits near 45 800 $, forced buying near 52 300–53 000 $, and fear remains extreme (5 out of 100)."
+    "US inflation for November comes out on Thursday 10 December at 2:30 pm (Paris time), expected at 3.7% year on year: a higher figure would weigh on the price, a lower one would ease the pressure.",
+    "Forced selling waits near 45 800 $ and forced buying near 52 300–53 000 $; Binance received 115,353 bitcoins in seven days (CryptoQuant) and fear remains extreme (5 out of 100)."
    ],
-   "changement": "The price is back above 50 000 $ (+8.3% in 24 h); a Google study on quantum risk did not push the market down.",
+   "changement": "The Fed raised rates to 4.00–4.25%, unanimously, and signals more hikes in 2027.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024. It climbed back above 50 000 $ on 9 December, about 60% below its October 2025 record (126 000 $).",
     "Quantum risk: a warning from US agencies on 2 December triggered the fall. On 9 December, a Google Quantum AI study estimates that 13 linked machines could recover a Bitcoin key in 21 seconds; none of these machines exists.",
@@ -95,15 +91,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin está en 50 600 $ este miércoles por la tarde, con una subida del 8,3 % en 24 horas y de nuevo por encima de 50 000 $. Los ETF estadounidenses han recibido dinero dos sesiones seguidas, pero este rebote rápido llega justo antes de la decisión de la Fed esta noche a las 20 h (hora de París) y de la inflación estadounidense del jueves, y han llegado muchos bitcoins a Binance. El precio más probable dentro de 7 días sigue cerca del actual, hacia 49 500 $, con fuertes vaivenes posibles esta noche y el jueves.",
+   "analyse": "La Fed subió los tipos este miércoles a las 20 h (hora de París), al 4,00–4,25 %, como se esperaba, y anuncia más subidas en 2027. El Bitcoin estaba en 50 900 $ justo antes, con una subida del 6,9 % en 24 horas; su reacción completa aún no se conoce. Los ETF estadounidenses han recibido dinero dos sesiones seguidas, pero la inflación de EE. UU. sale el jueves a las 14:30. El precio más probable dentro de 7 días sigue cerca del actual, hacia 49 500 $, con fuertes vaivenes posibles.",
    "raisons": [
-    "El precio está en 50 600 $ (+8,3 % en 24 h), de nuevo por encima de 50 000 $ y un 25 % sobre el mínimo del 5 de diciembre; las apuestas a crédito han crecido un 7,5 %: un rebote rápido y, por tanto, frágil.",
+    "El precio estaba en 50 900 $ unos minutos antes de la decisión de la Fed (+6,9 % en 24 h); las apuestas a crédito han crecido un 8,1 %: un rebote rápido y, por tanto, frágil.",
+    "La Fed subió los tipos 0,25 puntos, al 4,00–4,25 %, este miércoles 9 de diciembre a las 20 h (hora de París), por unanimidad (12-0); sus previsiones anuncian más subidas en 2027: el dinero sigue caro, y eso frena.",
     "Los ETF de Bitcoin estadounidenses recibieron 418 millones $ el martes 8 de diciembre (SoSoValue) tras 214 millones $ el lunes: dos sesiones de compras después de una semana con 1,8 mil millones $ de retiradas, lo que sostiene el precio.",
-    "La Fed anuncia su decisión este miércoles 9 de diciembre a las 20 h (hora de París): la subida de 0,25 puntos se da por casi segura y los mercados vigilan sus previsiones para 2027; la inflación de EE. UU. llega el jueves a las 14:30. Esto frena.",
-    "Un estudio de Google Quantum AI conocido el 9 de diciembre calcula que 13 ordenadores cuánticos conectados recuperarían una clave de Bitcoin en 21 segundos; ninguna de esas máquinas existe, pero mantiene viva la inquietud.",
-    "Binance recibió 115 353 bitcoins en siete días (CryptoQuant), monedas que pueden venderse; hay ventas forzadas esperando hacia 45 800 $, recompras forzadas hacia 52 300–53 000 $, y el miedo sigue siendo extremo (5 sobre 100)."
+    "La inflación estadounidense de noviembre sale el jueves 10 de diciembre a las 14:30 (hora de París) y se espera en el 3,7 % anual: una cifra más alta pesaría sobre el precio, una más baja lo aliviaría.",
+    "Hay ventas forzadas esperando hacia 45 800 $ y recompras forzadas hacia 52 300–53 000 $; Binance recibió 115 353 bitcoins en siete días (CryptoQuant) y el miedo sigue siendo extremo (5 sobre 100)."
    ],
-   "changement": "El precio volvió a superar 50 000 $ (+8,3 % en 24 h); un estudio de Google sobre el riesgo cuántico no hizo bajar el mercado.",
+   "changement": "La Fed subió los tipos al 4,00–4,25 %, por unanimidad, y anuncia más subidas en 2027.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo desde enero de 2024. Volvió a superar 50 000 $ el 9 de diciembre, alrededor de un 60 % por debajo de su récord de octubre de 2025 (126 000 $).",
     "Riesgo cuántico: una alerta de agencias estadounidenses el 2 de diciembre desencadenó la caída. El 9 de diciembre, un estudio de Google Quantum AI calcula que 13 máquinas conectadas recuperarían una clave de Bitcoin en 21 segundos; ninguna de esas máquinas existe.",
@@ -116,15 +112,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin está em 50 600 $ nesta quarta-feira à tarde, em alta de 8,3 % em 24 horas e de volta acima de 50 000 $. Os ETFs americanos receberam dinheiro por duas sessões seguidas, mas essa recuperação rápida chega logo antes da decisão do Fed hoje às 20 h (horário de Paris) e da inflação americana na quinta-feira, e muitos bitcoins chegaram à Binance. O preço mais provável em 7 dias continua perto do atual, por volta de 49 500 $, com fortes oscilações possíveis hoje à noite e na quinta-feira.",
+   "analyse": "O Fed subiu os juros nesta quarta-feira às 20 h (horário de Paris), para 4,00–4,25 %, como esperado, e sinaliza novas altas em 2027. O Bitcoin estava em 50 900 $ pouco antes, em alta de 6,9 % em 24 horas; sua reação completa ainda não é conhecida. Os ETFs americanos receberam dinheiro por duas sessões seguidas, mas a inflação americana sai na quinta-feira às 14h30. O preço mais provável em 7 dias continua perto do atual, por volta de 49 500 $, com fortes oscilações possíveis.",
    "raisons": [
-    "O preço está em 50 600 $ (+8,3 % em 24 h), de volta acima de 50 000 $ e 25 % acima do fundo de 5 de dezembro; as apostas alavancadas cresceram 7,5 %: uma recuperação rápida e, portanto, frágil.",
+    "O preço estava em 50 900 $ alguns minutos antes da decisão do Fed (+6,9 % em 24 h); as apostas alavancadas cresceram 8,1 %: uma recuperação rápida e, portanto, frágil.",
+    "O Fed subiu os juros em 0,25 ponto, para 4,00–4,25 %, nesta quarta-feira, 9 de dezembro, às 20 h (horário de Paris), por unanimidade (12-0); suas projeções indicam novas altas em 2027: o dinheiro segue caro, o que freia o preço.",
     "Os ETFs de Bitcoin americanos receberam 418 milhões $ na terça-feira, 8 de dezembro (SoSoValue), depois de 214 milhões $ na segunda: duas sessões de compras após uma semana com 1,8 bilhão $ em saques, o que sustenta o preço.",
-    "O Fed anuncia sua decisão nesta quarta-feira, 9 de dezembro, às 20 h (horário de Paris): a alta de 0,25 ponto é vista como quase certa e os mercados observam suas projeções para 2027; a inflação americana sai na quinta às 14h30. Isso freia as compras.",
-    "Um estudo do Google Quantum AI revelado em 9 de dezembro estima que 13 computadores quânticos interligados recuperariam uma chave de Bitcoin em 21 segundos; nenhuma dessas máquinas existe, mas isso mantém a preocupação.",
-    "A Binance recebeu 115 353 bitcoins em sete dias (CryptoQuant), moedas que podem ser vendidas; há vendas forçadas à espera perto de 45 800 $, recompras forçadas perto de 52 300–53 000 $, e o medo continua extremo (5 em 100)."
+    "A inflação americana de novembro sai na quinta-feira, 10 de dezembro, às 14h30 (horário de Paris), esperada em 3,7 % em um ano: um número mais alto pesaria sobre o preço, um mais baixo traria alívio.",
+    "Há vendas forçadas à espera perto de 45 800 $ e recompras forçadas perto de 52 300–53 000 $; a Binance recebeu 115 353 bitcoins em sete dias (CryptoQuant) e o medo continua extremo (5 em 100)."
    ],
-   "changement": "O preço voltou a superar 50 000 $ (+8,3 % em 24 h); um estudo do Google sobre o risco quântico não derrubou o mercado.",
+   "changement": "O Fed subiu os juros para 4,00–4,25 %, por unanimidade, e sinaliza novas altas em 2027.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Voltou a ficar acima de 50 000 $ em 9 de dezembro, cerca de 60 % abaixo do recorde de outubro de 2025 (126 000 $).",
     "Risco quântico: um alerta de agências americanas em 2 de dezembro desencadeou a queda. Em 9 de dezembro, um estudo do Google Quantum AI estima que 13 máquinas interligadas recuperariam uma chave de Bitcoin em 21 segundos; nenhuma dessas máquinas existe.",
@@ -137,15 +133,15 @@
    ]
   },
   "zh": {
-   "analyse": "本周三下午比特币报 50 600 $，24 小时上涨 8.3%，重新站上 50 000 $。美国 ETF 已连续两个交易日有资金流入，但这波快速反弹恰好出现在美联储今晚（巴黎时间 20 点）公布决议和周四美国通胀数据之前，而且有大量比特币转入币安。7 天后最可能的价格仍接近当前水平，约 49 500 $，今晚和周四可能出现剧烈波动。",
+   "analyse": "美联储于本周三巴黎时间 20 点如期加息至 4.00–4.25%，并预示 2027 年还将继续加息。决议公布前比特币报 50 900 $，24 小时上涨 6.9%；市场的完整反应尚不清楚。美国 ETF 已连续两个交易日有资金流入，但美国通胀数据将于周四 14 点 30 分公布。7 天后最可能的价格仍接近当前水平，约 49 500 $，可能出现剧烈波动。",
    "raisons": [
-    "价格报 50 600 $（24 小时 +8.3%），重新站上 50 000 $，比 12 月 5 日的低点高出 25%；杠杆押注增加了 7.5%：反弹很快，因此也很脆弱。",
+    "美联储决议公布前几分钟，价格报 50 900 $（24 小时 +6.9%）；杠杆押注增加了 8.1%：反弹很快，因此也很脆弱。",
+    "美联储于 12 月 9 日周三巴黎时间 20 点一致（12 比 0）决定加息 0.25 个百分点至 4.00–4.25%；其预测显示 2027 年还将加息：资金成本依然偏高，对价格形成压制。",
     "美国比特币 ETF 在 12 月 8 日周二流入 4.18 亿 $（SoSoValue），周一流入 2.14 亿 $：在此前一周流出 18 亿 $ 之后连续两个交易日买入，对价格形成支撑。",
-    "美联储将于 12 月 9 日周三巴黎时间 20 点公布决议：加息 0.25 个百分点几乎已成定局，市场关注其对 2027 年的预测；美国通胀数据将于周四 14 点 30 分公布。这抑制了买盘。",
-    "12 月 9 日曝光的一项 Google Quantum AI 研究估计，13 台联网的量子计算机可在 21 秒内算出一把比特币密钥；这样的机器目前都不存在，但这让担忧持续。",
-    "币安在七天内收到 115 353 枚比特币（CryptoQuant），这些币可能被卖出；45 800 $ 附近有强制卖单，52 300–53 000 $ 附近有强制买单，恐慌情绪仍处于极端水平（100 分中的 5 分）。"
+    "美国 11 月通胀数据将于 12 月 10 日周四巴黎时间 14 点 30 分公布，预期同比为 3.7%：数据偏高会压低价格，数据偏低则会缓解压力。",
+    "45 800 $ 附近有强制卖单，52 300–53 000 $ 附近有强制买单；币安在七天内收到 115 353 枚比特币（CryptoQuant），恐慌情绪仍处于极端水平（100 分中的 5 分）。"
    ],
-   "changement": "价格重新站上 50 000 $（24 小时 +8.3%）；谷歌一项关于量子风险的研究并未使市场下跌。",
+   "changement": "美联储一致决定加息至 4.00–4.25%，并预示 2027 年还将继续加息。",
    "fond": [
     "2026 年 12 月 2 日至 5 日的暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 9 日重新站上 50 000 $，比 2025 年 10 月的纪录（126 000 $）低约 60%。",
     "量子风险：12 月 2 日美国机构发出的警告引发了下跌。12 月 9 日，一项 Google Quantum AI 研究估计，13 台联网机器可在 21 秒内算出一把比特币密钥；这样的机器目前都不存在。",
