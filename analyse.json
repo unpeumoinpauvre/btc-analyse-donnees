@@ -1,29 +1,29 @@
 {
- "at": 1796915305,
+ "at": 1796929709,
  "direction": "neutre",
- "prix_estime": 47200,
+ "prix_estime": 46900,
  "confiance": "faible",
  "raisons": [
-  "Le cours est à 47 600 $ (−5,9 % en 24 h, −9,9 % sur 7 jours), sous les 48 200 $ d'il y a quatre heures ; l'appui de 46 200 $ n'est plus qu'à 3 %, la résistance reste à 51 000 $ : la pression est plutôt vendeuse.",
-  "L'inflation américaine de novembre, publiée ce jeudi 10 décembre, est conforme aux attentes : 3,7 % sur un an, 2,9 % hors énergie et alimentation, prix en baisse de 0,1 % sur le mois : ni choc ni soulagement.",
-  "La Fed, qui a porté ses taux à 4,00–4,25 % le 9 décembre, envisage deux hausses de plus en 2027 ; à l'ouverture de Wall Street ce jeudi, le Dow Jones perd 1,1 % et le S&P 500 0,6 % : l'argent cher freine.",
-  "Les ETF Bitcoin américains ont reçu 177 millions $ le 9 décembre, troisième séance d'entrées de suite : 809 millions $ en trois jours, environ 45 % des 1,8 milliard $ retirés la semaine précédente : un soutien.",
-  "Les paris à crédit ont fondu de 8,5 % en 24 h et ce sont désormais les parieurs à la baisse qui paient pour garder leurs positions ; des ventes forcées attendent vers 45 500–45 800 $. Peur extrême (5 sur 100)."
+  "Le cours est à 47 400 $ (−6,9 % en 24 h, −10,3 % sur 7 jours), contre 47 600 $ il y a quatre heures ; l'appui de 46 200 $ est à 2,6 %, la résistance à 51 000 $ : la pression reste plutôt vendeuse.",
+  "Wall Street a creusé ses pertes ce jeudi : à la mi-séance, le S&P 500 perdait 1,8 % et le Dow Jones 2,2 %, après l'inflation à 3,7 % et l'arrêt d'un chantier de centre de données pour l'IA : un climat qui pèse.",
+  "La Fed a porté ses taux à 4,00–4,25 % le 9 décembre et juge probables deux hausses de plus en 2027 ; les investisseurs craignent une nouvelle hausse dès janvier : l'argent cher freine les placements risqués.",
+  "Les ETF Bitcoin américains ont reçu 177 millions $ le 9 décembre, troisième séance d'entrées de suite (809 millions $ en trois jours) ; le chiffre du 10 décembre n'est pas encore publié : un soutien à confirmer.",
+  "Environ 217 millions $ de paris à la hausse sur le Bitcoin ont été fermés de force en 24 h et les paris à crédit ont reculé de 7,2 % ; d'autres ventes forcées attendent vers 45 500–45 800 $. Peur extrême (5 sur 100)."
  ],
- "analyse": "Le Bitcoin recule vers 47 600 $ ce jeudi après-midi. L'inflation américaine de novembre est sortie comme attendu, à 3,7 % sur un an : elle n'a ni rassuré ni inquiété, et la Bourse américaine a ouvert en baisse. Les ETF américains ont reçu de l'argent trois séances de suite, mais la peur reste extrême et l'appui de 46 200 $ est proche. Le prix le plus probable dans 7 jours reste voisin du cours actuel, vers 47 200 $, avec de forts écarts possibles.",
- "changement": "L'inflation américaine est sortie conforme aux attentes (3,7 %) ; le cours a glissé de 48 200 $ à 47 600 $.",
+ "analyse": "Le Bitcoin glisse vers 47 400 $ ce jeudi soir. La Bourse américaine a nettement creusé ses pertes en séance après l'inflation de novembre (3,7 %) et la hausse des taux de la Fed, ce qui pèse sur les placements risqués. Les ETF américains ont reçu de l'argent trois séances de suite, mais la peur reste extrême et l'appui de 46 200 $ est proche. Le prix le plus probable dans 7 jours reste voisin du cours actuel, vers 46 900 $, avec de forts écarts possibles.",
+ "changement": "Wall Street a creusé ses pertes à la mi-séance (S&P 500 −1,8 %) ; le cours glisse vers 47 400 $.",
  "sources": [
   {
-   "t": "Inflation américaine de novembre : 3,7 % sur un an",
-   "u": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+   "t": "Wall Street à la mi-séance : S&P 500 −1,8 %, Dow −2,2 %",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-midday-dec-10-markets-slide-on-inflation-data-and-caterpillar-falls-6/"
   },
   {
-   "t": "Wall Street ouvre en baisse après l'inflation",
-   "u": "https://www.briefs.co/news/stocks-fall-after-cpi-keeps-pressure-on-the-fed/"
+   "t": "Bourse américaine en baisse après l'inflation à 3,7 %",
+   "u": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-10-2026-XGO4D5DCWLKS473K4BN6PA7RZA/"
   },
   {
-   "t": "Inflation à 3,7 %, Bitcoin sous 48 500 $",
-   "u": "https://coinalertnews.com/news/2026/12/10/us-cpi-fed-bitcoin-reaction"
+   "t": "Bitcoin sous 48 000 $, 217 millions $ de positions fermées de force",
+   "u": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/"
   },
   {
    "t": "ETF Bitcoin : 177,1 millions $ le 9 décembre (brève)",
@@ -67,15 +67,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is slipping towards 47 600 $ this Thursday afternoon. November's US inflation came out as expected, at 3.7% over one year: it neither reassured nor worried, and US stocks opened lower. US ETFs have taken in money three sessions in a row, but fear remains extreme and the 46 200 $ support is close. The most likely price in 7 days stays near the current one, around 47 200 $, with wide swings possible.",
+   "analyse": "Bitcoin is slipping towards 47 400 $ this Thursday evening. US stocks deepened their losses sharply during the session after November's inflation (3.7%) and the Fed's rate hike, which weighs on risky investments. US ETFs have taken in money three sessions in a row, but fear remains extreme and the 46 200 $ support is close. The most likely price in 7 days stays near the current one, around 46 900 $, with wide swings possible.",
    "raisons": [
-    "The price is at 47 600 $ (−5.9% in 24 hours, −9.9% over 7 days), below the 48 200 $ of four hours ago; the 46 200 $ support is now only 3% away and resistance stays at 51 000 $: pressure leans towards selling.",
-    "November's US inflation, published this Thursday, December 10, matches expectations: 3.7% over one year, 2.9% excluding energy and food, with prices down 0.1% over the month: neither a shock nor a relief.",
-    "The Fed, which raised rates to 4.00–4.25% on December 9, is considering two more hikes in 2027; at the Wall Street open this Thursday, the Dow Jones is down 1.1% and the S&P 500 0.6%: expensive money holds prices back.",
-    "US Bitcoin ETFs took in 177 million $ on December 9, a third straight session of inflows: 809 million $ in three days, about 45% of the 1.8 billion $ withdrawn the previous week: a support.",
-    "Leveraged bets shrank by 8.5% in 24 hours, and it is now those betting on a fall who pay to keep their positions; forced selling waits near 45 500–45 800 $. Extreme fear (5 out of 100)."
+    "The price is at 47 400 $ (−6.9% in 24 hours, −10.3% over 7 days), against 47 600 $ four hours ago; the 46 200 $ support is 2.6% away and resistance sits at 51 000 $: pressure still leans towards selling.",
+    "Wall Street deepened its losses this Thursday: at midday, the S&P 500 was down 1.8% and the Dow Jones 2.2%, after inflation at 3.7% and the halt of an AI data centre construction project: a mood that weighs.",
+    "The Fed raised rates to 4.00–4.25% on December 9 and sees two more hikes as likely in 2027; investors fear another hike as early as January: expensive money holds back risky investments.",
+    "US Bitcoin ETFs took in 177 million $ on December 9, a third straight session of inflows (809 million $ in three days); the figure for December 10 is not yet published: a support still to be confirmed.",
+    "About 217 million $ of bets on a rise in Bitcoin were forcibly closed in 24 hours and leveraged bets fell by 7.2%; more forced selling waits near 45 500–45 800 $. Extreme fear (5 out of 100)."
    ],
-   "changement": "US inflation came out in line with expectations (3.7%); the price slipped from 48 200 $ to 47 600 $.",
+   "changement": "Wall Street deepened its losses at midday (S&P 500 −1.8%); the price is slipping towards 47 400 $.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024. It climbed back above 50 000 $ on 9 December, about 60% below its October 2025 record (126 000 $).",
     "Quantum risk: a warning from US agencies on 2 December triggered the fall. On 9 December, a Google Quantum AI study estimates that 13 linked machines could recover a Bitcoin key in 21 seconds; none of these machines exists.",
@@ -88,15 +88,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin retrocede hacia 47 600 $ este jueves por la tarde. La inflación estadounidense de noviembre salió como se esperaba, en el 3,7 % interanual: ni tranquilizó ni inquietó, y la Bolsa estadounidense abrió a la baja. Los ETF estadounidenses han recibido dinero tres sesiones seguidas, pero el miedo sigue siendo extremo y el soporte de 46 200 $ está cerca. El precio más probable dentro de 7 días sigue próximo al actual, hacia 47 200 $, con fuertes vaivenes posibles.",
+   "analyse": "El Bitcoin se desliza hacia 47 400 $ este jueves por la noche. La Bolsa estadounidense amplió claramente sus pérdidas durante la sesión tras la inflación de noviembre (3,7 %) y la subida de tipos de la Fed, lo que pesa sobre las inversiones de riesgo. Los ETF estadounidenses han recibido dinero tres sesiones seguidas, pero el miedo sigue siendo extremo y el soporte de 46 200 $ está cerca. El precio más probable dentro de 7 días sigue próximo al actual, hacia 46 900 $, con fuertes vaivenes posibles.",
    "raisons": [
-    "El precio está en 47 600 $ (−5,9 % en 24 horas, −9,9 % en 7 días), por debajo de los 48 200 $ de hace cuatro horas; el soporte de 46 200 $ ya está a solo un 3 % y la resistencia sigue en 51 000 $: la presión es más bien vendedora.",
-    "La inflación estadounidense de noviembre, publicada este jueves 10 de diciembre, coincide con lo esperado: 3,7 % interanual, 2,9 % sin energía ni alimentos, con precios un 0,1 % más bajos en el mes: ni susto ni alivio.",
-    "La Fed, que subió sus tipos al 4,00–4,25 % el 9 de diciembre, contempla dos subidas más en 2027; en la apertura de Wall Street este jueves, el Dow Jones pierde un 1,1 % y el S&P 500 un 0,6 %: el dinero caro frena.",
-    "Los ETF de Bitcoin estadounidenses recibieron 177 millones $ el 9 de diciembre, tercera sesión seguida de entradas: 809 millones $ en tres días, cerca del 45 % de los 1,8 mil millones $ retirados la semana anterior: un apoyo.",
-    "Las apuestas a crédito cayeron un 8,5 % en 24 horas y ahora son quienes apuestan a la baja los que pagan por mantener sus posiciones; hay ventas forzadas esperando hacia 45 500–45 800 $. Miedo extremo (5 sobre 100)."
+    "El precio está en 47 400 $ (−6,9 % en 24 horas, −10,3 % en 7 días), frente a 47 600 $ hace cuatro horas; el soporte de 46 200 $ está a un 2,6 % y la resistencia en 51 000 $: la presión sigue siendo más bien vendedora.",
+    "Wall Street amplió sus pérdidas este jueves: a media sesión, el S&P 500 perdía un 1,8 % y el Dow Jones un 2,2 %, tras la inflación del 3,7 % y el parón de las obras de un centro de datos para IA: un clima que pesa.",
+    "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre y ve probables dos subidas más en 2027; los inversores temen otra subida ya en enero: el dinero caro frena las inversiones de riesgo.",
+    "Los ETF de Bitcoin estadounidenses recibieron 177 millones $ el 9 de diciembre, tercera sesión seguida de entradas (809 millones $ en tres días); la cifra del 10 de diciembre aún no está publicada: un apoyo por confirmar.",
+    "Unos 217 millones $ de apuestas al alza sobre el Bitcoin se cerraron a la fuerza en 24 horas y las apuestas a crédito bajaron un 7,2 %; más ventas forzadas esperan hacia 45 500–45 800 $. Miedo extremo (5 sobre 100)."
    ],
-   "changement": "La inflación estadounidense salió en línea con lo esperado (3,7 %); el precio ha bajado de 48 200 $ a 47 600 $.",
+   "changement": "Wall Street amplió sus pérdidas a media sesión (S&P 500 −1,8 %); el precio se desliza hacia 47 400 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo desde enero de 2024. Volvió a superar 50 000 $ el 9 de diciembre, alrededor de un 60 % por debajo de su récord de octubre de 2025 (126 000 $).",
     "Riesgo cuántico: una alerta de agencias estadounidenses el 2 de diciembre desencadenó la caída. El 9 de diciembre, un estudio de Google Quantum AI calcula que 13 máquinas conectadas recuperarían una clave de Bitcoin en 21 segundos; ninguna de esas máquinas existe.",
@@ -109,15 +109,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin recua para perto de 47 600 $ nesta tarde de quinta-feira. A inflação americana de novembro veio como esperado, em 3,7 % em um ano: não tranquilizou nem preocupou, e a Bolsa americana abriu em queda. Os ETFs americanos receberam dinheiro por três pregões seguidos, mas o medo continua extremo e o suporte de 46 200 $ está próximo. O preço mais provável daqui a 7 dias segue perto do atual, em torno de 47 200 $, com fortes oscilações possíveis.",
+   "analyse": "O Bitcoin recua para perto de 47 400 $ nesta noite de quinta-feira. A Bolsa americana aprofundou bastante as perdas durante o pregão, depois da inflação de novembro (3,7 %) e da alta de juros do Fed, o que pesa sobre os investimentos de risco. Os ETFs americanos receberam dinheiro por três pregões seguidos, mas o medo continua extremo e o suporte de 46 200 $ está próximo. O preço mais provável daqui a 7 dias segue perto do atual, em torno de 46 900 $, com fortes oscilações possíveis.",
    "raisons": [
-    "O preço está em 47 600 $ (−5,9 % em 24 horas, −9,9 % em 7 dias), abaixo dos 48 200 $ de quatro horas atrás; o suporte de 46 200 $ está a apenas 3 % e a resistência segue em 51 000 $: a pressão é mais vendedora.",
-    "A inflação americana de novembro, divulgada nesta quinta-feira, 10 de dezembro, veio dentro do esperado: 3,7 % em um ano, 2,9 % sem energia e alimentos, com preços 0,1 % menores no mês: nem choque nem alívio.",
-    "O Fed, que elevou os juros para 4,00–4,25 % em 9 de dezembro, cogita mais duas altas em 2027; na abertura de Wall Street nesta quinta-feira, o Dow Jones perde 1,1 % e o S&P 500, 0,6 %: o dinheiro caro freia.",
-    "Os ETFs de Bitcoin americanos receberam 177 milhões $ em 9 de dezembro, terceiro pregão seguido de entradas: 809 milhões $ em três dias, cerca de 45 % do 1,8 bilhão $ retirado na semana anterior: um apoio.",
-    "As apostas alavancadas encolheram 8,5 % em 24 horas, e agora são os que apostam na queda que pagam para manter suas posições; há vendas forçadas à espera perto de 45 500–45 800 $. Medo extremo (5 de 100)."
+    "O preço está em 47 400 $ (−6,9 % em 24 horas, −10,3 % em 7 dias), contra 47 600 $ quatro horas atrás; o suporte de 46 200 $ está a 2,6 % e a resistência em 51 000 $: a pressão continua mais vendedora.",
+    "Wall Street aprofundou as perdas nesta quinta-feira: no meio do pregão, o S&P 500 caía 1,8 % e o Dow Jones, 2,2 %, após a inflação de 3,7 % e a paralisação das obras de um centro de dados para IA: um clima que pesa.",
+    "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro e considera prováveis mais duas altas em 2027; os investidores temem uma nova alta já em janeiro: o dinheiro caro freia os investimentos de risco.",
+    "Os ETFs de Bitcoin americanos receberam 177 milhões $ em 9 de dezembro, terceiro pregão seguido de entradas (809 milhões $ em três dias); o número de 10 de dezembro ainda não foi divulgado: um apoio a confirmar.",
+    "Cerca de 217 milhões $ em apostas na alta do Bitcoin foram encerrados à força em 24 horas e as apostas alavancadas recuaram 7,2 %; mais vendas forçadas esperam perto de 45 500–45 800 $. Medo extremo (5 de 100)."
    ],
-   "changement": "A inflação americana veio em linha com o esperado (3,7 %); o preço recuou de 48 200 $ para 47 600 $.",
+   "changement": "Wall Street aprofundou as perdas no meio do pregão (S&P 500 −1,8 %); o preço recua para perto de 47 400 $.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Voltou a ficar acima de 50 000 $ em 9 de dezembro, cerca de 60 % abaixo do recorde de outubro de 2025 (126 000 $).",
     "Risco quântico: um alerta de agências americanas em 2 de dezembro desencadeou a queda. Em 9 de dezembro, um estudo do Google Quantum AI estima que 13 máquinas interligadas recuperariam uma chave de Bitcoin em 21 segundos; nenhuma dessas máquinas existe.",
@@ -130,15 +130,15 @@
    ]
   },
   "zh": {
-   "analyse": "本周四下午，比特币回落至 47 600 $ 附近。美国 11 月通胀数据符合预期，同比为 3.7%：既没有让市场安心，也没有引发担忧；美国股市低开。美国 ETF 已连续三个交易日有资金流入，但市场情绪仍处于极度恐惧，46 200 $ 的支撑位已经很近。7 天后最可能的价格仍接近当前水平，约 47 200 $，但可能出现大幅波动。",
+   "analyse": "本周四晚间，比特币滑落至 47 400 $ 附近。在 11 月通胀数据（3.7%）公布和美联储加息之后，美国股市盘中跌幅明显扩大，对风险资产形成压力。美国 ETF 已连续三个交易日有资金流入，但市场情绪仍处于极度恐惧，46 200 $ 的支撑位已经很近。7 天后最可能的价格仍接近当前水平，约 46 900 $，但可能出现大幅波动。",
    "raisons": [
-    "价格为 47 600 $（24 小时 −5.9%，7 天 −9.9%），低于四小时前的 48 200 $；46 200 $ 的支撑位只剩约 3% 的距离，阻力位仍在 51 000 $：卖压略占上风。",
-    "本周四 12 月 10 日公布的美国 11 月通胀数据符合预期：同比 3.7%，剔除能源和食品后为 2.9%，物价环比下降 0.1%：既不是冲击，也谈不上缓解。",
-    "美联储 12 月 9 日将利率上调至 4.00–4.25%，并考虑在 2027 年再加息两次；本周四华尔街开盘时，道琼斯指数下跌 1.1%，标普 500 指数下跌 0.6%：资金昂贵压制价格。",
-    "美国比特币 ETF 在 12 月 9 日流入 1.77 亿 $，连续第三个交易日流入：三天共 8.09 亿 $，约为前一周流出的 18 亿 $ 的 45%：这是一个支撑。",
-    "杠杆押注在 24 小时内减少 8.5%，现在是押注下跌的一方在为持仓付费；45 500–45 800 $ 附近有强制卖盘等待。极度恐惧（100 分中的 5 分）。"
+    "价格为 47 400 $（24 小时 −6.9%，7 天 −10.3%），四小时前为 47 600 $；46 200 $ 的支撑位距离 2.6%，阻力位在 51 000 $：卖压仍略占上风。",
+    "本周四华尔街跌幅扩大：午盘时标普 500 指数下跌 1.8%，道琼斯指数下跌 2.2%，此前通胀数据为 3.7%，且一处人工智能数据中心工程停工：市场气氛构成压力。",
+    "美联储 12 月 9 日将利率上调至 4.00–4.25%，并认为 2027 年很可能再加息两次；投资者担心 1 月就会再次加息：资金昂贵抑制风险投资。",
+    "美国比特币 ETF 在 12 月 9 日流入 1.77 亿 $，连续第三个交易日流入（三天共 8.09 亿 $）；12 月 10 日的数据尚未公布：这一支撑仍有待确认。",
+    "24 小时内约有 2.17 亿 $ 的比特币看涨押注被强制平仓，杠杆押注减少 7.2%；45 500–45 800 $ 附近还有强制卖盘等待。极度恐惧（100 分中的 5 分）。"
    ],
-   "changement": "美国通胀数据符合预期（3.7%）；价格从 48 200 $ 回落至 47 600 $。",
+   "changement": "华尔街午盘跌幅扩大（标普 500 指数 −1.8%）；价格滑落至 47 400 $ 附近。",
    "fond": [
     "2026 年 12 月 2 日至 5 日的暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 9 日重新站上 50 000 $，比 2025 年 10 月的纪录（126 000 $）低约 60%。",
     "量子风险：12 月 2 日美国机构发出的警告引发了下跌。12 月 9 日，一项 Google Quantum AI 研究估计，13 台联网机器可在 21 秒内算出一把比特币密钥；这样的机器目前都不存在。",
