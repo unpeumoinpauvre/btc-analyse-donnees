@@ -1,21 +1,33 @@
 {
- "at": 1797001804,
+ "at": 1797016100,
  "direction": "neutre",
- "prix_estime": 45000,
+ "prix_estime": 46000,
  "confiance": "faible",
  "raisons": [
-  "Le cours est à 45 700 $ (−3,3 % en 24 h) : il a cassé l'appui de 46 200 $, devenu résistance ; le prochain appui est à 42 900 $. L'indice de force est bas (29 sur 100), signe d'une baisse déjà bien avancée.",
-  "Wall Street a ouvert presque stable ce vendredi (S&P 500 −0,1 %, vers 7 039 points) après −2,9 % jeudi ; l'indice est à environ 10 % sous son sommet d'octobre : un climat tendu, mais sans nouvelle chute.",
+  "Le cours est à 46 800 $ (−1,3 % en 24 h) : il est repassé au-dessus de l'appui de 46 200 $ ; la résistance est à 49 100 $. L'indice de force reste bas (30 sur 100), signe d'une baisse déjà bien avancée.",
+  "Wall Street rebondit ce vendredi : le S&P 500 gagnait 0,7 % en fin de matinée, vers 7 097 points, après −2,9 % jeudi, et le taux américain à 10 ans recule à 4,87 % : un climat un peu moins tendu.",
   "La Fed a porté ses taux à 4,00–4,25 % le 9 décembre et prévoit deux hausses en 2027 ; la BCE devrait relever le sien à 2,75 % le 17 décembre, selon les 73 économistes sondés par Reuters : l'argent cher pèse.",
   "Les ETF Bitcoin américains ont perdu 40,8 millions $ le 10 décembre (Farside), première sortie après 809 millions $ d'entrées du 7 au 9 ; la semaine reste positive d'environ 768 millions $ : un soutien qui faiblit.",
-  "Les paris à crédit ont reculé de 8,7 % en 24 h, mais 69 % des comptes misent encore sur la hausse ; environ 117 millions $ de ventes forcées attendent entre 43 000 et 44 750 $. Peur extrême (5 sur 100)."
+  "Les paris à crédit ont reculé de 12,7 % en 24 h, mais 70 % des comptes misent encore sur la hausse ; environ 142 millions $ de ventes forcées attendent entre 43 000 et 44 750 $. Peur extrême (5 sur 100)."
  ],
- "analyse": "Le Bitcoin a glissé sous l'appui de 46 200 $ et vaut environ 45 700 $ ce vendredi. Wall Street a ouvert presque stable après sa chute de jeudi, mais les taux montent des deux côtés de l'Atlantique et la peur reste extrême. Le Sénat américain doit encore voter ce vendredi un budget provisoire pour éviter une fermeture des services de l'État à minuit. Le prix le plus probable dans 7 jours reste voisin du cours, vers 45 000 $, avec de forts écarts possibles.",
- "changement": "Le cours a cassé l'appui de 46 200 $ ; le prix estimé passe de 46 000 $ à 45 000 $.",
+ "analyse": "Le Bitcoin est repassé au-dessus de 46 200 $ et vaut environ 46 800 $ ce vendredi soir. Wall Street rebondit après sa chute de jeudi, mais les taux montent des deux côtés de l'Atlantique et la peur reste extrême. Le Sénat américain a fait avancer le budget provisoire par 85 voix contre 14 ; le vote final est attendu avant minuit, heure de Washington. Le prix le plus probable dans 7 jours reste voisin du cours, vers 46 000 $, avec de forts écarts possibles.",
+ "changement": "Le cours est repassé au-dessus de 46 200 $ ; le prix estimé remonte de 45 000 $ à 46 000 $.",
  "sources": [
   {
-   "t": "Wall Street à l'ouverture : le S&P 500 au bord de la correction (11 décembre)",
-   "u": "https://thecompanychronicle.com/story/sp500-open-correction-line-oil-airlines-december-11-2026"
+   "t": "Wall Street rebondit après la chute de jeudi (11 décembre)",
+   "u": "https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/"
+  },
+  {
+   "t": "Wall Street à la mi-séance (11 décembre)",
+   "u": "https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/"
+  },
+  {
+   "t": "Budget américain : le Sénat avance le texte provisoire par 85 voix contre 14",
+   "u": "https://political.org/2026/12/11/senate-advances-house-passed-stopgap-bill-85-14-as-shutdown-deadline-nears-trump-says-putin-agreed-to-holiday-ceasefires-in-ukraine/"
+  },
+  {
+   "t": "Cours des cryptomonnaies du 11 décembre",
+   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
   },
   {
    "t": "ETF Bitcoin : sortie de 40,8 millions $ le 10 décembre",
@@ -36,17 +48,9 @@
   {
    "t": "Inflation de novembre et Bitcoin vers 46 000 $",
    "u": "https://www.cryptotimes.io/2026/12/11/bitcoin-price-today-fed-rate-hike-november-cpi-put-btc-in-46k-range/"
-  },
-  {
-   "t": "Budget américain : le Sénat vote le texte provisoire",
-   "u": "https://political.org/2026/12/11/senate-moves-toward-averting-shutdown-as-thune-accepts-house-stopgap-funding-bill/"
-  },
-  {
-   "t": "Développeurs Bitcoin : projet d'adresses résistantes au quantique",
-   "u": "https://theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
   }
  ],
- "recherches": 15,
+ "recherches": 5,
  "fond": {
   "at": 1797001804,
   "points": [
@@ -84,15 +88,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin has slipped below the 46 200 $ support and is worth about 45 700 $ this Friday. Wall Street opened almost flat after Thursday's fall, but rates are rising on both sides of the Atlantic and fear remains extreme. The US Senate still has to vote this Friday on a stopgap budget to avoid a government shutdown at midnight. The most likely price in 7 days remains close to the current level, around 45 000 $, with wide swings possible.",
+   "analyse": "Bitcoin has climbed back above 46 200 $ and is worth about 46 800 $ this Friday evening. Wall Street is rebounding after Thursday's drop, but rates are rising on both sides of the Atlantic and fear remains extreme. The US Senate advanced the stopgap budget by 85 votes to 14; the final vote is expected before midnight, Washington time. The most likely price in 7 days stays close to the current one, around 46 000 $, with wide swings possible.",
    "raisons": [
-    "The price is 45 700 $ (−3.3% in 24 hours): it broke the 46 200 $ support, which is now resistance; the next support is at 42 900 $. The strength index is low (29 out of 100), a sign the fall is already well advanced.",
-    "Wall Street opened almost flat this Friday (S&P 500 −0.1%, near 7 039 points) after −2.9% on Thursday; the index is about 10% below its October peak: a tense climate, but no fresh plunge.",
+    "The price is 46 800 $ (−1.3% in 24 h): it has climbed back above the 46 200 $ support; resistance sits at 49 100 $. The strength index remains low (30 out of 100), a sign the decline is already well advanced.",
+    "Wall Street is rebounding this Friday: the S&P 500 was up 0.7% in late morning, near 7,097 points, after −2.9% on Thursday, and the US 10-year yield is easing to 4.87%: a slightly less tense mood.",
     "The Fed raised rates to 4.00–4.25% on December 9 and projects two hikes in 2027; the ECB is expected to raise its rate to 2.75% on December 17, according to the 73 economists polled by Reuters: expensive money weighs.",
     "US Bitcoin ETFs lost 40.8 million $ on December 10 (Farside), the first outflow after 809 million $ of inflows from the 7th to the 9th; the week remains positive by about 768 million $: support is weakening.",
-    "Leveraged bets fell 8.7% in 24 hours, but 69% of accounts are still betting on a rise; about 117 million $ of forced selling sits between 43 000 and 44 750 $. Extreme fear (5 out of 100)."
+    "Leveraged bets fell 12.7% in 24 h, yet 70% of accounts are still betting on a rise; about 142 million $ of forced selling sits between 43 000 and 44 750 $. Extreme fear (5 out of 100)."
    ],
-   "changement": "The price broke the 46 200 $ support; the estimated price moves from 46 000 $ to 45 000 $.",
+   "changement": "The price has climbed back above 46 200 $; the estimated price rises from 45 000 $ to 46 000 $.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024. After climbing back above 50 000 $ on 9 December, it dropped to around 46 000 $ on the 11th, about 63% below its October 2025 record (126 000 $).",
     "Quantum risk: a warning from US agencies on 2 December triggered the fall. On 7 December developers published a design for resistant addresses; Coinbase is moving its reserves to better-protected wallets until 19 January 2027.",
@@ -105,15 +109,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin ha caído por debajo del soporte de 46 200 $ y vale unos 45 700 $ este viernes. Wall Street abrió casi plano tras su caída del jueves, pero los tipos suben a ambos lados del Atlántico y el miedo sigue siendo extremo. El Senado de EE. UU. aún debe votar este viernes un presupuesto provisional para evitar un cierre del Gobierno a medianoche. El precio más probable dentro de 7 días sigue cerca del actual, hacia 45 000 $, con fuertes oscilaciones posibles.",
+   "analyse": "El Bitcoin ha vuelto a situarse por encima de 46 200 $ y vale unos 46 800 $ este viernes por la noche. Wall Street rebota tras su caída del jueves, pero los tipos suben a ambos lados del Atlántico y el miedo sigue siendo extremo. El Senado estadounidense hizo avanzar el presupuesto provisional por 85 votos contra 14; la votación final se espera antes de medianoche, hora de Washington. El precio más probable dentro de 7 días sigue cerca del actual, hacia 46 000 $, con fuertes oscilaciones posibles.",
    "raisons": [
-    "El precio está en 45 700 $ (−3,3 % en 24 h): rompió el soporte de 46 200 $, ahora resistencia; el siguiente soporte está en 42 900 $. El índice de fuerza es bajo (29 sobre 100), señal de una caída ya muy avanzada.",
-    "Wall Street abrió casi plano este viernes (S&P 500 −0,1 %, cerca de 7 039 puntos) tras el −2,9 % del jueves; el índice está un 10 % por debajo de su máximo de octubre: un clima tenso, pero sin nueva caída.",
+    "El precio está en 46 800 $ (−1,3 % en 24 h): ha vuelto a situarse por encima del soporte de 46 200 $; la resistencia está en 49 100 $. El índice de fuerza sigue bajo (30 sobre 100), señal de una caída ya muy avanzada.",
+    "Wall Street rebota este viernes: el S&P 500 ganaba un 0,7 % a última hora de la mañana, hacia los 7 097 puntos, tras el −2,9 % del jueves, y el tipo estadounidense a 10 años baja al 4,87 %: un clima algo menos tenso.",
     "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre y prevé dos subidas en 2027; el BCE subiría el suyo al 2,75 % el 17 de diciembre, según los 73 economistas consultados por Reuters: el dinero caro pesa.",
     "Los ETF de Bitcoin de EE. UU. perdieron 40,8 millones $ el 10 de diciembre (Farside), primera salida tras 809 millones $ de entradas del 7 al 9; la semana sigue positiva en unos 768 millones $: el apoyo se debilita.",
-    "Las apuestas con crédito bajaron un 8,7 % en 24 h, pero el 69 % de las cuentas sigue apostando al alza; unos 117 millones $ de ventas forzadas esperan entre 43 000 y 44 750 $. Miedo extremo (5 sobre 100)."
+    "Las apuestas a crédito han caído un 12,7 % en 24 h, pero el 70 % de las cuentas sigue apostando al alza; unos 142 millones $ de ventas forzadas esperan entre 43 000 y 44 750 $. Miedo extremo (5 sobre 100)."
    ],
-   "changement": "El precio rompió el soporte de 46 200 $; el precio estimado pasa de 46 000 $ a 45 000 $.",
+   "changement": "El precio ha vuelto por encima de 46 200 $; el precio estimado sube de 45 000 $ a 46 000 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo desde enero de 2024. Tras superar 50 000 $ el 9 de diciembre, volvió a caer hacia 46 000 $ el 11, alrededor de un 63 % por debajo de su récord de octubre de 2025 (126 000 $).",
     "Riesgo cuántico: una alerta de agencias estadounidenses el 2 de diciembre desencadenó la caída. El 7 de diciembre, unos desarrolladores publicaron un proyecto de direcciones resistentes; Coinbase traslada sus reservas a monederos mejor protegidos hasta el 19 de enero de 2027.",
@@ -126,15 +130,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin escorregou para baixo do suporte de 46 200 $ e vale cerca de 45 700 $ nesta sexta-feira. Wall Street abriu quase estável depois da queda de quinta, mas os juros sobem dos dois lados do Atlântico e o medo continua extremo. O Senado dos EUA ainda precisa votar nesta sexta um orçamento provisório para evitar a paralisação do governo à meia-noite. O preço mais provável em 7 dias segue próximo do atual, por volta de 45 000 $, com fortes oscilações possíveis.",
+   "analyse": "O Bitcoin voltou a ficar acima de 46 200 $ e vale cerca de 46 800 $ nesta sexta-feira à noite. Wall Street se recupera depois da queda de quinta, mas os juros sobem dos dois lados do Atlântico e o medo continua extremo. O Senado americano fez avançar o orçamento provisório por 85 votos a 14; a votação final é esperada antes da meia-noite, horário de Washington. O preço mais provável em 7 dias continua próximo do atual, por volta de 46 000 $, com fortes oscilações possíveis.",
    "raisons": [
-    "O preço está em 45 700 $ (−3,3% em 24 h): rompeu o suporte de 46 200 $, que virou resistência; o próximo suporte fica em 42 900 $. O índice de força está baixo (29 de 100), sinal de uma queda já bem avançada.",
-    "Wall Street abriu quase estável nesta sexta (S&P 500 −0,1%, perto de 7 039 pontos) depois de −2,9% na quinta; o índice está cerca de 10% abaixo do pico de outubro: clima tenso, mas sem nova queda.",
+    "A cotação está em 46 800 $ (−1,3 % em 24 h): voltou a ficar acima do suporte de 46 200 $; a resistência está em 49 100 $. O índice de força continua baixo (30 em 100), sinal de uma queda já bem avançada.",
+    "Wall Street se recupera nesta sexta-feira: o S&P 500 subia 0,7 % no fim da manhã, perto de 7 097 pontos, depois de −2,9 % na quinta, e o juro americano de 10 anos recua para 4,87 %: um clima um pouco menos tenso.",
     "O Fed elevou os juros para 4,00–4,25% em 9 de dezembro e projeta duas altas em 2027; o BCE deve subir a sua taxa para 2,75% em 17 de dezembro, segundo os 73 economistas ouvidos pela Reuters: o dinheiro caro pesa.",
     "Os ETFs de Bitcoin dos EUA perderam 40,8 milhões $ em 10 de dezembro (Farside), primeira saída após 809 milhões $ de entradas de 7 a 9; a semana segue positiva em cerca de 768 milhões $: um apoio que enfraquece.",
-    "As apostas alavancadas caíram 8,7% em 24 h, mas 69% das contas ainda apostam na alta; cerca de 117 milhões $ em vendas forçadas aguardam entre 43 000 e 44 750 $. Medo extremo (5 de 100)."
+    "As apostas alavancadas recuaram 12,7 % em 24 h, mas 70 % das contas ainda apostam na alta; cerca de 142 milhões $ em vendas forçadas aguardam entre 43 000 e 44 750 $. Medo extremo (5 em 100)."
    ],
-   "changement": "O preço rompeu o suporte de 46 200 $; o preço estimado passa de 46 000 $ para 45 000 $.",
+   "changement": "A cotação voltou a ficar acima de 46 200 $; o preço estimado sobe de 45 000 $ para 46 000 $.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Depois de voltar acima de 50 000 $ em 9 de dezembro, recuou para perto de 46 000 $ no dia 11, cerca de 63% abaixo do recorde de outubro de 2025 (126 000 $).",
     "Risco quântico: um alerta de agências americanas em 2 de dezembro desencadeou a queda. Em 7 de dezembro, desenvolvedores publicaram um projeto de endereços resistentes; a Coinbase está movendo suas reservas para carteiras mais protegidas até 19 de janeiro de 2027.",
@@ -147,15 +151,15 @@
    ]
   },
   "zh": {
-   "analyse": "比特币本周五跌破 46 200 $ 的支撑位，目前约为 45 700 $。华尔街在周四大跌后开盘基本持平，但大西洋两岸利率都在上升，市场仍处于极度恐慌。美国参议院今天仍需表决一项临时预算，以避免政府在午夜停摆。7 天后最可能的价格仍接近当前水平，约 45 000 $，但可能出现大幅波动。",
+   "analyse": "比特币已重新站上 46 200 $，本周五晚间约为 46 800 $。华尔街在周四大跌后反弹，但大西洋两岸的利率都在上升，市场仍处于极度恐惧之中。美国参议院以 85 票对 14 票推进了临时预算案；最终表决预计在华盛顿时间午夜之前进行。7 天后最可能的价格仍接近现价，在 46 000 $ 附近，但可能出现大幅波动。",
    "raisons": [
-    "价格为 45 700 $（24 小时下跌 3.3%）：已跌破 46 200 $ 支撑位，该位置转为阻力；下一个支撑位在 42 900 $。强弱指标偏低（29/100），说明跌势已经走了很远。",
-    "华尔街本周五开盘基本持平（标普 500 指数 −0.1%，约 7 039 点），此前周四下跌 2.9%；该指数比 10 月高点低约 10%：气氛紧张，但没有再度大跌。",
+    "目前价格为 46 800 $（24 小时 −1.3%）：已重新站上 46 200 $ 的支撑位；阻力位在 49 100 $。强弱指数仍然偏低（100 分中 30 分），说明下跌已经走了很远。",
+    "华尔街本周五反弹：标普 500 指数上午尾段上涨 0.7%，在 7 097 点附近，周四曾下跌 2.9%；美国 10 年期国债收益率回落至 4.87%：气氛略有缓和。",
     "美联储 12 月 9 日将利率上调至 4.00–4.25%，并预计 2027 年加息两次；路透社调查的 73 位经济学家预计欧洲央行将在 12 月 17 日把利率上调至 2.75%：资金昂贵构成压力。",
     "美国比特币 ETF 12 月 10 日净流出 4080 万 $（Farside），这是 7 日至 9 日流入 8.09 亿 $ 之后的首次流出；本周仍净流入约 7.68 亿 $：支撑正在减弱。",
-    "杠杆押注 24 小时内减少 8.7%，但仍有 69% 的账户押注上涨；约 1.17 亿 $ 的强制卖盘集中在 43 000 至 44 750 $ 之间。极度恐慌（5/100）。"
+    "杠杆押注 24 小时内减少 12.7%，但仍有 70% 的账户押注上涨；在 43 000 至 44 750 $ 之间约有 1.42 亿 $ 的强制卖单在等待。极度恐惧（100 分中 5 分）。"
    ],
-   "changement": "价格已跌破 46 200 $ 支撑位；预估价格从 46 000 $ 下调至 45 000 $。",
+   "changement": "价格已重新站上 46 200 $；预估价格由 45 000 $ 上调至 46 000 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日的暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 9 日重新站上 50 000 $ 后，11 日又回落至 46 000 $ 附近，比 2025 年 10 月的纪录（126 000 $）低约 63%。",
     "量子风险：12 月 2 日美国机构发出的警告引发了下跌。12 月 7 日，开发者公布了抗量子地址的设计方案；Coinbase 正把储备转移到保护更好的钱包，将持续到 2027 年 1 月 19 日。",
