@@ -1,40 +1,40 @@
 {
- "at": 1796972945,
+ "at": 1796987326,
  "direction": "neutre",
  "prix_estime": 46000,
  "confiance": "faible",
  "raisons": [
-  "Le cours est à 46 800 $ (−3,4 % en 24 h), comme il y a quatre heures ; il tient juste au-dessus de l'appui de 46 200 $, la résistance est à 49 100 $ : une pause fragile après la chute de jeudi.",
-  "Après Wall Street jeudi (S&P 500 −2,9 %), les Bourses d'Asie ont chuté ce vendredi : Séoul −4,4 %, Tokyo −3,1 %, Hong Kong −1 % ; les contrats sur les indices américains restent sous pression : un climat qui pèse.",
-  "La Fed a porté ses taux à 4,00–4,25 % le 9 décembre et juge probables deux hausses de plus en 2027 ; l'inflation est à 3,7 % et le dollar au plus haut depuis mars 2025 : l'argent cher freine le risque.",
-  "Les ETF Bitcoin américains ont reçu 809 millions $ du 7 au 9 décembre ; pour le 10, les premiers relevés (SoSoValue) indiquent une sortie d'environ 41 millions $, chiffre encore provisoire : le soutien s'essouffle.",
-  "Les paris à crédit ont reculé de 7,0 % en 24 h, mais 68 % des comptes misent encore sur la hausse ; environ 125 millions $ de ventes forcées attendent vers 45 500–45 800 $, près du cours. Peur extrême (5 sur 100)."
+  "Le cours est à 46 800 $ (−3,0 % en 24 h), inchangé depuis huit heures ; il tient juste au-dessus de l'appui de 46 200 $, la résistance est à 49 100 $ : une pause toujours fragile.",
+  "Les Bourses d'Europe ont ouvert en forte baisse ce vendredi (Francfort −2,0 %, Paris −1,5 %) après Wall Street jeudi (S&P 500 −2,9 %) ; les contrats américains reculent encore de 0,6 à 1 % : un climat qui pèse.",
+  "La Fed a porté ses taux à 4,00–4,25 % le 9 décembre et prévoit deux hausses de plus en 2027 ; l'inflation est à 3,7 % ; BCE, Banque d'Angleterre et Banque du Japon décident la semaine prochaine : l'argent cher pèse.",
+  "Les ETF Bitcoin américains ont perdu 40,8 millions $ le 10 décembre (Farside), première sortie après 809 millions $ d'entrées du 7 au 9 ; la semaine reste positive d'environ 768 millions $ : un soutien qui faiblit.",
+  "Les paris à crédit ont reculé de 8,2 % en 24 h, mais 69 % des comptes misent encore sur la hausse ; environ 136 millions $ de ventes forcées attendent vers 45 500–45 800 $, près du cours. Peur extrême (5 sur 100)."
  ],
- "analyse": "Le Bitcoin se stabilise vers 46 800 $ ce vendredi, juste au-dessus de l'appui de 46 200 $, après la chute de jeudi. Les Bourses d'Asie ont chuté à leur tour, la hausse des taux de la Fed et les doutes sur l'IA pèsent, et la peur reste extrême. Les ETF américains auraient connu une petite sortie le 10 décembre, après trois séances d'entrées. Le prix le plus probable dans 7 jours reste voisin du cours, vers 46 000 $, avec de forts écarts possibles.",
- "changement": "Les premiers relevés indiquent une sortie d'environ 41 millions $ des ETF le 10 décembre, la première après trois séances d'entrées.",
+ "analyse": "Le Bitcoin reste vers 46 800 $ ce vendredi, juste au-dessus de l'appui de 46 200 $. Après l'Asie, les Bourses d'Europe chutent à leur tour, sur fond de hausse des taux de la Fed et de doutes sur le financement de l'IA ; la peur reste extrême. Les ETF américains ont connu une petite sortie le 10 décembre, après trois séances d'entrées. Le prix le plus probable dans 7 jours reste voisin du cours, vers 46 000 $, avec de forts écarts possibles.",
+ "changement": "Les Bourses d'Europe chutent à leur tour ce vendredi, et la sortie de 40,8 millions $ des ETF le 10 décembre est confirmée.",
  "sources": [
   {
-   "t": "L'Asie rattrapée par la chute de Wall Street (11 décembre)",
-   "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/"
+   "t": "Ouverture en Europe : la baisse s'accentue (11 décembre)",
+   "u": "https://investinglive.com/stocks/european-stock-market-open-the-selloff-deepens-as-risk-aversion-continues-to-grip-markets/"
   },
   {
-   "t": "ETF Bitcoin : première sortie en quatre séances (provisoire)",
-   "u": "https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-first-outflow-four-sessions-fbtc/"
+   "t": "Les actions européennes au plus bas depuis deux semaines",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html"
   },
   {
-   "t": "Wall Street en clôture : S&P 500 −2,9 %",
-   "u": "https://bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street"
+   "t": "ETF Bitcoin : sortie de 40,8 millions $ le 10 décembre",
+   "u": "https://coinpaper.com/40233/bitcoin-et-fs-snap-inflow-streak-as-btc-price-crashes-below-47-000"
   },
   {
    "t": "Flux des ETF Bitcoin (Farside Investors)",
    "u": "https://farside.co.uk/btc/"
   },
   {
-   "t": "809 millions $ d'entrées en trois séances",
-   "u": "https://cryptoslate.com/fidelity-led-three-days-of-bitcoin-etf-inflows-totaling-809-million/"
+   "t": "Bitcoin vers 46 000 $ après la Fed et l'inflation",
+   "u": "https://www.cryptotimes.io/2026/12/11/bitcoin-price-today-fed-rate-hike-november-cpi-put-btc-in-46k-range/"
   }
  ],
- "recherches": 6,
+ "recherches": 5,
  "fond": {
   "at": 1796829048,
   "points": [
@@ -63,19 +63,24 @@
    "date": "2026-12-09",
    "flux_musd": 177.1,
    "source": "https://finwire.io/news/crypto-news/bitcoin-price-slips-below-49000-ahead-of-us-cpi-as-etf-inflows-top-809-million"
+  },
+  {
+   "date": "2026-12-10",
+   "flux_musd": -40.8,
+   "source": "https://coinpaper.com/40233/bitcoin-et-fs-snap-inflow-streak-as-btc-price-crashes-below-47-000"
   }
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is steadying near 46 800 $ this Friday, just above the 46 200 $ support, after Thursday's drop. Asian stock markets fell in turn, the Fed's rate hike and doubts about AI are weighing, and fear remains extreme. US ETFs appear to have seen a small outflow on December 10, after three sessions of inflows. The most likely price in 7 days remains close to the current level, around 46 000 $, with wide swings possible.",
+   "analyse": "Bitcoin is still near 46 800 $ this Friday, just above the 46 200 $ support. After Asia, European stock markets are falling in turn, against a backdrop of Fed rate hikes and doubts about AI financing; fear remains extreme. US ETFs saw a small outflow on December 10, after three sessions of inflows. The most likely price in 7 days remains close to the current level, around 46 000 $, with wide swings possible.",
    "raisons": [
-    "The price is 46 800 $ (−3.4% in 24 hours), the same as four hours ago; it is holding just above the 46 200 $ support, with resistance at 49 100 $: a fragile pause after Thursday's drop.",
-    "After Wall Street on Thursday (S&P 500 −2.9%), Asian markets fell on Friday: Seoul −4.4%, Tokyo −3.1%, Hong Kong −1%; US index futures remain under pressure: a climate that weighs.",
-    "The Fed raised rates to 4.00–4.25% on December 9 and sees two more hikes as likely in 2027; inflation is at 3.7% and the dollar at its highest since March 2025: expensive money holds back risk-taking.",
-    "US Bitcoin ETFs took in 809 million $ from December 7 to 9; for the 10th, early counts (SoSoValue) point to an outflow of about 41 million $, a figure that is still provisional: the support is fading.",
-    "Leveraged bets fell 7.0% in 24 hours, but 68% of accounts are still betting on a rise; about 125 million $ of forced selling sits around 45 500–45 800 $, close to the price. Extreme fear (5 out of 100)."
+    "The price is 46 800 $ (−3.0% in 24 hours), unchanged for eight hours; it is holding just above the 46 200 $ support, with resistance at 49 100 $: a pause that is still fragile.",
+    "European markets opened sharply lower this Friday (Frankfurt −2.0%, Paris −1.5%) after Wall Street on Thursday (S&P 500 −2.9%); US futures are down a further 0.6 to 1%: a climate that weighs.",
+    "The Fed raised rates to 4.00–4.25% on December 9 and projects two more hikes in 2027; inflation is at 3.7%; the ECB, Bank of England and Bank of Japan decide next week: expensive money holds back risk-taking.",
+    "US Bitcoin ETFs lost 40.8 million $ on December 10 (Farside), the first outflow after 809 million $ of inflows from the 7th to the 9th; the week remains positive by about 768 million $: support is weakening.",
+    "Leveraged bets fell 8.2% in 24 hours, but 69% of accounts are still betting on a rise; about 136 million $ of forced selling sits around 45 500–45 800 $, close to the price. Extreme fear (5 out of 100)."
    ],
-   "changement": "Early counts point to an outflow of about 41 million $ from ETFs on December 10, the first after three sessions of inflows.",
+   "changement": "European stock markets are falling in turn this Friday, and the 40.8 million $ ETF outflow on December 10 is confirmed.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024. It climbed back above 50 000 $ on 9 December, about 60% below its October 2025 record (126 000 $).",
     "Quantum risk: a warning from US agencies on 2 December triggered the fall. On 9 December, a Google Quantum AI study estimates that 13 linked machines could recover a Bitcoin key in 21 seconds; none of these machines exists.",
@@ -88,15 +93,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin se estabiliza cerca de 46 800 $ este viernes, justo por encima del soporte de 46 200 $, tras la caída del jueves. Las Bolsas de Asia cayeron a su vez, la subida de tipos de la Fed y las dudas sobre la IA pesan, y el miedo sigue siendo extremo. Los ETF estadounidenses habrían registrado una pequeña salida el 10 de diciembre, tras tres sesiones de entradas. El precio más probable dentro de 7 días sigue cerca del actual, hacia 46 000 $, con fuertes oscilaciones posibles.",
+   "analyse": "El Bitcoin sigue cerca de 46 800 $ este viernes, justo por encima del soporte de 46 200 $. Tras Asia, las Bolsas de Europa caen a su vez, con la subida de tipos de la Fed y las dudas sobre la financiación de la IA como telón de fondo; el miedo sigue siendo extremo. Los ETF estadounidenses registraron una pequeña salida el 10 de diciembre, tras tres sesiones de entradas. El precio más probable dentro de 7 días sigue cerca del actual, hacia 46 000 $, con fuertes oscilaciones posibles.",
    "raisons": [
-    "El precio está en 46 800 $ (−3,4 % en 24 h), igual que hace cuatro horas; se mantiene justo por encima del soporte de 46 200 $, con la resistencia en 49 100 $: una pausa frágil tras la caída del jueves.",
-    "Tras Wall Street el jueves (S&P 500 −2,9 %), las Bolsas de Asia cayeron este viernes: Seúl −4,4 %, Tokio −3,1 %, Hong Kong −1 %; los futuros de EE. UU. siguen bajo presión: un clima que pesa.",
-    "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre y ve probables dos subidas más en 2027; la inflación está en el 3,7 % y el dólar en su máximo desde marzo de 2025: el dinero caro frena el riesgo.",
-    "Los ETF de Bitcoin de EE. UU. recibieron 809 millones $ del 7 al 9 de diciembre; para el 10, los primeros recuentos (SoSoValue) indican una salida de unos 41 millones $, cifra aún provisional: el apoyo pierde fuerza.",
-    "Las apuestas con crédito bajaron un 7,0 % en 24 h, pero el 68 % de las cuentas sigue apostando al alza; unos 125 millones $ de ventas forzadas esperan hacia 45 500–45 800 $, cerca del precio. Miedo extremo (5 sobre 100)."
+    "El precio está en 46 800 $ (−3,0 % en 24 h), sin cambios desde hace ocho horas; se mantiene justo por encima del soporte de 46 200 $, con la resistencia en 49 100 $: una pausa todavía frágil.",
+    "Las Bolsas de Europa abrieron con fuertes caídas este viernes (Fráncfort −2,0 %, París −1,5 %) tras Wall Street el jueves (S&P 500 −2,9 %); los futuros de EE. UU. bajan otro 0,6 a 1 %: un clima que pesa.",
+    "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre y prevé dos subidas más en 2027; la inflación está en el 3,7 %; el BCE, el Banco de Inglaterra y el Banco de Japón deciden la próxima semana: el dinero caro frena el riesgo.",
+    "Los ETF de Bitcoin de EE. UU. perdieron 40,8 millones $ el 10 de diciembre (Farside), primera salida tras 809 millones $ de entradas del 7 al 9; la semana sigue en positivo por unos 768 millones $: un apoyo que se debilita.",
+    "Las apuestas con crédito bajaron un 8,2 % en 24 h, pero el 69 % de las cuentas sigue apostando al alza; unos 136 millones $ de ventas forzadas esperan hacia 45 500–45 800 $, cerca del precio. Miedo extremo (5 sobre 100)."
    ],
-   "changement": "Los primeros recuentos indican una salida de unos 41 millones $ de los ETF el 10 de diciembre, la primera tras tres sesiones de entradas.",
+   "changement": "Las Bolsas de Europa caen a su vez este viernes, y se confirma la salida de 40,8 millones $ de los ETF el 10 de diciembre.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo desde enero de 2024. Volvió a superar 50 000 $ el 9 de diciembre, alrededor de un 60 % por debajo de su récord de octubre de 2025 (126 000 $).",
     "Riesgo cuántico: una alerta de agencias estadounidenses el 2 de diciembre desencadenó la caída. El 9 de diciembre, un estudio de Google Quantum AI calcula que 13 máquinas conectadas recuperarían una clave de Bitcoin en 21 segundos; ninguna de esas máquinas existe.",
@@ -109,15 +114,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin se estabiliza perto de 46 800 $ nesta sexta-feira, logo acima do suporte de 46 200 $, depois da queda de quinta. As Bolsas da Ásia também caíram, a alta de juros do Fed e as dúvidas sobre a IA pesam, e o medo continua extremo. Os ETFs americanos teriam registrado uma pequena saída em 10 de dezembro, após três pregões de entradas. O preço mais provável em 7 dias segue próximo do atual, por volta de 46 000 $, com fortes oscilações possíveis.",
+   "analyse": "O Bitcoin segue perto de 46 800 $ nesta sexta-feira, logo acima do suporte de 46 200 $. Depois da Ásia, as Bolsas da Europa também caem, em meio à alta de juros do Fed e às dúvidas sobre o financiamento da IA; o medo continua extremo. Os ETFs americanos tiveram uma pequena saída em 10 de dezembro, após três pregões de entradas. O preço mais provável em 7 dias segue próximo do atual, por volta de 46 000 $, com fortes oscilações possíveis.",
    "raisons": [
-    "O preço está em 46 800 $ (−3,4% em 24 h), igual ao de quatro horas atrás; ele se mantém logo acima do suporte de 46 200 $, com a resistência em 49 100 $: uma pausa frágil depois da queda de quinta.",
-    "Depois de Wall Street na quinta (S&P 500 −2,9%), as Bolsas da Ásia caíram nesta sexta: Seul −4,4%, Tóquio −3,1%, Hong Kong −1%; os futuros dos índices dos EUA seguem sob pressão: um clima que pesa.",
-    "O Fed elevou os juros para 4,00–4,25% em 9 de dezembro e considera prováveis mais duas altas em 2027; a inflação está em 3,7% e o dólar no nível mais alto desde março de 2025: o dinheiro caro freia o risco.",
-    "Os ETFs de Bitcoin dos EUA receberam 809 milhões $ de 7 a 9 de dezembro; para o dia 10, as primeiras contagens (SoSoValue) indicam uma saída de cerca de 41 milhões $, número ainda provisório: o apoio perde força.",
-    "As apostas alavancadas caíram 7,0% em 24 h, mas 68% das contas ainda apostam na alta; cerca de 125 milhões $ em vendas forçadas aguardam perto de 45 500–45 800 $, próximo do preço. Medo extremo (5 de 100)."
+    "O preço está em 46 800 $ (−3,0% em 24 h), sem mudança há oito horas; ele se mantém logo acima do suporte de 46 200 $, com a resistência em 49 100 $: uma pausa ainda frágil.",
+    "As Bolsas da Europa abriram em forte queda nesta sexta (Frankfurt −2,0%, Paris −1,5%) depois de Wall Street na quinta (S&P 500 −2,9%); os futuros dos EUA recuam mais 0,6 a 1%: um clima que pesa.",
+    "O Fed elevou os juros para 4,00–4,25% em 9 de dezembro e projeta mais duas altas em 2027; a inflação está em 3,7%; BCE, Banco da Inglaterra e Banco do Japão decidem na próxima semana: o dinheiro caro freia o risco.",
+    "Os ETFs de Bitcoin dos EUA perderam 40,8 milhões $ em 10 de dezembro (Farside), primeira saída após 809 milhões $ de entradas de 7 a 9; a semana segue positiva em cerca de 768 milhões $: um apoio que enfraquece.",
+    "As apostas alavancadas caíram 8,2% em 24 h, mas 69% das contas ainda apostam na alta; cerca de 136 milhões $ em vendas forçadas aguardam perto de 45 500–45 800 $, próximo do preço. Medo extremo (5 de 100)."
    ],
-   "changement": "As primeiras contagens indicam uma saída de cerca de 41 milhões $ dos ETFs em 10 de dezembro, a primeira após três pregões de entradas.",
+   "changement": "As Bolsas da Europa também caem nesta sexta, e a saída de 40,8 milhões $ dos ETFs em 10 de dezembro está confirmada.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Voltou a ficar acima de 50 000 $ em 9 de dezembro, cerca de 60 % abaixo do recorde de outubro de 2025 (126 000 $).",
     "Risco quântico: um alerta de agências americanas em 2 de dezembro desencadeou a queda. Em 9 de dezembro, um estudo do Google Quantum AI estima que 13 máquinas interligadas recuperariam uma chave de Bitcoin em 21 segundos; nenhuma dessas máquinas existe.",
@@ -130,15 +135,15 @@
    ]
   },
   "zh": {
-   "analyse": "比特币本周五在 46 800 $ 附近企稳，略高于 46 200 $ 的支撑位，此前周四曾大幅下跌。亚洲股市随之下挫，美联储加息和对人工智能的疑虑继续施压，市场仍处于极度恐慌。美国 ETF 在连续三个交易日净流入后，12 月 10 日可能出现小幅净流出。7 天后最可能的价格仍接近当前水平，约 46 000 $，但可能出现大幅波动。",
+   "analyse": "比特币本周五仍在 46 800 $ 附近，略高于 46 200 $ 的支撑位。继亚洲之后，欧洲股市也随之下跌，背景是美联储加息和对人工智能融资的疑虑；市场仍处于极度恐慌。美国 ETF 在连续三个交易日净流入后，12 月 10 日出现小幅净流出。7 天后最可能的价格仍接近当前水平，约 46 000 $，但可能出现大幅波动。",
    "raisons": [
-    "价格为 46 800 $（24 小时下跌 3.4%），与四小时前持平；目前守在 46 200 $ 支撑位上方不远处，阻力位在 49 100 $：这是周四下跌后的脆弱喘息。",
-    "继周四华尔街下跌（标普 500 指数 −2.9%）之后，亚洲股市周五下挫：首尔 −4.4%，东京 −3.1%，香港 −1%；美国股指期货仍然承压：这种气氛构成拖累。",
-    "美联储 12 月 9 日将利率上调至 4.00–4.25%，并认为 2027 年很可能再加息两次；通胀率为 3.7%，美元处于 2025 年 3 月以来最高：资金昂贵抑制了风险偏好。",
-    "美国比特币 ETF 在 12 月 7 日至 9 日流入 8.09 亿 $；10 日的初步统计（SoSoValue）显示净流出约 4100 万 $，该数字仍是暂定的：支撑正在减弱。",
-    "杠杆押注 24 小时内减少 7.0%，但仍有 68% 的账户押注上涨；约 1.25 亿 $ 的强制卖盘集中在 45 500–45 800 $ 附近，离现价很近。极度恐慌（5/100）。"
+    "价格为 46 800 $（24 小时下跌 3.0%），八小时以来没有变化；目前守在 46 200 $ 支撑位上方不远处，阻力位在 49 100 $：这次喘息依然脆弱。",
+    "继周四华尔街下跌（标普 500 指数 −2.9%）之后，欧洲股市本周五大幅低开（法兰克福 −2.0%，巴黎 −1.5%）；美国股指期货再跌 0.6% 至 1%：这种气氛构成拖累。",
+    "美联储 12 月 9 日将利率上调至 4.00–4.25%，并预计 2027 年再加息两次；通胀率为 3.7%；欧洲央行、英国央行和日本央行下周公布决议：资金昂贵抑制了风险偏好。",
+    "美国比特币 ETF 12 月 10 日净流出 4080 万 $（Farside），这是 7 日至 9 日流入 8.09 亿 $ 之后的首次流出；本周仍净流入约 7.68 亿 $：支撑正在减弱。",
+    "杠杆押注 24 小时内减少 8.2%，但仍有 69% 的账户押注上涨；约 1.36 亿 $ 的强制卖盘集中在 45 500–45 800 $ 附近，离现价很近。极度恐慌（5/100）。"
    ],
-   "changement": "初步统计显示，12 月 10 日 ETF 净流出约 4100 万 $，是连续三个交易日净流入后的首次流出。",
+   "changement": "欧洲股市本周五也随之下跌，12 月 10 日 ETF 净流出 4080 万 $ 已得到确认。",
    "fond": [
     "2026 年 12 月 2 日至 5 日的暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 9 日重新站上 50 000 $，比 2025 年 10 月的纪录（126 000 $）低约 60%。",
     "量子风险：12 月 2 日美国机构发出的警告引发了下跌。12 月 9 日，一项 Google Quantum AI 研究估计，13 台联网机器可在 21 秒内算出一把比特币密钥；这样的机器目前都不存在。",
