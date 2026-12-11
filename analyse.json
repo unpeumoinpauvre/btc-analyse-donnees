@@ -1,5 +1,5 @@
 {
- "at": 1797030534,
+ "at": 1797030547,
  "direction": "neutre",
  "prix_estime": 46000,
  "confiance": "faible",
@@ -10,7 +10,7 @@
   "Les ETF Bitcoin américains ont perdu 40,8 millions $ le 10 décembre (Farside), après 809 millions $ d'entrées du 7 au 9 ; le chiffre du 11 décembre n'est pas encore publié : un soutien qui faiblit.",
   "Les paris à crédit ont reculé de 10,4 % en 24 h, mais 70 % des comptes misent encore sur la hausse ; environ 118 millions $ de ventes forcées attendent entre 43 000 et 44 750 $. Peur extrême (5 sur 100)."
  ],
- "analyse": "Le Bitcoin vaut environ 46 800 $ dans la nuit de vendredi à samedi, presque inchangé sur 24 heures. Le S&P 500 a terminé en légère hausse vendredi mais perd 3,2 % sur la semaine, et les taux montent des deux côtés de l'Atlantique ; la peur reste extrême. Le Sénat américain a approuvé le budget provisoire par 85 voix contre 14, selon la presse, ce qui éloigne la fermeture des administrations. Le prix le plus probable dans 7 jours reste voisin du cours, vers 46 000 $, avec de forts écarts possibles.",
+ "analyse": "Le Bitcoin vaut environ 46 800 $ dans la nuit de vendredi à samedi. Le S&P 500 a terminé en légère hausse vendredi mais perd 3,2 % sur la semaine, et les taux montent des deux côtés de l'Atlantique ; la peur reste extrême. Le Sénat américain a approuvé le budget provisoire par 85 voix contre 14, selon la presse, ce qui éloigne la fermeture des administrations. Le prix le plus probable dans 7 jours reste voisin du cours, vers 46 000 $, avec de forts écarts possibles.",
  "changement": "Rien de nouveau depuis la dernière analyse.",
  "sources": [
   {
@@ -84,7 +84,7 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 46 800 $ in the night from Friday to Saturday, almost unchanged over 24 hours. The S&P 500 ended slightly higher on Friday but lost 3.2% over the week, and interest rates are rising on both sides of the Atlantic; fear remains extreme. The US Senate approved the stopgap budget by 85 votes to 14, according to press reports, which makes a government shutdown less likely. The most likely price in 7 days stays close to the current one, around 46 000 $, with wide swings possible.",
+   "analyse": "Bitcoin is worth about 46 800 $ in the night from Friday to Saturday. The S&P 500 ended slightly higher on Friday but lost 3.2% over the week, and interest rates are rising on both sides of the Atlantic; fear remains extreme. The US Senate approved the stopgap budget by 85 votes to 14, according to press reports, which makes a government shutdown less likely. The most likely price in 7 days stays close to the current one, around 46 000 $, with wide swings possible.",
    "raisons": [
     "The price is at 46 800 $ (−0.3% in 24 h), just above the support at 46 200 $; resistance is at 49 100 $. The strength index remains low (30 out of 100), a sign that the fall is already well advanced.",
     "Wall Street ends the week lower: the S&P 500 closed at 7,066 points on December 11 (+0.3% on the day, −3.2% on the week); the US 10-year yield is at 4.88%: the mood is still fragile.",
@@ -105,7 +105,7 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 46 800 $ en la noche del viernes al sábado, casi sin cambios en 24 horas. El S&P 500 terminó con una ligera subida el viernes, pero pierde un 3,2 % en la semana, y los tipos suben a ambos lados del Atlántico; el miedo sigue siendo extremo. El Senado estadounidense aprobó el presupuesto provisional por 85 votos contra 14, según la prensa, lo que aleja el cierre de la administración. El precio más probable dentro de 7 días sigue cerca del actual, hacia 46 000 $, con fuertes variaciones posibles.",
+   "analyse": "El Bitcoin vale unos 46 800 $ en la noche del viernes al sábado. El S&P 500 terminó con una ligera subida el viernes, pero pierde un 3,2 % en la semana, y los tipos suben a ambos lados del Atlántico; el miedo sigue siendo extremo. El Senado estadounidense aprobó el presupuesto provisional por 85 votos contra 14, según la prensa, lo que aleja el cierre de la administración. El precio más probable dentro de 7 días sigue cerca del actual, hacia 46 000 $, con fuertes variaciones posibles.",
    "raisons": [
     "El precio está en 46 800 $ (−0,3 % en 24 h), justo por encima del soporte de 46 200 $; la resistencia está en 49 100 $. El índice de fuerza sigue bajo (30 sobre 100), señal de una caída ya muy avanzada.",
     "Wall Street cierra la semana a la baja: el S&P 500 terminó en 7 066 puntos el 11 de diciembre (+0,3 % en el día, −3,2 % en la semana); el tipo estadounidense a 10 años está en el 4,88 %: un clima todavía frágil.",
@@ -126,7 +126,7 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 46 800 $ na noite de sexta para sábado, quase sem mudança em 24 horas. O S&P 500 fechou em leve alta na sexta-feira, mas perde 3,2% na semana, e os juros sobem dos dois lados do Atlântico; o medo continua extremo. O Senado americano aprovou o orçamento provisório por 85 votos a 14, segundo a imprensa, o que afasta a paralisação do governo. O preço mais provável em 7 dias continua perto do atual, por volta de 46 000 $, com fortes oscilações possíveis.",
+   "analyse": "O Bitcoin vale cerca de 46 800 $ na noite de sexta para sábado. O S&P 500 fechou em leve alta na sexta-feira, mas perde 3,2% na semana, e os juros sobem dos dois lados do Atlântico; o medo continua extremo. O Senado americano aprovou o orçamento provisório por 85 votos a 14, segundo a imprensa, o que afasta a paralisação do governo. O preço mais provável em 7 dias continua perto do atual, por volta de 46 000 $, com fortes oscilações possíveis.",
    "raisons": [
     "O preço está em 46 800 $ (−0,3% em 24 h), logo acima do suporte de 46 200 $; a resistência está em 49 100 $. O índice de força continua baixo (30 em 100), sinal de uma queda já bem avançada.",
     "Wall Street termina a semana em queda: o S&P 500 fechou em 7 066 pontos em 11 de dezembro (+0,3% no dia, −3,2% na semana); o juro americano de 10 anos está em 4,88%: um clima ainda frágil.",
@@ -147,7 +147,7 @@
    ]
   },
   "zh": {
-   "analyse": "周五至周六夜间，比特币约为 46 800 $，24 小时内几乎没有变化。标普 500 指数周五小幅收高，但全周下跌 3.2%，大西洋两岸的利率都在上升；市场情绪仍为极度恐惧。据媒体报道，美国参议院以 85 票对 14 票通过了临时预算，政府停摆的风险因此降低。7 天后最可能的价格仍接近现价，约 46 000 $，但可能出现大幅波动。",
+   "analyse": "周五至周六夜间，比特币约为 46 800 $。标普 500 指数周五小幅收高，但全周下跌 3.2%，大西洋两岸的利率都在上升；市场情绪仍为极度恐惧。据媒体报道，美国参议院以 85 票对 14 票通过了临时预算，政府停摆的风险因此降低。7 天后最可能的价格仍接近现价，约 46 000 $，但可能出现大幅波动。",
    "raisons": [
     "价格为 46 800 $（24 小时 −0.3%），略高于 46 200 $ 的支撑位；阻力位在 49 100 $。强弱指数仍然偏低（100 分中的 30 分），说明下跌已经走了很远。",
     "华尔街本周收跌：标普 500 指数 12 月 11 日收于 7 066 点（当日 +0.3%，全周 −3.2%）；美国 10 年期国债收益率为 4.88%：市场气氛依然脆弱。",
