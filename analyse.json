@@ -1,25 +1,21 @@
 {
- "at": 1796987326,
+ "at": 1797001804,
  "direction": "neutre",
- "prix_estime": 46000,
+ "prix_estime": 45000,
  "confiance": "faible",
  "raisons": [
-  "Le cours est à 46 800 $ (−3,0 % en 24 h), inchangé depuis huit heures ; il tient juste au-dessus de l'appui de 46 200 $, la résistance est à 49 100 $ : une pause toujours fragile.",
-  "Les Bourses d'Europe ont ouvert en forte baisse ce vendredi (Francfort −2,0 %, Paris −1,5 %) après Wall Street jeudi (S&P 500 −2,9 %) ; les contrats américains reculent encore de 0,6 à 1 % : un climat qui pèse.",
-  "La Fed a porté ses taux à 4,00–4,25 % le 9 décembre et prévoit deux hausses de plus en 2027 ; l'inflation est à 3,7 % ; BCE, Banque d'Angleterre et Banque du Japon décident la semaine prochaine : l'argent cher pèse.",
+  "Le cours est à 45 700 $ (−3,3 % en 24 h) : il a cassé l'appui de 46 200 $, devenu résistance ; le prochain appui est à 42 900 $. L'indice de force est bas (29 sur 100), signe d'une baisse déjà bien avancée.",
+  "Wall Street a ouvert presque stable ce vendredi (S&P 500 −0,1 %, vers 7 039 points) après −2,9 % jeudi ; l'indice est à environ 10 % sous son sommet d'octobre : un climat tendu, mais sans nouvelle chute.",
+  "La Fed a porté ses taux à 4,00–4,25 % le 9 décembre et prévoit deux hausses en 2027 ; la BCE devrait relever le sien à 2,75 % le 17 décembre, selon les 73 économistes sondés par Reuters : l'argent cher pèse.",
   "Les ETF Bitcoin américains ont perdu 40,8 millions $ le 10 décembre (Farside), première sortie après 809 millions $ d'entrées du 7 au 9 ; la semaine reste positive d'environ 768 millions $ : un soutien qui faiblit.",
-  "Les paris à crédit ont reculé de 8,2 % en 24 h, mais 69 % des comptes misent encore sur la hausse ; environ 136 millions $ de ventes forcées attendent vers 45 500–45 800 $, près du cours. Peur extrême (5 sur 100)."
+  "Les paris à crédit ont reculé de 8,7 % en 24 h, mais 69 % des comptes misent encore sur la hausse ; environ 117 millions $ de ventes forcées attendent entre 43 000 et 44 750 $. Peur extrême (5 sur 100)."
  ],
- "analyse": "Le Bitcoin reste vers 46 800 $ ce vendredi, juste au-dessus de l'appui de 46 200 $. Après l'Asie, les Bourses d'Europe chutent à leur tour, sur fond de hausse des taux de la Fed et de doutes sur le financement de l'IA ; la peur reste extrême. Les ETF américains ont connu une petite sortie le 10 décembre, après trois séances d'entrées. Le prix le plus probable dans 7 jours reste voisin du cours, vers 46 000 $, avec de forts écarts possibles.",
- "changement": "Les Bourses d'Europe chutent à leur tour ce vendredi, et la sortie de 40,8 millions $ des ETF le 10 décembre est confirmée.",
+ "analyse": "Le Bitcoin a glissé sous l'appui de 46 200 $ et vaut environ 45 700 $ ce vendredi. Wall Street a ouvert presque stable après sa chute de jeudi, mais les taux montent des deux côtés de l'Atlantique et la peur reste extrême. Le Sénat américain doit encore voter ce vendredi un budget provisoire pour éviter une fermeture des services de l'État à minuit. Le prix le plus probable dans 7 jours reste voisin du cours, vers 45 000 $, avec de forts écarts possibles.",
+ "changement": "Le cours a cassé l'appui de 46 200 $ ; le prix estimé passe de 46 000 $ à 45 000 $.",
  "sources": [
   {
-   "t": "Ouverture en Europe : la baisse s'accentue (11 décembre)",
-   "u": "https://investinglive.com/stocks/european-stock-market-open-the-selloff-deepens-as-risk-aversion-continues-to-grip-markets/"
-  },
-  {
-   "t": "Les actions européennes au plus bas depuis deux semaines",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html"
+   "t": "Wall Street à l'ouverture : le S&P 500 au bord de la correction (11 décembre)",
+   "u": "https://thecompanychronicle.com/story/sp500-open-correction-line-oil-airlines-december-11-2026"
   },
   {
    "t": "ETF Bitcoin : sortie de 40,8 millions $ le 10 décembre",
@@ -30,22 +26,38 @@
    "u": "https://farside.co.uk/btc/"
   },
   {
-   "t": "Bitcoin vers 46 000 $ après la Fed et l'inflation",
+   "t": "La Fed relève ses taux à l'unanimité et prévoit deux hausses en 2027",
+   "u": "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/"
+  },
+  {
+   "t": "BCE : hausse attendue le 17 décembre (sondage Reuters)",
+   "u": "https://whbl.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/"
+  },
+  {
+   "t": "Inflation de novembre et Bitcoin vers 46 000 $",
    "u": "https://www.cryptotimes.io/2026/12/11/bitcoin-price-today-fed-rate-hike-november-cpi-put-btc-in-46k-range/"
+  },
+  {
+   "t": "Budget américain : le Sénat vote le texte provisoire",
+   "u": "https://political.org/2026/12/11/senate-moves-toward-averting-shutdown-as-thune-accepts-house-stopgap-funding-bill/"
+  },
+  {
+   "t": "Développeurs Bitcoin : projet d'adresses résistantes au quantique",
+   "u": "https://theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
   }
  ],
- "recherches": 5,
+ "recherches": 15,
  "fond": {
-  "at": 1796829048,
+  "at": 1797001804,
   "points": [
-   "Krach du 2 au 5 décembre 2026 : le Bitcoin est passé d'environ 58 900 $ à 40 800 $, son plus bas depuis janvier 2024. Il est repassé au-dessus de 50 000 $ le 9 décembre, environ 60 % sous son record d'octobre 2025 (126 000 $).",
-   "Risque quantique : une alerte d'agences américaines le 2 décembre a déclenché la chute. Le 9 décembre, une étude de Google Quantum AI estime que 13 machines reliées retrouveraient une clé Bitcoin en 21 secondes ; aucune de ces machines n'existe.",
-   "Neuf développeurs de Bitcoin ont promis le 3 décembre des propositions de signatures résistantes au quantique d'ici fin janvier 2027 ; le 7 décembre, un consortium (BlackRock, Coinbase, Fidelity, Strategy) a promis des moyens pour les financer et les tester.",
-   "La Fed remonte ses taux : 3,75–4,00 % avant sa décision du 9 décembre, où une hausse de 0,25 point était attendue ; au 8 décembre, les marchés prévoyaient encore environ deux hausses en 2027. L'inflation PCE était de 3,8 % en octobre.",
-   "Économie américaine : 6 000 emplois détruits en novembre, chômage à 4,0 %, croissance de 4,3 % au troisième trimestre ; le taux des emprunts d'État à 10 ans tourne autour de 5,0 % (8 décembre), ce qui concurrence les placements risqués.",
-   "ETF Bitcoin américains : six semaines de retraits (7,8 milliards $), dont 1,8 milliard $ la semaine close le 4 décembre, puis deux séances d'entrées les 7 et 8 décembre (214 et 418 millions $).",
-   "Strategy détient 853 000 bitcoins au coût moyen de 75 409 $, soit environ 24 milliards $ de perte latente au 6 décembre ; elle n'a acheté que 500 bitcoins du 30 novembre au 6 décembre.",
-   "Bourse : le Nasdaq a perdu 2,4 % le 4 décembre (Nvidia −7 %) puis 1,5 % le 7, avant un rebond le 8. Le 9 décembre, la Banque du Canada a relevé son taux à 2,75 % : la Fed n'est pas la seule à resserrer."
+   "Krach du 2 au 5 décembre 2026 : le Bitcoin est passé d'environ 58 900 $ à 40 800 $, son plus bas depuis janvier 2024. Remonté au-dessus de 50 000 $ le 9 décembre, il est retombé vers 46 000 $ le 11, environ 63 % sous son record d'octobre 2025 (126 000 $).",
+   "Risque quantique : une alerte d'agences américaines le 2 décembre a déclenché la chute. Des développeurs ont publié le 7 décembre un projet d'adresses résistantes ; Coinbase déplace ses réserves vers des portefeuilles mieux protégés jusqu'au 19 janvier 2027.",
+   "La Fed a relevé ses taux à 4,00–4,25 % le 9 décembre, à l'unanimité (12-0) : deuxième hausse de 2026. Elle prévoit un taux de 4,6 % fin 2027, soit deux hausses de plus ; huit responsables sur dix-huit en voient trois.",
+   "Inflation américaine de novembre, publiée le 10 décembre : 3,7 % sur un an, 2,9 % hors alimentation et énergie ; les prix ont baissé de 0,1 % sur le mois grâce à l'énergie. L'économie a détruit 6 000 emplois en novembre.",
+   "La BCE décide le 17 décembre : les 73 économistes sondés par Reuters le 9 décembre attendent une hausse du taux de dépôt à 2,75 %, et 38 d'entre eux une autre au trimestre suivant. L'inflation de la zone euro était de 3,7 % en novembre.",
+   "Bourse : le S&P 500 a perdu 2,9 % et le Nasdaq 3 % le 10 décembre, sur des doutes autour du financement de l'IA. Le 11 décembre, le S&P 500 est à environ 10 % sous son sommet d'octobre et le taux des emprunts d'État américains à 10 ans vers 4,9 %.",
+   "ETF Bitcoin américains : après six semaines de retraits (7,8 milliards $), 809 millions $ d'entrées du 7 au 9 décembre, puis 40,8 millions $ de sorties le 10. Depuis leur lancement, ils ont reçu environ 50 milliards $ nets.",
+   "Strategy détient 853 000 bitcoins au coût moyen de 75 409 $, soit environ 24 milliards $ de perte latente au 6 décembre ; elle n'a acheté que 500 bitcoins du 30 novembre au 6 décembre et garde 3,7 milliards $ de réserve en dollars."
   ]
  },
  "etf": [
@@ -72,87 +84,87 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is still near 46 800 $ this Friday, just above the 46 200 $ support. After Asia, European stock markets are falling in turn, against a backdrop of Fed rate hikes and doubts about AI financing; fear remains extreme. US ETFs saw a small outflow on December 10, after three sessions of inflows. The most likely price in 7 days remains close to the current level, around 46 000 $, with wide swings possible.",
+   "analyse": "Bitcoin has slipped below the 46 200 $ support and is worth about 45 700 $ this Friday. Wall Street opened almost flat after Thursday's fall, but rates are rising on both sides of the Atlantic and fear remains extreme. The US Senate still has to vote this Friday on a stopgap budget to avoid a government shutdown at midnight. The most likely price in 7 days remains close to the current level, around 45 000 $, with wide swings possible.",
    "raisons": [
-    "The price is 46 800 $ (−3.0% in 24 hours), unchanged for eight hours; it is holding just above the 46 200 $ support, with resistance at 49 100 $: a pause that is still fragile.",
-    "European markets opened sharply lower this Friday (Frankfurt −2.0%, Paris −1.5%) after Wall Street on Thursday (S&P 500 −2.9%); US futures are down a further 0.6 to 1%: a climate that weighs.",
-    "The Fed raised rates to 4.00–4.25% on December 9 and projects two more hikes in 2027; inflation is at 3.7%; the ECB, Bank of England and Bank of Japan decide next week: expensive money holds back risk-taking.",
+    "The price is 45 700 $ (−3.3% in 24 hours): it broke the 46 200 $ support, which is now resistance; the next support is at 42 900 $. The strength index is low (29 out of 100), a sign the fall is already well advanced.",
+    "Wall Street opened almost flat this Friday (S&P 500 −0.1%, near 7 039 points) after −2.9% on Thursday; the index is about 10% below its October peak: a tense climate, but no fresh plunge.",
+    "The Fed raised rates to 4.00–4.25% on December 9 and projects two hikes in 2027; the ECB is expected to raise its rate to 2.75% on December 17, according to the 73 economists polled by Reuters: expensive money weighs.",
     "US Bitcoin ETFs lost 40.8 million $ on December 10 (Farside), the first outflow after 809 million $ of inflows from the 7th to the 9th; the week remains positive by about 768 million $: support is weakening.",
-    "Leveraged bets fell 8.2% in 24 hours, but 69% of accounts are still betting on a rise; about 136 million $ of forced selling sits around 45 500–45 800 $, close to the price. Extreme fear (5 out of 100)."
+    "Leveraged bets fell 8.7% in 24 hours, but 69% of accounts are still betting on a rise; about 117 million $ of forced selling sits between 43 000 and 44 750 $. Extreme fear (5 out of 100)."
    ],
-   "changement": "European stock markets are falling in turn this Friday, and the 40.8 million $ ETF outflow on December 10 is confirmed.",
+   "changement": "The price broke the 46 200 $ support; the estimated price moves from 46 000 $ to 45 000 $.",
    "fond": [
-    "Crash of 2–5 December 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024. It climbed back above 50 000 $ on 9 December, about 60% below its October 2025 record (126 000 $).",
-    "Quantum risk: a warning from US agencies on 2 December triggered the fall. On 9 December, a Google Quantum AI study estimates that 13 linked machines could recover a Bitcoin key in 21 seconds; none of these machines exists.",
-    "Nine Bitcoin developers promised on 3 December to deliver quantum-resistant signature proposals by the end of January 2027; on 7 December, a consortium (BlackRock, Coinbase, Fidelity, Strategy) pledged resources to fund and test them.",
-    "The Fed is raising rates: 3.75–4.00% before its 9 December decision, where a 0.25-point hike was expected; as of 8 December, markets still expected about two hikes in 2027. PCE inflation was 3.8% in October.",
-    "US economy: 6,000 jobs lost in November, unemployment at 4.0%, growth of 4.3% in the third quarter; the 10-year government bond yield is around 5.0% (8 December), which competes with risky investments.",
-    "US Bitcoin ETFs: six weeks of withdrawals (7.8 billion $), including 1.8 billion $ in the week ending 4 December, then two sessions of inflows on 7 and 8 December (214 and 418 million $).",
-    "Strategy holds 853,000 bitcoins at an average cost of 75 409 $, about 24 billion $ in unrealised losses as of 6 December; it bought only 500 bitcoins between 30 November and 6 December.",
-    "Stocks: the Nasdaq lost 2.4% on 4 December (Nvidia −7%) then 1.5% on the 7th, before a rebound on the 8th. On 9 December, the Bank of Canada raised its rate to 2.75%: the Fed is not the only one tightening."
+    "Crash of 2–5 December 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024. After climbing back above 50 000 $ on 9 December, it dropped to around 46 000 $ on the 11th, about 63% below its October 2025 record (126 000 $).",
+    "Quantum risk: a warning from US agencies on 2 December triggered the fall. On 7 December developers published a design for resistant addresses; Coinbase is moving its reserves to better-protected wallets until 19 January 2027.",
+    "The Fed raised rates to 4.00–4.25% on 9 December, unanimously (12-0): the second hike of 2026. It projects a rate of 4.6% at the end of 2027, meaning two more hikes; eight of eighteen officials see three.",
+    "US inflation for November, published on 10 December: 3.7% over one year, 2.9% excluding food and energy; prices fell 0.1% over the month thanks to energy. The economy lost 6,000 jobs in November.",
+    "The ECB decides on 17 December: the 73 economists polled by Reuters on 9 December expect the deposit rate to rise to 2.75%, and 38 of them expect another hike the following quarter. Euro-zone inflation was 3.7% in November.",
+    "Stocks: the S&P 500 lost 2.9% and the Nasdaq 3% on 10 December, on doubts about AI financing. On 11 December the S&P 500 is about 10% below its October peak and the 10-year US government bond yield is around 4.9%.",
+    "US Bitcoin ETFs: after six weeks of withdrawals (7.8 billion $), 809 million $ of inflows from 7 to 9 December, then 40.8 million $ of outflows on the 10th. Since their launch they have taken in about 50 billion $ net.",
+    "Strategy holds 853,000 bitcoins at an average cost of 75 409 $, about 24 billion $ in unrealised losses as of 6 December; it bought only 500 bitcoins between 30 November and 6 December and keeps a 3.7 billion $ dollar reserve."
    ]
   },
   "es": {
-   "analyse": "El Bitcoin sigue cerca de 46 800 $ este viernes, justo por encima del soporte de 46 200 $. Tras Asia, las Bolsas de Europa caen a su vez, con la subida de tipos de la Fed y las dudas sobre la financiación de la IA como telón de fondo; el miedo sigue siendo extremo. Los ETF estadounidenses registraron una pequeña salida el 10 de diciembre, tras tres sesiones de entradas. El precio más probable dentro de 7 días sigue cerca del actual, hacia 46 000 $, con fuertes oscilaciones posibles.",
+   "analyse": "El Bitcoin ha caído por debajo del soporte de 46 200 $ y vale unos 45 700 $ este viernes. Wall Street abrió casi plano tras su caída del jueves, pero los tipos suben a ambos lados del Atlántico y el miedo sigue siendo extremo. El Senado de EE. UU. aún debe votar este viernes un presupuesto provisional para evitar un cierre del Gobierno a medianoche. El precio más probable dentro de 7 días sigue cerca del actual, hacia 45 000 $, con fuertes oscilaciones posibles.",
    "raisons": [
-    "El precio está en 46 800 $ (−3,0 % en 24 h), sin cambios desde hace ocho horas; se mantiene justo por encima del soporte de 46 200 $, con la resistencia en 49 100 $: una pausa todavía frágil.",
-    "Las Bolsas de Europa abrieron con fuertes caídas este viernes (Fráncfort −2,0 %, París −1,5 %) tras Wall Street el jueves (S&P 500 −2,9 %); los futuros de EE. UU. bajan otro 0,6 a 1 %: un clima que pesa.",
-    "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre y prevé dos subidas más en 2027; la inflación está en el 3,7 %; el BCE, el Banco de Inglaterra y el Banco de Japón deciden la próxima semana: el dinero caro pesa.",
+    "El precio está en 45 700 $ (−3,3 % en 24 h): rompió el soporte de 46 200 $, ahora resistencia; el siguiente soporte está en 42 900 $. El índice de fuerza es bajo (29 sobre 100), señal de una caída ya muy avanzada.",
+    "Wall Street abrió casi plano este viernes (S&P 500 −0,1 %, cerca de 7 039 puntos) tras el −2,9 % del jueves; el índice está un 10 % por debajo de su máximo de octubre: un clima tenso, pero sin nueva caída.",
+    "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre y prevé dos subidas en 2027; el BCE subiría el suyo al 2,75 % el 17 de diciembre, según los 73 economistas consultados por Reuters: el dinero caro pesa.",
     "Los ETF de Bitcoin de EE. UU. perdieron 40,8 millones $ el 10 de diciembre (Farside), primera salida tras 809 millones $ de entradas del 7 al 9; la semana sigue positiva en unos 768 millones $: el apoyo se debilita.",
-    "Las apuestas con crédito bajaron un 8,2 % en 24 h, pero el 69 % de las cuentas sigue apostando al alza; unos 136 millones $ de ventas forzadas esperan hacia 45 500–45 800 $, cerca del precio. Miedo extremo (5 sobre 100)."
+    "Las apuestas con crédito bajaron un 8,7 % en 24 h, pero el 69 % de las cuentas sigue apostando al alza; unos 117 millones $ de ventas forzadas esperan entre 43 000 y 44 750 $. Miedo extremo (5 sobre 100)."
    ],
-   "changement": "Las Bolsas de Europa caen a su vez este viernes, y se confirma la salida de 40,8 millones $ de los ETF el 10 de diciembre.",
+   "changement": "El precio rompió el soporte de 46 200 $; el precio estimado pasa de 46 000 $ a 45 000 $.",
    "fond": [
-    "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo desde enero de 2024. Volvió a superar 50 000 $ el 9 de diciembre, alrededor de un 60 % por debajo de su récord de octubre de 2025 (126 000 $).",
-    "Riesgo cuántico: una alerta de agencias estadounidenses el 2 de diciembre desencadenó la caída. El 9 de diciembre, un estudio de Google Quantum AI calcula que 13 máquinas conectadas recuperarían una clave de Bitcoin en 21 segundos; ninguna de esas máquinas existe.",
-    "Nueve desarrolladores de Bitcoin prometieron el 3 de diciembre propuestas de firmas resistentes a la computación cuántica antes de finales de enero de 2027; el 7 de diciembre, un consorcio (BlackRock, Coinbase, Fidelity, Strategy) prometió medios para financiarlas y probarlas.",
-    "La Fed está subiendo los tipos: 3,75–4,00 % antes de su decisión del 9 de diciembre, en la que se esperaba una subida de 0,25 puntos; al 8 de diciembre, los mercados aún preveían unas dos subidas en 2027. La inflación PCE fue del 3,8 % en octubre.",
-    "Economía estadounidense: 6 000 empleos destruidos en noviembre, paro en el 4,0 %, crecimiento del 4,3 % en el tercer trimestre; el tipo de la deuda pública a 10 años ronda el 5,0 % (8 de diciembre), lo que compite con las inversiones de riesgo.",
-    "ETF de Bitcoin estadounidenses: seis semanas de retiradas (7,8 mil millones $), de ellos 1,8 mil millones $ en la semana cerrada el 4 de diciembre, y luego dos sesiones de entradas el 7 y el 8 de diciembre (214 y 418 millones $).",
-    "Strategy posee 853 000 bitcoins a un coste medio de 75 409 $, es decir, unos 24 mil millones $ de pérdida latente al 6 de diciembre; solo compró 500 bitcoins del 30 de noviembre al 6 de diciembre.",
-    "Bolsa: el Nasdaq perdió un 2,4 % el 4 de diciembre (Nvidia −7 %) y un 1,5 % el 7, antes de rebotar el 8. El 9 de diciembre, el Banco de Canadá subió su tipo al 2,75 %: la Fed no es la única que endurece su política."
+    "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo desde enero de 2024. Tras superar 50 000 $ el 9 de diciembre, volvió a caer hacia 46 000 $ el 11, alrededor de un 63 % por debajo de su récord de octubre de 2025 (126 000 $).",
+    "Riesgo cuántico: una alerta de agencias estadounidenses el 2 de diciembre desencadenó la caída. El 7 de diciembre, unos desarrolladores publicaron un proyecto de direcciones resistentes; Coinbase traslada sus reservas a monederos mejor protegidos hasta el 19 de enero de 2027.",
+    "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre, por unanimidad (12-0): segunda subida de 2026. Prevé un tipo del 4,6 % a finales de 2027, es decir, dos subidas más; ocho de dieciocho responsables ven tres.",
+    "Inflación estadounidense de noviembre, publicada el 10 de diciembre: 3,7 % interanual, 2,9 % sin alimentos ni energía; los precios bajaron un 0,1 % en el mes gracias a la energía. La economía destruyó 6 000 empleos en noviembre.",
+    "El BCE decide el 17 de diciembre: los 73 economistas consultados por Reuters el 9 de diciembre esperan una subida del tipo de depósito al 2,75 %, y 38 de ellos otra en el trimestre siguiente. La inflación de la zona euro fue del 3,7 % en noviembre.",
+    "Bolsa: el S&P 500 perdió un 2,9 % y el Nasdaq un 3 % el 10 de diciembre, por dudas sobre la financiación de la IA. El 11 de diciembre, el S&P 500 está un 10 % por debajo de su máximo de octubre y el tipo de la deuda pública de EE. UU. a 10 años ronda el 4,9 %.",
+    "ETF de Bitcoin estadounidenses: tras seis semanas de retiradas (7,8 mil millones $), 809 millones $ de entradas del 7 al 9 de diciembre y 40,8 millones $ de salidas el 10. Desde su lanzamiento han recibido unos 50 mil millones $ netos.",
+    "Strategy posee 853 000 bitcoins a un coste medio de 75 409 $, es decir, unos 24 mil millones $ de pérdida latente al 6 de diciembre; solo compró 500 bitcoins del 30 de noviembre al 6 de diciembre y conserva 3,7 mil millones $ de reserva en dólares."
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin segue perto de 46 800 $ nesta sexta-feira, logo acima do suporte de 46 200 $. Depois da Ásia, as Bolsas da Europa também caem, em meio à alta de juros do Fed e às dúvidas sobre o financiamento da IA; o medo continua extremo. Os ETFs americanos tiveram uma pequena saída em 10 de dezembro, após três pregões de entradas. O preço mais provável em 7 dias segue próximo do atual, por volta de 46 000 $, com fortes oscilações possíveis.",
+   "analyse": "O Bitcoin escorregou para baixo do suporte de 46 200 $ e vale cerca de 45 700 $ nesta sexta-feira. Wall Street abriu quase estável depois da queda de quinta, mas os juros sobem dos dois lados do Atlântico e o medo continua extremo. O Senado dos EUA ainda precisa votar nesta sexta um orçamento provisório para evitar a paralisação do governo à meia-noite. O preço mais provável em 7 dias segue próximo do atual, por volta de 45 000 $, com fortes oscilações possíveis.",
    "raisons": [
-    "O preço está em 46 800 $ (−3,0% em 24 h), sem mudança há oito horas; ele se mantém logo acima do suporte de 46 200 $, com a resistência em 49 100 $: uma pausa ainda frágil.",
-    "As Bolsas da Europa abriram em forte queda nesta sexta (Frankfurt −2,0%, Paris −1,5%) depois de Wall Street na quinta (S&P 500 −2,9%); os futuros dos EUA recuam mais 0,6 a 1%: um clima que pesa.",
-    "O Fed elevou os juros para 4,00–4,25% em 9 de dezembro e projeta mais duas altas em 2027; a inflação está em 3,7%; BCE, Banco da Inglaterra e Banco do Japão decidem na próxima semana: o dinheiro caro freia o risco.",
+    "O preço está em 45 700 $ (−3,3% em 24 h): rompeu o suporte de 46 200 $, que virou resistência; o próximo suporte fica em 42 900 $. O índice de força está baixo (29 de 100), sinal de uma queda já bem avançada.",
+    "Wall Street abriu quase estável nesta sexta (S&P 500 −0,1%, perto de 7 039 pontos) depois de −2,9% na quinta; o índice está cerca de 10% abaixo do pico de outubro: clima tenso, mas sem nova queda.",
+    "O Fed elevou os juros para 4,00–4,25% em 9 de dezembro e projeta duas altas em 2027; o BCE deve subir a sua taxa para 2,75% em 17 de dezembro, segundo os 73 economistas ouvidos pela Reuters: o dinheiro caro pesa.",
     "Os ETFs de Bitcoin dos EUA perderam 40,8 milhões $ em 10 de dezembro (Farside), primeira saída após 809 milhões $ de entradas de 7 a 9; a semana segue positiva em cerca de 768 milhões $: um apoio que enfraquece.",
-    "As apostas alavancadas caíram 8,2% em 24 h, mas 69% das contas ainda apostam na alta; cerca de 136 milhões $ em vendas forçadas aguardam perto de 45 500–45 800 $, próximo do preço. Medo extremo (5 de 100)."
+    "As apostas alavancadas caíram 8,7% em 24 h, mas 69% das contas ainda apostam na alta; cerca de 117 milhões $ em vendas forçadas aguardam entre 43 000 e 44 750 $. Medo extremo (5 de 100)."
    ],
-   "changement": "As Bolsas da Europa também caem nesta sexta, e a saída de 40,8 milhões $ dos ETFs em 10 de dezembro está confirmada.",
+   "changement": "O preço rompeu o suporte de 46 200 $; o preço estimado passa de 46 000 $ para 45 000 $.",
    "fond": [
-    "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Voltou a ficar acima de 50 000 $ em 9 de dezembro, cerca de 60 % abaixo do recorde de outubro de 2025 (126 000 $).",
-    "Risco quântico: um alerta de agências americanas em 2 de dezembro desencadeou a queda. Em 9 de dezembro, um estudo do Google Quantum AI estima que 13 máquinas interligadas recuperariam uma chave de Bitcoin em 21 segundos; nenhuma dessas máquinas existe.",
-    "Nove desenvolvedores do Bitcoin prometeram em 3 de dezembro propostas de assinaturas resistentes à computação quântica até o fim de janeiro de 2027; em 7 de dezembro, um consórcio (BlackRock, Coinbase, Fidelity, Strategy) prometeu recursos para financiá-las e testá-las.",
-    "O Fed está subindo os juros: 3,75–4,00 % antes da decisão de 9 de dezembro, em que se esperava uma alta de 0,25 ponto; em 8 de dezembro, os mercados ainda previam cerca de duas altas em 2027. A inflação PCE foi de 3,8 % em outubro.",
-    "Economia americana: 6 000 empregos perdidos em novembro, desemprego em 4,0 %, crescimento de 4,3 % no terceiro trimestre; o juro dos títulos públicos de 10 anos gira em torno de 5,0 % (8 de dezembro), o que concorre com os investimentos de risco.",
-    "ETFs de Bitcoin americanos: seis semanas de saques (7,8 bilhões $), sendo 1,8 bilhão $ na semana encerrada em 4 de dezembro, e depois duas sessões de entradas em 7 e 8 de dezembro (214 e 418 milhões $).",
-    "A Strategy detém 853 000 bitcoins a um custo médio de 75 409 $, ou seja, cerca de 24 bilhões $ de perda não realizada em 6 de dezembro; ela comprou apenas 500 bitcoins de 30 de novembro a 6 de dezembro.",
-    "Bolsa: o Nasdaq perdeu 2,4 % em 4 de dezembro (Nvidia −7 %) e 1,5 % no dia 7, antes de se recuperar no dia 8. Em 9 de dezembro, o Banco do Canadá elevou sua taxa para 2,75 %: o Fed não é o único a apertar."
+    "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Depois de voltar acima de 50 000 $ em 9 de dezembro, recuou para perto de 46 000 $ no dia 11, cerca de 63% abaixo do recorde de outubro de 2025 (126 000 $).",
+    "Risco quântico: um alerta de agências americanas em 2 de dezembro desencadeou a queda. Em 7 de dezembro, desenvolvedores publicaram um projeto de endereços resistentes; a Coinbase está movendo suas reservas para carteiras mais protegidas até 19 de janeiro de 2027.",
+    "O Fed elevou os juros para 4,00–4,25% em 9 de dezembro, por unanimidade (12-0): segunda alta de 2026. Projeta uma taxa de 4,6% no fim de 2027, ou seja, mais duas altas; oito de dezoito dirigentes veem três.",
+    "Inflação americana de novembro, divulgada em 10 de dezembro: 3,7% em um ano, 2,9% sem alimentos e energia; os preços caíram 0,1% no mês graças à energia. A economia perdeu 6 000 empregos em novembro.",
+    "O BCE decide em 17 de dezembro: os 73 economistas ouvidos pela Reuters em 9 de dezembro esperam uma alta da taxa de depósito para 2,75%, e 38 deles outra no trimestre seguinte. A inflação da zona do euro foi de 3,7% em novembro.",
+    "Bolsa: o S&P 500 perdeu 2,9% e o Nasdaq 3% em 10 de dezembro, por dúvidas sobre o financiamento da IA. Em 11 de dezembro, o S&P 500 está cerca de 10% abaixo do pico de outubro e o juro dos títulos públicos americanos de 10 anos gira em torno de 4,9%.",
+    "ETFs de Bitcoin americanos: após seis semanas de saques (7,8 bilhões $), 809 milhões $ de entradas de 7 a 9 de dezembro e 40,8 milhões $ de saídas no dia 10. Desde o lançamento, receberam cerca de 50 bilhões $ líquidos.",
+    "A Strategy detém 853 000 bitcoins a um custo médio de 75 409 $, ou seja, cerca de 24 bilhões $ de perda não realizada em 6 de dezembro; comprou apenas 500 bitcoins de 30 de novembro a 6 de dezembro e mantém 3,7 bilhões $ de reserva em dólares."
    ]
   },
   "zh": {
-   "analyse": "比特币本周五仍在 46 800 $ 附近，略高于 46 200 $ 的支撑位。继亚洲之后，欧洲股市也随之下跌，背景是美联储加息和对人工智能融资的疑虑；市场仍处于极度恐慌。美国 ETF 在连续三个交易日净流入后，12 月 10 日出现小幅净流出。7 天后最可能的价格仍接近当前水平，约 46 000 $，但可能出现大幅波动。",
+   "analyse": "比特币本周五跌破 46 200 $ 的支撑位，目前约为 45 700 $。华尔街在周四大跌后开盘基本持平，但大西洋两岸利率都在上升，市场仍处于极度恐慌。美国参议院今天仍需表决一项临时预算，以避免政府在午夜停摆。7 天后最可能的价格仍接近当前水平，约 45 000 $，但可能出现大幅波动。",
    "raisons": [
-    "价格为 46 800 $（24 小时下跌 3.0%），八小时以来没有变化；目前守在 46 200 $ 支撑位上方不远处，阻力位在 49 100 $：这次喘息依然脆弱。",
-    "继周四华尔街下跌（标普 500 指数 −2.9%）之后，欧洲股市本周五大幅低开（法兰克福 −2.0%，巴黎 −1.5%）；美国股指期货再跌 0.6% 至 1%：这种气氛构成拖累。",
-    "美联储 12 月 9 日将利率上调至 4.00–4.25%，并预计 2027 年再加息两次；通胀率为 3.7%；欧洲央行、英国央行和日本央行下周公布决议：资金昂贵抑制了风险偏好。",
+    "价格为 45 700 $（24 小时下跌 3.3%）：已跌破 46 200 $ 支撑位，该位置转为阻力；下一个支撑位在 42 900 $。强弱指标偏低（29/100），说明跌势已经走了很远。",
+    "华尔街本周五开盘基本持平（标普 500 指数 −0.1%，约 7 039 点），此前周四下跌 2.9%；该指数比 10 月高点低约 10%：气氛紧张，但没有再度大跌。",
+    "美联储 12 月 9 日将利率上调至 4.00–4.25%，并预计 2027 年加息两次；路透社调查的 73 位经济学家预计欧洲央行将在 12 月 17 日把利率上调至 2.75%：资金昂贵构成压力。",
     "美国比特币 ETF 12 月 10 日净流出 4080 万 $（Farside），这是 7 日至 9 日流入 8.09 亿 $ 之后的首次流出；本周仍净流入约 7.68 亿 $：支撑正在减弱。",
-    "杠杆押注 24 小时内减少 8.2%，但仍有 69% 的账户押注上涨；约 1.36 亿 $ 的强制卖盘集中在 45 500–45 800 $ 附近，离现价很近。极度恐慌（5/100）。"
+    "杠杆押注 24 小时内减少 8.7%，但仍有 69% 的账户押注上涨；约 1.17 亿 $ 的强制卖盘集中在 43 000 至 44 750 $ 之间。极度恐慌（5/100）。"
    ],
-   "changement": "欧洲股市本周五也随之下跌，12 月 10 日 ETF 净流出 4080 万 $ 已得到确认。",
+   "changement": "价格已跌破 46 200 $ 支撑位；预估价格从 46 000 $ 下调至 45 000 $。",
    "fond": [
-    "2026 年 12 月 2 日至 5 日的暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 9 日重新站上 50 000 $，比 2025 年 10 月的纪录（126 000 $）低约 60%。",
-    "量子风险：12 月 2 日美国机构发出的警告引发了下跌。12 月 9 日，一项 Google Quantum AI 研究估计，13 台联网机器可在 21 秒内算出一把比特币密钥；这样的机器目前都不存在。",
-    "九名比特币开发者于 12 月 3 日承诺在 2027 年 1 月底前提出抗量子签名方案；12 月 7 日，一个联盟（贝莱德、Coinbase、富达、Strategy）承诺提供资源来资助和测试这些方案。",
-    "美联储正在加息：12 月 9 日决议前利率为 3.75–4.00%，当时预期加息 0.25 个百分点；截至 12 月 8 日，市场仍预计 2027 年约有两次加息。10 月 PCE 通胀率为 3.8%。",
-    "美国经济：11 月减少 6 000 个就业岗位，失业率 4.0%，第三季度增长 4.3%；10 年期国债收益率在 5.0% 左右（12 月 8 日），与风险投资形成竞争。",
-    "美国比特币 ETF：连续六周资金流出（78 亿 $），其中截至 12 月 4 日当周流出 18 亿 $，随后 12 月 7 日和 8 日连续两个交易日流入（2.14 亿 $ 和 4.18 亿 $）。",
-    "Strategy 持有 853 000 枚比特币，平均成本 75 409 $，截至 12 月 6 日账面亏损约 240 亿 $；11 月 30 日至 12 月 6 日它只买入了 500 枚比特币。",
-    "股市：纳斯达克指数 12 月 4 日下跌 2.4%（英伟达 −7%），7 日再跌 1.5%，8 日反弹。12 月 9 日，加拿大央行将利率上调至 2.75%：收紧政策的不只是美联储。"
+    "2026 年 12 月 2 日至 5 日的暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 9 日重新站上 50 000 $ 后，11 日又回落至 46 000 $ 附近，比 2025 年 10 月的纪录（126 000 $）低约 63%。",
+    "量子风险：12 月 2 日美国机构发出的警告引发了下跌。12 月 7 日，开发者公布了抗量子地址的设计方案；Coinbase 正把储备转移到保护更好的钱包，将持续到 2027 年 1 月 19 日。",
+    "美联储 12 月 9 日以 12 比 0 一致决定将利率上调至 4.00–4.25%，为 2026 年第二次加息。它预计 2027 年底利率为 4.6%，即再加息两次；18 位官员中有 8 位预计加息三次。",
+    "12 月 10 日公布的美国 11 月通胀率：同比 3.7%，剔除食品和能源后为 2.9%；受能源价格带动，物价环比下降 0.1%。11 月美国经济减少了 6 000 个就业岗位。",
+    "欧洲央行将于 12 月 17 日公布决议：路透社 12 月 9 日调查的 73 位经济学家均预计存款利率将上调至 2.75%，其中 38 位预计下一季度还会再加息。欧元区 11 月通胀率为 3.7%。",
+    "股市：12 月 10 日标普 500 指数下跌 2.9%，纳斯达克指数下跌 3%，原因是对人工智能融资的疑虑。12 月 11 日，标普 500 指数比 10 月高点低约 10%，美国 10 年期国债收益率在 4.9% 左右。",
+    "美国比特币 ETF：在连续六周资金流出（78 亿 $）之后，12 月 7 日至 9 日流入 8.09 亿 $，10 日流出 4080 万 $。自推出以来，累计净流入约 500 亿 $。",
+    "Strategy 持有 853 000 枚比特币，平均成本 75 409 $，截至 12 月 6 日账面亏损约 240 亿 $；11 月 30 日至 12 月 6 日它只买入了 500 枚比特币，并保有 37 亿 $ 的美元储备。"
    ]
   }
  }
