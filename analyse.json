@@ -1,21 +1,25 @@
 {
- "at": 1797073680,
+ "at": 1797088101,
  "direction": "neutre",
  "prix_estime": 46500,
  "confiance": "faible",
  "raisons": [
-  "Le cours est à 47 700 $ (+1,6 % en 24 h), entre l'appui de 45 600 $ et la résistance de 51 000 $. L'indice de force reste bas (32 sur 100), signe d'une baisse déjà bien avancée.",
+  "Le cours est à 48 100 $ (+3 % en 24 h), entre l'appui de 45 600 $ et la résistance de 51 000 $. L'indice de force reste bas (33 sur 100), signe d'une baisse déjà bien avancée.",
+  "Le Bitcoin vient d'enchaîner neuf semaines de baisse, une série inédite depuis 2022. La semaine se termine dimanche à minuit (UTC) : il faut finir au-dessus de 46 400 $ pour éviter une dixième. Un repère très suivi.",
   "Les ETF Bitcoin américains ont perdu 197,2 millions $ le 11 décembre, après 40,8 millions $ de sorties le 10 ; la semaine reste positive de 571,3 millions $ (Farside) : un soutien qui faiblit.",
-  "Wall Street a fini la semaine en baisse : le S&P 500 a clôturé à 7 066 points le 11 décembre (−3,2 % sur la semaine) ; le taux américain à 10 ans est à 4,88 % : un climat encore fragile.",
   "La BCE et la Banque d'Angleterre décident le 17 décembre, la Banque du Japon le 18 ; les marchés attendent une hausse de taux à chaque fois : l'argent plus cher pèse sur les placements risqués.",
-  "70 % des comptes à crédit misent sur la hausse et environ 57,4 millions $ de positions seraient soldées de force vers 44 750 $ ; la peur reste extrême (7 sur 100) : une baisse pourrait s'accélérer."
+  "69 % des comptes à crédit misent sur la hausse et environ 57,3 millions $ de positions seraient soldées de force vers 44 750 $ ; la peur reste extrême (7 sur 100) : une baisse pourrait s'accélérer."
  ],
- "analyse": "Le Bitcoin vaut environ 47 700 $ samedi à la mi-journée, en hausse de 1,6 % sur 24 heures. Le week-end est calme, sans nouvelle marquante, les Bourses sont fermées jusqu'à lundi et la peur reste extrême. Les ETF américains ont perdu 197,2 millions $ vendredi et trois banques centrales (BCE, Banque d'Angleterre, Banque du Japon) devraient relever leurs taux les 17 et 18 décembre. Le prix le plus probable dans 7 jours reste voisin du cours, vers 46 500 $, avec de forts écarts possibles.",
+ "analyse": "Le Bitcoin vaut environ 48 100 $ samedi après-midi, en hausse de 3 % sur 24 heures, dans un week-end calme. Après neuf semaines de baisse d'affilée, la semaine se joue dimanche soir autour de 46 400 $. Les ETF américains ont perdu 197,2 millions $ vendredi et trois banques centrales (BCE, Banque d'Angleterre, Banque du Japon) devraient relever leurs taux les 17 et 18 décembre. Le prix le plus probable dans 7 jours reste voisin du cours, vers 46 500 $, avec de forts écarts possibles.",
  "changement": "Rien de nouveau depuis la dernière analyse.",
  "sources": [
   {
-   "t": "ETF Bitcoin : 197 millions $ de sorties le 11 décembre",
-   "u": "https://www.coincu.com/spot-bitcoin-etfs-197m-net-outflows-fidelity-fbtc/"
+   "t": "Bitcoin : neuf semaines de baisse avant la clôture hebdomadaire",
+   "u": "https://cryptoticker.io/en/bitcoin-nine-losing-weeks-weekly-close-47500/"
+  },
+  {
+   "t": "ETF Bitcoin : 197,2 millions $ de sorties le 11 décembre",
+   "u": "https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-197-2m-outflow-fbtc/"
   },
   {
    "t": "ETF crypto : bilan de la semaine du 7 au 11 décembre (Farside)",
@@ -32,14 +36,6 @@
   {
    "t": "Calendrier de la semaine du 14 décembre",
    "u": "https://tradingeconomics.com/articles/12112026162654.htm"
-  },
-  {
-   "t": "Wall Street : clôture du 11 décembre et bilan de la semaine",
-   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks"
-  },
-  {
-   "t": "Wall Street finit la semaine dans le rouge",
-   "u": "https://www.tradingview.com/news/seekingalpha:7d63cfa7b094b:0-wall-street-ends-week-in-the-red-amid-inflation-and-ai-buildout-concerns/"
   },
   {
    "t": "La Fed relève ses taux à l'unanimité et prévoit deux hausses en 2027",
@@ -89,13 +85,13 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 47 700 $ at midday on Saturday, up 1.6% over 24 hours. The weekend is quiet, with no major news, stock markets are closed until Monday and fear remains extreme. US ETFs lost 197.2 million $ on Friday, and three central banks (the ECB, the Bank of England and the Bank of Japan) are expected to raise their rates on December 17 and 18. The most likely price in 7 days stays close to the current one, around 46 500 $, with wide swings possible.",
+   "analyse": "Bitcoin is worth about 48 100 $ on Saturday afternoon, up 3% over 24 hours, in a quiet weekend. After nine straight weeks of losses, the week will be decided on Sunday evening around 46 400 $. US ETFs lost 197.2 million $ on Friday, and three central banks (the ECB, the Bank of England and the Bank of Japan) are expected to raise their rates on December 17 and 18. The most likely price in 7 days stays close to the current one, around 46 500 $, with wide swings possible.",
    "raisons": [
-    "The price is at 47 700 $ (+1.6% in 24 h), between the support at 45 600 $ and the resistance at 51 000 $. The strength index remains low (32 out of 100), a sign that the fall is already well advanced.",
+    "The price is at 48 100 $ (+3% in 24 h), between the support at 45 600 $ and the resistance at 51 000 $. The strength index remains low (33 out of 100), a sign that the fall is already well advanced.",
+    "Bitcoin has just strung together nine losing weeks, a run not seen since 2022. The week ends on Sunday at midnight (UTC): it must finish above 46 400 $ to avoid a tenth. A closely watched marker.",
     "US Bitcoin ETFs lost 197.2 million $ on December 11, after 40.8 million $ of outflows on the 10th; the week is still positive by 571.3 million $ (Farside): a support that is weakening.",
-    "Wall Street ended the week lower: the S&P 500 closed at 7,066 points on December 11 (−3.2% on the week); the US 10-year yield is at 4.88%: the mood is still fragile.",
     "The ECB and the Bank of England decide on December 17, the Bank of Japan on the 18th; markets expect a rate hike each time: more expensive money weighs on risky investments.",
-    "70% of leveraged accounts are betting on a rise and about 57.4 million $ of positions would be forcibly closed near 44 750 $; fear remains extreme (7 out of 100): a fall could speed up."
+    "69% of leveraged accounts are betting on a rise and about 57.3 million $ of positions would be forcibly closed near 44 750 $; fear remains extreme (7 out of 100): a fall could speed up."
    ],
    "changement": "Nothing new since the last analysis.",
    "fond": [
@@ -110,13 +106,13 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 47 700 $ el sábado a mediodía, con una subida del 1,6 % en 24 horas. El fin de semana es tranquilo, sin noticias destacadas, las Bolsas están cerradas hasta el lunes y el miedo sigue siendo extremo. Los ETF estadounidenses perdieron 197,2 millones $ el viernes y tres bancos centrales (BCE, Banco de Inglaterra y Banco de Japón) deberían subir sus tipos el 17 y el 18 de diciembre. El precio más probable dentro de 7 días sigue cerca del actual, hacia 46 500 $, con fuertes variaciones posibles.",
+   "analyse": "El Bitcoin vale unos 48 100 $ el sábado por la tarde, con una subida del 3 % en 24 horas, en un fin de semana tranquilo. Tras nueve semanas seguidas de caída, la semana se decide el domingo por la noche en torno a 46 400 $. Los ETF estadounidenses perdieron 197,2 millones $ el viernes y tres bancos centrales (BCE, Banco de Inglaterra y Banco de Japón) deberían subir sus tipos el 17 y el 18 de diciembre. El precio más probable dentro de 7 días sigue cerca del actual, hacia 46 500 $, con fuertes variaciones posibles.",
    "raisons": [
-    "El precio está en 47 700 $ (+1,6 % en 24 h), entre el soporte de 45 600 $ y la resistencia de 51 000 $. El índice de fuerza sigue bajo (32 sobre 100), señal de una caída ya muy avanzada.",
+    "El precio está en 48 100 $ (+3 % en 24 h), entre el soporte de 45 600 $ y la resistencia de 51 000 $. El índice de fuerza sigue bajo (33 sobre 100), señal de una caída ya muy avanzada.",
+    "El Bitcoin acaba de encadenar nueve semanas de caída, una racha inédita desde 2022. La semana termina el domingo a medianoche (UTC): debe acabar por encima de 46 400 $ para evitar una décima. Una referencia muy vigilada.",
     "Los ETF de Bitcoin estadounidenses perdieron 197,2 millones $ el 11 de diciembre, tras 40,8 millones $ de salidas el 10; la semana sigue siendo positiva en 571,3 millones $ (Farside): un apoyo que se debilita.",
-    "Wall Street cerró la semana a la baja: el S&P 500 terminó en 7 066 puntos el 11 de diciembre (−3,2 % en la semana); el tipo estadounidense a 10 años está en el 4,88 %: un clima todavía frágil.",
     "El BCE y el Banco de Inglaterra deciden el 17 de diciembre, el Banco de Japón el 18; los mercados esperan una subida de tipos en cada caso: el dinero más caro pesa sobre las inversiones de riesgo.",
-    "El 70 % de las cuentas a crédito apuesta por la subida y unos 57,4 millones $ de posiciones se cerrarían a la fuerza hacia 44 750 $; el miedo sigue siendo extremo (7 sobre 100): una caída podría acelerarse."
+    "El 69 % de las cuentas a crédito apuesta por la subida y unos 57,3 millones $ de posiciones se cerrarían a la fuerza hacia 44 750 $; el miedo sigue siendo extremo (7 sobre 100): una caída podría acelerarse."
    ],
    "changement": "Nada nuevo desde el último análisis.",
    "fond": [
@@ -131,13 +127,13 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 47 700 $ no sábado ao meio-dia, em alta de 1,6% em 24 horas. O fim de semana está calmo, sem notícias relevantes, as Bolsas ficam fechadas até segunda-feira e o medo continua extremo. Os ETFs americanos perderam 197,2 milhões $ na sexta-feira e três bancos centrais (BCE, Banco da Inglaterra e Banco do Japão) devem elevar os juros em 17 e 18 de dezembro. O preço mais provável em 7 dias continua perto do atual, por volta de 46 500 $, com fortes oscilações possíveis.",
+   "analyse": "O Bitcoin vale cerca de 48 100 $ no sábado à tarde, em alta de 3% em 24 horas, em um fim de semana calmo. Depois de nove semanas seguidas de queda, a semana se decide no domingo à noite em torno de 46 400 $. Os ETFs americanos perderam 197,2 milhões $ na sexta-feira e três bancos centrais (BCE, Banco da Inglaterra e Banco do Japão) devem elevar os juros em 17 e 18 de dezembro. O preço mais provável em 7 dias continua perto do atual, por volta de 46 500 $, com fortes oscilações possíveis.",
    "raisons": [
-    "O preço está em 47 700 $ (+1,6% em 24 h), entre o suporte de 45 600 $ e a resistência de 51 000 $. O índice de força continua baixo (32 em 100), sinal de uma queda já bem avançada.",
+    "O preço está em 48 100 $ (+3% em 24 h), entre o suporte de 45 600 $ e a resistência de 51 000 $. O índice de força continua baixo (33 em 100), sinal de uma queda já bem avançada.",
+    "O Bitcoin acaba de emendar nove semanas de queda, uma sequência inédita desde 2022. A semana termina no domingo à meia-noite (UTC): é preciso fechar acima de 46 400 $ para evitar a décima. Uma referência muito acompanhada.",
     "Os ETFs de Bitcoin americanos perderam 197,2 milhões $ em 11 de dezembro, após 40,8 milhões $ de saídas no dia 10; a semana ainda fica positiva em 571,3 milhões $ (Farside): um apoio que enfraquece.",
-    "Wall Street terminou a semana em queda: o S&P 500 fechou em 7 066 pontos em 11 de dezembro (−3,2% na semana); o juro americano de 10 anos está em 4,88%: um clima ainda frágil.",
     "O BCE e o Banco da Inglaterra decidem em 17 de dezembro, o Banco do Japão no dia 18; os mercados esperam uma alta de juros em cada caso: o dinheiro mais caro pesa sobre os investimentos de risco.",
-    "70% das contas alavancadas apostam na alta e cerca de 57,4 milhões $ em posições seriam encerradas à força perto de 44 750 $; o medo continua extremo (7 em 100): uma queda poderia se acelerar."
+    "69% das contas alavancadas apostam na alta e cerca de 57,3 milhões $ em posições seriam encerradas à força perto de 44 750 $; o medo continua extremo (7 em 100): uma queda poderia se acelerar."
    ],
    "changement": "Nada de novo desde a última análise.",
    "fond": [
@@ -152,13 +148,13 @@
    ]
   },
   "zh": {
-   "analyse": "周六中午，比特币约为 47 700 $，24 小时上涨 1.6%。周末行情平静，没有重大消息，股市休市至周一，市场情绪仍为极度恐惧。美国 ETF 周五流出 1.972 亿 $；三家央行（欧洲央行、英国央行和日本央行）预计将在 12 月 17 日和 18 日加息。7 天后最可能的价格仍接近现价，约 46 500 $，但可能出现大幅波动。",
+   "analyse": "周六下午，比特币约为 48 100 $，24 小时上涨 3%，周末行情平静。在连续九周下跌之后，本周的成败将在周日晚间见分晓，关键位置在 46 400 $ 附近。美国 ETF 周五流出 1.972 亿 $；三家央行（欧洲央行、英国央行和日本央行）预计将在 12 月 17 日和 18 日加息。7 天后最可能的价格仍接近现价，约 46 500 $，但可能出现大幅波动。",
    "raisons": [
-    "价格为 47 700 $（24 小时 +1.6%），处于 45 600 $ 的支撑位与 51 000 $ 的阻力位之间。强弱指数仍然偏低（100 分中的 32 分），说明下跌已经走了很远。",
+    "价格为 48 100 $（24 小时 +3%），处于 45 600 $ 的支撑位与 51 000 $ 的阻力位之间。强弱指数仍然偏低（100 分中的 33 分），说明下跌已经走了很远。",
+    "比特币刚刚连续下跌九周，为 2022 年以来首见。本周将于周日午夜（UTC）结束：必须收在 46 400 $ 之上，才能避免第十周下跌。这是市场密切关注的一个参考位。",
     "美国比特币 ETF 在 12 月 11 日流出 1.972 亿 $，此前 10 日流出 4080 万 $；全周仍净流入 5.713 亿 $（Farside）：支撑正在减弱。",
-    "华尔街本周收跌：标普 500 指数 12 月 11 日收于 7 066 点（全周 −3.2%）；美国 10 年期国债收益率为 4.88%：市场气氛依然脆弱。",
     "欧洲央行和英国央行将于 12 月 17 日公布决议，日本央行为 18 日；市场预计三家都会加息：资金成本上升对风险资产构成压力。",
-    "70% 的杠杆账户押注上涨，约 5740 万 $ 的仓位可能在 44 750 $ 附近被强制平仓；市场情绪仍为极度恐惧（100 分中的 7 分）：下跌可能加速。"
+    "69% 的杠杆账户押注上涨，约 5730 万 $ 的仓位可能在 44 750 $ 附近被强制平仓；市场情绪仍为极度恐惧（100 分中的 7 分）：下跌可能加速。"
    ],
    "changement": "自上次分析以来没有新变化。",
    "fond": [
