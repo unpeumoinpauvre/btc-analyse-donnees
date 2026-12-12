@@ -1,18 +1,38 @@
 {
- "at": 1797044909,
+ "at": 1797059329,
  "direction": "neutre",
  "prix_estime": 46500,
  "confiance": "faible",
  "raisons": [
-  "Le cours est à 47 400 $ (+1,7 % en 24 h), entre l'appui de 45 600 $ et la résistance de 51 000 $. L'indice de force reste bas (32 sur 100), signe d'une baisse déjà bien avancée.",
+  "Le cours est à 47 600 $ (+2,7 % en 24 h), entre l'appui de 45 600 $ et la résistance de 51 000 $. L'indice de force reste bas (32 sur 100), signe d'une baisse déjà bien avancée.",
+  "Les ETF Bitcoin américains ont perdu 197,2 millions $ le 11 décembre, après 40,8 millions $ de sorties le 10 ; la semaine reste positive de 571,3 millions $ (Farside) : un soutien qui faiblit.",
   "Wall Street a fini la semaine en baisse : le S&P 500 a clôturé à 7 066 points le 11 décembre (−3,2 % sur la semaine) ; le taux américain à 10 ans est à 4,88 % : un climat encore fragile.",
-  "La Fed a porté ses taux à 4,00–4,25 % le 9 décembre et prévoit deux hausses en 2027 ; la BCE devrait relever le sien à 2,75 % le 17 décembre, selon les 73 économistes sondés par Reuters : l'argent cher pèse.",
-  "Les ETF Bitcoin américains ont perdu 40,8 millions $ le 10 décembre (Farside), après 809 millions $ d'entrées du 7 au 9 ; le total du 11 décembre n'est pas encore complet : un soutien qui faiblit.",
-  "Environ 28 000 bitcoins ont quitté les plateformes d'échange depuis le creux du 5 décembre, selon Glassnode : un signe d'achats. Mais 71 % des comptes à crédit misent sur la hausse et la peur reste extrême (7 sur 100)."
+  "La BCE et la Banque d'Angleterre décident le 17 décembre, la Banque du Japon le 18 ; les marchés attendent une hausse de taux à chaque fois : l'argent plus cher pèse sur les placements risqués.",
+  "70 % des comptes à crédit misent sur la hausse et environ 57,5 millions $ de positions seraient soldées de force vers 44 750 $ ; la peur reste extrême (7 sur 100) : une baisse pourrait s'accélérer."
  ],
- "analyse": "Le Bitcoin vaut environ 47 400 $ tôt samedi matin, en hausse de 1,7 % sur 24 heures. Environ 28 000 bitcoins ont quitté les plateformes d'échange depuis le creux du 5 décembre, selon Glassnode, mais les ETF américains ont cessé d'attirer de l'argent et les taux montent des deux côtés de l'Atlantique. La peur reste extrême et les Bourses sont fermées jusqu'à lundi. Le prix le plus probable dans 7 jours reste voisin du cours, vers 46 500 $, avec de forts écarts possibles.",
- "changement": "Le cours remonte vers 47 400 $ ; l'estimation à 7 jours passe de 46 000 $ à 46 500 $.",
+ "analyse": "Le Bitcoin vaut environ 47 600 $ samedi matin, en hausse de 2,7 % sur 24 heures. Les ETF américains ont perdu 197,2 millions $ vendredi, deuxième séance de sorties de suite, et trois banques centrales (BCE, Banque d'Angleterre, Banque du Japon) devraient relever leurs taux les 17 et 18 décembre. La peur reste extrême et les Bourses sont fermées jusqu'à lundi. Le prix le plus probable dans 7 jours reste voisin du cours, vers 46 500 $, avec de forts écarts possibles.",
+ "changement": "Les ETF Bitcoin ont perdu 197,2 millions $ le 11 décembre ; l'estimation à 7 jours reste à 46 500 $.",
  "sources": [
+  {
+   "t": "ETF Bitcoin : 197 millions $ de sorties le 11 décembre",
+   "u": "https://www.coincu.com/spot-bitcoin-etfs-197m-net-outflows-fidelity-fbtc/"
+  },
+  {
+   "t": "ETF crypto : bilan de la semaine du 7 au 11 décembre (Farside)",
+   "u": "https://crypto.news/crypto-etf-inflows-bitcoin-ethereum-december-11-2026/"
+  },
+  {
+   "t": "Flux des ETF Bitcoin (Farside Investors)",
+   "u": "https://farside.co.uk/btc/"
+  },
+  {
+   "t": "Semaine à venir : Banque d'Angleterre, BCE et Banque du Japon",
+   "u": "https://www.fxstreet.com/analysis/week-ahead-boe-ecb-and-boj-take-the-spotlight-after-fed-hike-202612110905"
+  },
+  {
+   "t": "Calendrier de la semaine du 14 décembre",
+   "u": "https://tradingeconomics.com/articles/12112026162654.htm"
+  },
   {
    "t": "Wall Street : clôture du 11 décembre et bilan de la semaine",
    "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks"
@@ -22,28 +42,8 @@
    "u": "https://www.tradingview.com/news/seekingalpha:7d63cfa7b094b:0-wall-street-ends-week-in-the-red-amid-inflation-and-ai-buildout-concerns/"
   },
   {
-   "t": "Glassnode : 28 000 bitcoins sortis des plateformes depuis le 5 décembre",
-   "u": "https://cryptobriefing.com/bitcoin-exchange-net-outflow-28000-btc"
-  },
-  {
-   "t": "Achats des petits porteurs et sorties des plateformes (11 décembre)",
-   "u": "https://crypto.news/bitcoin-retail-buying-exchange-outflows-december-2026/"
-  },
-  {
-   "t": "ETF Bitcoin : sortie de 40,8 millions $ le 10 décembre",
-   "u": "https://coinpaper.com/40233/bitcoin-et-fs-snap-inflow-streak-as-btc-price-crashes-below-47-000"
-  },
-  {
-   "t": "Flux des ETF Bitcoin (Farside Investors)",
-   "u": "https://farside.co.uk/btc/"
-  },
-  {
    "t": "La Fed relève ses taux à l'unanimité et prévoit deux hausses en 2027",
    "u": "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/"
-  },
-  {
-   "t": "BCE : hausse attendue le 17 décembre (sondage Reuters)",
-   "u": "https://whbl.com/2026/12/09/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll/"
   }
  ],
  "recherches": 6,
@@ -80,19 +80,24 @@
    "date": "2026-12-10",
    "flux_musd": -40.8,
    "source": "https://coinpaper.com/40233/bitcoin-et-fs-snap-inflow-streak-as-btc-price-crashes-below-47-000"
+  },
+  {
+   "date": "2026-12-11",
+   "flux_musd": -197.2,
+   "source": "https://www.coincu.com/spot-bitcoin-etfs-197m-net-outflows-fidelity-fbtc/"
   }
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 47 400 $ early on Saturday morning, up 1.7% over 24 hours. About 28,000 bitcoins have left exchanges since the low of December 5, according to Glassnode, but US ETFs have stopped drawing in money and interest rates are rising on both sides of the Atlantic. Fear remains extreme and stock markets are closed until Monday. The most likely price in 7 days stays close to the current one, around 46 500 $, with wide swings possible.",
+   "analyse": "Bitcoin is worth about 47 600 $ on Saturday morning, up 2.7% over 24 hours. US ETFs lost 197.2 million $ on Friday, a second straight session of outflows, and three central banks (the ECB, the Bank of England and the Bank of Japan) are expected to raise their rates on December 17 and 18. Fear remains extreme and stock markets are closed until Monday. The most likely price in 7 days stays close to the current one, around 46 500 $, with wide swings possible.",
    "raisons": [
-    "The price is at 47 400 $ (+1.7% in 24 h), between the support at 45 600 $ and the resistance at 51 000 $. The strength index remains low (32 out of 100), a sign that the fall is already well advanced.",
+    "The price is at 47 600 $ (+2.7% in 24 h), between the support at 45 600 $ and the resistance at 51 000 $. The strength index remains low (32 out of 100), a sign that the fall is already well advanced.",
+    "US Bitcoin ETFs lost 197.2 million $ on December 11, after 40.8 million $ of outflows on the 10th; the week is still positive by 571.3 million $ (Farside): a support that is weakening.",
     "Wall Street ended the week lower: the S&P 500 closed at 7,066 points on December 11 (−3.2% on the week); the US 10-year yield is at 4.88%: the mood is still fragile.",
-    "The Fed raised its rates to 4.00–4.25% on December 9 and expects two hikes in 2027; the ECB should raise its own to 2.75% on December 17, according to the 73 economists polled by Reuters: expensive money weighs.",
-    "US Bitcoin ETFs lost 40.8 million $ on December 10 (Farside), after 809 million $ of inflows from the 7th to the 9th; the December 11 total is not yet complete: a support that is weakening.",
-    "About 28,000 bitcoins have left exchanges since the low of December 5, according to Glassnode: a sign of buying. But 71% of leveraged accounts are betting on a rise and fear remains extreme (7 out of 100)."
+    "The ECB and the Bank of England decide on December 17, the Bank of Japan on the 18th; markets expect a rate hike each time: more expensive money weighs on risky investments.",
+    "70% of leveraged accounts are betting on a rise and about 57.5 million $ of positions would be forcibly closed near 44 750 $; fear remains extreme (7 out of 100): a fall could speed up."
    ],
-   "changement": "The price is back up near 47 400 $; the 7-day estimate moves from 46 000 $ to 46 500 $.",
+   "changement": "Bitcoin ETFs lost 197.2 million $ on December 11; the 7-day estimate stays at 46 500 $.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest since January 2024. After climbing back above 50 000 $ on 9 December, it dropped to around 46 000 $ on the 11th, about 63% below its October 2025 record (126 000 $).",
     "Quantum risk: a warning from US agencies on 2 December triggered the fall. On 7 December developers published a design for resistant addresses; Coinbase is moving its reserves to better-protected wallets until 19 January 2027.",
@@ -105,15 +110,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 47 400 $ a primera hora del sábado, con una subida del 1,7 % en 24 horas. Unos 28 000 bitcoins han salido de las plataformas de intercambio desde el mínimo del 5 de diciembre, según Glassnode, pero los ETF estadounidenses han dejado de atraer dinero y los tipos suben a ambos lados del Atlántico. El miedo sigue siendo extremo y las Bolsas están cerradas hasta el lunes. El precio más probable dentro de 7 días sigue cerca del actual, hacia 46 500 $, con fuertes variaciones posibles.",
+   "analyse": "El Bitcoin vale unos 47 600 $ el sábado por la mañana, con una subida del 2,7 % en 24 horas. Los ETF estadounidenses perdieron 197,2 millones $ el viernes, segunda sesión seguida de salidas, y tres bancos centrales (BCE, Banco de Inglaterra y Banco de Japón) deberían subir sus tipos el 17 y el 18 de diciembre. El miedo sigue siendo extremo y las Bolsas están cerradas hasta el lunes. El precio más probable dentro de 7 días sigue cerca del actual, hacia 46 500 $, con fuertes variaciones posibles.",
    "raisons": [
-    "El precio está en 47 400 $ (+1,7 % en 24 h), entre el soporte de 45 600 $ y la resistencia de 51 000 $. El índice de fuerza sigue bajo (32 sobre 100), señal de una caída ya muy avanzada.",
+    "El precio está en 47 600 $ (+2,7 % en 24 h), entre el soporte de 45 600 $ y la resistencia de 51 000 $. El índice de fuerza sigue bajo (32 sobre 100), señal de una caída ya muy avanzada.",
+    "Los ETF de Bitcoin estadounidenses perdieron 197,2 millones $ el 11 de diciembre, tras 40,8 millones $ de salidas el 10; la semana sigue siendo positiva en 571,3 millones $ (Farside): un apoyo que se debilita.",
     "Wall Street cerró la semana a la baja: el S&P 500 terminó en 7 066 puntos el 11 de diciembre (−3,2 % en la semana); el tipo estadounidense a 10 años está en el 4,88 %: un clima todavía frágil.",
-    "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre y prevé dos subidas en 2027; el BCE debería subir el suyo al 2,75 % el 17 de diciembre, según los 73 economistas consultados por Reuters: el dinero caro pesa.",
-    "Los ETF de Bitcoin estadounidenses perdieron 40,8 millones $ el 10 de diciembre (Farside), tras 809 millones $ de entradas del 7 al 9; el total del 11 de diciembre aún no está completo: un apoyo que se debilita.",
-    "Unos 28 000 bitcoins han salido de las plataformas de intercambio desde el mínimo del 5 de diciembre, según Glassnode: una señal de compras. Pero el 71 % de las cuentas a crédito apuesta por la subida y el miedo sigue siendo extremo (7 sobre 100)."
+    "El BCE y el Banco de Inglaterra deciden el 17 de diciembre, el Banco de Japón el 18; los mercados esperan una subida de tipos en cada caso: el dinero más caro pesa sobre las inversiones de riesgo.",
+    "El 70 % de las cuentas a crédito apuesta por la subida y unos 57,5 millones $ de posiciones se cerrarían a la fuerza hacia 44 750 $; el miedo sigue siendo extremo (7 sobre 100): una caída podría acelerarse."
    ],
-   "changement": "El precio vuelve a subir hacia 47 400 $; la estimación a 7 días pasa de 46 000 $ a 46 500 $.",
+   "changement": "Los ETF de Bitcoin perdieron 197,2 millones $ el 11 de diciembre; la estimación a 7 días se mantiene en 46 500 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo desde enero de 2024. Tras superar 50 000 $ el 9 de diciembre, volvió a caer hacia 46 000 $ el 11, alrededor de un 63 % por debajo de su récord de octubre de 2025 (126 000 $).",
     "Riesgo cuántico: una alerta de agencias estadounidenses el 2 de diciembre desencadenó la caída. El 7 de diciembre, unos desarrolladores publicaron un proyecto de direcciones resistentes; Coinbase traslada sus reservas a monederos mejor protegidos hasta el 19 de enero de 2027.",
@@ -126,15 +131,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 47 400 $ no início da manhã de sábado, em alta de 1,7% em 24 horas. Cerca de 28 000 bitcoins saíram das corretoras desde o fundo de 5 de dezembro, segundo a Glassnode, mas os ETFs americanos pararam de atrair dinheiro e os juros sobem dos dois lados do Atlântico. O medo continua extremo e as Bolsas ficam fechadas até segunda-feira. O preço mais provável em 7 dias continua perto do atual, por volta de 46 500 $, com fortes oscilações possíveis.",
+   "analyse": "O Bitcoin vale cerca de 47 600 $ na manhã de sábado, em alta de 2,7% em 24 horas. Os ETFs americanos perderam 197,2 milhões $ na sexta-feira, segundo pregão seguido de saídas, e três bancos centrais (BCE, Banco da Inglaterra e Banco do Japão) devem elevar os juros em 17 e 18 de dezembro. O medo continua extremo e as Bolsas ficam fechadas até segunda-feira. O preço mais provável em 7 dias continua perto do atual, por volta de 46 500 $, com fortes oscilações possíveis.",
    "raisons": [
-    "O preço está em 47 400 $ (+1,7% em 24 h), entre o suporte de 45 600 $ e a resistência de 51 000 $. O índice de força continua baixo (32 em 100), sinal de uma queda já bem avançada.",
+    "O preço está em 47 600 $ (+2,7% em 24 h), entre o suporte de 45 600 $ e a resistência de 51 000 $. O índice de força continua baixo (32 em 100), sinal de uma queda já bem avançada.",
+    "Os ETFs de Bitcoin americanos perderam 197,2 milhões $ em 11 de dezembro, após 40,8 milhões $ de saídas no dia 10; a semana ainda fica positiva em 571,3 milhões $ (Farside): um apoio que enfraquece.",
     "Wall Street terminou a semana em queda: o S&P 500 fechou em 7 066 pontos em 11 de dezembro (−3,2% na semana); o juro americano de 10 anos está em 4,88%: um clima ainda frágil.",
-    "O Fed elevou os juros para 4,00–4,25% em 9 de dezembro e prevê duas altas em 2027; o BCE deve elevar o seu para 2,75% em 17 de dezembro, segundo os 73 economistas ouvidos pela Reuters: o dinheiro caro pesa.",
-    "Os ETFs de Bitcoin americanos perderam 40,8 milhões $ em 10 de dezembro (Farside), após 809 milhões $ de entradas de 7 a 9; o total de 11 de dezembro ainda não está completo: um apoio que enfraquece.",
-    "Cerca de 28 000 bitcoins saíram das corretoras desde o fundo de 5 de dezembro, segundo a Glassnode: um sinal de compras. Mas 71% das contas alavancadas apostam na alta e o medo continua extremo (7 em 100)."
+    "O BCE e o Banco da Inglaterra decidem em 17 de dezembro, o Banco do Japão no dia 18; os mercados esperam uma alta de juros em cada caso: o dinheiro mais caro pesa sobre os investimentos de risco.",
+    "70% das contas alavancadas apostam na alta e cerca de 57,5 milhões $ em posições seriam encerradas à força perto de 44 750 $; o medo continua extremo (7 em 100): uma queda poderia se acelerar."
    ],
-   "changement": "O preço volta a subir para perto de 47 400 $; a estimativa para 7 dias passa de 46 000 $ para 46 500 $.",
+   "changement": "Os ETFs de Bitcoin perderam 197,2 milhões $ em 11 de dezembro; a estimativa para 7 dias segue em 46 500 $.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Depois de voltar acima de 50 000 $ em 9 de dezembro, recuou para perto de 46 000 $ no dia 11, cerca de 63% abaixo do recorde de outubro de 2025 (126 000 $).",
     "Risco quântico: um alerta de agências americanas em 2 de dezembro desencadeou a queda. Em 7 de dezembro, desenvolvedores publicaram um projeto de endereços resistentes; a Coinbase está movendo suas reservas para carteiras mais protegidas até 19 de janeiro de 2027.",
@@ -147,15 +152,15 @@
    ]
   },
   "zh": {
-   "analyse": "周六凌晨，比特币约为 47 400 $，24 小时上涨 1.7%。据 Glassnode 的数据，自 12 月 5 日低点以来约有 28 000 枚比特币流出交易所，但美国 ETF 已不再吸引资金流入，大西洋两岸的利率都在上升。市场情绪仍为极度恐惧，股市休市至周一。7 天后最可能的价格仍接近现价，约 46 500 $，但可能出现大幅波动。",
+   "analyse": "周六上午，比特币约为 47 600 $，24 小时上涨 2.7%。美国 ETF 周五流出 1.972 亿 $，为连续第二个交易日资金流出；三家央行（欧洲央行、英国央行和日本央行）预计将在 12 月 17 日和 18 日加息。市场情绪仍为极度恐惧，股市休市至周一。7 天后最可能的价格仍接近现价，约 46 500 $，但可能出现大幅波动。",
    "raisons": [
-    "价格为 47 400 $（24 小时 +1.7%），处于 45 600 $ 的支撑位与 51 000 $ 的阻力位之间。强弱指数仍然偏低（100 分中的 32 分），说明下跌已经走了很远。",
+    "价格为 47 600 $（24 小时 +2.7%），处于 45 600 $ 的支撑位与 51 000 $ 的阻力位之间。强弱指数仍然偏低（100 分中的 32 分），说明下跌已经走了很远。",
+    "美国比特币 ETF 在 12 月 11 日流出 1.972 亿 $，此前 10 日流出 4080 万 $；全周仍净流入 5.713 亿 $（Farside）：支撑正在减弱。",
     "华尔街本周收跌：标普 500 指数 12 月 11 日收于 7 066 点（全周 −3.2%）；美国 10 年期国债收益率为 4.88%：市场气氛依然脆弱。",
-    "美联储 12 月 9 日将利率上调至 4.00–4.25%，并预计 2027 年再加息两次；路透社调查的 73 位经济学家预计欧洲央行将在 12 月 17 日把利率上调至 2.75%：资金成本高企构成压力。",
-    "美国比特币 ETF 在 12 月 10 日流出 4080 万 $（Farside），此前 7 日至 9 日流入 8.09 亿 $；12 月 11 日的总额尚不完整：支撑正在减弱。",
-    "据 Glassnode 的数据，自 12 月 5 日低点以来约有 28 000 枚比特币流出交易所：这是买入的迹象。但 71% 的杠杆账户押注上涨，市场情绪仍为极度恐惧（100 分中的 7 分）。"
+    "欧洲央行和英国央行将于 12 月 17 日公布决议，日本央行为 18 日；市场预计三家都会加息：资金成本上升对风险资产构成压力。",
+    "70% 的杠杆账户押注上涨，约 5750 万 $ 的仓位可能在 44 750 $ 附近被强制平仓；市场情绪仍为极度恐惧（100 分中的 7 分）：下跌可能加速。"
    ],
-   "changement": "价格回升至 47 400 $ 附近；7 天预测从 46 000 $ 上调至 46 500 $。",
+   "changement": "比特币 ETF 在 12 月 11 日流出 1.972 亿 $；7 天预测维持在 46 500 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日的暴跌：比特币从约 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 9 日重新站上 50 000 $ 后，11 日又回落至 46 000 $ 附近，比 2025 年 10 月的纪录（126 000 $）低约 63%。",
     "量子风险：12 月 2 日美国机构发出的警告引发了下跌。12 月 7 日，开发者公布了抗量子地址的设计方案；Coinbase 正把储备转移到保护更好的钱包，将持续到 2027 年 1 月 19 日。",
