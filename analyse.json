@@ -1,61 +1,41 @@
 {
- "at": 1797275306,
+ "at": 1797289715,
  "direction": "neutre",
- "prix_estime": 46300,
+ "prix_estime": 44800,
  "confiance": "faible",
  "raisons": [
-  "Le cours est à 46 700 $ (−2,6 % sur 24 h, −1,4 % en 7 jours), entre l'appui de 45 600 $ et les résistances de 48 800 $ puis 51 100 $. L'indice de force reste bas (31 sur 100), signe d'une baisse déjà bien avancée.",
-  "Wall Street a effacé ses gains du matin lundi : le S&P 500 perdait 0,4 % vers 18 h 15 (heure de Paris), tiré vers le bas par les banques. Le taux américain à 10 ans recule à 4,84 % : un climat hésitant, sans élan.",
-  "Les ETF Bitcoin américains ont perdu 197,2 millions $ le 11 décembre, après 40,8 millions $ de sorties le 10 ; la semaine reste positive de 571,3 millions $ (Farside) : un soutien qui faiblit.",
-  "La BCE et la Banque d'Angleterre décident le 17 décembre, la Banque du Japon le 18 : une hausse de 0,25 point est attendue à chaque fois. Aux États-Unis, prix à la production le 15 et ventes au détail le 16 : cela pèse.",
-  "70 % des comptes à crédit misent sur la hausse et environ 53,0 millions $ de positions seraient soldées de force vers 44 750 $ ; la peur reste extrême (6 sur 100) : une baisse pourrait s'accélérer."
+  "Le cours est tombé à 45 400 $ (−5,1 % sur 24 h, −4,3 % en 7 jours) et a cassé l'appui de 45 600 $. Prochains appuis : 42 400 $ puis 40 800 $ ; résistance à 48 800 $. Indice de force à 29 sur 100 : cela pèse.",
+  "Les positions ouvertes à crédit ont fondu de 5,2 % et 70 % des comptes misent encore sur la hausse ; environ 71,9 millions $ seraient soldés de force vers 43 000 $ : une baisse pourrait s'accélérer.",
+  "Les ETF Bitcoin américains ont perdu 197,2 millions $ le 11 décembre, après 40,8 millions $ de sorties le 10 (Farside) ; le chiffre du lundi 14 n'est pas encore publié : un soutien qui faiblit.",
+  "La BCE et la Banque d'Angleterre décident le 17 décembre, la Banque du Japon le 18 : une hausse de 0,25 point est attendue à chaque fois. Aux États-Unis, prix à la production mardi 15, ventes au détail le 16 : cela pèse.",
+  "La peur reste extrême (6 sur 100) et de gros ordres d'achat attendent plus bas : 19,6 millions $ vers 45 000 $ et 28,5 millions $ vers 40 000 $. Cela peut freiner la baisse."
  ],
- "analyse": "Le Bitcoin vaut environ 46 700 $ lundi soir, en baisse de 2,6 % sur 24 heures et de 1,4 % sur 7 jours. Wall Street a effacé ses gains du matin et Strategy n'a acheté que 500 bitcoins la semaine passée. Le soutien reste mince : les ETF américains ont perdu 197,2 millions $ vendredi et trois banques centrales devraient relever leurs taux les 17 et 18 décembre. Le prix le plus probable dans 7 jours est vers 46 300 $.",
- "changement": "Strategy a annoncé le 14 décembre l'achat de 500 bitcoins seulement ; Wall Street a effacé ses gains du matin.",
+ "analyse": "Le Bitcoin vaut environ 45 400 $ dans la nuit de lundi à mardi, en baisse de 5,1 % sur 24 heures : il est passé sous l'appui de 45 600 $. Les positions à crédit se réduisent et la peur reste extrême. Les ETF américains ont perdu 197,2 millions $ vendredi et trois banques centrales devraient relever leurs taux les 17 et 18 décembre. Le prix le plus probable dans 7 jours est vers 44 800 $.",
+ "changement": "Le cours a perdu 1 300 $ en quatre heures et cassé l'appui de 45 600 $ ; l'estimation à 7 jours baisse à 44 800 $.",
  "sources": [
+  {
+   "t": "Bitcoin sous 46 000 $ : dollar fort, hausses de taux, risque quantique (mis à jour le 14 décembre)",
+   "u": "https://crypto-economy.com/bitcoin-falls-below-46k-amid-dollar-strength/"
+  },
+  {
+   "t": "Bitcoin sous 46 000 $ : le dollar et la Fed pèsent (Decrypt, 11 décembre)",
+   "u": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto"
+  },
   {
    "t": "Strategy achète 500 bitcoins et vend 365 millions $ d'actions (U.Today, 14 décembre)",
    "u": "https://u.today/strategy-buys-500-more-bitcoin-sells-365-million-in-stock"
-  },
-  {
-   "t": "Wall Street hésite lundi 14 décembre : banques en baisse (AP)",
-   "u": "https://www.cp24.com/news/money/2026/12/14/us-stocks-remain-relatively-steady-following-last-weeks-sell-off/"
-  },
-  {
-   "t": "Cours des cryptos du 14 décembre : Bitcoin à 46 758 $",
-   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026"
   },
   {
    "t": "ETF : 197 millions $ de sorties vendredi, 571 millions $ d'entrées sur la semaine",
    "u": "https://financefeeds.com/bitcoin-etfs-lose-197-million-on-friday-but-end-six-week-outflow-streak-with-571-million-in-weekly-inflows/"
   },
   {
-   "t": "Le Bitcoin sous 47 000 $ : craintes sur le financement de l'IA (11 décembre)",
-   "u": "https://www.analyticsinsight.net/news/bitcoin-drops-below-us47000-as-ai-funding-fears-deepen-crypto-sell-off"
-  },
-  {
    "t": "Bourses lundi 14 décembre : hausses de taux de 0,25 point attendues",
    "u": "https://web.matrixnews.in/news/p7ckg7qwjim2e/european-markets-weigh-expected-rate-rises-and-a-pause-in-tech-sell-off"
   },
   {
-   "t": "Fin de la série : clôture de la semaine à 47 587 $ (FinScans)",
-   "u": "https://finscans.com/news/2026/12/14/bitcoin-snaps-9-week-losing-streak-with-3-gain-to-47587"
-  },
-  {
-   "t": "Le Bitcoin rebondit le week-end mais reste sous 50 000 $ (Seoul Economic Daily)",
-   "u": "https://en.sedaily.com/finance/2026/12/14/bitcoin-rebounds-over-weekend-but-stalls-below-50000"
-  },
-  {
    "t": "ETF : 571 millions $ d'entrées sur la semaine malgré les sorties de vendredi (The Block)",
    "u": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
-  },
-  {
-   "t": "ETF : 571,3 millions $ d'entrées sur la semaine, sorties jeudi et vendredi (crypto.news)",
-   "u": "https://crypto.news/why-bitcoin-price-up-today-etf-inflows-whale-selling"
-  },
-  {
-   "t": "Marchés lundi 14 décembre et semaine des banques centrales (ABC News)",
-   "u": "https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
   },
   {
    "t": "Bilan de la semaine : série de baisses, GameStop, risque quantique",
@@ -64,10 +44,6 @@
   {
    "t": "ETF Bitcoin : 197,2 millions $ de sorties le 11 décembre",
    "u": "https://www.livebitcoinnews.com/us-spot-bitcoin-etfs-197-2m-outflow-fbtc/"
-  },
-  {
-   "t": "ETF Bitcoin : 571 millions $ d'entrées sur la semaine",
-   "u": "https://cryptonews.net/news/bitcoin/33892806/"
   },
   {
    "t": "Flux des ETF Bitcoin (Farside Investors)",
@@ -80,13 +56,9 @@
   {
    "t": "Fed : 74 % de chances d'une hausse en janvier selon les paris",
    "u": "https://unusualwhales.com/news/fed-january-hike-odds-rise-2026-12-12"
-  },
-  {
-   "t": "Wall Street : semaine difficile malgré le rebond de vendredi",
-   "u": "https://pro.thestreet.com/market-commentary/a-tech-bounce-and-an-oil-plunge-stabilize-indexes-but-cant-rescue-a-rough-week-for-stocks"
   }
  ],
- "recherches": 4,
+ "recherches": 6,
  "fond": {
   "at": 1797174595,
   "points": [
@@ -129,15 +101,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 46 700 $ on Monday evening, down 2.6% over 24 hours and 1.4% over 7 days. Wall Street gave up its morning gains and Strategy bought only 500 bitcoins last week. Support remains thin: US ETFs lost 197.2 million $ on Friday and three central banks are expected to raise rates on December 17 and 18. The most likely price in 7 days is around 46 300 $.",
    "raisons": [
-    "The price is 46 700 $ (−2.6% over 24 h, −1.4% over 7 days), between support at 45 600 $ and resistance at 48 800 $ then 51 100 $. The strength index stays low (31 out of 100), a sign the fall is already well advanced.",
-    "Wall Street gave up its morning gains on Monday: the S&P 500 was down 0.4% around 6:15 pm Paris time, dragged lower by banks. The US 10-year yield eased to 4.84%: a hesitant mood, with no momentum.",
-    "US Bitcoin ETFs lost 197.2 million $ on December 11, after 40.8 million $ of outflows on the 10th; the week is still positive by 571.3 million $ (Farside): a support that is weakening.",
-    "The ECB and the Bank of England decide on December 17, the Bank of Japan on the 18th: a 0.25-point hike is expected each time. In the US, producer prices are due on the 15th and retail sales on the 16th: this weighs.",
-    "70% of leveraged accounts are betting on a rise and about 53.0 million $ of positions would be forcibly closed near 44 750 $; fear remains extreme (6 out of 100): a drop could speed up."
+    "The price fell to 45 400 $ (−5.1% in 24 h, −4.3% over 7 days) and broke the 45 600 $ support. Next supports: 42 400 $ then 40 800 $; resistance at 48 800 $. Strength index at 29 out of 100: this weighs on the price.",
+    "Open leveraged positions shrank by 5.2% and 70% of accounts are still betting on a rise; about 71.9 million $ would be forcibly closed near 43 000 $: a drop could speed up.",
+    "US Bitcoin ETFs lost 197.2 million $ on December 11, after 40.8 million $ of outflows on the 10th (Farside); the figure for Monday the 14th is not out yet: support is fading.",
+    "The ECB and the Bank of England decide on December 17, the Bank of Japan on the 18th: a 0.25-point hike is expected each time. In the US, producer prices this Tuesday the 15th, retail sales on the 16th: this weighs.",
+    "Fear remains extreme (6 out of 100) and large buy orders are waiting lower: 19.6 million $ near 45 000 $ and 28.5 million $ near 40 000 $. This may slow the decline."
    ],
-   "changement": "Strategy announced on December 14 that it bought only 500 bitcoins; Wall Street gave up its morning gains.",
+   "analyse": "Bitcoin is worth about 45 400 $ overnight from Monday to Tuesday, down 5.1% in 24 hours: it slipped below the 45 600 $ support. Leveraged positions are shrinking and fear remains extreme. US ETFs lost 197.2 million $ on Friday and three central banks are expected to raise rates on December 17 and 18. The most likely price in 7 days is around 44 800 $.",
+   "changement": "The price lost 1 300 $ in four hours and broke the 45 600 $ support; the 7-day estimate drops to 44 800 $.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest in nearly three years. By December 12 (47 600 $), it had recovered 29% of that drop and was still about 62% below its October 2025 record (126 000 $).",
     "Quantum risk (cause of the December 2 drop): developers aim to draft protection proposals by the end of January 2027, and rollout would take at least the rest of 2027 (CryptoQuant, December 10). 83 companies signed a joint commitment.",
@@ -150,15 +122,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 46 700 $ el lunes por la noche, con una caída del 2,6 % en 24 horas y del 1,4 % en 7 días. Wall Street borró sus ganancias de la mañana y Strategy solo compró 500 bitcoins la semana pasada. El apoyo sigue siendo escaso: los ETF estadounidenses perdieron 197,2 millones $ el viernes y se espera que tres bancos centrales suban sus tipos el 17 y el 18 de diciembre. El precio más probable dentro de 7 días ronda los 46 300 $.",
    "raisons": [
-    "El precio está en 46 700 $ (−2,6 % en 24 h, −1,4 % en 7 días), entre el soporte de 45 600 $ y las resistencias de 48 800 $ y 51 100 $. El índice de fuerza sigue bajo (31 sobre 100), señal de una caída ya muy avanzada.",
-    "Wall Street borró el lunes sus ganancias de la mañana: el S&P 500 perdía un 0,4 % hacia las 18:15 (hora de París), lastrado por los bancos. El bono estadounidense a 10 años baja al 4,84 %: un clima indeciso, sin impulso.",
-    "Los ETF de Bitcoin estadounidenses perdieron 197,2 millones $ el 11 de diciembre, tras 40,8 millones $ de salidas el día 10; la semana sigue siendo positiva en 571,3 millones $ (Farside): un apoyo que se debilita.",
-    "El BCE y el Banco de Inglaterra deciden el 17 de diciembre y el Banco de Japón el 18: se espera una subida de 0,25 puntos en cada caso. En EE. UU., precios de producción el 15 y ventas minoristas el 16: esto pesa.",
-    "El 70 % de las cuentas apalancadas apuesta por la subida y unos 53,0 millones $ de posiciones se cerrarían a la fuerza hacia 44 750 $; el miedo sigue siendo extremo (6 sobre 100): una caída podría acelerarse."
+    "El precio cayó a 45 400 $ (−5,1 % en 24 h, −4,3 % en 7 días) y rompió el soporte de 45 600 $. Próximos soportes: 42 400 $ y luego 40 800 $; resistencia en 48 800 $. Índice de fuerza en 29 sobre 100: esto pesa.",
+    "Las posiciones abiertas con apalancamiento se redujeron un 5,2 % y el 70 % de las cuentas sigue apostando al alza; unos 71,9 millones $ se cerrarían a la fuerza cerca de 43 000 $: una caída podría acelerarse.",
+    "Los ETF de Bitcoin estadounidenses perdieron 197,2 millones $ el 11 de diciembre, tras 40,8 millones $ de salidas el día 10 (Farside); la cifra del lunes 14 aún no se ha publicado: un apoyo que se debilita.",
+    "El BCE y el Banco de Inglaterra deciden el 17 de diciembre, el Banco de Japón el 18: se espera una subida de 0,25 puntos en cada caso. En EE. UU., precios de producción este martes 15 y ventas minoristas el 16: esto pesa.",
+    "El miedo sigue siendo extremo (6 sobre 100) y hay grandes órdenes de compra esperando más abajo: 19,6 millones $ cerca de 45 000 $ y 28,5 millones $ cerca de 40 000 $. Esto puede frenar la caída."
    ],
-   "changement": "Strategy anunció el 14 de diciembre la compra de solo 500 bitcoins; Wall Street borró sus ganancias de la mañana.",
+   "analyse": "Bitcoin vale unos 45 400 $ en la noche del lunes al martes, con una caída del 5,1 % en 24 horas: ha perdido el soporte de 45 600 $. Las posiciones apalancadas se reducen y el miedo sigue siendo extremo. Los ETF estadounidenses perdieron 197,2 millones $ el viernes y tres bancos centrales deberían subir sus tipos el 17 y el 18 de diciembre. El precio más probable dentro de 7 días está en torno a 44 800 $.",
+   "changement": "El precio perdió 1 300 $ en cuatro horas y rompió el soporte de 45 600 $; la estimación a 7 días baja a 44 800 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo en casi tres años. El 12 de diciembre (47 600 $) había recuperado el 29 % de esa caída y seguía alrededor de un 62 % por debajo de su récord de octubre de 2025 (126 000 $).",
     "Riesgo cuántico (causa de la caída del 2 de diciembre): los desarrolladores quieren tener propuestas de protección antes de finales de enero de 2027 y su implantación llevaría al menos el resto de 2027 (CryptoQuant, 10 de diciembre). 83 empresas firmaron un compromiso común.",
@@ -171,15 +143,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 46 700 $ na noite de segunda-feira, em queda de 2,6 % em 24 horas e de 1,4 % em 7 dias. Wall Street devolveu os ganhos da manhã e a Strategy comprou apenas 500 bitcoins na semana passada. O apoio continua fraco: os ETFs americanos perderam 197,2 milhões $ na sexta-feira e três bancos centrais devem subir os juros em 17 e 18 de dezembro. O preço mais provável em 7 dias fica perto de 46 300 $.",
    "raisons": [
-    "O preço está em 46 700 $ (−2,6 % em 24 h, −1,4 % em 7 dias), entre o suporte de 45 600 $ e as resistências de 48 800 $ e 51 100 $. O índice de força segue baixo (31 de 100), sinal de uma queda já bem avançada.",
-    "Wall Street devolveu na segunda-feira os ganhos da manhã: o S&P 500 caía 0,4 % por volta das 18h15 (horário de Paris), puxado pelos bancos. O juro americano de 10 anos recua para 4,84 %: um clima hesitante, sem fôlego.",
-    "Os ETFs de Bitcoin americanos perderam 197,2 milhões $ em 11 de dezembro, após 40,8 milhões $ de saídas no dia 10; a semana ainda é positiva em 571,3 milhões $ (Farside): um apoio que enfraquece.",
-    "O BCE e o Banco da Inglaterra decidem em 17 de dezembro e o Banco do Japão no dia 18: espera-se alta de 0,25 ponto em cada um. Nos EUA, preços ao produtor no dia 15 e vendas no varejo no dia 16: isso pesa.",
-    "70 % das contas alavancadas apostam na alta e cerca de 53,0 milhões $ em posições seriam encerradas à força perto de 44 750 $; o medo segue extremo (6 de 100): uma queda poderia se acelerar."
+    "O preço caiu para 45 400 $ (−5,1 % em 24 h, −4,3 % em 7 dias) e rompeu o suporte de 45 600 $. Próximos suportes: 42 400 $ e depois 40 800 $; resistência em 48 800 $. Índice de força em 29 de 100: isso pesa.",
+    "As posições abertas com alavancagem encolheram 5,2 % e 70 % das contas ainda apostam na alta; cerca de 71,9 milhões $ seriam liquidados à força perto de 43 000 $: uma queda poderia se acelerar.",
+    "Os ETFs de Bitcoin americanos perderam 197,2 milhões $ em 11 de dezembro, após 40,8 milhões $ de saídas no dia 10 (Farside); o número de segunda-feira, dia 14, ainda não foi publicado: um apoio que enfraquece.",
+    "O BCE e o Banco da Inglaterra decidem em 17 de dezembro, o Banco do Japão no dia 18: espera-se uma alta de 0,25 ponto em cada caso. Nos EUA, preços ao produtor nesta terça, dia 15, e vendas no varejo no dia 16: isso pesa.",
+    "O medo continua extremo (6 de 100) e grandes ordens de compra aguardam mais abaixo: 19,6 milhões $ perto de 45 000 $ e 28,5 milhões $ perto de 40 000 $. Isso pode frear a queda."
    ],
-   "changement": "A Strategy anunciou em 14 de dezembro a compra de apenas 500 bitcoins; Wall Street devolveu os ganhos da manhã.",
+   "analyse": "O Bitcoin vale cerca de 45 400 $ na noite de segunda para terça-feira, em queda de 5,1 % em 24 horas: perdeu o suporte de 45 600 $. As posições alavancadas diminuem e o medo continua extremo. Os ETFs americanos perderam 197,2 milhões $ na sexta-feira e três bancos centrais devem subir os juros em 17 e 18 de dezembro. O preço mais provável em 7 dias fica em torno de 44 800 $.",
+   "changement": "O preço perdeu 1 300 $ em quatro horas e rompeu o suporte de 45 600 $; a estimativa para 7 dias cai para 44 800 $.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível em quase três anos. Em 12 de dezembro (47 600 $), tinha recuperado 29 % dessa queda e seguia cerca de 62 % abaixo do recorde de outubro de 2025 (126 000 $).",
     "Risco quântico (causa da queda de 2 de dezembro): os desenvolvedores querem ter propostas de proteção até o fim de janeiro de 2027 e a adoção levaria pelo menos o resto de 2027 (CryptoQuant, 10 de dezembro). 83 empresas assinaram um compromisso conjunto.",
@@ -192,15 +164,15 @@
    ]
   },
   "zh": {
-   "analyse": "周一晚间比特币约为 46 700 $，24小时下跌2.6%，7天下跌1.4%。华尔街回吐了早盘涨幅，Strategy上周仅买入500枚比特币。支撑依然薄弱：美国ETF上周五净流出1.972亿 $，三家央行预计将在12月17日和18日加息。7天后最可能的价格在 46 300 $ 左右。",
    "raisons": [
-    "现价为 46 700 $（24小时下跌2.6%，7天下跌1.4%），位于支撑位 45 600 $ 与阻力位 48 800 $、51 100 $ 之间。强弱指标仍然偏低（31/100），说明跌势已走了很长一段。",
-    "华尔街周一回吐早盘涨幅：巴黎时间18:15左右，标普500指数下跌0.4%，银行股拖累大盘。美国10年期国债收益率回落至4.84%：市场犹豫不定，缺乏动力。",
-    "美国比特币ETF在12月11日净流出1.972亿 $，10日净流出4080万 $；全周仍净流入5.713亿 $（Farside）：这股支撑正在减弱。",
-    "欧洲央行和英格兰银行将于12月17日公布决议，日本央行为18日：市场预计各加息0.25个百分点。美国15日公布生产者价格，16日公布零售销售：这构成压力。",
-    "70%的杠杆账户押注上涨，约5300万 $ 的仓位可能在 44 750 $ 附近被强制平仓；市场情绪仍为极度恐慌（6/100）：跌势可能加快。"
+    "价格跌至 45 400 $（24 小时 −5.1%，7 天 −4.3%），并跌破 45 600 $ 的支撑位。下方支撑依次为 42 400 $ 和 40 800 $；阻力位在 48 800 $。强弱指数为 29（满分 100）：构成压力。",
+    "杠杆未平仓头寸减少了 5.2%，仍有 70% 的账户押注上涨；在 43 000 $ 附近约有 7190 万 $ 的头寸可能被强制平仓：跌势可能加快。",
+    "美国比特币 ETF 在 12 月 11 日流出 1.972 亿 $，10 日流出 4080 万 $（Farside）；14 日周一的数据尚未公布：支撑正在减弱。",
+    "欧洲央行和英国央行将于 12 月 17 日作出决定，日本央行在 18 日：市场预计每家都加息 0.25 个百分点。美国方面，本周二 15 日公布生产者价格，16 日公布零售销售：构成压力。",
+    "恐慌情绪仍处于极端水平（6，满分 100），下方有大额买单等候：45 000 $ 附近 1960 万 $，40 000 $ 附近 2850 万 $。这可能减缓跌势。"
    ],
-   "changement": "Strategy于12月14日宣布仅买入500枚比特币；华尔街回吐了早盘涨幅。",
+   "analyse": "周一至周二夜间，比特币价格约为 45 400 $，24 小时下跌 5.1%，已跌破 45 600 $ 的支撑位。杠杆头寸在减少，恐慌情绪仍处于极端水平。美国 ETF 上周五流出 1.972 亿 $，三家央行预计将在 12 月 17 日和 18 日加息。7 天后最可能的价格在 44 800 $ 左右。",
+   "changement": "价格在四小时内下跌 1 300 $，并跌破 45 600 $ 的支撑位；7 天预估下调至 44 800 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为近三年来最低。截至 12 月 12 日（47 600 $），它已收复这轮跌幅的 29%，仍比 2025 年 10 月的纪录（126 000 $）低约 62%。",
     "量子风险（12 月 2 日下跌的起因）：开发者计划在 2027 年 1 月底前拿出防护方案，落地至少需要 2027 年余下的时间（CryptoQuant，12 月 10 日）。83 家公司签署了共同承诺。",
