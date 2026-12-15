@@ -13,11 +13,11 @@ Une tâche planifiée l'écrit toutes les 4 heures. Le site revérifie tout (for
    et rester prudent sur le prix.
 2. Lire `analyse.json` de ce dépôt : l'analyse précédente et le bloc `fond`.
 3. Recherches web :
-   - **Grande recherche** si `fond.at` a plus de 46 heures (ou si `fond` est absent) : 10 à 15 recherches sur la macro mondiale
+   - **Grande recherche** si `fond.at` a plus de 46 heures (ou si `fond` est absent) : 20 à 25 recherches sur la macro mondiale
      (Fed, inflation, taux, dollar, actions, autres banques centrales), les ETF Bitcoin, la régulation, les gros porteurs et
      entreprises détentrices, les risques propres au Bitcoin, l'IA et la technologie quand elles touchent le marché.
      Réécrire alors `fond` : `at` (maintenant) et 5 à 8 `points` durables, chacun un fait daté.
-   - **Sinon, recherche courte** : 4 à 6 recherches sur les dernières 4 à 48 heures. Recopier `fond` tel quel.
+   - **Sinon, recherche courte** : 10 à 12 recherches sur les dernières 4 à 48 heures. Recopier `fond` tel quel.
    - **À chaque passage, flux des ETF** : chercher le flux net total des ETF Bitcoin au comptant américains pour les
      2 ou 3 dernières séances de Bourse (lundi à vendredi), tel que publié par Farside Investors et repris par la presse
      (requête du type « spot bitcoin ETF net flows <date> Farside »). Les reporter dans `etf` (voir le format). Ne mettre
@@ -26,7 +26,7 @@ Une tâche planifiée l'écrit toutes les 4 heures. Le site revérifie tout (for
      précédent tant qu'elles ont moins de 10 jours.
    - **Passage de référence (une fois par jour)** : le premier passage dont l'heure de Paris est entre 7 h et 11 h 59
      (ou, s'il a été manqué, le premier passage dont l'analyse précédente date de plus de 24 heures). C'est lui qui fixe
-     la prévision à 7 jours. En plus des recherches ci-dessus, il fait la **grille 7 jours** (6 à 10 recherches de plus),
+     la prévision à 7 jours. En plus des recherches ci-dessus, il fait la **grille 7 jours** (au moins 15 recherches de plus, au moins deux par point, et ouvrir les articles pour lire les chiffres),
      pour juger la semaine qui vient et pas seulement la séance :
      1. Tendance de fond : variation sur 7 et 30 jours, position face aux moyennes de 50 et 200 jours, plus haut et plus
         bas de la semaine.
