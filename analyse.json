@@ -1,45 +1,41 @@
 {
- "at": 1797347430,
+ "at": 1797373409,
  "direction": "neutre",
  "prix_estime": 44200,
  "confiance": "faible",
  "raisons": [
-  "Le cours est à 45 300 $ (−2,9 % sur 24 h, −4,3 % sur 7 jours) après un creux à 43 700 $ le matin. Appui à 42 300 $, résistance à 48 200 $. Indice de force à 29 sur 100 : la tendance reste fragile.",
-  "Prix à la production américains de novembre, publiés mardi : −0,1 % sur le mois et 5,7 % sur un an (6,3 % en octobre), mais +0,4 % hors alimentation et énergie contre 0,2 % attendu. Le cours n'a presque pas bougé.",
-  "Wall Street a ouvert en légère hausse mardi (Nasdaq +0,37 %, S&P 500 +0,14 %) après −1,2 % lundi. Oracle gagnait environ 4 % avant l'ouverture après ses résultats : un répit pour les actifs risqués.",
-  "ETF : environ 289 millions $ de sorties lundi 14 décembre (chiffre provisoire), troisième séance de retraits d'affilée. Strategy n'a acheté que 500 bitcoins du 7 au 13 décembre : la demande reste faible.",
-  "La peur est extrême (5 sur 100) et 71 % des comptes misent encore sur la hausse. Sous le cours, 88,6 millions $ de positions seraient soldés de force vers 42 250 $. Ventes au détail américaines mercredi à 14 h 30."
+  "Le cours est à 45 300 $ (−0,1 % sur 24 h, −4,4 % sur 7 jours), loin sous ses moyennes de 50 jours (63 000 $) et de 200 jours (69 500 $). Appui à 43 700 $, résistance à 48 200 $ : la tendance reste fragile.",
+  "Wall Street a fini mardi près de ses plus bas du jour : S&P 500 −1,30 %, Dow Jones −1,62 %, Nasdaq −0,87 %, malgré la forte hausse d'Oracle. Le Bitcoin a tenu vers 45 300 $ : signe de résistance relative.",
+  "Le dollar a dépassé 106 points, au plus haut depuis mars 2025, et un responsable de la Fed (Musalem, 14 décembre) attend encore « quelques hausses » de taux : un frein pour le Bitcoin.",
+  "ETF : environ 289 millions $ de sorties lundi 14 décembre (chiffre provisoire), dont 153,9 millions pour celui de BlackRock, troisième séance de retraits d'affilée : la demande reste faible.",
+  "La peur est extrême (5 sur 100) et 71 % des comptes misent encore sur la hausse. Vers 42 250 $, 88 millions $ de positions seraient soldées de force. Ventes au détail américaines mercredi à 14 h 30."
  ],
- "analyse": "Le Bitcoin vaut 45 300 $ mardi après-midi, après un creux à 43 700 $ le matin. Les prix à la production américains ont ralenti à 5,7 % sur un an, mais leur partie la plus stable a dépassé les attentes ; le cours n'a presque pas réagi. Wall Street ouvre en légère hausse, alors que les ETF ont encore subi des sorties lundi. La peur reste extrême avant trois banques centrales les 17 et 18 décembre. Le prix le plus probable dans 7 jours est vers 44 200 $.",
- "changement": "Les prix à la production américains n'ont pas fait bouger le cours ; estimation inchangée à 44 200 $.",
+ "analyse": "Le Bitcoin vaut 45 300 $ mardi soir, presque inchangé sur 24 heures. Wall Street a pourtant fini en net recul (S&P 500 −1,30 %), le dollar est au plus haut depuis mars 2025 et les ETF ont encore subi des sorties lundi. La peur reste extrême avant les ventes au détail américaines mercredi et trois banques centrales les 17 et 18 décembre. Le prix le plus probable dans 7 jours est vers 44 200 $.",
+ "changement": "Wall Street a fini en net recul mardi, mais le cours a tenu vers 45 300 $ ; estimation inchangée à 44 200 $.",
  "sources": [
   {
-   "t": "Le Bitcoin rebondit depuis 43 655 $ après les prix à la production (FinanceFeeds, 15 décembre)",
-   "u": "https://financefeeds.com/bitcoin-price-45800-tuesday-rebounds-from-43655-low-after-ppi-bull-51000-bear-41000/"
+   "t": "Wall Street recule, le Dow efface ses gains de 2026 (investingLive, 15 décembre)",
+   "u": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains"
+  },
+  {
+   "t": "Le dollar pèse sur le Bitcoin (24/7 Wall St. via Yahoo Finance, 15 décembre)",
+   "u": "https://finance.yahoo.com/markets/crypto/articles/why-bitcoin-falling-again-time-211518610.html"
+  },
+  {
+   "t": "Sorties des ETF lundi, chiffre provisoire (HedgeCo, 15 décembre)",
+   "u": "https://hedgeco.net/news/12/2026/spot-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-then-bleed-289-million-on-monday.html"
+  },
+  {
+   "t": "Flux des ETF Bitcoin (Farside Investors)",
+   "u": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
   },
   {
    "t": "Prix à la production américains de novembre (MLQ, 15 décembre)",
    "u": "https://mlq.ai/news/us-producer-prices-dip-01-in-november-as-annual-rate-cools-to-57/"
   },
   {
-   "t": "Ouverture de Wall Street le 15 décembre (TokenPost)",
-   "u": "https://www.tokenpost.com/news/investing/75643"
-  },
-  {
-   "t": "Oracle et les marchés avant l'ouverture (24/7 Wall St., 15 décembre)",
-   "u": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/"
-  },
-  {
-   "t": "Sorties des ETF, chiffre provisoire de lundi (FinanceFeeds, 15 décembre)",
-   "u": "https://financefeeds.com/crypto-etfs-record-339-million-in-outflows-as-bitcoin-falls-below-45000/"
-  },
-  {
    "t": "Strategy achète 500 bitcoins (The Block, 14 décembre)",
    "u": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132"
-  },
-  {
-   "t": "Flux des ETF Bitcoin (Farside Investors)",
-   "u": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
   },
   {
    "t": "Banques centrales : le dernier acte de 2026 (Reuters, 11 décembre)",
@@ -58,7 +54,7 @@
    "u": "https://forklog.com/en/bitcoin-developers-to-draft-post-quantum-security-proposals-by-january-2027/"
   }
  ],
- "recherches": 13,
+ "recherches": 7,
  "fond": {
   "at": 1797347430,
   "points": [
@@ -102,14 +98,14 @@
  "i18n": {
   "en": {
    "raisons": [
-    "The price is at 45 300 $ (−2.9% in 24 h, −4.3% over 7 days) after a low of 43 700 $ in the morning. Support at 42 300 $, resistance at 48 200 $. Strength index at 29 out of 100: the trend remains fragile.",
-    "US producer prices for November, released Tuesday: −0.1% on the month and 5.7% year on year (6.3% in October), but +0.4% excluding food and energy versus 0.2% expected. The price barely moved.",
-    "Wall Street opened slightly higher on Tuesday (Nasdaq +0.37%, S&P 500 +0.14%) after −1.2% on Monday. Oracle was up about 4% before the open after its results: a breather for risk assets.",
-    "ETFs: about 289 million $ of outflows on Monday, December 14 (provisional figure), the third straight session of withdrawals. Strategy bought only 500 bitcoins from December 7 to 13: demand remains weak.",
-    "Fear is extreme (5 out of 100) and 71% of accounts are still betting on a rise. Below the price, 88.6 million $ of positions would be forcibly closed near 42 250 $. US retail sales on Wednesday at 2:30 pm Paris time."
+    "The price is at 45 300 $ (−0.1% in 24 h, −4.4% over 7 days), far below its 50-day (63 000 $) and 200-day (69 500 $) averages. Support at 43 700 $, resistance at 48 200 $: the trend remains fragile.",
+    "Wall Street ended Tuesday near the day's lows: S&P 500 −1.30%, Dow Jones −1.62%, Nasdaq −0.87%, despite a strong rise in Oracle. Bitcoin held around 45 300 $: a sign of relative resilience.",
+    "The dollar index topped 106, its highest since March 2025, and a Fed official (Musalem, December 14) still expects \"a few more\" rate hikes: a headwind for Bitcoin.",
+    "ETFs: about 289 million $ of outflows on Monday, December 14 (provisional figure), including 153.9 million $ from BlackRock's fund, the third straight session of withdrawals: demand remains weak.",
+    "Fear is extreme (5 out of 100) and 71% of accounts are still betting on a rise. Near 42 250 $, 88 million $ of positions would be forcibly closed. US retail sales on Wednesday at 2:30 pm Paris time."
    ],
-   "analyse": "Bitcoin is worth 45 300 $ on Tuesday afternoon, after a low of 43 700 $ in the morning. US producer prices slowed to 5.7% year on year, but their most stable part beat expectations; the price barely reacted. Wall Street is opening slightly higher, while ETFs saw further outflows on Monday. Fear remains extreme ahead of three central banks on December 17 and 18. The most likely price in 7 days is around 44 200 $.",
-   "changement": "US producer prices did not move the price; estimate unchanged at 44 200 $.",
+   "analyse": "Bitcoin is worth 45 300 $ on Tuesday evening, almost unchanged over 24 hours. Yet Wall Street closed sharply lower (S&P 500 −1.30%), the dollar is at its highest since March 2025 and ETFs saw further outflows on Monday. Fear remains extreme ahead of US retail sales on Wednesday and three central banks on December 17 and 18. The most likely price in 7 days is around 44 200 $.",
+   "changement": "Wall Street closed sharply lower on Tuesday, but the price held near 45 300 $; estimate unchanged at 44 200 $.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest in nearly three years. The week of December 7 to 13 was its first weekly gain after nine weeks of losses. As of December 15 (45 300 $), it is still 64% below its record.",
     "Quantum risk (cause of the December 2 drop): nine developers pledged on December 3 to draft protection proposals by the end of January 2027. Rollout would take at least the rest of 2027 (CryptoQuant, December 10).",
@@ -123,14 +119,14 @@
   },
   "es": {
    "raisons": [
-    "El precio está en 45 300 $ (−2,9 % en 24 h, −4,3 % en 7 días) tras un mínimo de 43 700 $ por la mañana. Soporte en 42 300 $, resistencia en 48 200 $. Índice de fuerza en 29 sobre 100: la tendencia sigue frágil.",
-    "Precios de producción de EE. UU. de noviembre, publicados el martes: −0,1 % en el mes y 5,7 % interanual (6,3 % en octubre), pero +0,4 % sin alimentos ni energía frente al 0,2 % esperado. El precio apenas se movió.",
-    "Wall Street abrió con ligeras subidas el martes (Nasdaq +0,37 %, S&P 500 +0,14 %) tras −1,2 % el lunes. Oracle subía alrededor de un 4 % antes de la apertura tras sus resultados: un respiro para los activos de riesgo.",
-    "ETF: unos 289 millones $ de salidas el lunes 14 de diciembre (cifra provisional), tercera sesión seguida de retiradas. Strategy solo compró 500 bitcoins del 7 al 13 de diciembre: la demanda sigue débil.",
-    "El miedo es extremo (5 sobre 100) y el 71 % de las cuentas sigue apostando al alza. Por debajo del precio, 88,6 millones $ de posiciones se cerrarían a la fuerza cerca de 42 250 $. Ventas minoristas de EE. UU. el miércoles a las 14:30, hora de París."
+    "El precio está en 45 300 $ (−0,1 % en 24 h, −4,4 % en 7 días), muy por debajo de sus medias de 50 días (63 000 $) y 200 días (69 500 $). Soporte en 43 700 $, resistencia en 48 200 $: la tendencia sigue frágil.",
+    "Wall Street cerró el martes cerca de sus mínimos del día: S&P 500 −1,30 %, Dow Jones −1,62 %, Nasdaq −0,87 %, pese a la fuerte subida de Oracle. Bitcoin aguantó en torno a 45 300 $: señal de resistencia relativa.",
+    "El índice del dólar superó los 106 puntos, máximo desde marzo de 2025, y un responsable de la Fed (Musalem, 14 de diciembre) aún espera «algunas subidas» de tipos más: un freno para Bitcoin.",
+    "ETF: unos 289 millones $ de salidas el lunes 14 de diciembre (cifra provisional), 153,9 millones $ de ellos del fondo de BlackRock, tercera sesión seguida de retiradas: la demanda sigue débil.",
+    "El miedo es extremo (5 sobre 100) y el 71 % de las cuentas sigue apostando al alza. Cerca de 42 250 $, 88 millones $ en posiciones se cerrarían a la fuerza. Ventas minoristas de EE. UU. el miércoles a las 14:30, hora de París."
    ],
-   "analyse": "Bitcoin vale 45 300 $ el martes por la tarde, tras un mínimo de 43 700 $ por la mañana. Los precios de producción de EE. UU. se moderaron al 5,7 % interanual, pero su parte más estable superó lo esperado; el precio apenas reaccionó. Wall Street abre con ligeras subidas, mientras los ETF volvieron a sufrir salidas el lunes. El miedo sigue siendo extremo antes de tres bancos centrales el 17 y el 18 de diciembre. El precio más probable dentro de 7 días está en torno a 44 200 $.",
-   "changement": "Los precios de producción de EE. UU. no movieron el precio; estimación sin cambios en 44 200 $.",
+   "analyse": "Bitcoin vale 45 300 $ el martes por la noche, casi sin cambios en 24 horas. Sin embargo, Wall Street cerró con una fuerte caída (S&P 500 −1,30 %), el dólar está en su nivel más alto desde marzo de 2025 y los ETF volvieron a sufrir salidas el lunes. El miedo sigue siendo extremo antes de las ventas minoristas de EE. UU. del miércoles y de tres bancos centrales el 17 y el 18 de diciembre. El precio más probable dentro de 7 días está en torno a 44 200 $.",
+   "changement": "Wall Street cerró con una fuerte caída el martes, pero el precio aguantó cerca de 45 300 $; estimación sin cambios en 44 200 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo en casi tres años. La semana del 7 al 13 de diciembre fue su primera semana al alza tras nueve de caídas. El 15 de diciembre (45 300 $) sigue un 64 % por debajo de su récord.",
     "Riesgo cuántico (causa de la caída del 2 de diciembre): nueve desarrolladores se comprometieron el 3 de diciembre a redactar propuestas de protección antes de finales de enero de 2027. Su implantación llevaría al menos el resto de 2027 (CryptoQuant, 10 de diciembre).",
@@ -144,14 +140,14 @@
   },
   "pt": {
    "raisons": [
-    "O preço está em 45 300 $ (−2,9 % em 24 h, −4,3 % em 7 dias) depois de uma mínima de 43 700 $ pela manhã. Suporte em 42 300 $, resistência em 48 200 $. Índice de força em 29 de 100: a tendência segue frágil.",
-    "Preços ao produtor dos EUA de novembro, divulgados na terça: −0,1 % no mês e 5,7 % em doze meses (6,3 % em outubro), mas +0,4 % sem alimentos e energia, contra 0,2 % esperado. O preço quase não se mexeu.",
-    "Wall Street abriu em leve alta na terça-feira (Nasdaq +0,37 %, S&P 500 +0,14 %) depois de −1,2 % na segunda. A Oracle subia cerca de 4 % antes da abertura após seus resultados: um alívio para os ativos de risco.",
-    "ETFs: cerca de 289 milhões $ de saídas na segunda-feira, 14 de dezembro (número provisório), terceiro pregão seguido de saques. A Strategy comprou apenas 500 bitcoins de 7 a 13 de dezembro: a demanda segue fraca.",
-    "O medo é extremo (5 de 100) e 71 % das contas ainda apostam na alta. Abaixo do preço, 88,6 milhões $ em posições seriam liquidados à força perto de 42 250 $. Vendas no varejo dos EUA na quarta-feira às 14h30, horário de Paris."
+    "O preço está em 45 300 $ (−0,1 % em 24 h, −4,4 % em 7 dias), bem abaixo das médias de 50 dias (63 000 $) e de 200 dias (69 500 $). Suporte em 43 700 $, resistência em 48 200 $: a tendência segue frágil.",
+    "Wall Street fechou a terça-feira perto das mínimas do dia: S&P 500 −1,30 %, Dow Jones −1,62 %, Nasdaq −0,87 %, apesar da forte alta da Oracle. O Bitcoin se manteve perto de 45 300 $: sinal de resistência relativa.",
+    "O índice do dólar passou de 106 pontos, o maior nível desde março de 2025, e um dirigente do Fed (Musalem, 14 de dezembro) ainda espera \"mais algumas\" altas de juros: um freio para o Bitcoin.",
+    "ETFs: cerca de 289 milhões $ de saídas na segunda-feira, 14 de dezembro (número provisório), sendo 153,9 milhões $ do fundo da BlackRock, terceiro pregão seguido de saques: a demanda segue fraca.",
+    "O medo é extremo (5 de 100) e 71 % das contas ainda apostam na alta. Perto de 42 250 $, 88 milhões $ em posições seriam liquidados à força. Vendas no varejo dos EUA na quarta-feira às 14h30, horário de Paris."
    ],
-   "analyse": "O Bitcoin vale 45 300 $ na tarde de terça-feira, depois de uma mínima de 43 700 $ pela manhã. Os preços ao produtor dos EUA desaceleraram para 5,7 % em doze meses, mas sua parte mais estável superou o esperado; o preço quase não reagiu. Wall Street abre em leve alta, enquanto os ETFs tiveram novas saídas na segunda-feira. O medo continua extremo antes de três bancos centrais em 17 e 18 de dezembro. O preço mais provável em 7 dias fica em torno de 44 200 $.",
-   "changement": "Os preços ao produtor dos EUA não mexeram com o preço; estimativa mantida em 44 200 $.",
+   "analyse": "O Bitcoin vale 45 300 $ na noite de terça-feira, quase estável em 24 horas. Mesmo assim, Wall Street fechou em forte queda (S&P 500 −1,30 %), o dólar está no maior nível desde março de 2025 e os ETFs tiveram novas saídas na segunda-feira. O medo continua extremo antes das vendas no varejo dos EUA na quarta-feira e de três bancos centrais em 17 e 18 de dezembro. O preço mais provável em 7 dias fica em torno de 44 200 $.",
+   "changement": "Wall Street fechou em forte queda na terça-feira, mas o preço se manteve perto de 45 300 $; estimativa mantida em 44 200 $.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível em quase três anos. A semana de 7 a 13 de dezembro foi a primeira de alta depois de nove de queda. Em 15 de dezembro (45 300 $), segue 64 % abaixo do recorde.",
     "Risco quântico (causa da queda de 2 de dezembro): nove desenvolvedores se comprometeram em 3 de dezembro a redigir propostas de proteção até o fim de janeiro de 2027. A adoção levaria pelo menos o resto de 2027 (CryptoQuant, 10 de dezembro).",
@@ -165,14 +161,14 @@
   },
   "zh": {
    "raisons": [
-    "价格为 45 300 $（24 小时 −2.9%，7 天 −4.3%），上午曾跌至 43 700 $。支撑位在 42 300 $，阻力位在 48 200 $。强弱指数为 29（满分 100）：走势仍然脆弱。",
-    "周二公布的美国 11 月生产者价格：环比 −0.1%，同比 5.7%（10 月为 6.3%），但剔除食品和能源后上涨 0.4%，高于预期的 0.2%。价格几乎没有变动。",
-    "周二华尔街小幅高开（纳斯达克 +0.37%，标普 500 指数 +0.14%），周一曾下跌 1.2%。甲骨文公布业绩后盘前上涨约 4%：风险资产暂获喘息。",
-    "ETF：12 月 14 日周一约流出 2.89 亿 $（初步数据），为连续第三个交易日流出。Strategy 在 12 月 7 日至 13 日仅买入 500 枚比特币：需求依然疲弱。",
-    "恐慌情绪处于极端水平（5，满分 100），仍有 71% 的账户押注上涨。在现价下方，42 250 $ 附近约有 8860 万 $ 的头寸可能被强制平仓。美国零售销售将于周三巴黎时间 14:30 公布。"
+    "价格为 45 300 $（24 小时 −0.1%，7 天 −4.4%），远低于 50 日均线（63 000 $）和 200 日均线（69 500 $）。支撑位在 43 700 $，阻力位在 48 200 $：走势仍然脆弱。",
+    "周二华尔街收于当日低点附近：标普 500 指数 −1.30%，道琼斯指数 −1.62%，纳斯达克 −0.87%，尽管甲骨文大涨。比特币守在 45 300 $ 附近：显示出相对韧性。",
+    "美元指数突破 106，为 2025 年 3 月以来最高；美联储官员穆萨莱姆（12 月 14 日）仍预计还会“再加息几次”：这对比特币构成阻力。",
+    "ETF：12 月 14 日周一约流出 2.89 亿 $（初步数据），其中贝莱德旗下基金流出 1.539 亿 $，为连续第三个交易日流出：需求依然疲弱。",
+    "恐慌情绪处于极端水平（5，满分 100），仍有 71% 的账户押注上涨。在 42 250 $ 附近，约 8800 万 $ 的头寸可能被强制平仓。美国零售销售将于周三巴黎时间 14:30 公布。"
    ],
-   "analyse": "周二下午，比特币价格为 45 300 $，上午曾跌至 43 700 $。美国生产者价格同比放缓至 5.7%，但其中最稳定的部分高于预期；价格几乎没有反应。华尔街小幅高开，而 ETF 周一再度出现资金流出。在 12 月 17 日和 18 日三家央行公布决定之前，恐慌情绪仍处于极端水平。7 天后最可能的价格在 44 200 $ 左右。",
-   "changement": "美国生产者价格没有推动价格变化；预估维持在 44 200 $。",
+   "analyse": "周二晚间，比特币价格为 45 300 $，24 小时内几乎持平。然而华尔街大幅收跌（标普 500 指数 −1.30%），美元升至 2025 年 3 月以来最高，ETF 周一再度出现资金流出。在周三美国零售销售数据以及 12 月 17 日和 18 日三家央行公布决定之前，恐慌情绪仍处于极端水平。7 天后最可能的价格在 44 200 $ 左右。",
+   "changement": "周二华尔街大幅收跌，但价格守在 45 300 $ 附近；预估维持在 44 200 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为近三年来最低。12 月 7 日至 13 日当周是连跌九周后的首次周线上涨。截至 12 月 15 日（45 300 $），仍比历史纪录低 64%。",
     "量子风险（12 月 2 日下跌的起因）：九名开发者于 12 月 3 日承诺在 2027 年 1 月底前起草防护方案。落地至少需要 2027 年余下的时间（CryptoQuant，12 月 10 日）。",
