@@ -1,17 +1,17 @@
 {
- "at": 1797318532,
+ "at": 1797318550,
  "direction": "neutre",
  "prix_estime": 43400,
  "confiance": "faible",
  "raisons": [
   "Le cours est à 44 000 $ (−7,1 % sur 24 h et sur 7 jours), passé sous 45 000 $ dans la nuit. Appui à 40 800 $, le plus bas du 5 décembre ; résistance à 45 900 $. Indice de force à 27 sur 100 : cela pèse.",
   "Les Bourses d'Asie ont chuté mardi 15 décembre : Corée du Sud −4,3 %, Taïwan −2,5 %, Japon −1,1 %, sur une nouvelle vente des valeurs liées à l'IA. Le dollar monte (indice à 105,9) : cela pèse.",
-  "Environ 334 millions $ de positions à crédit ont été soldés de force en 24 heures, à 95 % des paris sur la hausse. 71 % des comptes misent encore sur la hausse et 91 millions $ seraient soldés vers 43 000 $ : la baisse peut s'accélérer.",
+  "Environ 334 millions $ de positions à crédit ont été soldés de force en 24 heures, à 95 % des paris sur la hausse. 71 % des comptes misent encore sur la hausse : la baisse peut s'accélérer.",
   "ETF : un premier décompte, sans le fonds d'ARK, donne environ 289 millions $ de sorties lundi 14 décembre, troisième séance de retraits d'affilée. Chiffre encore à confirmer par Farside : cela pèse.",
   "La peur est extrême (5 sur 100) et de gros ordres d'achat attendent : 14,3 millions $ vers 43 750 $, 31,4 millions $ vers 40 000 $ : un frein à la baisse. Prix à la production américains ce mardi à 14 h 30, heure de Paris."
  ],
- "analyse": "Le Bitcoin vaut environ 44 000 $ mardi matin, en baisse de 3 % en quatre heures et de 7,1 % en 24 heures. Les Bourses d'Asie ont chuté, la Corée du Sud de 4,3 %, et un premier décompte signale 289 millions $ de sorties des ETF lundi. La peur reste extrême, mais de gros ordres d'achat attendent vers 43 750 $ et 40 000 $, avant trois décisions de banques centrales les 17 et 18 décembre. Le prix le plus probable dans 7 jours est vers 43 400 $.",
- "changement": "Le cours a perdu 3 % en quatre heures, sous 44 000 $, avec la chute des Bourses d'Asie ; estimation abaissée à 43 400 $.",
+ "analyse": "Le Bitcoin vaut 44 000 $ mardi matin, en baisse de 3 % en quatre heures et de 7,1 % en 24 heures. Les Bourses d'Asie ont chuté, la Corée du Sud de 4,3 %, et un premier décompte signale 289 millions $ de sorties des ETF lundi. La peur reste extrême, mais de gros ordres d'achat attendent vers 43 750 $ et 40 000 $, avant trois décisions de banques centrales les 17 et 18 décembre. Le prix le plus probable dans 7 jours est vers 43 400 $.",
+ "changement": "Le cours a perdu 3 % en quatre heures avec la chute des Bourses d'Asie ; estimation abaissée à 43 400 $.",
  "sources": [
   {
    "t": "Pourquoi le Bitcoin baisse : dollar, liquidations, actions (crypto.news, 15 décembre)",
@@ -88,12 +88,12 @@
    "raisons": [
     "The price is at 44 000 $ (−7.1% in 24 h and over 7 days), having dropped below 45 000 $ overnight. Support at 40 800 $, the December 5 low; resistance at 45 900 $. Strength index at 27 out of 100: this weighs on the price.",
     "Asian stock markets fell sharply on Tuesday, December 15: South Korea −4.3%, Taiwan −2.5%, Japan −1.1%, on a fresh sell-off in AI-related shares. The dollar is rising (index at 105.9): this weighs.",
-    "About 334 million $ of leveraged positions were forcibly closed in 24 hours, 95% of them bets on a rise. 71% of accounts are still betting on a rise and 91 million $ would be closed near 43 000 $: the drop could speed up.",
+    "About 334 million $ of leveraged positions were forcibly closed in 24 hours, 95% of them bets on a rise. 71% of accounts are still betting on a rise: the drop could speed up.",
     "ETFs: a first count, without the ARK fund, shows about 289 million $ of outflows on Monday, December 14, the third straight session of withdrawals. The figure still has to be confirmed by Farside: this weighs.",
     "Fear is extreme (5 out of 100) and large buy orders are waiting: 14.3 million $ near 43 750 $, 31.4 million $ near 40 000 $: a brake on the decline. US producer prices are due this Tuesday at 2:30 pm Paris time."
    ],
-   "analyse": "Bitcoin is worth about 44 000 $ on Tuesday morning, down 3% in four hours and 7.1% in 24 hours. Asian stock markets fell sharply, South Korea by 4.3%, and a first count points to 289 million $ of ETF outflows on Monday. Fear remains extreme, but large buy orders are waiting near 43 750 $ and 40 000 $, ahead of three central bank decisions on December 17 and 18. The most likely price in 7 days is around 43 400 $.",
-   "changement": "The price lost 3% in four hours, falling below 44 000 $, as Asian stock markets dropped; estimate lowered to 43 400 $.",
+   "analyse": "Bitcoin is worth 44 000 $ on Tuesday morning, down 3% in four hours and 7.1% in 24 hours. Asian stock markets fell sharply, South Korea by 4.3%, and a first count points to 289 million $ of ETF outflows on Monday. Fear remains extreme, but large buy orders are waiting near 43 750 $ and 40 000 $, ahead of three central bank decisions on December 17 and 18. The most likely price in 7 days is around 43 400 $.",
+   "changement": "The price lost 3% in four hours as Asian stock markets dropped; estimate lowered to 43 400 $.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest in nearly three years. By December 12 (47 600 $), it had recovered 29% of that drop and was still about 62% below its October 2025 record (126 000 $).",
     "Quantum risk (cause of the December 2 drop): developers aim to draft protection proposals by the end of January 2027, and rollout would take at least the rest of 2027 (CryptoQuant, December 10). 83 companies signed a joint commitment.",
@@ -109,12 +109,12 @@
    "raisons": [
     "El precio está en 44 000 $ (−7,1 % en 24 h y en 7 días), tras caer por debajo de 45 000 $ durante la noche. Soporte en 40 800 $, el mínimo del 5 de diciembre; resistencia en 45 900 $. Índice de fuerza en 27 sobre 100: esto pesa.",
     "Las bolsas de Asia cayeron con fuerza el martes 15 de diciembre: Corea del Sur −4,3 %, Taiwán −2,5 %, Japón −1,1 %, por una nueva venta de valores ligados a la IA. El dólar sube (índice en 105,9): esto pesa.",
-    "Unos 334 millones $ de posiciones apalancadas se cerraron a la fuerza en 24 horas, el 95 % apuestas al alza. El 71 % de las cuentas sigue apostando al alza y 91 millones $ se cerrarían cerca de 43 000 $: la caída puede acelerarse.",
+    "Unos 334 millones $ de posiciones apalancadas se cerraron a la fuerza en 24 horas, el 95 % apuestas al alza. El 71 % de las cuentas sigue apostando al alza: la caída puede acelerarse.",
     "ETF: un primer recuento, sin el fondo de ARK, da unos 289 millones $ de salidas el lunes 14 de diciembre, tercera sesión seguida de retiradas. La cifra aún debe confirmarla Farside: esto pesa.",
     "El miedo es extremo (5 sobre 100) y hay grandes órdenes de compra esperando: 14,3 millones $ cerca de 43 750 $, 31,4 millones $ cerca de 40 000 $: un freno a la caída. Precios de producción de EE. UU. este martes a las 14:30, hora de París."
    ],
-   "analyse": "Bitcoin vale unos 44 000 $ el martes por la mañana, con una caída del 3 % en cuatro horas y del 7,1 % en 24 horas. Las bolsas de Asia cayeron con fuerza, Corea del Sur un 4,3 %, y un primer recuento apunta a 289 millones $ de salidas de los ETF el lunes. El miedo sigue siendo extremo, pero hay grandes órdenes de compra esperando cerca de 43 750 $ y 40 000 $, antes de tres decisiones de bancos centrales el 17 y el 18 de diciembre. El precio más probable dentro de 7 días está en torno a 43 400 $.",
-   "changement": "El precio perdió un 3 % en cuatro horas, por debajo de 44 000 $, con la caída de las bolsas de Asia; estimación rebajada a 43 400 $.",
+   "analyse": "Bitcoin vale 44 000 $ el martes por la mañana, con una caída del 3 % en cuatro horas y del 7,1 % en 24 horas. Las bolsas de Asia cayeron con fuerza, Corea del Sur un 4,3 %, y un primer recuento apunta a 289 millones $ de salidas de los ETF el lunes. El miedo sigue siendo extremo, pero hay grandes órdenes de compra esperando cerca de 43 750 $ y 40 000 $, antes de tres decisiones de bancos centrales el 17 y el 18 de diciembre. El precio más probable dentro de 7 días está en torno a 43 400 $.",
+   "changement": "El precio perdió un 3 % en cuatro horas con la caída de las bolsas de Asia; estimación rebajada a 43 400 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo en casi tres años. El 12 de diciembre (47 600 $) había recuperado el 29 % de esa caída y seguía alrededor de un 62 % por debajo de su récord de octubre de 2025 (126 000 $).",
     "Riesgo cuántico (causa de la caída del 2 de diciembre): los desarrolladores quieren tener propuestas de protección antes de finales de enero de 2027 y su implantación llevaría al menos el resto de 2027 (CryptoQuant, 10 de diciembre). 83 empresas firmaron un compromiso común.",
@@ -130,12 +130,12 @@
    "raisons": [
     "O preço está em 44 000 $ (−7,1 % em 24 h e em 7 dias), depois de cair abaixo de 45 000 $ durante a noite. Suporte em 40 800 $, a mínima de 5 de dezembro; resistência em 45 900 $. Índice de força em 27 de 100: isso pesa.",
     "As bolsas da Ásia caíram forte na terça-feira, 15 de dezembro: Coreia do Sul −4,3 %, Taiwan −2,5 %, Japão −1,1 %, com uma nova venda de ações ligadas à IA. O dólar sobe (índice em 105,9): isso pesa.",
-    "Cerca de 334 milhões $ em posições alavancadas foram liquidados à força em 24 horas, 95 % deles apostas na alta. 71 % das contas ainda apostam na alta e 91 milhões $ seriam liquidados perto de 43 000 $: a queda pode se acelerar.",
+    "Cerca de 334 milhões $ em posições alavancadas foram liquidados à força em 24 horas, 95 % deles apostas na alta. 71 % das contas ainda apostam na alta: a queda pode se acelerar.",
     "ETFs: uma primeira contagem, sem o fundo da ARK, indica cerca de 289 milhões $ de saídas na segunda-feira, 14 de dezembro, terceiro pregão seguido de saques. O número ainda precisa ser confirmado pela Farside: isso pesa.",
     "O medo é extremo (5 de 100) e grandes ordens de compra aguardam: 14,3 milhões $ perto de 43 750 $, 31,4 milhões $ perto de 40 000 $: um freio para a queda. Preços ao produtor dos EUA nesta terça às 14h30, horário de Paris."
    ],
-   "analyse": "O Bitcoin vale cerca de 44 000 $ na manhã de terça-feira, em queda de 3 % em quatro horas e de 7,1 % em 24 horas. As bolsas da Ásia caíram forte, a Coreia do Sul 4,3 %, e uma primeira contagem aponta 289 milhões $ de saídas dos ETFs na segunda-feira. O medo continua extremo, mas grandes ordens de compra aguardam perto de 43 750 $ e 40 000 $, antes de três decisões de bancos centrais em 17 e 18 de dezembro. O preço mais provável em 7 dias fica em torno de 43 400 $.",
-   "changement": "O preço perdeu 3 % em quatro horas, abaixo de 44 000 $, com a queda das bolsas da Ásia; estimativa reduzida para 43 400 $.",
+   "analyse": "O Bitcoin vale 44 000 $ na manhã de terça-feira, em queda de 3 % em quatro horas e de 7,1 % em 24 horas. As bolsas da Ásia caíram forte, a Coreia do Sul 4,3 %, e uma primeira contagem aponta 289 milhões $ de saídas dos ETFs na segunda-feira. O medo continua extremo, mas grandes ordens de compra aguardam perto de 43 750 $ e 40 000 $, antes de três decisões de bancos centrais em 17 e 18 de dezembro. O preço mais provável em 7 dias fica em torno de 43 400 $.",
+   "changement": "O preço perdeu 3 % em quatro horas com a queda das bolsas da Ásia; estimativa reduzida para 43 400 $.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível em quase três anos. Em 12 de dezembro (47 600 $), tinha recuperado 29 % dessa queda e seguia cerca de 62 % abaixo do recorde de outubro de 2025 (126 000 $).",
     "Risco quântico (causa da queda de 2 de dezembro): os desenvolvedores querem ter propostas de proteção até o fim de janeiro de 2027 e a adoção levaria pelo menos o resto de 2027 (CryptoQuant, 10 de dezembro). 83 empresas assinaram um compromisso conjunto.",
@@ -151,12 +151,12 @@
    "raisons": [
     "价格为 44 000 $（24 小时和 7 天均 −7.1%），夜间跌破 45 000 $。支撑位在 40 800 $，即 12 月 5 日的低点；阻力位在 45 900 $。强弱指数为 27（满分 100）：构成压力。",
     "12 月 15 日周二，亚洲股市大跌：韩国 −4.3%，台湾 −2.5%，日本 −1.1%，人工智能相关股票再遭抛售。美元走强（指数为 105.9）：构成压力。",
-    "24 小时内约有 3.34 亿 $ 的杠杆头寸被强制平仓，其中 95% 是押注上涨的头寸。仍有 71% 的账户押注上涨，43 000 $ 附近还有 9100 万 $ 可能被平仓：跌势可能加快。",
+    "24 小时内约有 3.34 亿 $ 的杠杆头寸被强制平仓，其中 95% 是押注上涨的头寸。仍有 71% 的账户押注上涨：跌势可能加快。",
     "ETF：一份不含 ARK 基金的初步统计显示，12 月 14 日周一约流出 2.89 亿 $，为连续第三个交易日流出。该数字仍有待 Farside 确认：构成压力。",
     "恐慌情绪处于极端水平（5，满分 100），下方有大额买单等候：43 750 $ 附近 1430 万 $，40 000 $ 附近 3140 万 $：可减缓跌势。美国生产者价格将于本周二巴黎时间 14:30 公布。"
    ],
-   "analyse": "周二上午，比特币价格约为 44 000 $，四小时内下跌 3%，24 小时下跌 7.1%。亚洲股市大跌，韩国下跌 4.3%，一份初步统计显示周一 ETF 流出 2.89 亿 $。恐慌情绪仍处于极端水平，但 43 750 $ 和 40 000 $ 附近有大额买单等候，三家央行将在 12 月 17 日和 18 日作出决定。7 天后最可能的价格在 43 400 $ 左右。",
-   "changement": "随着亚洲股市下跌，价格在四小时内下跌 3%，跌破 44 000 $；预估下调至 43 400 $。",
+   "analyse": "周二上午，比特币价格为 44 000 $，四小时内下跌 3%，24 小时下跌 7.1%。亚洲股市大跌，韩国下跌 4.3%，一份初步统计显示周一 ETF 流出 2.89 亿 $。恐慌情绪仍处于极端水平，但 43 750 $ 和 40 000 $ 附近有大额买单等候，三家央行将在 12 月 17 日和 18 日作出决定。7 天后最可能的价格在 43 400 $ 左右。",
+   "changement": "随着亚洲股市下跌，价格在四小时内下跌 3%；预估下调至 43 400 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为近三年来最低。截至 12 月 12 日（47 600 $），它已收复这轮跌幅的 29%，仍比 2025 年 10 月的纪录（126 000 $）低约 62%。",
     "量子风险（12 月 2 日下跌的起因）：开发者计划在 2027 年 1 月底前拿出防护方案，落地至少需要 2027 年余下的时间（CryptoQuant，12 月 10 日）。83 家公司签署了共同承诺。",
