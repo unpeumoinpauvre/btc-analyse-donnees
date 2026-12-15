@@ -24,8 +24,40 @@ Une tâche planifiée l'écrit toutes les 4 heures. Le site revérifie tout (for
      qu'un chiffre lu noir sur blanc dans une source datée, avec son adresse ; jamais d'estimation ni de chiffre annoncé
      comme partiel. Si rien de sûr n'est trouvé pour une séance, ne pas l'inscrire. Recopier les lignes `etf` du passage
      précédent tant qu'elles ont moins de 10 jours.
-4. Estimer où sera le cours dans 7 jours en tenant compte de tout. Le prix doit rester dans `fourchette_large_7j_70pct`.
-   Garder le même point de vue que l'analyse précédente tant que rien n'a vraiment changé.
+   - **Passage de référence (une fois par jour)** : le premier passage dont l'heure de Paris est entre 7 h et 11 h 59
+     (ou, s'il a été manqué, le premier passage dont l'analyse précédente date de plus de 24 heures). C'est lui qui fixe
+     la prévision à 7 jours. En plus des recherches ci-dessus, il fait la **grille 7 jours** (6 à 10 recherches de plus),
+     pour juger la semaine qui vient et pas seulement la séance :
+     1. Tendance de fond : variation sur 7 et 30 jours, position face aux moyennes de 50 et 200 jours, plus haut et plus
+        bas de la semaine.
+     2. ETF : somme des flux des 5 dernières séances (sens de la semaine, pas d'un seul jour) et achats ou ventes des
+        entreprises détentrices (Strategy et autres).
+     3. Chaîne Bitcoin : bitcoins envoyés vers ou retirés des plateformes d'échange, ventes des détenteurs de long terme
+        et des mineurs, prix de revient moyen du marché (« realized price ») et part des bitcoins en perte.
+     4. Liquidités : variation sur 7 jours de l'offre des stablecoins (USDT, USDC).
+     5. Produits dérivés : évolution sur la semaine du financement et des positions ouvertes, prime ou décote du marché
+        à terme CME et de Coinbase, prochaine grosse échéance d'options (date, montant, prix « max pain »), volatilité
+        attendue (DVOL).
+     6. Macro sur la semaine : tendance du dollar (DXY), du taux à 10 ans, du Nasdaq et de l'or ; le **calendrier complet
+        des 7 jours** (banques centrales, inflation, emploi, résultats d'entreprises, jours fériés et marchés fermés).
+     7. Saisonnalité : liquidité réduite (fêtes, week-end), et ce qu'a fait le cours lors de situations semblables
+        récentes, sans en faire une règle.
+     Ne retenir que des chiffres lus dans une source datée ; si un point ne donne rien de sûr, le laisser de côté.
+   - **Les autres passages** ne refont pas la grille : ils mettent à jour le commentaire avec les faits nouveaux.
+4. Prévision à 7 jours :
+   - **Au passage de référence**, estimer le cours à la date d'échéance (aujourd'hui + 7 jours) en pesant tous les
+     éléments ci-dessus ; les chiffres du moment (dont `prix_le_plus_probable_7j`) sont un élément parmi d'autres, pas la
+     réponse. Le prix doit rester dans `fourchette_large_7j_70pct`.
+   - **Aux autres passages**, recopier `prix_estime` et `direction` de l'analyse précédente. Ne les changer que si un fait
+     nouveau important tombe (décision de banque centrale, choc de marché, gros flux) ou si le cours sort de la fourchette
+     serrée à 50 % du passage de référence ; dire alors pourquoi dans `changement`.
+   - **Direction** selon l'écart entre `prix_estime` et le cours au moment de la prévision : `baissier` s'il est à au
+     moins 1,5 % sous le cours, `haussier` s'il est à au moins 1,5 % au-dessus, `neutre` entre les deux.
+   - **Confiance** : `forte` seulement si la plupart des éléments de la grille vont dans le même sens, `faible` s'ils se
+     contredisent.
+   - Le texte d'`analyse` parle de la semaine à venir (pas de la séance) et finit par la date d'échéance, par exemple
+     « Le prix le plus probable le mardi 22 décembre est vers 44 200 $. ». Les `raisons` portent d'abord sur les éléments
+     de la semaine ; l'actualité du jour n'y entre que si elle change la semaine.
 5. Écrire `analyse.json`, vérifier que c'est du JSON valide, puis `git add`, `git commit`, `git push` sur `main`.
    Rien d'autre à faire : pas de message, pas d'autre fichier, pas d'autre dépôt.
 
