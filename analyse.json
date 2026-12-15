@@ -1,48 +1,40 @@
 {
- "at": 1797318557,
+ "at": 1797332928,
  "direction": "neutre",
- "prix_estime": 43400,
+ "prix_estime": 44200,
  "confiance": "faible",
  "raisons": [
-  "Le cours est à 44 000 $ (−7,1 % sur 24 h et sur 7 jours), passé sous 45 000 $ dans la nuit. Appui à 40 800 $, le plus bas du 5 décembre ; résistance à 45 900 $. Indice de force à 27 sur 100 : cela pèse.",
-  "Les Bourses d'Asie ont chuté mardi 15 décembre : Corée du Sud −4,3 %, Taïwan −2,5 %, Japon −1,1 %, sur une nouvelle vente des valeurs liées à l'IA. Le dollar monte (indice à 105,9) : cela pèse.",
-  "Environ 334 millions $ de positions à crédit ont été soldés de force en 24 heures, à 95 % des paris sur la hausse. 71 % des comptes misent encore sur la hausse : la baisse peut s'accélérer.",
-  "ETF : un premier décompte, sans le fonds d'ARK, donne environ 289 millions $ de sorties lundi 14 décembre, troisième séance de retraits d'affilée. Chiffre encore à confirmer par Farside : cela pèse.",
-  "La peur est extrême (5 sur 100) et de gros ordres d'achat attendent : 14,3 millions $ vers 43 750 $, 31,4 millions $ vers 40 000 $ : un frein à la baisse. Prix à la production américains ce mardi à 14 h 30 (Paris)."
+  "Le cours est remonté à 45 300 $ (−3,3 % sur 24 h, −4,2 % sur 7 jours) après un creux vers 44 000 $ le matin. Appui à 42 300 $, résistance à 48 200 $. Indice de force à 29 sur 100 : la tendance reste fragile.",
+  "Wall Street a reculé lundi 14 décembre (S&P 500 −1,15 %, Nasdaq −1,18 %) et l'Europe cède 0,4 % mardi, tirée par la technologie. Les contrats à terme américains remontent d'environ 0,4 % : un répit.",
+  "ETF : environ 289 millions $ de sorties lundi 14 décembre selon The Block et SoSoValue, troisième séance de retraits d'affilée. Le tableau de Farside n'était pas encore complet : cela pèse.",
+  "Environ 729 millions $ de positions à crédit ont été soldés de force en 24 heures sur les cryptomonnaies, à 89 % des paris sur la hausse. 74 % des comptes misent encore sur la hausse : un risque.",
+  "La peur est extrême (5 sur 100). De gros ordres d'achat attendent vers 45 000 $ (15,6 millions $) et 40 000 $ (29,8 millions $), mais 17,3 millions $ de ventes sont posés à 45 250 $. Prix à la production à 14 h 30."
  ],
- "analyse": "Le Bitcoin vaut 44 000 $ mardi matin, en baisse de 3 % en quatre heures et de 7,1 % en 24 heures. Les Bourses d'Asie ont chuté, la Corée du Sud de 4,3 %, et un premier décompte signale 289 millions $ de sorties des ETF lundi. La peur reste extrême, mais de gros ordres d'achat attendent vers 43 750 $ et 40 000 $, avant trois décisions de banques centrales les 17 et 18 décembre. Le prix le plus probable dans 7 jours est vers 43 400 $.",
- "changement": "Le cours a perdu 3 % en quatre heures avec la chute des Bourses d'Asie ; estimation abaissée à 43 400 $.",
+ "analyse": "Le Bitcoin vaut 45 300 $ mardi midi, après un creux vers 44 000 $ le matin ; il perd encore 3,3 % en 24 heures. Les ETF ont subi environ 289 millions $ de sorties lundi et l'Europe recule, mais les contrats à terme américains remontent un peu. La peur reste extrême et le marché attend les prix à la production américains, puis trois banques centrales les 17 et 18 décembre. Le prix le plus probable dans 7 jours est vers 44 200 $.",
+ "changement": "Le cours a rebondi de 44 000 $ à 45 300 $ en quatre heures ; estimation relevée à 44 200 $.",
  "sources": [
   {
-   "t": "Pourquoi le Bitcoin baisse : dollar, liquidations, actions (crypto.news, 15 décembre)",
-   "u": "https://crypto.news/why-bitcoin-price-down-today-below-45000/"
+   "t": "Le Bitcoin glisse à 44 000 $, sorties des ETF (The Block, 15 décembre)",
+   "u": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
   },
   {
-   "t": "Les Bourses d'Asie chutent après le recul de Wall Street (AP, 15 décembre)",
-   "u": "https://www.boston25news.com/news/business/asian-stocks-drop/45TCOZ2AUU7GXAY6Y46XULUNYY/"
+   "t": "Liquidations de 728 millions $ sur les cryptomonnaies (CoinGape, 15 décembre)",
+   "u": "https://coingape.com/crypto-price-today-btc-crashes-back-under-45k-eth-below-1400-as-liquidations-hit-728m/"
   },
   {
-   "t": "Le Bitcoin passe sous 44 000 $ (Trending Topics, 15 décembre)",
-   "u": "https://www.trendingtopics.eu/bitcoin-below-44000-dollars-crypto-market/"
+   "t": "Les actions européennes reculent, technologie et banques pèsent (Reuters, 15 décembre)",
+   "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-lower-tech-082326480.html"
   },
   {
-   "t": "ETF Bitcoin : premier décompte du 14 décembre, sans ARK (Bloomingbit)",
-   "u": "https://en.bloomingbit.io/feed/news/126605"
-  },
-  {
-   "t": "Le Bitcoin tombe à 45 000 $ lundi soir (Bitcoin Magazine, 14 décembre)",
-   "u": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-to-45000"
-  },
-  {
-   "t": "Le Bitcoin glisse vers 44 300 $, peur extrême (The Crypto Times, 15 décembre)",
-   "u": "https://www.cryptotimes.io/2026/12/15/bitcoin-price-today-btc-slides-toward-44300-amid-extreme-fear-and-bearish-territory/"
+   "t": "Wall Street avant les prix à la production (Goodreturns, 15 décembre)",
+   "u": "https://goodreturns.in/news/us-stock-market-crash-ppi-data-dow-jones-nasdaq-sp-500-futures-drops-wall-street-tuesday-december-15-1553901.html"
   },
   {
    "t": "Flux des ETF Bitcoin (Farside Investors)",
    "u": "https://farside.co.uk/btc/"
   }
  ],
- "recherches": 6,
+ "recherches": 5,
  "fond": {
   "at": 1797174595,
   "points": [
@@ -86,14 +78,14 @@
  "i18n": {
   "en": {
    "raisons": [
-    "The price is at 44 000 $ (−7.1% in 24 h and over 7 days), having dropped below 45 000 $ overnight. Support at 40 800 $, the December 5 low; resistance at 45 900 $. Strength index at 27 out of 100: this weighs on the price.",
-    "Asian stock markets fell sharply on Tuesday, December 15: South Korea −4.3%, Taiwan −2.5%, Japan −1.1%, on a fresh sell-off in AI-related shares. The dollar is rising (index at 105.9): this weighs.",
-    "About 334 million $ of leveraged positions were forcibly closed in 24 hours, 95% of them bets on a rise. 71% of accounts are still betting on a rise: the drop could speed up.",
-    "ETFs: a first count, without the ARK fund, shows about 289 million $ of outflows on Monday, December 14, the third straight session of withdrawals. The figure still has to be confirmed by Farside: this weighs.",
-    "Fear is extreme (5 out of 100) and large buy orders are waiting: 14.3 million $ near 43 750 $, 31.4 million $ near 40 000 $: a brake on the decline. US producer prices are due this Tuesday at 2:30 pm Paris time."
+    "The price has climbed back to 45 300 $ (−3.3% in 24 h, −4.2% over 7 days) after a low near 44 000 $ in the morning. Support at 42 300 $, resistance at 48 200 $. Strength index at 29 out of 100: the trend remains fragile.",
+    "Wall Street fell on Monday, December 14 (S&P 500 −1.15%, Nasdaq −1.18%) and Europe is down 0.4% on Tuesday, dragged by technology shares. US futures are up about 0.4%: a breather.",
+    "ETFs: about 289 million $ of outflows on Monday, December 14, according to The Block and SoSoValue, the third straight session of withdrawals. Farside's table was not yet complete: this weighs.",
+    "About 729 million $ of leveraged positions were forcibly closed in 24 hours across cryptocurrencies, 89% of them bets on a rise. 74% of accounts are still betting on a rise: a risk.",
+    "Fear is extreme (5 out of 100). Large buy orders are waiting near 45 000 $ (15.6 million $) and 40 000 $ (29.8 million $), but 17.3 million $ of sell orders sit at 45 250 $. US producer prices are due at 2:30 pm Paris time."
    ],
-   "analyse": "Bitcoin is worth 44 000 $ on Tuesday morning, down 3% in four hours and 7.1% in 24 hours. Asian stock markets fell sharply, South Korea by 4.3%, and a first count points to 289 million $ of ETF outflows on Monday. Fear remains extreme, but large buy orders are waiting near 43 750 $ and 40 000 $, ahead of three central bank decisions on December 17 and 18. The most likely price in 7 days is around 43 400 $.",
-   "changement": "The price lost 3% in four hours as Asian stock markets dropped; estimate lowered to 43 400 $.",
+   "analyse": "Bitcoin is worth 45 300 $ at midday on Tuesday, after a low near 44 000 $ in the morning; it is still down 3.3% in 24 hours. ETFs saw about 289 million $ of outflows on Monday and Europe is falling, but US futures are edging up. Fear remains extreme and the market is waiting for US producer prices, then three central banks on December 17 and 18. The most likely price in 7 days is around 44 200 $.",
+   "changement": "The price rebounded from 44 000 $ to 45 300 $ in four hours; estimate raised to 44 200 $.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest in nearly three years. By December 12 (47 600 $), it had recovered 29% of that drop and was still about 62% below its October 2025 record (126 000 $).",
     "Quantum risk (cause of the December 2 drop): developers aim to draft protection proposals by the end of January 2027, and rollout would take at least the rest of 2027 (CryptoQuant, December 10). 83 companies signed a joint commitment.",
@@ -107,14 +99,14 @@
   },
   "es": {
    "raisons": [
-    "El precio está en 44 000 $ (−7,1 % en 24 h y en 7 días), tras caer por debajo de 45 000 $ durante la noche. Soporte en 40 800 $, el mínimo del 5 de diciembre; resistencia en 45 900 $. Índice de fuerza en 27 sobre 100: esto pesa.",
-    "Las bolsas de Asia cayeron con fuerza el martes 15 de diciembre: Corea del Sur −4,3 %, Taiwán −2,5 %, Japón −1,1 %, por una nueva venta de valores ligados a la IA. El dólar sube (índice en 105,9): esto pesa.",
-    "Unos 334 millones $ de posiciones apalancadas se cerraron a la fuerza en 24 horas, el 95 % apuestas al alza. El 71 % de las cuentas sigue apostando al alza: la caída puede acelerarse.",
-    "ETF: un primer recuento, sin el fondo de ARK, da unos 289 millones $ de salidas el lunes 14 de diciembre, tercera sesión seguida de retiradas. La cifra aún debe confirmarla Farside: esto pesa.",
-    "El miedo es extremo (5 sobre 100) y hay grandes órdenes de compra esperando: 14,3 millones $ cerca de 43 750 $, 31,4 millones $ cerca de 40 000 $: un freno a la caída. Precios de producción de EE. UU. este martes a las 14:30, hora de París."
+    "El precio ha vuelto a 45 300 $ (−3,3 % en 24 h, −4,2 % en 7 días) tras un mínimo cerca de 44 000 $ por la mañana. Soporte en 42 300 $, resistencia en 48 200 $. Índice de fuerza en 29 sobre 100: la tendencia sigue frágil.",
+    "Wall Street cayó el lunes 14 de diciembre (S&P 500 −1,15 %, Nasdaq −1,18 %) y Europa cede un 0,4 % el martes, arrastrada por la tecnología. Los futuros estadounidenses suben alrededor de un 0,4 %: un respiro.",
+    "ETF: unos 289 millones $ de salidas el lunes 14 de diciembre según The Block y SoSoValue, tercera sesión seguida de retiradas. La tabla de Farside aún no estaba completa: esto pesa.",
+    "Unos 729 millones $ de posiciones apalancadas se cerraron a la fuerza en 24 horas en las criptomonedas, el 89 % apuestas al alza. El 74 % de las cuentas sigue apostando al alza: un riesgo.",
+    "El miedo es extremo (5 sobre 100). Hay grandes órdenes de compra cerca de 45 000 $ (15,6 millones $) y 40 000 $ (29,8 millones $), pero 17,3 millones $ de ventas esperan en 45 250 $. Precios de producción de EE. UU. a las 14:30, hora de París."
    ],
-   "analyse": "Bitcoin vale 44 000 $ el martes por la mañana, con una caída del 3 % en cuatro horas y del 7,1 % en 24 horas. Las bolsas de Asia cayeron con fuerza, Corea del Sur un 4,3 %, y un primer recuento apunta a 289 millones $ de salidas de los ETF el lunes. El miedo sigue siendo extremo, pero hay grandes órdenes de compra esperando cerca de 43 750 $ y 40 000 $, antes de tres decisiones de bancos centrales el 17 y el 18 de diciembre. El precio más probable dentro de 7 días está en torno a 43 400 $.",
-   "changement": "El precio perdió un 3 % en cuatro horas con la caída de las bolsas de Asia; estimación rebajada a 43 400 $.",
+   "analyse": "Bitcoin vale 45 300 $ el martes a mediodía, tras un mínimo cerca de 44 000 $ por la mañana; todavía pierde un 3,3 % en 24 horas. Los ETF sufrieron unos 289 millones $ de salidas el lunes y Europa retrocede, pero los futuros estadounidenses suben un poco. El miedo sigue siendo extremo y el mercado espera los precios de producción de EE. UU. y luego a tres bancos centrales el 17 y el 18 de diciembre. El precio más probable dentro de 7 días está en torno a 44 200 $.",
+   "changement": "El precio rebotó de 44 000 $ a 45 300 $ en cuatro horas; estimación elevada a 44 200 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo en casi tres años. El 12 de diciembre (47 600 $) había recuperado el 29 % de esa caída y seguía alrededor de un 62 % por debajo de su récord de octubre de 2025 (126 000 $).",
     "Riesgo cuántico (causa de la caída del 2 de diciembre): los desarrolladores quieren tener propuestas de protección antes de finales de enero de 2027 y su implantación llevaría al menos el resto de 2027 (CryptoQuant, 10 de diciembre). 83 empresas firmaron un compromiso común.",
@@ -128,14 +120,14 @@
   },
   "pt": {
    "raisons": [
-    "O preço está em 44 000 $ (−7,1 % em 24 h e em 7 dias), depois de cair abaixo de 45 000 $ durante a noite. Suporte em 40 800 $, a mínima de 5 de dezembro; resistência em 45 900 $. Índice de força em 27 de 100: isso pesa.",
-    "As bolsas da Ásia caíram forte na terça-feira, 15 de dezembro: Coreia do Sul −4,3 %, Taiwan −2,5 %, Japão −1,1 %, com uma nova venda de ações ligadas à IA. O dólar sobe (índice em 105,9): isso pesa.",
-    "Cerca de 334 milhões $ em posições alavancadas foram liquidados à força em 24 horas, 95 % deles apostas na alta. 71 % das contas ainda apostam na alta: a queda pode se acelerar.",
-    "ETFs: uma primeira contagem, sem o fundo da ARK, indica cerca de 289 milhões $ de saídas na segunda-feira, 14 de dezembro, terceiro pregão seguido de saques. O número ainda precisa ser confirmado pela Farside: isso pesa.",
-    "O medo é extremo (5 de 100) e grandes ordens de compra aguardam: 14,3 milhões $ perto de 43 750 $, 31,4 milhões $ perto de 40 000 $: um freio para a queda. Preços ao produtor dos EUA nesta terça às 14h30, horário de Paris."
+    "O preço voltou a 45 300 $ (−3,3 % em 24 h, −4,2 % em 7 dias) depois de uma mínima perto de 44 000 $ pela manhã. Suporte em 42 300 $, resistência em 48 200 $. Índice de força em 29 de 100: a tendência segue frágil.",
+    "Wall Street caiu na segunda-feira, 14 de dezembro (S&P 500 −1,15 %, Nasdaq −1,18 %) e a Europa recua 0,4 % na terça, puxada pela tecnologia. Os futuros americanos sobem cerca de 0,4 %: um alívio.",
+    "ETFs: cerca de 289 milhões $ de saídas na segunda-feira, 14 de dezembro, segundo The Block e SoSoValue, terceiro pregão seguido de saques. A tabela da Farside ainda não estava completa: isso pesa.",
+    "Cerca de 729 milhões $ em posições alavancadas foram liquidados à força em 24 horas nas criptomoedas, 89 % deles apostas na alta. 74 % das contas ainda apostam na alta: um risco.",
+    "O medo é extremo (5 de 100). Grandes ordens de compra aguardam perto de 45 000 $ (15,6 milhões $) e 40 000 $ (29,8 milhões $), mas há 17,3 milhões $ em vendas em 45 250 $. Preços ao produtor dos EUA às 14h30, horário de Paris."
    ],
-   "analyse": "O Bitcoin vale 44 000 $ na manhã de terça-feira, em queda de 3 % em quatro horas e de 7,1 % em 24 horas. As bolsas da Ásia caíram forte, a Coreia do Sul 4,3 %, e uma primeira contagem aponta 289 milhões $ de saídas dos ETFs na segunda-feira. O medo continua extremo, mas grandes ordens de compra aguardam perto de 43 750 $ e 40 000 $, antes de três decisões de bancos centrais em 17 e 18 de dezembro. O preço mais provável em 7 dias fica em torno de 43 400 $.",
-   "changement": "O preço perdeu 3 % em quatro horas com a queda das bolsas da Ásia; estimativa reduzida para 43 400 $.",
+   "analyse": "O Bitcoin vale 45 300 $ ao meio-dia de terça-feira, depois de uma mínima perto de 44 000 $ pela manhã; ainda perde 3,3 % em 24 horas. Os ETFs tiveram cerca de 289 milhões $ de saídas na segunda-feira e a Europa recua, mas os futuros americanos sobem um pouco. O medo continua extremo e o mercado aguarda os preços ao produtor dos EUA e, depois, três bancos centrais em 17 e 18 de dezembro. O preço mais provável em 7 dias fica em torno de 44 200 $.",
+   "changement": "O preço se recuperou de 44 000 $ para 45 300 $ em quatro horas; estimativa elevada para 44 200 $.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível em quase três anos. Em 12 de dezembro (47 600 $), tinha recuperado 29 % dessa queda e seguia cerca de 62 % abaixo do recorde de outubro de 2025 (126 000 $).",
     "Risco quântico (causa da queda de 2 de dezembro): os desenvolvedores querem ter propostas de proteção até o fim de janeiro de 2027 e a adoção levaria pelo menos o resto de 2027 (CryptoQuant, 10 de dezembro). 83 empresas assinaram um compromisso conjunto.",
@@ -149,14 +141,14 @@
   },
   "zh": {
    "raisons": [
-    "价格为 44 000 $（24 小时和 7 天均 −7.1%），夜间跌破 45 000 $。支撑位在 40 800 $，即 12 月 5 日的低点；阻力位在 45 900 $。强弱指数为 27（满分 100）：构成压力。",
-    "12 月 15 日周二，亚洲股市大跌：韩国 −4.3%，台湾 −2.5%，日本 −1.1%，人工智能相关股票再遭抛售。美元走强（指数为 105.9）：构成压力。",
-    "24 小时内约有 3.34 亿 $ 的杠杆头寸被强制平仓，其中 95% 是押注上涨的头寸。仍有 71% 的账户押注上涨：跌势可能加快。",
-    "ETF：一份不含 ARK 基金的初步统计显示，12 月 14 日周一约流出 2.89 亿 $，为连续第三个交易日流出。该数字仍有待 Farside 确认：构成压力。",
-    "恐慌情绪处于极端水平（5，满分 100），下方有大额买单等候：43 750 $ 附近 1430 万 $，40 000 $ 附近 3140 万 $：可减缓跌势。美国生产者价格将于本周二巴黎时间 14:30 公布。"
+    "价格回升至 45 300 $（24 小时 −3.3%，7 天 −4.2%），上午曾跌至 44 000 $ 附近。支撑位在 42 300 $，阻力位在 48 200 $。强弱指数为 29（满分 100）：走势仍然脆弱。",
+    "12 月 14 日周一华尔街下跌（标普 500 指数 −1.15%，纳斯达克 −1.18%），周二欧洲股市受科技股拖累下跌 0.4%。美国股指期货回升约 0.4%：暂获喘息。",
+    "ETF：据 The Block 和 SoSoValue，12 月 14 日周一约流出 2.89 亿 $，为连续第三个交易日流出。Farside 的表格当时尚未填全：构成压力。",
+    "24 小时内加密货币市场约有 7.29 亿 $ 的杠杆头寸被强制平仓，其中 89% 是押注上涨的头寸。仍有 74% 的账户押注上涨：这是一个风险。",
+    "恐慌情绪处于极端水平（5，满分 100）。45 000 $ 附近（1560 万 $）和 40 000 $ 附近（2980 万 $）有大额买单等候，但 45 250 $ 处挂有 1730 万 $ 的卖单。美国生产者价格将于巴黎时间 14:30 公布。"
    ],
-   "analyse": "周二上午，比特币价格为 44 000 $，四小时内下跌 3%，24 小时下跌 7.1%。亚洲股市大跌，韩国下跌 4.3%，一份初步统计显示周一 ETF 流出 2.89 亿 $。恐慌情绪仍处于极端水平，但 43 750 $ 和 40 000 $ 附近有大额买单等候，三家央行将在 12 月 17 日和 18 日作出决定。7 天后最可能的价格在 43 400 $ 左右。",
-   "changement": "随着亚洲股市下跌，价格在四小时内下跌 3%；预估下调至 43 400 $。",
+   "analyse": "周二中午，比特币价格为 45 300 $，上午曾跌至 44 000 $ 附近；24 小时内仍下跌 3.3%。周一 ETF 约流出 2.89 亿 $，欧洲股市下跌，但美国股指期货略有回升。恐慌情绪仍处于极端水平，市场正等待美国生产者价格，以及 12 月 17 日和 18 日三家央行的决定。7 天后最可能的价格在 44 200 $ 左右。",
+   "changement": "价格在四小时内从 44 000 $ 反弹至 45 300 $；预估上调至 44 200 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为近三年来最低。截至 12 月 12 日（47 600 $），它已收复这轮跌幅的 29%，仍比 2025 年 10 月的纪录（126 000 $）低约 62%。",
     "量子风险（12 月 2 日下跌的起因）：开发者计划在 2027 年 1 月底前拿出防护方案，落地至少需要 2027 年余下的时间（CryptoQuant，12 月 10 日）。83 家公司签署了共同承诺。",
