@@ -1,51 +1,75 @@
 {
- "at": 1797332928,
+ "at": 1797347430,
  "direction": "neutre",
  "prix_estime": 44200,
  "confiance": "faible",
  "raisons": [
-  "Le cours est remonté à 45 300 $ (−3,3 % sur 24 h, −4,2 % sur 7 jours) après un creux vers 44 000 $ le matin. Appui à 42 300 $, résistance à 48 200 $. Indice de force à 29 sur 100 : la tendance reste fragile.",
-  "Wall Street a reculé lundi 14 décembre (S&P 500 −1,15 %, Nasdaq −1,18 %) et l'Europe cède 0,4 % mardi, tirée par la technologie. Les contrats à terme américains remontent d'environ 0,4 % : un répit.",
-  "ETF : environ 289 millions $ de sorties lundi 14 décembre selon The Block et SoSoValue, troisième séance de retraits d'affilée. Le tableau de Farside n'était pas encore complet : cela pèse.",
-  "Environ 729 millions $ de positions à crédit ont été soldés de force en 24 heures sur les cryptomonnaies, à 89 % des paris sur la hausse. 74 % des comptes misent encore sur la hausse : un risque.",
-  "La peur est extrême (5 sur 100). De gros ordres d'achat attendent vers 45 000 $ (15,6 millions $) et 40 000 $ (29,8 millions $), mais 17,3 millions $ de ventes sont posés à 45 250 $. Prix à la production à 14 h 30."
+  "Le cours est à 45 300 $ (−2,9 % sur 24 h, −4,3 % sur 7 jours) après un creux à 43 700 $ le matin. Appui à 42 300 $, résistance à 48 200 $. Indice de force à 29 sur 100 : la tendance reste fragile.",
+  "Prix à la production américains de novembre, publiés mardi : −0,1 % sur le mois et 5,7 % sur un an (6,3 % en octobre), mais +0,4 % hors alimentation et énergie contre 0,2 % attendu. Le cours n'a presque pas bougé.",
+  "Wall Street a ouvert en légère hausse mardi (Nasdaq +0,37 %, S&P 500 +0,14 %) après −1,2 % lundi. Oracle gagnait environ 4 % avant l'ouverture après ses résultats : un répit pour les actifs risqués.",
+  "ETF : environ 289 millions $ de sorties lundi 14 décembre (chiffre provisoire), troisième séance de retraits d'affilée. Strategy n'a acheté que 500 bitcoins du 7 au 13 décembre : la demande reste faible.",
+  "La peur est extrême (5 sur 100) et 71 % des comptes misent encore sur la hausse. Sous le cours, 88,6 millions $ de positions seraient soldés de force vers 42 250 $. Ventes au détail américaines mercredi à 14 h 30."
  ],
- "analyse": "Le Bitcoin vaut 45 300 $ mardi midi, après un creux vers 44 000 $ le matin ; il perd encore 3,3 % en 24 heures. Les ETF ont subi environ 289 millions $ de sorties lundi et l'Europe recule, mais les contrats à terme américains remontent un peu. La peur reste extrême et le marché attend les prix à la production américains, puis trois banques centrales les 17 et 18 décembre. Le prix le plus probable dans 7 jours est vers 44 200 $.",
- "changement": "Le cours a rebondi de 44 000 $ à 45 300 $ en quatre heures ; estimation relevée à 44 200 $.",
+ "analyse": "Le Bitcoin vaut 45 300 $ mardi après-midi, après un creux à 43 700 $ le matin. Les prix à la production américains ont ralenti à 5,7 % sur un an, mais leur partie la plus stable a dépassé les attentes ; le cours n'a presque pas réagi. Wall Street ouvre en légère hausse, alors que les ETF ont encore subi des sorties lundi. La peur reste extrême avant trois banques centrales les 17 et 18 décembre. Le prix le plus probable dans 7 jours est vers 44 200 $.",
+ "changement": "Les prix à la production américains n'ont pas fait bouger le cours ; estimation inchangée à 44 200 $.",
  "sources": [
   {
-   "t": "Le Bitcoin glisse à 44 000 $, sorties des ETF (The Block, 15 décembre)",
-   "u": "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411"
+   "t": "Le Bitcoin rebondit depuis 43 655 $ après les prix à la production (FinanceFeeds, 15 décembre)",
+   "u": "https://financefeeds.com/bitcoin-price-45800-tuesday-rebounds-from-43655-low-after-ppi-bull-51000-bear-41000/"
   },
   {
-   "t": "Liquidations de 728 millions $ sur les cryptomonnaies (CoinGape, 15 décembre)",
-   "u": "https://coingape.com/crypto-price-today-btc-crashes-back-under-45k-eth-below-1400-as-liquidations-hit-728m/"
+   "t": "Prix à la production américains de novembre (MLQ, 15 décembre)",
+   "u": "https://mlq.ai/news/us-producer-prices-dip-01-in-november-as-annual-rate-cools-to-57/"
   },
   {
-   "t": "Les actions européennes reculent, technologie et banques pèsent (Reuters, 15 décembre)",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-open-lower-tech-082326480.html"
+   "t": "Ouverture de Wall Street le 15 décembre (TokenPost)",
+   "u": "https://www.tokenpost.com/news/investing/75643"
   },
   {
-   "t": "Wall Street avant les prix à la production (Goodreturns, 15 décembre)",
-   "u": "https://goodreturns.in/news/us-stock-market-crash-ppi-data-dow-jones-nasdaq-sp-500-futures-drops-wall-street-tuesday-december-15-1553901.html"
+   "t": "Oracle et les marchés avant l'ouverture (24/7 Wall St., 15 décembre)",
+   "u": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/"
+  },
+  {
+   "t": "Sorties des ETF, chiffre provisoire de lundi (FinanceFeeds, 15 décembre)",
+   "u": "https://financefeeds.com/crypto-etfs-record-339-million-in-outflows-as-bitcoin-falls-below-45000/"
+  },
+  {
+   "t": "Strategy achète 500 bitcoins (The Block, 14 décembre)",
+   "u": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132"
   },
   {
    "t": "Flux des ETF Bitcoin (Farside Investors)",
-   "u": "https://farside.co.uk/btc/"
+   "u": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+  },
+  {
+   "t": "Banques centrales : le dernier acte de 2026 (Reuters, 11 décembre)",
+   "u": "https://www.globalbankingandfinance.com/take-five-2026s-last-act/"
+  },
+  {
+   "t": "Revenu des mineurs au plus bas (The Block, 11 décembre)",
+   "u": "https://theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
+  },
+  {
+   "t": "SEC et CFTC avancent leurs règles pour 2027 (Crypto Briefing)",
+   "u": "https://cryptobriefing.com/sec-cftc-advance-crypto-rules-2027"
+  },
+  {
+   "t": "Développeurs Bitcoin : projets post-quantiques d'ici janvier 2027 (ForkLog, 4 décembre)",
+   "u": "https://forklog.com/en/bitcoin-developers-to-draft-post-quantum-security-proposals-by-january-2027/"
   }
  ],
- "recherches": 5,
+ "recherches": 13,
  "fond": {
-  "at": 1797174595,
+  "at": 1797347430,
   "points": [
-   "Krach du 2 au 5 décembre 2026 : le Bitcoin est passé d'environ 58 900 $ à 40 800 $, son plus bas depuis près de trois ans. Au 12 décembre (47 600 $), il avait repris 29 % de cette chute et restait environ 62 % sous son record d'octobre 2025 (126 000 $).",
-   "Risque quantique (cause de la chute du 2 décembre) : les développeurs visent des projets de protection d'ici fin janvier 2027 et la mise en place prendrait au moins le reste de 2027 (CryptoQuant, 10 décembre). 83 entreprises ont signé un engagement commun.",
-   "La Fed a relevé ses taux à 4,00–4,25 % le 9 décembre, deuxième hausse de 2026, alors que l'inflation américaine était de 3,7 % sur un an en novembre. Le 12 décembre, les marchés de paris donnaient 74 % de chances à une nouvelle hausse fin janvier 2027.",
-   "Banques centrales : la BCE devrait porter son taux à 2,75 % le 17 décembre (troisième hausse de 2026), la Banque d'Angleterre devrait aussi relever le sien le 17, et la Banque du Japon passer à 1,50 % le 18. Le yen est tombé vers 161 pour un dollar.",
-   "Bourse américaine, semaine close le 11 décembre : S&P 500 en baisse de 3,2 %, Nasdaq de 2,5 %, sur des doutes autour du financement de l'IA et la crainte de nouvelles hausses de taux. Taux américain à 10 ans : 4,88 % ; pétrole WTI : 76,91 $ (−6,1 % le 11).",
-   "ETF Bitcoin américains : 571,3 millions $ d'entrées nettes du 7 au 11 décembre, première semaine positive après six semaines de retraits, malgré 197,2 millions $ de sorties le 11. Depuis le début de décembre, le solde reste négatif d'environ 804 millions $.",
-   "Entreprises : Strategy détient 853 000 bitcoins au coût moyen de 75 409 $, soit environ 24 milliards $ de perte latente au 6 décembre. GameStop a annoncé le 8 décembre avoir vendu tous ses bitcoins (3 858, pour 328,7 millions $) au trimestre clos fin octobre.",
-   "Mineurs : la difficulté de minage a baissé de 7,18 % le 12 décembre, cinquième baisse d'au moins 7 % en 2026, un record. Leur revenu par unité de puissance est au plus bas historique (environ 21 $) ; des mineurs vendent leurs réserves, selon JPMorgan."
+   "Krach du 2 au 5 décembre 2026 : le Bitcoin est passé de 58 900 $ à 40 800 $, son plus bas en près de trois ans. La semaine du 7 au 13 décembre a été sa première hausse après neuf semaines de baisse. Au 15 décembre (45 300 $), il est 64 % sous son record.",
+   "Risque quantique (cause de la chute du 2 décembre) : neuf développeurs se sont engagés le 3 décembre à rédiger des projets de protection d'ici fin janvier 2027. La mise en place prendrait au moins le reste de 2027 (CryptoQuant, 10 décembre).",
+   "La Fed a relevé ses taux à 4,00–4,25 % le 9 décembre, deuxième hausse de 2026, et prévoit deux hausses en 2027. Inflation américaine : 3,7 % sur un an en novembre. Le 11 décembre, les marchés voyaient 76 % de chances de hausse fin janvier 2027 (CME FedWatch).",
+   "Banques centrales : la BCE devrait porter son taux à 2,75 % le 17 décembre (troisième hausse de 2026), la Banque d'Angleterre devrait aussi relever le sien, et la Banque du Japon passer à 1,50 % le 18. Le yen se traite vers 161 pour un dollar.",
+   "Bourse américaine : S&P 500 −3,2 % et Nasdaq −2,5 % la semaine close le 11 décembre, sur des doutes autour du financement de l'IA, puis −1,2 % chacun le 14. Le taux américain à 10 ans est à 4,86 % le 15 décembre, contre 5,06 % le 1er décembre.",
+   "ETF Bitcoin américains : 571,3 millions $ d'entrées nettes du 7 au 11 décembre, première semaine positive après six semaines de retraits. Puis les sorties ont repris : 40,8 millions le 10, 197,2 millions le 11, puis environ 289 millions $ le 14 (provisoire).",
+   "Strategy détient 853 500 bitcoins au coût moyen de 75 392 $, soit environ 24,5 milliards $ de perte latente (déclaration du 14 décembre). Mineurs : leur revenu par unité de puissance est au plus bas historique (environ 21 $, Glassnode, 11 décembre).",
+   "Régulation américaine : la loi sur l'organisation du marché des cryptomonnaies (CLARITY) est bloquée au Sénat depuis le vote du 15 septembre (49 contre 50). La FDIC a fixé le 10 décembre ses règles sur les stablecoins, applicables au 18 janvier 2027."
   ]
  },
  "etf": [
@@ -78,86 +102,86 @@
  "i18n": {
   "en": {
    "raisons": [
-    "The price has climbed back to 45 300 $ (−3.3% in 24 h, −4.2% over 7 days) after a low near 44 000 $ in the morning. Support at 42 300 $, resistance at 48 200 $. Strength index at 29 out of 100: the trend remains fragile.",
-    "Wall Street fell on Monday, December 14 (S&P 500 −1.15%, Nasdaq −1.18%) and Europe is down 0.4% on Tuesday, dragged by technology shares. US futures are up about 0.4%: a breather.",
-    "ETFs: about 289 million $ of outflows on Monday, December 14, according to The Block and SoSoValue, the third straight session of withdrawals. Farside's table was not yet complete: this weighs.",
-    "About 729 million $ of leveraged positions were forcibly closed in 24 hours across cryptocurrencies, 89% of them bets on a rise. 74% of accounts are still betting on a rise: a risk.",
-    "Fear is extreme (5 out of 100). Large buy orders are waiting near 45 000 $ (15.6 million $) and 40 000 $ (29.8 million $), but 17.3 million $ of sell orders sit at 45 250 $. US producer prices are due at 2:30 pm Paris time."
+    "The price is at 45 300 $ (−2.9% in 24 h, −4.3% over 7 days) after a low of 43 700 $ in the morning. Support at 42 300 $, resistance at 48 200 $. Strength index at 29 out of 100: the trend remains fragile.",
+    "US producer prices for November, released Tuesday: −0.1% on the month and 5.7% year on year (6.3% in October), but +0.4% excluding food and energy versus 0.2% expected. The price barely moved.",
+    "Wall Street opened slightly higher on Tuesday (Nasdaq +0.37%, S&P 500 +0.14%) after −1.2% on Monday. Oracle was up about 4% before the open after its results: a breather for risk assets.",
+    "ETFs: about 289 million $ of outflows on Monday, December 14 (provisional figure), the third straight session of withdrawals. Strategy bought only 500 bitcoins from December 7 to 13: demand remains weak.",
+    "Fear is extreme (5 out of 100) and 71% of accounts are still betting on a rise. Below the price, 88.6 million $ of positions would be forcibly closed near 42 250 $. US retail sales on Wednesday at 2:30 pm Paris time."
    ],
-   "analyse": "Bitcoin is worth 45 300 $ at midday on Tuesday, after a low near 44 000 $ in the morning; it is still down 3.3% in 24 hours. ETFs saw about 289 million $ of outflows on Monday and Europe is falling, but US futures are edging up. Fear remains extreme and the market is waiting for US producer prices, then three central banks on December 17 and 18. The most likely price in 7 days is around 44 200 $.",
-   "changement": "The price rebounded from 44 000 $ to 45 300 $ in four hours; estimate raised to 44 200 $.",
+   "analyse": "Bitcoin is worth 45 300 $ on Tuesday afternoon, after a low of 43 700 $ in the morning. US producer prices slowed to 5.7% year on year, but their most stable part beat expectations; the price barely reacted. Wall Street is opening slightly higher, while ETFs saw further outflows on Monday. Fear remains extreme ahead of three central banks on December 17 and 18. The most likely price in 7 days is around 44 200 $.",
+   "changement": "US producer prices did not move the price; estimate unchanged at 44 200 $.",
    "fond": [
-    "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest in nearly three years. By December 12 (47 600 $), it had recovered 29% of that drop and was still about 62% below its October 2025 record (126 000 $).",
-    "Quantum risk (cause of the December 2 drop): developers aim to draft protection proposals by the end of January 2027, and rollout would take at least the rest of 2027 (CryptoQuant, December 10). 83 companies signed a joint commitment.",
-    "The Fed raised rates to 4.00–4.25% on December 9, its second hike of 2026, while US inflation stood at 3.7% year on year in November. On December 12, betting markets gave 74% odds of another hike in late January 2027.",
-    "Central banks: the ECB is expected to lift its rate to 2.75% on December 17 (third hike of 2026), the Bank of England is also expected to raise its rate on the 17th, and the Bank of Japan to move to 1.50% on the 18th. The yen has fallen to about 161 per dollar.",
-    "US stocks, week ended December 11: the S&P 500 fell 3.2% and the Nasdaq 2.5%, on doubts over AI financing and fears of further rate hikes. US 10-year yield: 4.88%; WTI oil: 76.91 $ (−6.1% on the 11th).",
-    "US Bitcoin ETFs: 571.3 million $ of net inflows from December 7 to 11, the first positive week after six weeks of withdrawals, despite 197.2 million $ of outflows on the 11th. Since the start of December, the balance is still negative by about 804 million $.",
-    "Companies: Strategy holds 853,000 bitcoins at an average cost of 75 409 $, about 24 billion $ of unrealized loss as of December 6. GameStop said on December 8 it had sold all its bitcoins (3,858, for 328.7 million $) in the quarter ended late October.",
-    "Miners: mining difficulty fell 7.18% on December 12, the fifth cut of at least 7% in 2026, a record. Their revenue per unit of computing power is at an all-time low (about 21 $); some miners are selling their reserves, according to JPMorgan."
+    "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest in nearly three years. The week of December 7 to 13 was its first weekly gain after nine weeks of losses. As of December 15 (45 300 $), it is still 64% below its record.",
+    "Quantum risk (cause of the December 2 drop): nine developers pledged on December 3 to draft protection proposals by the end of January 2027. Rollout would take at least the rest of 2027 (CryptoQuant, December 10).",
+    "The Fed raised rates to 4.00–4.25% on December 9, its second hike of 2026, and projects two hikes in 2027. US inflation: 3.7% year on year in November. On December 11, markets gave 76% odds of a hike in late January 2027 (CME FedWatch).",
+    "Central banks: the ECB is expected to lift its rate to 2.75% on December 17 (third hike of 2026), the Bank of England is also expected to raise its rate, and the Bank of Japan to move to 1.50% on the 18th. The yen trades near 161 per dollar.",
+    "US stocks: the S&P 500 fell 3.2% and the Nasdaq 2.5% in the week ended December 11, on doubts over AI financing, then 1.2% each on the 14th. The US 10-year yield stands at 4.86% on December 15, versus 5.06% on December 1.",
+    "US Bitcoin ETFs: 571.3 million $ of net inflows from December 7 to 11, the first positive week after six weeks of withdrawals. But outflows have resumed: 40.8 million $ on the 10th, 197.2 million $ on the 11th, then about 289 million $ on the 14th (provisional).",
+    "Strategy holds 853,500 bitcoins at an average cost of 75 392 $, about 24.5 billion $ of unrealized loss (December 14 filing). Miners: their revenue per unit of computing power is at an all-time low (about 21 $, Glassnode, December 11).",
+    "US regulation: the crypto market structure bill (CLARITY) has been stalled in the Senate since the September 15 vote (49 to 50). On December 10 the FDIC finalized its stablecoin rules, which apply from January 18, 2027."
    ]
   },
   "es": {
    "raisons": [
-    "El precio ha vuelto a 45 300 $ (−3,3 % en 24 h, −4,2 % en 7 días) tras un mínimo cerca de 44 000 $ por la mañana. Soporte en 42 300 $, resistencia en 48 200 $. Índice de fuerza en 29 sobre 100: la tendencia sigue frágil.",
-    "Wall Street cayó el lunes 14 de diciembre (S&P 500 −1,15 %, Nasdaq −1,18 %) y Europa cede un 0,4 % el martes, arrastrada por la tecnología. Los futuros estadounidenses suben alrededor de un 0,4 %: un respiro.",
-    "ETF: unos 289 millones $ de salidas el lunes 14 de diciembre según The Block y SoSoValue, tercera sesión seguida de retiradas. La tabla de Farside aún no estaba completa: esto pesa.",
-    "Unos 729 millones $ de posiciones apalancadas se cerraron a la fuerza en 24 horas en las criptomonedas, el 89 % apuestas al alza. El 74 % de las cuentas sigue apostando al alza: un riesgo.",
-    "El miedo es extremo (5 sobre 100). Hay grandes órdenes de compra cerca de 45 000 $ (15,6 millones $) y 40 000 $ (29,8 millones $), pero 17,3 millones $ de ventas esperan en 45 250 $. Precios de producción de EE. UU. a las 14:30, hora de París."
+    "El precio está en 45 300 $ (−2,9 % en 24 h, −4,3 % en 7 días) tras un mínimo de 43 700 $ por la mañana. Soporte en 42 300 $, resistencia en 48 200 $. Índice de fuerza en 29 sobre 100: la tendencia sigue frágil.",
+    "Precios de producción de EE. UU. de noviembre, publicados el martes: −0,1 % en el mes y 5,7 % interanual (6,3 % en octubre), pero +0,4 % sin alimentos ni energía frente al 0,2 % esperado. El precio apenas se movió.",
+    "Wall Street abrió con ligeras subidas el martes (Nasdaq +0,37 %, S&P 500 +0,14 %) tras −1,2 % el lunes. Oracle subía alrededor de un 4 % antes de la apertura tras sus resultados: un respiro para los activos de riesgo.",
+    "ETF: unos 289 millones $ de salidas el lunes 14 de diciembre (cifra provisional), tercera sesión seguida de retiradas. Strategy solo compró 500 bitcoins del 7 al 13 de diciembre: la demanda sigue débil.",
+    "El miedo es extremo (5 sobre 100) y el 71 % de las cuentas sigue apostando al alza. Por debajo del precio, 88,6 millones $ de posiciones se cerrarían a la fuerza cerca de 42 250 $. Ventas minoristas de EE. UU. el miércoles a las 14:30, hora de París."
    ],
-   "analyse": "Bitcoin vale 45 300 $ el martes a mediodía, tras un mínimo cerca de 44 000 $ por la mañana; todavía pierde un 3,3 % en 24 horas. Los ETF sufrieron unos 289 millones $ de salidas el lunes y Europa retrocede, pero los futuros estadounidenses suben un poco. El miedo sigue siendo extremo y el mercado espera los precios de producción de EE. UU. y luego a tres bancos centrales el 17 y el 18 de diciembre. El precio más probable dentro de 7 días está en torno a 44 200 $.",
-   "changement": "El precio rebotó de 44 000 $ a 45 300 $ en cuatro horas; estimación elevada a 44 200 $.",
+   "analyse": "Bitcoin vale 45 300 $ el martes por la tarde, tras un mínimo de 43 700 $ por la mañana. Los precios de producción de EE. UU. se moderaron al 5,7 % interanual, pero su parte más estable superó lo esperado; el precio apenas reaccionó. Wall Street abre con ligeras subidas, mientras los ETF volvieron a sufrir salidas el lunes. El miedo sigue siendo extremo antes de tres bancos centrales el 17 y el 18 de diciembre. El precio más probable dentro de 7 días está en torno a 44 200 $.",
+   "changement": "Los precios de producción de EE. UU. no movieron el precio; estimación sin cambios en 44 200 $.",
    "fond": [
-    "Desplome del 2 al 5 de diciembre de 2026: Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo en casi tres años. El 12 de diciembre (47 600 $) había recuperado el 29 % de esa caída y seguía alrededor de un 62 % por debajo de su récord de octubre de 2025 (126 000 $).",
-    "Riesgo cuántico (causa de la caída del 2 de diciembre): los desarrolladores quieren tener propuestas de protección antes de finales de enero de 2027 y su implantación llevaría al menos el resto de 2027 (CryptoQuant, 10 de diciembre). 83 empresas firmaron un compromiso común.",
-    "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre, segunda subida de 2026, con una inflación estadounidense del 3,7 % interanual en noviembre. El 12 de diciembre, los mercados de apuestas daban un 74 % de probabilidad a otra subida a finales de enero de 2027.",
-    "Bancos centrales: se espera que el BCE lleve su tipo al 2,75 % el 17 de diciembre (tercera subida de 2026), que el Banco de Inglaterra también suba el suyo el día 17 y que el Banco de Japón pase al 1,50 % el 18. El yen ha caído hasta unos 161 por dólar.",
-    "Bolsa estadounidense, semana cerrada el 11 de diciembre: el S&P 500 cayó un 3,2 % y el Nasdaq un 2,5 %, por dudas sobre la financiación de la IA y el temor a más subidas de tipos. Bono estadounidense a 10 años: 4,88 %; petróleo WTI: 76,91 $ (−6,1 % el día 11).",
-    "ETF de Bitcoin estadounidenses: 571,3 millones $ de entradas netas del 7 al 11 de diciembre, primera semana positiva tras seis semanas de retiradas, pese a 197,2 millones $ de salidas el día 11. Desde principios de diciembre, el saldo sigue negativo en unos 804 millones $.",
-    "Empresas: Strategy posee 853 000 bitcoins a un coste medio de 75 409 $, unos 24 000 millones $ de pérdida latente al 6 de diciembre. GameStop anunció el 8 de diciembre que vendió todos sus bitcoins (3 858, por 328,7 millones $) en el trimestre cerrado a finales de octubre.",
-    "Mineros: la dificultad de minado bajó un 7,18 % el 12 de diciembre, quinta bajada de al menos un 7 % en 2026, un récord. Su ingreso por unidad de potencia está en mínimos históricos (unos 21 $); algunos mineros venden sus reservas, según JPMorgan."
+    "Desplome del 2 al 5 de diciembre de 2026: Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo en casi tres años. La semana del 7 al 13 de diciembre fue su primera semana al alza tras nueve de caídas. El 15 de diciembre (45 300 $) sigue un 64 % por debajo de su récord.",
+    "Riesgo cuántico (causa de la caída del 2 de diciembre): nueve desarrolladores se comprometieron el 3 de diciembre a redactar propuestas de protección antes de finales de enero de 2027. Su implantación llevaría al menos el resto de 2027 (CryptoQuant, 10 de diciembre).",
+    "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre, segunda subida de 2026, y prevé dos subidas en 2027. Inflación de EE. UU.: 3,7 % interanual en noviembre. El 11 de diciembre, los mercados daban un 76 % de probabilidad a una subida a finales de enero de 2027 (CME FedWatch).",
+    "Bancos centrales: se espera que el BCE lleve su tipo al 2,75 % el 17 de diciembre (tercera subida de 2026), que el Banco de Inglaterra también suba el suyo y que el Banco de Japón pase al 1,50 % el 18. El yen cotiza cerca de 161 por dólar.",
+    "Bolsa estadounidense: el S&P 500 cayó un 3,2 % y el Nasdaq un 2,5 % en la semana cerrada el 11 de diciembre, por dudas sobre la financiación de la IA, y luego un 1,2 % cada uno el día 14. El bono estadounidense a 10 años está en el 4,86 % el 15 de diciembre, frente al 5,06 % del 1 de diciembre.",
+    "ETF de Bitcoin estadounidenses: 571,3 millones $ de entradas netas del 7 al 11 de diciembre, primera semana positiva tras seis semanas de retiradas. Pero las salidas han vuelto: 40,8 millones $ el día 10, 197,2 millones $ el 11 y unos 289 millones $ el 14 (provisional).",
+    "Strategy posee 853 500 bitcoins a un coste medio de 75 392 $, unos 24 500 millones $ de pérdida latente (declaración del 14 de diciembre). Mineros: su ingreso por unidad de potencia está en mínimos históricos (unos 21 $, Glassnode, 11 de diciembre).",
+    "Regulación en EE. UU.: la ley de estructura del mercado de criptomonedas (CLARITY) está bloqueada en el Senado desde la votación del 15 de septiembre (49 frente a 50). La FDIC fijó el 10 de diciembre sus normas sobre stablecoins, aplicables desde el 18 de enero de 2027."
    ]
   },
   "pt": {
    "raisons": [
-    "O preço voltou a 45 300 $ (−3,3 % em 24 h, −4,2 % em 7 dias) depois de uma mínima perto de 44 000 $ pela manhã. Suporte em 42 300 $, resistência em 48 200 $. Índice de força em 29 de 100: a tendência segue frágil.",
-    "Wall Street caiu na segunda-feira, 14 de dezembro (S&P 500 −1,15 %, Nasdaq −1,18 %) e a Europa recua 0,4 % na terça, puxada pela tecnologia. Os futuros americanos sobem cerca de 0,4 %: um alívio.",
-    "ETFs: cerca de 289 milhões $ de saídas na segunda-feira, 14 de dezembro, segundo The Block e SoSoValue, terceiro pregão seguido de saques. A tabela da Farside ainda não estava completa: isso pesa.",
-    "Cerca de 729 milhões $ em posições alavancadas foram liquidados à força em 24 horas nas criptomoedas, 89 % deles apostas na alta. 74 % das contas ainda apostam na alta: um risco.",
-    "O medo é extremo (5 de 100). Grandes ordens de compra aguardam perto de 45 000 $ (15,6 milhões $) e 40 000 $ (29,8 milhões $), mas há 17,3 milhões $ em vendas em 45 250 $. Preços ao produtor dos EUA às 14h30, horário de Paris."
+    "O preço está em 45 300 $ (−2,9 % em 24 h, −4,3 % em 7 dias) depois de uma mínima de 43 700 $ pela manhã. Suporte em 42 300 $, resistência em 48 200 $. Índice de força em 29 de 100: a tendência segue frágil.",
+    "Preços ao produtor dos EUA de novembro, divulgados na terça: −0,1 % no mês e 5,7 % em doze meses (6,3 % em outubro), mas +0,4 % sem alimentos e energia, contra 0,2 % esperado. O preço quase não se mexeu.",
+    "Wall Street abriu em leve alta na terça-feira (Nasdaq +0,37 %, S&P 500 +0,14 %) depois de −1,2 % na segunda. A Oracle subia cerca de 4 % antes da abertura após seus resultados: um alívio para os ativos de risco.",
+    "ETFs: cerca de 289 milhões $ de saídas na segunda-feira, 14 de dezembro (número provisório), terceiro pregão seguido de saques. A Strategy comprou apenas 500 bitcoins de 7 a 13 de dezembro: a demanda segue fraca.",
+    "O medo é extremo (5 de 100) e 71 % das contas ainda apostam na alta. Abaixo do preço, 88,6 milhões $ em posições seriam liquidados à força perto de 42 250 $. Vendas no varejo dos EUA na quarta-feira às 14h30, horário de Paris."
    ],
-   "analyse": "O Bitcoin vale 45 300 $ ao meio-dia de terça-feira, depois de uma mínima perto de 44 000 $ pela manhã; ainda perde 3,3 % em 24 horas. Os ETFs tiveram cerca de 289 milhões $ de saídas na segunda-feira e a Europa recua, mas os futuros americanos sobem um pouco. O medo continua extremo e o mercado aguarda os preços ao produtor dos EUA e, depois, três bancos centrais em 17 e 18 de dezembro. O preço mais provável em 7 dias fica em torno de 44 200 $.",
-   "changement": "O preço se recuperou de 44 000 $ para 45 300 $ em quatro horas; estimativa elevada para 44 200 $.",
+   "analyse": "O Bitcoin vale 45 300 $ na tarde de terça-feira, depois de uma mínima de 43 700 $ pela manhã. Os preços ao produtor dos EUA desaceleraram para 5,7 % em doze meses, mas sua parte mais estável superou o esperado; o preço quase não reagiu. Wall Street abre em leve alta, enquanto os ETFs tiveram novas saídas na segunda-feira. O medo continua extremo antes de três bancos centrais em 17 e 18 de dezembro. O preço mais provável em 7 dias fica em torno de 44 200 $.",
+   "changement": "Os preços ao produtor dos EUA não mexeram com o preço; estimativa mantida em 44 200 $.",
    "fond": [
-    "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível em quase três anos. Em 12 de dezembro (47 600 $), tinha recuperado 29 % dessa queda e seguia cerca de 62 % abaixo do recorde de outubro de 2025 (126 000 $).",
-    "Risco quântico (causa da queda de 2 de dezembro): os desenvolvedores querem ter propostas de proteção até o fim de janeiro de 2027 e a adoção levaria pelo menos o resto de 2027 (CryptoQuant, 10 de dezembro). 83 empresas assinaram um compromisso conjunto.",
-    "O Fed subiu os juros para 4,00–4,25 % em 9 de dezembro, segunda alta de 2026, com a inflação americana em 3,7 % em doze meses em novembro. Em 12 de dezembro, os mercados de apostas davam 74 % de chance de outra alta no fim de janeiro de 2027.",
-    "Bancos centrais: o BCE deve levar sua taxa a 2,75 % em 17 de dezembro (terceira alta de 2026), o Banco da Inglaterra também deve subir a sua no dia 17 e o Banco do Japão deve ir a 1,50 % no dia 18. O iene caiu para cerca de 161 por dólar.",
-    "Bolsa americana, semana encerrada em 11 de dezembro: o S&P 500 caiu 3,2 % e o Nasdaq 2,5 %, com dúvidas sobre o financiamento da IA e o temor de novas altas de juros. Título americano de 10 anos: 4,88 %; petróleo WTI: 76,91 $ (−6,1 % no dia 11).",
-    "ETFs de Bitcoin americanos: 571,3 milhões $ de entradas líquidas de 7 a 11 de dezembro, primeira semana positiva depois de seis semanas de saques, apesar de 197,2 milhões $ de saídas no dia 11. Desde o início de dezembro, o saldo segue negativo em cerca de 804 milhões $.",
-    "Empresas: a Strategy tem 853 000 bitcoins ao custo médio de 75 409 $, cerca de 24 bilhões $ de perda não realizada em 6 de dezembro. A GameStop informou em 8 de dezembro que vendeu todos os seus bitcoins (3 858, por 328,7 milhões $) no trimestre encerrado no fim de outubro.",
-    "Mineradores: a dificuldade de mineração caiu 7,18 % em 12 de dezembro, quinta queda de pelo menos 7 % em 2026, um recorde. A receita por unidade de potência está no menor nível da história (cerca de 21 $); alguns mineradores vendem suas reservas, segundo o JPMorgan."
+    "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível em quase três anos. A semana de 7 a 13 de dezembro foi a primeira de alta depois de nove de queda. Em 15 de dezembro (45 300 $), segue 64 % abaixo do recorde.",
+    "Risco quântico (causa da queda de 2 de dezembro): nove desenvolvedores se comprometeram em 3 de dezembro a redigir propostas de proteção até o fim de janeiro de 2027. A adoção levaria pelo menos o resto de 2027 (CryptoQuant, 10 de dezembro).",
+    "O Fed subiu os juros para 4,00–4,25 % em 9 de dezembro, segunda alta de 2026, e prevê duas altas em 2027. Inflação americana: 3,7 % em doze meses em novembro. Em 11 de dezembro, os mercados davam 76 % de chance de uma alta no fim de janeiro de 2027 (CME FedWatch).",
+    "Bancos centrais: o BCE deve levar sua taxa a 2,75 % em 17 de dezembro (terceira alta de 2026), o Banco da Inglaterra também deve subir a sua e o Banco do Japão deve ir a 1,50 % no dia 18. O iene é negociado perto de 161 por dólar.",
+    "Bolsa americana: o S&P 500 caiu 3,2 % e o Nasdaq 2,5 % na semana encerrada em 11 de dezembro, com dúvidas sobre o financiamento da IA, e depois 1,2 % cada no dia 14. O título americano de 10 anos está em 4,86 % em 15 de dezembro, contra 5,06 % em 1º de dezembro.",
+    "ETFs de Bitcoin americanos: 571,3 milhões $ de entradas líquidas de 7 a 11 de dezembro, primeira semana positiva depois de seis semanas de saques. Mas as saídas voltaram: 40,8 milhões $ no dia 10, 197,2 milhões $ no dia 11 e cerca de 289 milhões $ no dia 14 (provisório).",
+    "A Strategy tem 853 500 bitcoins ao custo médio de 75 392 $, cerca de 24,5 bilhões $ de perda não realizada (comunicado de 14 de dezembro). Mineradores: a receita por unidade de potência está no menor nível da história (cerca de 21 $, Glassnode, 11 de dezembro).",
+    "Regulação nos EUA: a lei de estrutura do mercado de criptomoedas (CLARITY) está travada no Senado desde a votação de 15 de setembro (49 a 50). A FDIC definiu em 10 de dezembro suas regras para stablecoins, válidas a partir de 18 de janeiro de 2027."
    ]
   },
   "zh": {
    "raisons": [
-    "价格回升至 45 300 $（24 小时 −3.3%，7 天 −4.2%），上午曾跌至 44 000 $ 附近。支撑位在 42 300 $，阻力位在 48 200 $。强弱指数为 29（满分 100）：走势仍然脆弱。",
-    "12 月 14 日周一华尔街下跌（标普 500 指数 −1.15%，纳斯达克 −1.18%），周二欧洲股市受科技股拖累下跌 0.4%。美国股指期货回升约 0.4%：暂获喘息。",
-    "ETF：据 The Block 和 SoSoValue，12 月 14 日周一约流出 2.89 亿 $，为连续第三个交易日流出。Farside 的表格当时尚未填全：构成压力。",
-    "24 小时内加密货币市场约有 7.29 亿 $ 的杠杆头寸被强制平仓，其中 89% 是押注上涨的头寸。仍有 74% 的账户押注上涨：这是一个风险。",
-    "恐慌情绪处于极端水平（5，满分 100）。45 000 $ 附近（1560 万 $）和 40 000 $ 附近（2980 万 $）有大额买单等候，但 45 250 $ 处挂有 1730 万 $ 的卖单。美国生产者价格将于巴黎时间 14:30 公布。"
+    "价格为 45 300 $（24 小时 −2.9%，7 天 −4.3%），上午曾跌至 43 700 $。支撑位在 42 300 $，阻力位在 48 200 $。强弱指数为 29（满分 100）：走势仍然脆弱。",
+    "周二公布的美国 11 月生产者价格：环比 −0.1%，同比 5.7%（10 月为 6.3%），但剔除食品和能源后上涨 0.4%，高于预期的 0.2%。价格几乎没有变动。",
+    "周二华尔街小幅高开（纳斯达克 +0.37%，标普 500 指数 +0.14%），周一曾下跌 1.2%。甲骨文公布业绩后盘前上涨约 4%：风险资产暂获喘息。",
+    "ETF：12 月 14 日周一约流出 2.89 亿 $（初步数据），为连续第三个交易日流出。Strategy 在 12 月 7 日至 13 日仅买入 500 枚比特币：需求依然疲弱。",
+    "恐慌情绪处于极端水平（5，满分 100），仍有 71% 的账户押注上涨。在现价下方，42 250 $ 附近约有 8860 万 $ 的头寸可能被强制平仓。美国零售销售将于周三巴黎时间 14:30 公布。"
    ],
-   "analyse": "周二中午，比特币价格为 45 300 $，上午曾跌至 44 000 $ 附近；24 小时内仍下跌 3.3%。周一 ETF 约流出 2.89 亿 $，欧洲股市下跌，但美国股指期货略有回升。恐慌情绪仍处于极端水平，市场正等待美国生产者价格，以及 12 月 17 日和 18 日三家央行的决定。7 天后最可能的价格在 44 200 $ 左右。",
-   "changement": "价格在四小时内从 44 000 $ 反弹至 45 300 $；预估上调至 44 200 $。",
+   "analyse": "周二下午，比特币价格为 45 300 $，上午曾跌至 43 700 $。美国生产者价格同比放缓至 5.7%，但其中最稳定的部分高于预期；价格几乎没有反应。华尔街小幅高开，而 ETF 周一再度出现资金流出。在 12 月 17 日和 18 日三家央行公布决定之前，恐慌情绪仍处于极端水平。7 天后最可能的价格在 44 200 $ 左右。",
+   "changement": "美国生产者价格没有推动价格变化；预估维持在 44 200 $。",
    "fond": [
-    "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为近三年来最低。截至 12 月 12 日（47 600 $），它已收复这轮跌幅的 29%，仍比 2025 年 10 月的纪录（126 000 $）低约 62%。",
-    "量子风险（12 月 2 日下跌的起因）：开发者计划在 2027 年 1 月底前拿出防护方案，落地至少需要 2027 年余下的时间（CryptoQuant，12 月 10 日）。83 家公司签署了共同承诺。",
-    "美联储 12 月 9 日将利率上调至 4.00–4.25%，为 2026 年第二次加息，而美国 11 月通胀同比为 3.7%。12 月 12 日，押注市场认为 2027 年 1 月底再次加息的概率为 74%。",
-    "各国央行：欧洲央行预计 12 月 17 日将利率升至 2.75%（2026 年第三次加息），英国央行预计也将在 17 日加息，日本央行预计 18 日升至 1.50%。日元已跌至约 161 兑 1 美元。",
-    "美国股市，截至 12 月 11 日当周：标普 500 指数下跌 3.2%，纳斯达克下跌 2.5%，原因是对人工智能融资的疑虑和对进一步加息的担忧。美国 10 年期国债收益率：4.88%；WTI 原油：76.91 $（11 日 −6.1%）。",
-    "美国比特币 ETF：12 月 7 日至 11 日净流入 571.3 百万 $，是连续六周流出后的首个正流入周，尽管 11 日流出 197.2 百万 $。12 月以来累计仍为净流出约 804 百万 $。",
-    "企业：Strategy 持有 853 000 枚比特币，平均成本 75 409 $，截至 12 月 6 日浮亏约 240 亿 $。GameStop 于 12 月 8 日披露，已在截至 10 月底的季度卖出全部比特币（3 858 枚，共 328.7 百万 $）。",
-    "矿工：挖矿难度在 12 月 12 日下降 7.18%，为 2026 年第五次至少 7% 的下调，创下纪录。单位算力收入处于历史最低（约 21 $）；据摩根大通称，部分矿工正在出售储备。"
+    "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为近三年来最低。12 月 7 日至 13 日当周是连跌九周后的首次周线上涨。截至 12 月 15 日（45 300 $），仍比历史纪录低 64%。",
+    "量子风险（12 月 2 日下跌的起因）：九名开发者于 12 月 3 日承诺在 2027 年 1 月底前起草防护方案。落地至少需要 2027 年余下的时间（CryptoQuant，12 月 10 日）。",
+    "美联储 12 月 9 日将利率上调至 4.00–4.25%，为 2026 年第二次加息，并预计 2027 年再加息两次。美国 11 月通胀同比为 3.7%。12 月 11 日，市场认为 2027 年 1 月底加息的概率为 76%（CME FedWatch）。",
+    "各国央行：欧洲央行预计 12 月 17 日将利率升至 2.75%（2026 年第三次加息），英国央行预计也将加息，日本央行预计 18 日升至 1.50%。日元汇率在 161 兑 1 美元附近。",
+    "美国股市：截至 12 月 11 日当周，标普 500 指数下跌 3.2%，纳斯达克下跌 2.5%，原因是对人工智能融资的疑虑；14 日两者又各跌 1.2%。12 月 15 日美国 10 年期国债收益率为 4.86%，12 月 1 日为 5.06%。",
+    "美国比特币 ETF：12 月 7 日至 11 日净流入 5.713 亿 $，是连续六周流出后的首个正流入周。但资金再度流出：10 日流出 4080 万 $，11 日流出 1.972 亿 $，14 日约流出 2.89 亿 $（初步数据）。",
+    "Strategy 持有 853 500 枚比特币，平均成本 75 392 $，浮亏约 245 亿 $（12 月 14 日申报文件）。矿工：单位算力收入处于历史最低（约 21 $，Glassnode，12 月 11 日）。",
+    "美国监管：加密货币市场结构法案（CLARITY）自 9 月 15 日表决（49 票对 50 票）以来在参议院受阻。联邦存款保险公司（FDIC）于 12 月 10 日敲定稳定币规则，自 2027 年 1 月 18 日起适用。"
    ]
   }
  }
