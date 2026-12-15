@@ -1,6 +1,6 @@
 {
- "at": 1797373409,
- "direction": "neutre",
+ "at": 1797374542,
+ "direction": "baissier",
  "prix_estime": 44200,
  "confiance": "faible",
  "raisons": [
@@ -10,8 +10,8 @@
   "ETF : environ 289 millions $ de sorties lundi 14 décembre (chiffre provisoire), dont 153,9 millions pour celui de BlackRock, troisième séance de retraits d'affilée : la demande reste faible.",
   "La peur est extrême (5 sur 100) et 71 % des comptes misent encore sur la hausse. Vers 42 250 $, 88 millions $ de positions seraient soldées de force. Ventes au détail américaines mercredi à 14 h 30."
  ],
- "analyse": "Le Bitcoin vaut 45 300 $ mardi soir, presque inchangé sur 24 heures. Wall Street a pourtant fini en net recul (S&P 500 −1,30 %), le dollar est au plus haut depuis mars 2025 et les ETF ont encore subi des sorties lundi. La peur reste extrême avant les ventes au détail américaines mercredi et trois banques centrales les 17 et 18 décembre. Le prix le plus probable dans 7 jours est vers 44 200 $.",
- "changement": "Wall Street a fini en net recul mardi, mais le cours a tenu vers 45 300 $ ; estimation inchangée à 44 200 $.",
+ "analyse": "Le Bitcoin vaut 45 300 $ mardi soir, presque inchangé sur 24 heures. Wall Street a pourtant fini en net recul (S&P 500 −1,30 %), le dollar est au plus haut depuis mars 2025 et les ETF ont encore subi des sorties lundi. La peur reste extrême avant les ventes au détail américaines mercredi et trois banques centrales les 17 et 18 décembre. Le biais reste à la baisse : le prix le plus probable dans 7 jours est vers 44 200 $.",
+ "changement": "Direction passée à baissier : le cours recule depuis une semaine et l'estimation reste sous le prix actuel, à 44 200 $.",
  "sources": [
   {
    "t": "Wall Street recule, le Dow efface ses gains de 2026 (investingLive, 15 décembre)",
@@ -104,8 +104,8 @@
     "ETFs: about 289 million $ of outflows on Monday, December 14 (provisional figure), including 153.9 million $ from BlackRock's fund, the third straight session of withdrawals: demand remains weak.",
     "Fear is extreme (5 out of 100) and 71% of accounts are still betting on a rise. Near 42 250 $, 88 million $ of positions would be forcibly closed. US retail sales on Wednesday at 2:30 pm Paris time."
    ],
-   "analyse": "Bitcoin is worth 45 300 $ on Tuesday evening, almost unchanged over 24 hours. Yet Wall Street closed sharply lower (S&P 500 −1.30%), the dollar is at its highest since March 2025 and ETFs saw further outflows on Monday. Fear remains extreme ahead of US retail sales on Wednesday and three central banks on December 17 and 18. The most likely price in 7 days is around 44 200 $.",
-   "changement": "Wall Street closed sharply lower on Tuesday, but the price held near 45 300 $; estimate unchanged at 44 200 $.",
+   "analyse": "Bitcoin is worth 45 300 $ on Tuesday evening, almost unchanged over 24 hours. Yet Wall Street closed sharply lower (S&P 500 −1.30%), the dollar is at its highest since March 2025 and ETFs saw further outflows on Monday. Fear remains extreme ahead of US retail sales on Wednesday and three central banks on December 17 and 18. The bias remains downward: the most likely price in 7 days is around 44 200 $.",
+   "changement": "Direction changed to bearish: the price has been falling for a week and the estimate stays below the current price, at 44 200 $.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest in nearly three years. The week of December 7 to 13 was its first weekly gain after nine weeks of losses. As of December 15 (45 300 $), it is still 64% below its record.",
     "Quantum risk (cause of the December 2 drop): nine developers pledged on December 3 to draft protection proposals by the end of January 2027. Rollout would take at least the rest of 2027 (CryptoQuant, December 10).",
@@ -125,8 +125,8 @@
     "ETF: unos 289 millones $ de salidas el lunes 14 de diciembre (cifra provisional), 153,9 millones $ de ellos del fondo de BlackRock, tercera sesión seguida de retiradas: la demanda sigue débil.",
     "El miedo es extremo (5 sobre 100) y el 71 % de las cuentas sigue apostando al alza. Cerca de 42 250 $, 88 millones $ en posiciones se cerrarían a la fuerza. Ventas minoristas de EE. UU. el miércoles a las 14:30, hora de París."
    ],
-   "analyse": "Bitcoin vale 45 300 $ el martes por la noche, casi sin cambios en 24 horas. Sin embargo, Wall Street cerró con una fuerte caída (S&P 500 −1,30 %), el dólar está en su nivel más alto desde marzo de 2025 y los ETF volvieron a sufrir salidas el lunes. El miedo sigue siendo extremo antes de las ventas minoristas de EE. UU. del miércoles y de tres bancos centrales el 17 y el 18 de diciembre. El precio más probable dentro de 7 días está en torno a 44 200 $.",
-   "changement": "Wall Street cerró con una fuerte caída el martes, pero el precio aguantó cerca de 45 300 $; estimación sin cambios en 44 200 $.",
+   "analyse": "Bitcoin vale 45 300 $ el martes por la noche, casi sin cambios en 24 horas. Sin embargo, Wall Street cerró con una fuerte caída (S&P 500 −1,30 %), el dólar está en su nivel más alto desde marzo de 2025 y los ETF volvieron a sufrir salidas el lunes. El miedo sigue siendo extremo antes de las ventas minoristas de EE. UU. del miércoles y de tres bancos centrales el 17 y el 18 de diciembre. El sesgo sigue siendo bajista: el precio más probable dentro de 7 días está en torno a 44 200 $.",
+   "changement": "Dirección cambiada a bajista: el precio lleva una semana cayendo y la estimación sigue por debajo del precio actual, en 44 200 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo en casi tres años. La semana del 7 al 13 de diciembre fue su primera semana al alza tras nueve de caídas. El 15 de diciembre (45 300 $) sigue un 64 % por debajo de su récord.",
     "Riesgo cuántico (causa de la caída del 2 de diciembre): nueve desarrolladores se comprometieron el 3 de diciembre a redactar propuestas de protección antes de finales de enero de 2027. Su implantación llevaría al menos el resto de 2027 (CryptoQuant, 10 de diciembre).",
@@ -146,8 +146,8 @@
     "ETFs: cerca de 289 milhões $ de saídas na segunda-feira, 14 de dezembro (número provisório), sendo 153,9 milhões $ do fundo da BlackRock, terceiro pregão seguido de saques: a demanda segue fraca.",
     "O medo é extremo (5 de 100) e 71 % das contas ainda apostam na alta. Perto de 42 250 $, 88 milhões $ em posições seriam liquidados à força. Vendas no varejo dos EUA na quarta-feira às 14h30, horário de Paris."
    ],
-   "analyse": "O Bitcoin vale 45 300 $ na noite de terça-feira, quase estável em 24 horas. Mesmo assim, Wall Street fechou em forte queda (S&P 500 −1,30 %), o dólar está no maior nível desde março de 2025 e os ETFs tiveram novas saídas na segunda-feira. O medo continua extremo antes das vendas no varejo dos EUA na quarta-feira e de três bancos centrais em 17 e 18 de dezembro. O preço mais provável em 7 dias fica em torno de 44 200 $.",
-   "changement": "Wall Street fechou em forte queda na terça-feira, mas o preço se manteve perto de 45 300 $; estimativa mantida em 44 200 $.",
+   "analyse": "O Bitcoin vale 45 300 $ na noite de terça-feira, quase estável em 24 horas. Mesmo assim, Wall Street fechou em forte queda (S&P 500 −1,30 %), o dólar está no maior nível desde março de 2025 e os ETFs tiveram novas saídas na segunda-feira. O medo continua extremo antes das vendas no varejo dos EUA na quarta-feira e de três bancos centrais em 17 e 18 de dezembro. O viés segue de baixa: o preço mais provável em 7 dias fica em torno de 44 200 $.",
+   "changement": "Direção alterada para baixista: o preço cai há uma semana e a estimativa segue abaixo do preço atual, em 44 200 $.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível em quase três anos. A semana de 7 a 13 de dezembro foi a primeira de alta depois de nove de queda. Em 15 de dezembro (45 300 $), segue 64 % abaixo do recorde.",
     "Risco quântico (causa da queda de 2 de dezembro): nove desenvolvedores se comprometeram em 3 de dezembro a redigir propostas de proteção até o fim de janeiro de 2027. A adoção levaria pelo menos o resto de 2027 (CryptoQuant, 10 de dezembro).",
@@ -167,8 +167,8 @@
     "ETF：12 月 14 日周一约流出 2.89 亿 $（初步数据），其中贝莱德旗下基金流出 1.539 亿 $，为连续第三个交易日流出：需求依然疲弱。",
     "恐慌情绪处于极端水平（5，满分 100），仍有 71% 的账户押注上涨。在 42 250 $ 附近，约 8800 万 $ 的头寸可能被强制平仓。美国零售销售将于周三巴黎时间 14:30 公布。"
    ],
-   "analyse": "周二晚间，比特币价格为 45 300 $，24 小时内几乎持平。然而华尔街大幅收跌（标普 500 指数 −1.30%），美元升至 2025 年 3 月以来最高，ETF 周一再度出现资金流出。在周三美国零售销售数据以及 12 月 17 日和 18 日三家央行公布决定之前，恐慌情绪仍处于极端水平。7 天后最可能的价格在 44 200 $ 左右。",
-   "changement": "周二华尔街大幅收跌，但价格守在 45 300 $ 附近；预估维持在 44 200 $。",
+   "analyse": "周二晚间，比特币价格为 45 300 $，24 小时内几乎持平。然而华尔街大幅收跌（标普 500 指数 −1.30%），美元升至 2025 年 3 月以来最高，ETF 周一再度出现资金流出。在周三美国零售销售数据以及 12 月 17 日和 18 日三家央行公布决定之前，恐慌情绪仍处于极端水平。整体仍偏向下跌：7 天后最可能的价格在 44 200 $ 左右。",
+   "changement": "方向调整为看跌：价格已连续一周下跌，预估仍低于当前价格，为 44 200 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为近三年来最低。12 月 7 日至 13 日当周是连跌九周后的首次周线上涨。截至 12 月 15 日（45 300 $），仍比历史纪录低 64%。",
     "量子风险（12 月 2 日下跌的起因）：九名开发者于 12 月 3 日承诺在 2027 年 1 月底前起草防护方案。落地至少需要 2027 年余下的时间（CryptoQuant，12 月 10 日）。",
