@@ -1,18 +1,30 @@
 {
- "at": 1797403224,
+ "at": 1797455566,
  "direction": "baissier",
  "prix_estime": 43400,
  "confiance": "moyenne",
  "raisons": [
-  "Le cours est à 44 400 $ (−11,9 % sur 7 jours, environ −25 % depuis fin novembre), loin sous ses moyennes de 50 jours (62 300 $) et de 200 jours (69 300 $). La pente de fond reste baissière.",
-  "ETF : quatre séances de sorties d'affilée, dont 293 millions $ le 14 décembre et 251 millions $ le 15. Sur cinq séances, le solde atteint environ −605 millions $ : la demande des fonds pèse.",
-  "Metaplanet a envoyé 8 410 bitcoins vers Coinbase Prime en 18 heures (16 décembre) après avoir évoqué la vente de 15 % de ses réserves, quand Strategy n'achète que 500 bitcoins par semaine : un poids.",
-  "Le dollar est vers 106 points, au plus haut depuis mars 2025. La Banque d'Angleterre et la BCE devraient relever leurs taux le 17 décembre, le Japon le 18 : un frein pour les actifs à risque.",
-  "Le cours est 12 % sous le prix de revient moyen du marché (environ 51 000 $, Glassnode) et la peur est extrême (6 sur 100) : des rebonds restent possibles, même si 72 % des comptes parient déjà sur la hausse."
+  "Le cours est vers 43 800 $ (−13 % sur 7 jours), loin sous ses moyennes de 50 jours (62 300 $) et de 200 jours (69 300 $). Il est descendu à 42 500 $ le 16 décembre : la pente reste baissière.",
+  "ETF : quatre séances de sorties d'affilée, environ 778 millions $ depuis le 10 décembre, dont 251 millions $ le 15. La demande des fonds pèse sur la semaine.",
+  "Le dollar est à 106,3 points, au plus haut depuis mars 2025, et les marchés voient 81 % de chances d'une nouvelle hausse de la Fed en janvier. BCE et Banque d'Angleterre décident le 17, le Japon le 18 : un frein.",
+  "60,7 % des bitcoins sont détenus à perte, un record sur onze ans (K33), et le cours est 14 % sous le prix de revient moyen (51 000 $). Les ventes possibles d'entreprises détentrices, dont Metaplanet, pèsent.",
+  "Peur extrême (6 sur 100) et RSI à 27 : des rebonds rapides restent possibles, mais 76 % des comptes parient déjà sur la hausse et environ 114 millions $ de ventes forcées sont estimées vers 42 250 $."
  ],
- "analyse": "Le Bitcoin vaut 44 400 $ après une semaine de baisse de près de 12 %. Pour les sept prochains jours, les sorties des ETF, les transferts de Metaplanet vers une plateforme et un dollar au plus haut depuis mars 2025 pèsent davantage que la peur extrême, qui peut provoquer des rebonds. Les hausses de taux des 17 et 18 décembre, l'inflation américaine publiée le 23 et la liquidité réduite de Noël ajoutent du risque. Le prix le plus probable le mercredi 23 décembre est vers 43 400 $.",
- "changement": "Estimation abaissée de 44 200 $ à 43 400 $ : quatrième séance de sorties des ETF et transferts de Metaplanet vers Coinbase Prime.",
+ "analyse": "Le Bitcoin vaut environ 43 800 $ après un creux à 42 500 $ le 16 décembre. Pour la semaine à venir, les sorties des ETF, un dollar au plus haut depuis mars 2025 et un record de bitcoins détenus à perte pèsent davantage que la peur extrême, qui peut provoquer des rebonds. Les hausses de taux des 17 et 18, l'inflation américaine du 23 et la liquidité réduite de Noël ajoutent du risque. Le prix le plus probable le mercredi 23 décembre est vers 43 400 $.",
+ "changement": "Estimation maintenue à 43 400 $ : le creux de 42 500 $ du 16 décembre est resté dans la fourchette prévue.",
  "sources": [
+  {
+   "t": "Bitcoin au plus bas depuis le 5 décembre (Bitcoin Magazine, 16 décembre)",
+   "u": "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000"
+  },
+  {
+   "t": "Bitcoin sous 43 000 $, 778 millions $ de sorties des ETF (DipProfit, 16 décembre)",
+   "u": "https://www.dipprofit.com/bitcoin-below-43000-etf-outflows/"
+  },
+  {
+   "t": "60,7 % des bitcoins en perte (QUE.com, 16 décembre)",
+   "u": "https://que.com/bitcoin-fell-below-43000-three-of-every-five-coins-are-now-underwater/"
+  },
   {
    "t": "Sorties des ETF le 15 décembre : 251 millions $ (Phemex, 16 décembre)",
    "u": "https://phemex.com/news/article/bitcoin-spot-etfs-bleed-251m-as-outflow-streak-hits-four-days-ibit-leads-losses-106763"
@@ -22,59 +34,27 @@
    "u": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-lose-293m-erasing-over-half-last-weeks-inflows/"
   },
   {
-   "t": "Metaplanet et Trump Media transfèrent des bitcoins, cours sous le prix de revient (CoinTurk, 16 décembre)",
+   "t": "Banque d'Angleterre, BCE et Banque du Japon : hausses attendues (BabyPips, 14 décembre)",
+   "u": "https://www.babypips.com/news/headline-boe-ecb-boj-decide-three-hikes-fed-edge-2026-12-14"
+  },
+  {
+   "t": "Metaplanet et Trump Media transfèrent des bitcoins (CoinTurk, 16 décembre)",
    "u": "https://en.coin-turk.com/bitcoin-falls-below-realized-price-as-metaplanet-and-trump-media-transfer-414-million/"
   },
   {
-   "t": "Gros transferts et pièces anciennes en mouvement (Coin Gabbar, 16 décembre)",
-   "u": "https://www.coingabbar.com/en/crypto-news-dec-16-market-update-big-money-moves-today"
-  },
-  {
-   "t": "Entrées sur Binance liées à des pertes (NewsBTC, 16 décembre)",
-   "u": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-binance-loss-inflows/"
-  },
-  {
-   "t": "Wall Street le 15 décembre : le Dow efface ses gains de 2026 (Eurasia Business News)",
-   "u": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
-  },
-  {
-   "t": "BCE, Banque d'Angleterre et Banque du Japon : hausses attendues (Pomegra)",
-   "u": "https://pomegra.io/news/ecb-policy-rate-boe-ecb-and-boj-hikes-due-this-week"
+   "t": "Échéance d'options du 25 décembre (Crypto Briefing, 11 décembre)",
+   "u": "https://cryptobriefing.com/coinbase-bitcoin-options-december-25-expiry/"
   },
   {
    "t": "Calendrier du 21 au 27 décembre (LiteFinance)",
    "u": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
   },
   {
-   "t": "Strategy : 500 bitcoins achetés du 7 au 13 décembre (SEC, 14 décembre)",
-   "u": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526495265/mstr-20261214.htm"
-  },
-  {
-   "t": "Échéance d'options de Noël (Bitcoin.com News, 13 décembre)",
-   "u": "https://news.bitcoin.com/market-updates/bitcoin-faces-a-12b-christmas-options-expiry-as-traders-turn-defensive/"
-  },
-  {
-   "t": "Effet de levier et liquidations (crypto.news, 15 décembre)",
-   "u": "https://crypto.news/bitcoin-open-interest-deleveraging-liquidation-risks/"
-  },
-  {
-   "t": "Offre de stablecoins : +0,89 % sur la semaine (StablecoinInsider, 14 décembre)",
-   "u": "https://stablecoininsider.org/stablecoin-supply-snapshot-2026-12-14/"
-  },
-  {
-   "t": "Bitcoin sous son prix de revient moyen (The Crypto Basic, 14 décembre)",
-   "u": "https://thecryptobasic.com/2026/12/14/bitcoin-falls-6-7-below-realized-price-as-historical-halving-pattern-returns/"
-  },
-  {
-   "t": "Réserves des plateformes au plus bas (CryptoQuant, 10 décembre)",
-   "u": "https://cryptoquant.com/insights/quicktake/6b1a69862c868f55047502df-What-stands-out-in-the-December-drop-in-BTC-exchange-reserves"
-  },
-  {
    "t": "Flux des ETF Bitcoin (Farside Investors)",
    "u": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
   }
  ],
- "recherches": 25,
+ "recherches": 11,
  "fond": {
   "at": 1797347430,
   "points": [
@@ -127,15 +107,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth 44 400 $ after a week in which it fell nearly 12%. Over the next seven days, ETF outflows, Metaplanet's transfers to an exchange and a dollar at its highest since March 2025 outweigh extreme fear, which can still trigger rebounds. The rate hikes of December 17 and 18, US inflation data on the 23rd and thin Christmas liquidity add risk. The most likely price on Wednesday, December 23 is around 43 400 $.",
+   "analyse": "Bitcoin is worth about 43 800 $ after a low of 42 500 $ on December 16. For the week ahead, ETF outflows, a dollar at its highest since March 2025 and a record share of coins held at a loss outweigh extreme fear, which can trigger rebounds. The rate hikes of the 17th and 18th, US inflation data on the 23rd and thin Christmas liquidity add risk. The most likely price on Wednesday, December 23 is around 43 400 $.",
    "raisons": [
-    "The price is at 44 400 $ (−11.9% over 7 days, about −25% since late November), far below its 50-day (62 300 $) and 200-day (69 300 $) averages. The underlying slope remains bearish.",
-    "ETFs: four straight sessions of outflows, including 293 million $ on December 14 and 251 million $ on the 15th. Over five sessions, the balance is about −605 million $: fund demand is a drag.",
-    "Metaplanet sent 8,410 bitcoins to Coinbase Prime within 18 hours (December 16) after floating the sale of 15% of its holdings, while Strategy is buying only 500 bitcoins a week: a weight on the price.",
-    "The dollar index is near 106, its highest since March 2025. The Bank of England and the ECB are expected to raise rates on December 17, and Japan on the 18th: a headwind for risk assets.",
-    "The price is 12% below the market's average cost basis (about 51 000 $, Glassnode) and fear is extreme (6 out of 100): rebounds remain possible, even though 72% of accounts are already betting on a rise."
+    "The price is around 43 800 $ (−13% over 7 days), far below its 50-day (62 300 $) and 200-day (69 300 $) averages. It fell to 42 500 $ on December 16: the trend remains downward.",
+    "ETFs: four straight sessions of outflows, about 778 million $ since December 10, including 251 million $ on the 15th. Weak fund demand weighs on the week.",
+    "The dollar index is at 106.3, its highest since March 2025, and markets see an 81% chance of another Fed hike in January. The ECB and Bank of England decide on the 17th, Japan on the 18th: a headwind.",
+    "60.7% of bitcoins are held at a loss, an eleven-year record (K33), and the price is 14% below the market's average cost basis (51 000 $). Possible sales by corporate holders, including Metaplanet, weigh.",
+    "Extreme fear (6 out of 100) and an RSI of 27: quick rebounds remain possible, but 76% of accounts are already betting on a rise and about 114 million $ of forced selling is estimated near 42 250 $."
    ],
-   "changement": "Estimate lowered from 44 200 $ to 43 400 $: a fourth session of ETF outflows and Metaplanet's transfers to Coinbase Prime.",
+   "changement": "Estimate kept at 43 400 $: the 42 500 $ low of December 16 stayed within the expected range.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from about 58 900 $ to 40 800 $, its lowest in nearly three years. The week of December 7 to 13 was its first weekly gain after nine weeks of losses. As of December 15 (45 300 $), it is still 64% below its record.",
     "Quantum risk (cause of the December 2 drop): nine developers pledged on December 3 to draft protection proposals by the end of January 2027. Rollout would take at least the rest of 2027 (CryptoQuant, December 10).",
@@ -148,15 +128,15 @@
    ]
   },
   "es": {
-   "analyse": "Bitcoin vale 44 400 $ tras una semana de caída de casi un 12 %. Para los próximos siete días, las salidas de los ETF, las transferencias de Metaplanet a una plataforma y un dólar en máximos desde marzo de 2025 pesan más que el miedo extremo, que aún puede provocar rebotes. Las subidas de tipos del 17 y 18 de diciembre, la inflación estadounidense del día 23 y la escasa liquidez de Navidad añaden riesgo. El precio más probable el miércoles 23 de diciembre está en torno a 43 400 $.",
+   "analyse": "El Bitcoin vale unos 43 800 $ tras un mínimo de 42 500 $ el 16 de diciembre. Para la próxima semana, las salidas de los ETF, un dólar en su nivel más alto desde marzo de 2025 y un récord de bitcoins en pérdidas pesan más que el miedo extremo, que puede provocar rebotes. Las subidas de tipos del 17 y 18, la inflación estadounidense del 23 y la poca liquidez de Navidad añaden riesgo. El precio más probable el miércoles 23 de diciembre ronda los 43 400 $.",
    "raisons": [
-    "El precio está en 44 400 $ (−11,9 % en 7 días, cerca de −25 % desde finales de noviembre), muy por debajo de sus medias de 50 días (62 300 $) y 200 días (69 300 $). La tendencia de fondo sigue bajista.",
-    "ETF: cuatro sesiones seguidas de salidas, entre ellas 293 millones $ el 14 de diciembre y 251 millones $ el 15. En cinco sesiones, el saldo ronda −605 millones $: la demanda de los fondos pesa.",
-    "Metaplanet envió 8 410 bitcoins a Coinbase Prime en 18 horas (16 de diciembre) tras plantear la venta del 15 % de sus reservas, mientras Strategy solo compra 500 bitcoins por semana: un lastre.",
-    "El índice del dólar ronda los 106 puntos, máximo desde marzo de 2025. Se espera que el Banco de Inglaterra y el BCE suban tipos el 17 de diciembre y Japón el 18: un freno para los activos de riesgo.",
-    "El precio está un 12 % por debajo del coste medio del mercado (unos 51 000 $, Glassnode) y el miedo es extremo (6 sobre 100): los rebotes siguen siendo posibles, aunque el 72 % de las cuentas ya apuesta al alza."
+    "El precio ronda los 43 800 $ (−13 % en 7 días), muy por debajo de sus medias de 50 días (62 300 $) y de 200 días (69 300 $). Cayó a 42 500 $ el 16 de diciembre: la tendencia sigue a la baja.",
+    "ETF: cuatro sesiones seguidas de salidas, unos 778 millones $ desde el 10 de diciembre, de ellos 251 millones $ el día 15. La débil demanda de los fondos pesa en la semana.",
+    "El índice del dólar está en 106,3, máximo desde marzo de 2025, y los mercados ven un 81 % de probabilidad de otra subida de la Fed en enero. El BCE y el Banco de Inglaterra deciden el 17, Japón el 18: un freno.",
+    "El 60,7 % de los bitcoins está en pérdidas, récord en once años (K33), y el precio está un 14 % por debajo del coste medio del mercado (51 000 $). Las posibles ventas de empresas tenedoras, como Metaplanet, pesan.",
+    "Miedo extremo (6 sobre 100) y RSI en 27: siguen siendo posibles rebotes rápidos, pero el 76 % de las cuentas ya apuesta al alza y se estiman unos 114 millones $ de ventas forzadas cerca de 42 250 $."
    ],
-   "changement": "Estimación rebajada de 44 200 $ a 43 400 $: cuarta sesión de salidas de los ETF y transferencias de Metaplanet a Coinbase Prime.",
+   "changement": "Estimación mantenida en 43 400 $: el mínimo de 42 500 $ del 16 de diciembre quedó dentro del rango previsto.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: Bitcoin pasó de unos 58 900 $ a 40 800 $, su mínimo en casi tres años. La semana del 7 al 13 de diciembre fue su primera semana al alza tras nueve de caídas. El 15 de diciembre (45 300 $) sigue un 64 % por debajo de su récord.",
     "Riesgo cuántico (causa de la caída del 2 de diciembre): nueve desarrolladores se comprometieron el 3 de diciembre a redactar propuestas de protección antes de finales de enero de 2027. Su implantación llevaría al menos el resto de 2027 (CryptoQuant, 10 de diciembre).",
@@ -169,15 +149,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale 44 400 $ depois de uma semana de queda de quase 12 %. Nos próximos sete dias, as saídas dos ETFs, as transferências da Metaplanet para uma corretora e um dólar no maior nível desde março de 2025 pesam mais que o medo extremo, que ainda pode provocar repiques. As altas de juros de 17 e 18 de dezembro, a inflação americana do dia 23 e a liquidez reduzida do Natal aumentam o risco. O preço mais provável na quarta-feira, 23 de dezembro, fica em torno de 43 400 $.",
+   "analyse": "O Bitcoin vale cerca de 43 800 $ depois de uma mínima de 42 500 $ em 16 de dezembro. Para a próxima semana, as saídas dos ETFs, um dólar no maior nível desde março de 2025 e um recorde de bitcoins mantidos no prejuízo pesam mais que o medo extremo, que pode provocar repiques. As altas de juros dos dias 17 e 18, a inflação americana do dia 23 e a liquidez reduzida do Natal aumentam o risco. O preço mais provável na quarta-feira, 23 de dezembro, é perto de 43 400 $.",
    "raisons": [
-    "O preço está em 44 400 $ (−11,9 % em 7 dias, cerca de −25 % desde o fim de novembro), bem abaixo das médias de 50 dias (62 300 $) e de 200 dias (69 300 $). A tendência de fundo segue baixista.",
-    "ETFs: quatro pregões seguidos de saídas, incluindo 293 milhões $ em 14 de dezembro e 251 milhões $ no dia 15. Em cinco pregões, o saldo fica em cerca de −605 milhões $: a demanda dos fundos pesa.",
-    "A Metaplanet enviou 8 410 bitcoins para a Coinbase Prime em 18 horas (16 de dezembro) depois de cogitar vender 15 % de suas reservas, enquanto a Strategy compra só 500 bitcoins por semana: um peso.",
-    "O índice do dólar está perto de 106 pontos, o maior nível desde março de 2025. Banco da Inglaterra e BCE devem subir os juros em 17 de dezembro, e o Japão no dia 18: um freio para ativos de risco.",
-    "O preço está 12 % abaixo do custo médio do mercado (cerca de 51 000 $, Glassnode) e o medo é extremo (6 de 100): repiques continuam possíveis, embora 72 % das contas já apostem na alta."
+    "O preço está perto de 43 800 $ (−13 % em 7 dias), bem abaixo das médias de 50 dias (62 300 $) e de 200 dias (69 300 $). Caiu a 42 500 $ em 16 de dezembro: a tendência segue de baixa.",
+    "ETFs: quatro pregões seguidos de saídas, cerca de 778 milhões $ desde 10 de dezembro, sendo 251 milhões $ no dia 15. A demanda fraca dos fundos pesa na semana.",
+    "O índice do dólar está em 106,3, o maior desde março de 2025, e o mercado vê 81 % de chance de nova alta do Fed em janeiro. BCE e Banco da Inglaterra decidem no dia 17, o Japão no 18: um freio.",
+    "60,7 % dos bitcoins estão no prejuízo, recorde em onze anos (K33), e o preço está 14 % abaixo do custo médio do mercado (51 000 $). Possíveis vendas de empresas detentoras, como a Metaplanet, pesam.",
+    "Medo extremo (6 de 100) e RSI em 27: repiques rápidos continuam possíveis, mas 76 % das contas já apostam na alta e cerca de 114 milhões $ em vendas forçadas são estimados perto de 42 250 $."
    ],
-   "changement": "Estimativa reduzida de 44 200 $ para 43 400 $: quarto pregão de saídas dos ETFs e transferências da Metaplanet para a Coinbase Prime.",
+   "changement": "Estimativa mantida em 43 400 $: a mínima de 42 500 $ de 16 de dezembro ficou dentro da faixa prevista.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin passou de cerca de 58 900 $ para 40 800 $, o menor nível em quase três anos. A semana de 7 a 13 de dezembro foi a primeira de alta depois de nove de queda. Em 15 de dezembro (45 300 $), segue 64 % abaixo do recorde.",
     "Risco quântico (causa da queda de 2 de dezembro): nove desenvolvedores se comprometeram em 3 de dezembro a redigir propostas de proteção até o fim de janeiro de 2027. A adoção levaria pelo menos o resto de 2027 (CryptoQuant, 10 de dezembro).",
@@ -190,15 +170,15 @@
    ]
   },
   "zh": {
-   "analyse": "比特币在一周下跌近 12% 后报 44 400 $。未来七天，ETF 资金流出、Metaplanet 向交易平台转币以及美元升至 2025 年 3 月以来最高，这些因素的分量超过极度恐慌情绪，后者仍可能引发反弹。12 月 17 日和 18 日的加息、23 日公布的美国通胀数据以及圣诞节期间流动性下降都增加了风险。12 月 23 日（周三）最可能的价格在 43 400 $ 左右。",
+   "analyse": "比特币在12月16日跌至 42 500 $ 后回到约 43 800 $。对未来一周而言，ETF资金流出、美元处于2025年3月以来高位以及亏损持币比例创纪录，这些因素的分量超过可能引发反弹的极度恐慌情绪。12月17日和18日的加息、23日公布的美国通胀数据以及圣诞节期间流动性不足都增加了风险。12月23日（周三）最可能的价格约为 43 400 $。",
    "raisons": [
-    "价格为 44 400 $（7 天 −11.9%，自 11 月底以来约 −25%），远低于 50 日均线（62 300 $）和 200 日均线（69 300 $）。基本走势仍然向下。",
-    "ETF：连续四个交易日资金流出，其中 12 月 14 日流出 2.93 亿 $，15 日流出 2.51 亿 $。五个交易日合计约 −6.05 亿 $：基金需求构成拖累。",
-    "Metaplanet 在 18 小时内（12 月 16 日）向 Coinbase Prime 转入 8 410 枚比特币，此前曾表示可能出售 15% 的持仓；而 Strategy 每周仅买入 500 枚：形成压力。",
-    "美元指数接近 106，为 2025 年 3 月以来最高。英国央行和欧洲央行预计 12 月 17 日加息，日本央行 18 日加息：对风险资产构成阻力。",
-    "价格比市场平均持有成本（约 51 000 $，Glassnode）低 12%，且处于极度恐慌（6，满分 100）：仍可能出现反弹，但已有 72% 的账户押注上涨。"
+    "价格约为 43 800 $（7天下跌13%），远低于50日均线（62 300 $）和200日均线（69 300 $）。12月16日曾跌至 42 500 $：趋势依然向下。",
+    "ETF：连续四个交易日净流出，自12月10日以来约 7.78 亿美元，其中15日流出 2.51 亿美元。基金需求疲弱，对本周构成压力。",
+    "美元指数为106.3，为2025年3月以来最高；市场认为美联储1月再次加息的概率为81%。欧洲央行和英国央行17日决议，日本18日决议：构成阻力。",
+    "60.7%的比特币处于亏损状态，为十一年来最高（K33）；价格比市场平均成本（51 000 $）低14%。包括Metaplanet在内的持币企业可能抛售，构成压力。",
+    "极度恐慌（6/100），RSI为27：仍可能出现快速反弹，但76%的账户已押注上涨，估计在 42 250 $ 附近约有 1.14 亿美元的强制平仓。"
    ],
-   "changement": "预估从 44 200 $ 下调至 43 400 $：ETF 连续第四个交易日流出，且 Metaplanet 向 Coinbase Prime 转币。",
+   "changement": "预测维持在 43 400 $：12月16日的低点 42 500 $ 仍在预期区间内。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从约 58 900 $ 跌至 40 800 $，为近三年来最低。12 月 7 日至 13 日当周是连跌九周后的首次周线上涨。截至 12 月 15 日（45 300 $），仍比历史纪录低 64%。",
     "量子风险（12 月 2 日下跌的起因）：九名开发者于 12 月 3 日承诺在 2027 年 1 月底前起草防护方案。落地至少需要 2027 年余下的时间（CryptoQuant，12 月 10 日）。",
