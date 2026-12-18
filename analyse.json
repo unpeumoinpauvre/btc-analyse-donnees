@@ -1,18 +1,30 @@
 {
- "at": 1797604034,
+ "at": 1797609540,
  "direction": "baissier",
  "prix_estime": 43400,
  "confiance": "moyenne",
  "raisons": [
-  "Tendance : vers 44 200 $, −5,9 % sur 7 jours et −31 % sur 30 jours (64 100 $ le 18 novembre), très loin sous les moyennes de 50 jours (60 900 $) et de 200 jours (69 000 $).",
+  "Tendance : vers 45 100 $, −3,9 % sur 7 jours et −30 % sur 30 jours (64 100 $ le 18 novembre), très loin sous les moyennes de 50 jours (60 900 $) et de 200 jours (69 100 $).",
   "ETF : six séances de sorties d'affilée, soit 1,11 milliard $ sur les 5 dernières (11 au 17 décembre, Farside). Strategy n'a ajouté que 500 bitcoins le 14 : la demande des grands acheteurs reste faible.",
   "Macro : la Banque du Japon a relevé son taux à 1,5 % le 18 et la BCE à 2,75 % le 17 ; dollar vers 106 et taux américain à 10 ans proche de 5 %. L'argent bon marché se raréfie.",
-  "En face : peur extrême (10 sur 100), 46 601 bitcoins retirés des plateformes en une semaine et 278 millions $ d'ordres d'achat entre 38 000 $ et 41 000 $ (Glassnode).",
-  "Semaine de Noël : chiffres américains le 23, marchés fermés le 25 et grosse échéance d'options ce jour-là. Une liquidité réduite peut amplifier les mouvements dans les deux sens."
+  "En face : peur extrême (10 sur 100), 46 601 bitcoins retirés des plateformes en une semaine et 486 millions $ de positions liquidées en 24 heures le 18, surtout des paris à la baisse (57 %).",
+  "Semaine de Noël : chiffres américains le 23, marchés fermés le 25 et échéance d'options de 9,8 milliards $ ce jour-là. Une liquidité réduite peut amplifier les mouvements dans les deux sens."
  ],
- "analyse": "Le Bitcoin vaut environ 44 000 $, 31 % de moins qu'il y a un mois. Pour la semaine de Noël, six séances de sorties des ETF, les hausses de taux au Japon et en Europe, un dollar fort et des taux longs près de 5 % pèsent plus que la peur extrême et les retraits des plateformes. La liquidité réduite et l'échéance d'options du 25 peuvent accentuer les écarts. Le prix le plus probable le vendredi 25 décembre est vers 43 400 $.",
- "changement": "Estimation abaissée de 43 800 $ à 43 400 $ : hausse de taux au Japon et sixième séance de sorties des ETF.",
+ "analyse": "Le Bitcoin vaut environ 45 100 $, 30 % de moins qu'il y a un mois, après un léger rebond. Pour la semaine de Noël, six séances de sorties des ETF, les hausses de taux au Japon et en Europe, un dollar fort et des taux longs près de 5 % pèsent plus que la peur extrême. La liquidité réduite et l'échéance d'options du 25 peuvent accentuer les écarts. Le prix le plus probable le vendredi 25 décembre est vers 43 400 $.",
+ "changement": "Rien de nouveau depuis la dernière analyse.",
  "sources": [
+  {
+   "t": "Le Bitcoin vers 44 400 $ le 18 décembre, liquidations et peur extrême (The Crypto Times)",
+   "u": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-today-btc-drops-below-45k-amid-extreme-fear-in-the-crypto-market/"
+  },
+  {
+   "t": "Rebond du 17 décembre, dollar et taux (Invezz)",
+   "u": "https://invezz.com/en-ae/news/2026/12/17/bitcoin-price-today-rebounds-to-highest-since-tuesday-despite-etf-outflows/"
+  },
+  {
+   "t": "Échéance d'options de 9,84 milliards $ le 25 décembre (Blockchain Reporter, 13 décembre)",
+   "u": "https://blockchainreporter.net/bitcoin-options-expiry-december-25-max-pain/"
+  },
   {
    "t": "Le Bitcoin à 43 774 $ le 18 décembre, Micron et Banque du Japon (Bitcoin Magazine)",
    "u": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron"
@@ -58,10 +70,6 @@
    "u": "https://stablecoininsider.org/stablecoin-supply-snapshot-2026-12-14/"
   },
   {
-   "t": "Échéance d'options du 25 décembre (CryptoSlate, 6 décembre)",
-   "u": "https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/"
-  },
-  {
    "t": "Revenu des mineurs au plus bas (The Block, 11 décembre)",
    "u": "https://theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729"
   },
@@ -76,13 +84,9 @@
   {
    "t": "Calendrier du 21 au 27 décembre (Thrive in Markets)",
    "u": "https://thriveinmarkets.com/calendar/2026-12-21/"
-  },
-  {
-   "t": "Flux des ETF Bitcoin (Farside Investors)",
-   "u": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
   }
  ],
- "recherches": 35,
+ "recherches": 11,
  "fond": {
   "at": 1797604034,
   "points": [
@@ -135,15 +139,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 44 000 $, 31% less than a month ago. For Christmas week, six sessions of ETF outflows, rate hikes in Japan and Europe, a strong dollar and long-term yields near 5% weigh more than extreme fear and withdrawals from exchanges. Thin liquidity and the 25th options expiry may widen swings. The most likely price on Friday, December 25 is around 43 400 $.",
+   "analyse": "Bitcoin is worth about 45 100 $, 30% less than a month ago, after a slight rebound. For Christmas week, six sessions of ETF outflows, rate hikes in Japan and Europe, a strong dollar and long-term yields near 5% weigh more than extreme fear. Thin liquidity and the 25th options expiry may widen swings. The most likely price on Friday, December 25 is around 43 400 $.",
    "raisons": [
-    "Trend: around 44 200 $, −5.9% over 7 days and −31% over 30 days (64 100 $ on November 18), far below the 50-day (60 900 $) and 200-day (69 000 $) averages.",
+    "Trend: around 45 100 $, −3.9% over 7 days and −30% over 30 days (64 100 $ on November 18), far below the 50-day (60 900 $) and 200-day (69 100 $) averages.",
     "ETFs: six straight sessions of outflows, 1.11 billion $ over the last 5 (December 11 to 17, Farside). Strategy added only 500 bitcoins on the 14th: demand from big buyers remains weak.",
     "Macro: the Bank of Japan raised its rate to 1.5% on the 18th and the ECB to 2.75% on the 17th; dollar near 106 and the US 10-year yield close to 5%. Cheap money is getting scarcer.",
-    "On the other side: extreme fear (10 out of 100), 46 601 bitcoins withdrawn from exchanges in a week and 278 million $ of buy orders between 38 000 $ and 41 000 $ (Glassnode).",
-    "Christmas week: US data on the 23rd, markets closed on the 25th and a large options expiry that day. Thin liquidity can amplify moves in both directions."
+    "On the other side: extreme fear (10 out of 100), 46 601 bitcoins withdrawn from exchanges in a week and 486 million $ of positions liquidated in 24 hours on the 18th, mostly bets on a fall (57%).",
+    "Christmas week: US data on the 23rd, markets closed on the 25th and a 9.8 billion $ options expiry that day. Thin liquidity can amplify moves in both directions."
    ],
-   "changement": "Estimate lowered from 43 800 $ to 43 400 $: rate hike in Japan and a sixth session of ETF outflows.",
+   "changement": "Nothing new since the last analysis.",
    "fond": [
     "Crash of December 2–5, 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest in nearly three years. On December 18, around 44 000 $, it is about 65% below its record of 126 300 $ (October 6, 2025).",
     "The Fed raised rates to 4.00–4.25% on December 9, its second hike of 2026, and projects two hikes in 2027. US inflation: 3.7% year on year in November.",
@@ -156,15 +160,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 44 000 $, un 31 % menos que hace un mes. Para la semana de Navidad, seis sesiones de salidas de los ETF, las subidas de tipos en Japón y Europa, un dólar fuerte y tipos a largo plazo cerca del 5 % pesan más que el miedo extremo y las retiradas de las plataformas. La baja liquidez y el vencimiento de opciones del 25 pueden ampliar los movimientos. El precio más probable el viernes 25 de diciembre ronda los 43 400 $.",
+   "analyse": "El Bitcoin vale unos 45 100 $, un 30 % menos que hace un mes, tras un ligero rebote. Para la semana de Navidad, seis sesiones de salidas de los ETF, las subidas de tipos en Japón y Europa, un dólar fuerte y tipos a largo plazo cerca del 5 % pesan más que el miedo extremo. La baja liquidez y el vencimiento de opciones del 25 pueden ampliar los movimientos. El precio más probable el viernes 25 de diciembre ronda los 43 400 $.",
    "raisons": [
-    "Tendencia: cerca de 44 200 $, −5,9 % en 7 días y −31 % en 30 días (64 100 $ el 18 de noviembre), muy por debajo de las medias de 50 días (60 900 $) y de 200 días (69 000 $).",
+    "Tendencia: cerca de 45 100 $, −3,9 % en 7 días y −30 % en 30 días (64 100 $ el 18 de noviembre), muy por debajo de las medias de 50 días (60 900 $) y de 200 días (69 100 $).",
     "ETF: seis sesiones seguidas de salidas, 1110 millones $ en las últimas 5 (del 11 al 17 de diciembre, Farside). Strategy solo añadió 500 bitcoins el 14: la demanda de los grandes compradores sigue débil.",
     "Macro: el Banco de Japón subió su tipo al 1,5 % el 18 y el BCE al 2,75 % el 17; dólar cerca de 106 y bono estadounidense a 10 años cerca del 5 %. El dinero barato escasea.",
-    "En contra: miedo extremo (10 sobre 100), 46 601 bitcoins retirados de las plataformas en una semana y 278 millones $ en órdenes de compra entre 38 000 $ y 41 000 $ (Glassnode).",
-    "Semana de Navidad: datos de EE. UU. el 23, mercados cerrados el 25 y un gran vencimiento de opciones ese día. La baja liquidez puede amplificar los movimientos en ambos sentidos."
+    "En contra: miedo extremo (10 sobre 100), 46 601 bitcoins retirados de las plataformas en una semana y 486 millones $ en posiciones liquidadas en 24 horas el 18, sobre todo apuestas a la baja (57 %).",
+    "Semana de Navidad: datos de EE. UU. el 23, mercados cerrados el 25 y un vencimiento de opciones de 9800 millones $ ese día. La baja liquidez puede amplificar los movimientos en ambos sentidos."
    ],
-   "changement": "Estimación rebajada de 43 800 $ a 43 400 $: subida de tipos en Japón y sexta sesión de salidas de los ETF.",
+   "changement": "Nada nuevo desde el último análisis.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo en casi tres años. El 18 de diciembre, cerca de 44 000 $, está un 65 % por debajo de su récord de 126 300 $ (6 de octubre de 2025).",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre, segunda subida de 2026, y prevé dos subidas en 2027. Inflación en EE. UU.: 3,7 % interanual en noviembre.",
@@ -177,15 +181,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 44 000 $, 31% a menos do que há um mês. Para a semana de Natal, seis pregões de saídas dos ETFs, as altas de juros no Japão e na Europa, um dólar forte e juros longos perto de 5% pesam mais do que o medo extremo e os saques das corretoras. A liquidez reduzida e o vencimento de opções do dia 25 podem ampliar as oscilações. O preço mais provável na sexta-feira, 25 de dezembro, fica perto de 43 400 $.",
+   "analyse": "O Bitcoin vale cerca de 45 100 $, 30% a menos do que há um mês, após uma leve recuperação. Para a semana de Natal, seis pregões de saídas dos ETFs, as altas de juros no Japão e na Europa, um dólar forte e juros longos perto de 5% pesam mais do que o medo extremo. A liquidez reduzida e o vencimento de opções do dia 25 podem ampliar as oscilações. O preço mais provável na sexta-feira, 25 de dezembro, fica perto de 43 400 $.",
    "raisons": [
-    "Tendência: perto de 44 200 $, −5,9% em 7 dias e −31% em 30 dias (64 100 $ em 18 de novembro), bem abaixo das médias de 50 dias (60 900 $) e de 200 dias (69 000 $).",
+    "Tendência: perto de 45 100 $, −3,9% em 7 dias e −30% em 30 dias (64 100 $ em 18 de novembro), bem abaixo das médias de 50 dias (60 900 $) e de 200 dias (69 100 $).",
     "ETFs: seis pregões seguidos de saídas, US$ 1,11 bilhão nos últimos 5 (11 a 17 de dezembro, Farside). A Strategy só adicionou 500 bitcoins no dia 14: a demanda dos grandes compradores segue fraca.",
     "Macro: o Banco do Japão elevou os juros para 1,5% no dia 18 e o BCE para 2,75% no dia 17; dólar perto de 106 e juro americano de 10 anos perto de 5%. O dinheiro barato está mais escasso.",
-    "Do outro lado: medo extremo (10 de 100), 46 601 bitcoins sacados das corretoras em uma semana e 278 milhões $ em ordens de compra entre 38 000 $ e 41 000 $ (Glassnode).",
-    "Semana de Natal: dados dos EUA no dia 23, mercados fechados no dia 25 e um grande vencimento de opções nesse dia. A liquidez reduzida pode ampliar os movimentos nos dois sentidos."
+    "Do outro lado: medo extremo (10 de 100), 46 601 bitcoins sacados das corretoras em uma semana e 486 milhões $ em posições liquidadas em 24 horas no dia 18, sobretudo apostas na queda (57%).",
+    "Semana de Natal: dados dos EUA no dia 23, mercados fechados no dia 25 e um vencimento de opções de 9,8 bilhões $ nesse dia. A liquidez reduzida pode ampliar os movimentos nos dois sentidos."
    ],
-   "changement": "Estimativa reduzida de 43 800 $ para 43 400 $: alta de juros no Japão e sexto pregão de saídas dos ETFs.",
+   "changement": "Nada de novo desde a última análise.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de 58 900 $ para 40 800 $, seu menor nível em quase três anos. Em 18 de dezembro, perto de 44 000 $, está cerca de 65% abaixo do recorde de 126 300 $ (6 de outubro de 2025).",
     "O Fed elevou os juros para 4,00–4,25% em 9 de dezembro, segunda alta de 2026, e prevê duas altas em 2027. Inflação americana: 3,7% em 12 meses em novembro.",
@@ -198,15 +202,15 @@
    ]
   },
   "zh": {
-   "analyse": "比特币目前约为 44 000 $，比一个月前低 31%。在圣诞周，ETF 连续六个交易日资金流出、日本和欧洲加息、美元走强以及长期利率接近 5%，其分量超过了极度恐慌和交易平台的提币。流动性偏低以及 25 日的期权到期可能放大波动。12 月 25 日（星期五）最可能的价格约为 43 400 $。",
+   "analyse": "比特币目前约为 45 100 $，比一个月前低 30%，此前小幅反弹。在圣诞周，ETF 连续六个交易日资金流出、日本和欧洲加息、美元走强以及长期利率接近 5%，其分量超过了极度恐慌。流动性偏低以及 25 日的期权到期可能放大波动。12 月 25 日（星期五）最可能的价格约为 43 400 $。",
    "raisons": [
-    "趋势：约 44 200 $，7 天下跌 5.9%，30 天下跌 31%（11 月 18 日为 64 100 $），远低于 50 日均线（60 900 $）和 200 日均线（69 000 $）。",
+    "趋势：约 45 100 $，7 天下跌 3.9%，30 天下跌 30%（11 月 18 日为 64 100 $），远低于 50 日均线（60 900 $）和 200 日均线（69 100 $）。",
     "ETF：连续六个交易日资金流出，最近 5 个交易日（12 月 11 日至 17 日，Farside）共流出 11.1 亿美元。Strategy 在 14 日仅增持 500 枚比特币：大买家需求依然疲弱。",
     "宏观：日本央行 18 日将利率上调至 1.5%，欧洲央行 17 日上调至 2.75%；美元指数约 106，美国 10 年期收益率接近 5%。廉价资金正变得稀缺。",
-    "另一方面：极度恐慌（100 分中的 10 分），一周内有 46 601 枚比特币从交易平台提出，38 000 $ 至 41 000 $ 之间有 2.78 亿美元买单（Glassnode）。",
-    "圣诞周：美国 23 日公布数据，25 日市场休市，当天还有大规模期权到期。流动性偏低可能放大双向波动。"
+    "另一方面：极度恐慌（100 分中的 10 分），一周内有 46 601 枚比特币从交易平台提出，18 日 24 小时内有 4.86 亿美元仓位被强平，其中多为看跌押注（57%）。",
+    "圣诞周：美国 23 日公布数据，25 日市场休市，当天还有 98 亿美元期权到期。流动性偏低可能放大双向波动。"
    ],
-   "changement": "预估价从 43 800 $ 下调至 43 400 $：日本加息，ETF 连续第六个交易日资金流出。",
+   "changement": "自上次分析以来没有新变化。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为近三年最低。12 月 18 日约为 44 000 $，比 126 300 $ 的历史纪录（2025 年 10 月 6 日）低约 65%。",
     "美联储 12 月 9 日将利率上调至 4.00–4.25%，为 2026 年第二次加息，并预计 2027 年再加息两次。美国 11 月通胀同比为 3.7%。",
