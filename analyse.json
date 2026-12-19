@@ -1,33 +1,41 @@
 {
- "at": 1797609540,
+ "at": 1797649716,
  "direction": "baissier",
  "prix_estime": 43400,
  "confiance": "moyenne",
  "raisons": [
-  "Tendance : vers 45 100 $, −3,9 % sur 7 jours et −30 % sur 30 jours (64 100 $ le 18 novembre), très loin sous les moyennes de 50 jours (60 900 $) et de 200 jours (69 100 $).",
-  "ETF : six séances de sorties d'affilée, soit 1,11 milliard $ sur les 5 dernières (11 au 17 décembre, Farside). Strategy n'a ajouté que 500 bitcoins le 14 : la demande des grands acheteurs reste faible.",
-  "Macro : la Banque du Japon a relevé son taux à 1,5 % le 18 et la BCE à 2,75 % le 17 ; dollar vers 106 et taux américain à 10 ans proche de 5 %. L'argent bon marché se raréfie.",
-  "En face : peur extrême (10 sur 100), 46 601 bitcoins retirés des plateformes en une semaine et 486 millions $ de positions liquidées en 24 heures le 18, surtout des paris à la baisse (57 %).",
-  "Semaine de Noël : chiffres américains le 23, marchés fermés le 25 et échéance d'options de 9,8 milliards $ ce jour-là. Une liquidité réduite peut amplifier les mouvements dans les deux sens."
+  "Tendance : vers 46 800 $ après +4,6 % en 24 heures, mais −1,8 % sur 7 jours et toujours très loin sous les moyennes de 50 jours (60 300 $) et de 200 jours (69 000 $).",
+  "ETF : six séances de sorties d'affilée, soit 1,15 milliard $ du 10 au 17 décembre (Farside) ; le chiffre du 18 n'est pas encore publié. La demande des grands acheteurs reste faible.",
+  "Macro : dollar à 106,3, en hausse pour la huitième semaine d'affilée, et taux américain à 10 ans à 4,98 % le 18 ; Banque du Japon à 1,5 % et BCE à 2,75 %. L'argent bon marché se raréfie.",
+  "En face : Wall Street a monté trois séances de suite (S&P 500 +1,5 % le 18), des paris à la baisse ont été liquidés (115 millions $ en 15 minutes) et la peur reste extrême (12 sur 100).",
+  "Semaine de Noël : marchés fermés le 25 et échéance d'options de 9,8 milliards $ ce jour-là. 69 % des comptes parient sur la hausse : en liquidité réduite, un repli pourrait s'amplifier."
  ],
- "analyse": "Le Bitcoin vaut environ 45 100 $, 30 % de moins qu'il y a un mois, après un léger rebond. Pour la semaine de Noël, six séances de sorties des ETF, les hausses de taux au Japon et en Europe, un dollar fort et des taux longs près de 5 % pèsent plus que la peur extrême. La liquidité réduite et l'échéance d'options du 25 peuvent accentuer les écarts. Le prix le plus probable le vendredi 25 décembre est vers 43 400 $.",
- "changement": "Rien de nouveau depuis la dernière analyse.",
+ "analyse": "Le Bitcoin est remonté vers 46 800 $, porté par trois séances de hausse à Wall Street et par des rachats forcés de paris à la baisse. Pour la semaine de Noël, six séances de sorties des ETF, un dollar en hausse depuis huit semaines et des taux longs près de 5 % pèsent encore plus que ce rebond. La liquidité réduite et l'échéance d'options du 25 peuvent accentuer les écarts. Le prix le plus probable le vendredi 25 décembre est vers 43 400 $.",
+ "changement": "Le Bitcoin remonte vers 46 800 $ avec Wall Street (S&P 500 +1,5 % vendredi) ; la prévision reste inchangée.",
  "sources": [
   {
-   "t": "Le Bitcoin vers 44 400 $ le 18 décembre, liquidations et peur extrême (The Crypto Times)",
-   "u": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-today-btc-drops-below-45k-amid-extreme-fear-in-the-crypto-market/"
+   "t": "Wall Street en hausse pour la troisième séance le 18 décembre (US News America)",
+   "u": "https://usnewsamerica.com/dow-rises-600-84-points-as-stocks-close-higher-for-a-third-straight-day-on-friday/"
   },
   {
-   "t": "Rebond du 17 décembre, dollar et taux (Invezz)",
-   "u": "https://invezz.com/en-ae/news/2026/12/17/bitcoin-price-today-rebounds-to-highest-since-tuesday-despite-etf-outflows/"
+   "t": "Dollar en hausse pour la huitième semaine, taux à 10 ans à 4,98 % (GazeWire, 19 décembre)",
+   "u": "https://gazewire.com/economy/capital-markets/treasury-yields-climb-as-equities-rally-and-dollar-extends-gains"
+  },
+  {
+   "t": "Le Bitcoin vers 47 000 $, 115 millions $ de paris à la baisse liquidés (Crypto Briefing)",
+   "u": "https://www.tradingview.com/news/cryptobriefing:b7fe14bdd094b:0-bitcoin-climbs-to-47-000-as-115-million-in-shorts-get-wiped-out/"
+  },
+  {
+   "t": "Banque du Japon et six séances de sorties des ETF (TechBullion, 19 décembre)",
+   "u": "https://techbullion.com/crypto-markets-today-bank-of-japan-etf-outflows-19-december-2026/"
+  },
+  {
+   "t": "Flux quotidiens des ETF Bitcoin (Farside Investors)",
+   "u": "https://farside.co.uk/btc/"
   },
   {
    "t": "Échéance d'options de 9,84 milliards $ le 25 décembre (Blockchain Reporter, 13 décembre)",
    "u": "https://blockchainreporter.net/bitcoin-options-expiry-december-25-max-pain/"
-  },
-  {
-   "t": "Le Bitcoin à 43 774 $ le 18 décembre, Micron et Banque du Japon (Bitcoin Magazine)",
-   "u": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron"
   },
   {
    "t": "Banque du Japon à 1,5 % le 18 décembre (crypto.news)",
@@ -40,10 +48,6 @@
   {
    "t": "Sorties des ETF le 16 décembre : 281,6 millions $ (Bloomingbit)",
    "u": "https://en.bloomingbit.io/feed/news/126785"
-  },
-  {
-   "t": "Sorties hebdomadaires des ETF et cumul 2026 (Phemex, 17 décembre)",
-   "u": "https://phemex.com/news/article/bitcoin-etfs-bleed-17102-btc-in-weekly-outflow-led-by-ibit-as-fivesession-slide-tops-1b-106909"
   },
   {
    "t": "Marchés du 17 décembre : BCE, Banque d'Angleterre, dollar, taux (Babypips)",
@@ -76,17 +80,9 @@
   {
    "t": "Régulation : SEC et CFTC avancent sans le Congrès (Crypto Briefing, 11 décembre)",
    "u": "https://cryptobriefing.com/sec-cftc-advance-crypto-rules-2027"
-  },
-  {
-   "t": "Cours du Bitcoin le 18 novembre (Fortune)",
-   "u": "https://fortune.com/article/price-of-bitcoin-11-18-2026/"
-  },
-  {
-   "t": "Calendrier du 21 au 27 décembre (Thrive in Markets)",
-   "u": "https://thriveinmarkets.com/calendar/2026-12-21/"
   }
  ],
- "recherches": 11,
+ "recherches": 12,
  "fond": {
   "at": 1797604034,
   "points": [
@@ -101,11 +97,6 @@
   ]
  },
  "etf": [
-  {
-   "date": "2026-12-09",
-   "flux_musd": 177.1,
-   "source": "https://finwire.io/news/crypto-news/bitcoin-price-slips-below-49000-ahead-of-us-cpi-as-etf-inflows-top-809-million"
-  },
   {
    "date": "2026-12-10",
    "flux_musd": -40.8,
@@ -139,15 +130,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 45 100 $, 30% less than a month ago, after a slight rebound. For Christmas week, six sessions of ETF outflows, rate hikes in Japan and Europe, a strong dollar and long-term yields near 5% weigh more than extreme fear. Thin liquidity and the 25th options expiry may widen swings. The most likely price on Friday, December 25 is around 43 400 $.",
+   "analyse": "Bitcoin has climbed back to around 46 800 $, lifted by three sessions of gains on Wall Street and forced buybacks of bets on a fall. For Christmas week, six sessions of ETF outflows, a dollar rising for eight weeks and long-term yields near 5% still weigh more than this rebound. Thin liquidity and the 25th options expiry may widen swings. The most likely price on Friday, December 25 is around 43 400 $.",
    "raisons": [
-    "Trend: around 45 100 $, −3.9% over 7 days and −30% over 30 days (64 100 $ on November 18), far below the 50-day (60 900 $) and 200-day (69 100 $) averages.",
-    "ETFs: six straight sessions of outflows, 1.11 billion $ over the last 5 (December 11 to 17, Farside). Strategy added only 500 bitcoins on the 14th: demand from big buyers remains weak.",
-    "Macro: the Bank of Japan raised its rate to 1.5% on the 18th and the ECB to 2.75% on the 17th; dollar near 106 and the US 10-year yield close to 5%. Cheap money is getting scarcer.",
-    "On the other side: extreme fear (10 out of 100), 46 601 bitcoins withdrawn from exchanges in a week and 486 million $ of positions liquidated in 24 hours on the 18th, mostly bets on a fall (57%).",
-    "Christmas week: US data on the 23rd, markets closed on the 25th and a 9.8 billion $ options expiry that day. Thin liquidity can amplify moves in both directions."
+    "Trend: around 46 800 $ after +4.6% in 24 hours, but −1.8% over 7 days and still far below the 50-day (60 300 $) and 200-day (69 000 $) averages.",
+    "ETFs: six straight sessions of outflows, 1.15 billion $ from December 10 to 17 (Farside); the figure for the 18th is not yet published. Demand from big buyers remains weak.",
+    "Macro: dollar at 106.3, up for an eighth straight week, and the US 10-year yield at 4.98% on the 18th; Bank of Japan at 1.5% and ECB at 2.75%. Cheap money is getting scarcer.",
+    "On the other side: Wall Street rose three sessions in a row (S&P 500 +1.5% on the 18th), bets on a fall were liquidated (115 million $ in 15 minutes) and fear remains extreme (12 out of 100).",
+    "Christmas week: markets closed on the 25th and a 9.8 billion $ options expiry that day. 69% of accounts are betting on a rise: in thin liquidity, a pullback could snowball."
    ],
-   "changement": "Nothing new since the last analysis.",
+   "changement": "Bitcoin is back near 46 800 $ alongside Wall Street (S&P 500 +1.5% on Friday); the forecast is unchanged.",
    "fond": [
     "Crash of December 2–5, 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest in nearly three years. On December 18, around 44 000 $, it is about 65% below its record of 126 300 $ (October 6, 2025).",
     "The Fed raised rates to 4.00–4.25% on December 9, its second hike of 2026, and projects two hikes in 2027. US inflation: 3.7% year on year in November.",
@@ -160,15 +151,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 45 100 $, un 30 % menos que hace un mes, tras un ligero rebote. Para la semana de Navidad, seis sesiones de salidas de los ETF, las subidas de tipos en Japón y Europa, un dólar fuerte y tipos a largo plazo cerca del 5 % pesan más que el miedo extremo. La baja liquidez y el vencimiento de opciones del 25 pueden ampliar los movimientos. El precio más probable el viernes 25 de diciembre ronda los 43 400 $.",
+   "analyse": "El Bitcoin ha vuelto a subir hasta unos 46 800 $, impulsado por tres sesiones de alzas en Wall Street y por recompras forzadas de apuestas a la baja. Para la semana de Navidad, seis sesiones de salidas de los ETF, un dólar al alza desde hace ocho semanas y tipos a largo plazo cerca del 5 % siguen pesando más que este rebote. La baja liquidez y el vencimiento de opciones del 25 pueden ampliar los movimientos. El precio más probable el viernes 25 de diciembre ronda los 43 400 $.",
    "raisons": [
-    "Tendencia: cerca de 45 100 $, −3,9 % en 7 días y −30 % en 30 días (64 100 $ el 18 de noviembre), muy por debajo de las medias de 50 días (60 900 $) y de 200 días (69 100 $).",
-    "ETF: seis sesiones seguidas de salidas, 1110 millones $ en las últimas 5 (del 11 al 17 de diciembre, Farside). Strategy solo añadió 500 bitcoins el 14: la demanda de los grandes compradores sigue débil.",
-    "Macro: el Banco de Japón subió su tipo al 1,5 % el 18 y el BCE al 2,75 % el 17; dólar cerca de 106 y bono estadounidense a 10 años cerca del 5 %. El dinero barato escasea.",
-    "En contra: miedo extremo (10 sobre 100), 46 601 bitcoins retirados de las plataformas en una semana y 486 millones $ en posiciones liquidadas en 24 horas el 18, sobre todo apuestas a la baja (57 %).",
-    "Semana de Navidad: datos de EE. UU. el 23, mercados cerrados el 25 y un vencimiento de opciones de 9800 millones $ ese día. La baja liquidez puede amplificar los movimientos en ambos sentidos."
+    "Tendencia: cerca de 46 800 $ tras +4,6 % en 24 horas, pero −1,8 % en 7 días y todavía muy por debajo de las medias de 50 días (60 300 $) y de 200 días (69 000 $).",
+    "ETF: seis sesiones seguidas de salidas, 1150 millones $ del 10 al 17 de diciembre (Farside); la cifra del 18 aún no se ha publicado. La demanda de los grandes compradores sigue débil.",
+    "Macro: dólar en 106,3, al alza por octava semana seguida, y bono estadounidense a 10 años en el 4,98 % el 18; Banco de Japón en el 1,5 % y BCE en el 2,75 %. El dinero barato escasea.",
+    "En contra: Wall Street subió tres sesiones seguidas (S&P 500 +1,5 % el 18), se liquidaron apuestas a la baja (115 millones $ en 15 minutos) y el miedo sigue siendo extremo (12 sobre 100).",
+    "Semana de Navidad: mercados cerrados el 25 y un vencimiento de opciones de 9800 millones $ ese día. El 69 % de las cuentas apuesta al alza: con poca liquidez, una caída podría amplificarse."
    ],
-   "changement": "Nada nuevo desde el último análisis.",
+   "changement": "El Bitcoin vuelve a unos 46 800 $ junto con Wall Street (S&P 500 +1,5 % el viernes); la previsión no cambia.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo en casi tres años. El 18 de diciembre, cerca de 44 000 $, está un 65 % por debajo de su récord de 126 300 $ (6 de octubre de 2025).",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre, segunda subida de 2026, y prevé dos subidas en 2027. Inflación en EE. UU.: 3,7 % interanual en noviembre.",
@@ -181,15 +172,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 45 100 $, 30% a menos do que há um mês, após uma leve recuperação. Para a semana de Natal, seis pregões de saídas dos ETFs, as altas de juros no Japão e na Europa, um dólar forte e juros longos perto de 5% pesam mais do que o medo extremo. A liquidez reduzida e o vencimento de opções do dia 25 podem ampliar as oscilações. O preço mais provável na sexta-feira, 25 de dezembro, fica perto de 43 400 $.",
+   "analyse": "O Bitcoin voltou a subir para perto de 46 800 $, puxado por três pregões de alta em Wall Street e por recompras forçadas de apostas na queda. Para a semana de Natal, seis pregões de saídas dos ETFs, um dólar em alta há oito semanas e juros longos perto de 5% ainda pesam mais do que essa recuperação. A liquidez reduzida e o vencimento de opções do dia 25 podem ampliar as oscilações. O preço mais provável na sexta-feira, 25 de dezembro, fica perto de 43 400 $.",
    "raisons": [
-    "Tendência: perto de 45 100 $, −3,9% em 7 dias e −30% em 30 dias (64 100 $ em 18 de novembro), bem abaixo das médias de 50 dias (60 900 $) e de 200 dias (69 100 $).",
-    "ETFs: seis pregões seguidos de saídas, US$ 1,11 bilhão nos últimos 5 (11 a 17 de dezembro, Farside). A Strategy só adicionou 500 bitcoins no dia 14: a demanda dos grandes compradores segue fraca.",
-    "Macro: o Banco do Japão elevou os juros para 1,5% no dia 18 e o BCE para 2,75% no dia 17; dólar perto de 106 e juro americano de 10 anos perto de 5%. O dinheiro barato está mais escasso.",
-    "Do outro lado: medo extremo (10 de 100), 46 601 bitcoins sacados das corretoras em uma semana e 486 milhões $ em posições liquidadas em 24 horas no dia 18, sobretudo apostas na queda (57%).",
-    "Semana de Natal: dados dos EUA no dia 23, mercados fechados no dia 25 e um vencimento de opções de 9,8 bilhões $ nesse dia. A liquidez reduzida pode ampliar os movimentos nos dois sentidos."
+    "Tendência: perto de 46 800 $ após +4,6% em 24 horas, mas −1,8% em 7 dias e ainda bem abaixo das médias de 50 dias (60 300 $) e de 200 dias (69 000 $).",
+    "ETFs: seis pregões seguidos de saídas, 1,15 bilhão $ de 10 a 17 de dezembro (Farside); o número do dia 18 ainda não foi publicado. A demanda dos grandes compradores segue fraca.",
+    "Macro: dólar em 106,3, em alta pela oitava semana seguida, e juro americano de 10 anos em 4,98% no dia 18; Banco do Japão em 1,5% e BCE em 2,75%. O dinheiro barato está mais escasso.",
+    "Do outro lado: Wall Street subiu três pregões seguidos (S&P 500 +1,5% no dia 18), apostas na queda foram liquidadas (115 milhões $ em 15 minutos) e o medo segue extremo (12 de 100).",
+    "Semana de Natal: mercados fechados no dia 25 e um vencimento de opções de 9,8 bilhões $ nesse dia. 69% das contas apostam na alta: com liquidez reduzida, um recuo poderia se ampliar."
    ],
-   "changement": "Nada de novo desde a última análise.",
+   "changement": "O Bitcoin volta para perto de 46 800 $ junto com Wall Street (S&P 500 +1,5% na sexta); a previsão não muda.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de 58 900 $ para 40 800 $, seu menor nível em quase três anos. Em 18 de dezembro, perto de 44 000 $, está cerca de 65% abaixo do recorde de 126 300 $ (6 de outubro de 2025).",
     "O Fed elevou os juros para 4,00–4,25% em 9 de dezembro, segunda alta de 2026, e prevê duas altas em 2027. Inflação americana: 3,7% em 12 meses em novembro.",
@@ -202,15 +193,15 @@
    ]
   },
   "zh": {
-   "analyse": "比特币目前约为 45 100 $，比一个月前低 30%，此前小幅反弹。在圣诞周，ETF 连续六个交易日资金流出、日本和欧洲加息、美元走强以及长期利率接近 5%，其分量超过了极度恐慌。流动性偏低以及 25 日的期权到期可能放大波动。12 月 25 日（星期五）最可能的价格约为 43 400 $。",
+   "analyse": "比特币回升至约 46 800 $，受华尔街连续三个交易日上涨以及看跌押注被迫回补的推动。在圣诞周，ETF 连续六个交易日资金流出、美元连涨八周以及长期利率接近 5%，其分量仍超过这次反弹。流动性偏低以及 25 日的期权到期可能放大波动。12 月 25 日（星期五）最可能的价格约为 43 400 $。",
    "raisons": [
-    "趋势：约 45 100 $，7 天下跌 3.9%，30 天下跌 30%（11 月 18 日为 64 100 $），远低于 50 日均线（60 900 $）和 200 日均线（69 100 $）。",
-    "ETF：连续六个交易日资金流出，最近 5 个交易日（12 月 11 日至 17 日，Farside）共流出 11.1 亿美元。Strategy 在 14 日仅增持 500 枚比特币：大买家需求依然疲弱。",
-    "宏观：日本央行 18 日将利率上调至 1.5%，欧洲央行 17 日上调至 2.75%；美元指数约 106，美国 10 年期收益率接近 5%。廉价资金正变得稀缺。",
-    "另一方面：极度恐慌（100 分中的 10 分），一周内有 46 601 枚比特币从交易平台提出，18 日 24 小时内有 4.86 亿美元仓位被强平，其中多为看跌押注（57%）。",
-    "圣诞周：美国 23 日公布数据，25 日市场休市，当天还有 98 亿美元期权到期。流动性偏低可能放大双向波动。"
+    "趋势：24 小时上涨 4.6% 后约为 46 800 $，但 7 天仍下跌 1.8%，依然远低于 50 日均线（60 300 $）和 200 日均线（69 000 $）。",
+    "ETF：连续六个交易日资金流出，12 月 10 日至 17 日共流出 11.5 亿美元（Farside）；18 日的数据尚未公布。大买家需求依然疲弱。",
+    "宏观：美元指数为 106.3，连续第八周上涨；美国 10 年期收益率 18 日为 4.98%；日本央行利率为 1.5%，欧洲央行为 2.75%。廉价资金正变得稀缺。",
+    "另一方面：华尔街连续三个交易日上涨（标普 500 指数 18 日上涨 1.5%），看跌押注被强平（15 分钟内 1.15 亿美元），恐慌仍处于极度水平（100 分中的 12 分）。",
+    "圣诞周：25 日市场休市，当天还有 98 亿美元期权到期。69% 的账户押注上涨：在流动性偏低时，回落可能被放大。"
    ],
-   "changement": "自上次分析以来没有新变化。",
+   "changement": "比特币随华尔街回升至约 46 800 $（标普 500 指数周五上涨 1.5%）；预测保持不变。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为近三年最低。12 月 18 日约为 44 000 $，比 126 300 $ 的历史纪录（2025 年 10 月 6 日）低约 65%。",
     "美联储 12 月 9 日将利率上调至 4.00–4.25%，为 2026 年第二次加息，并预计 2027 年再加息两次。美国 11 月通胀同比为 3.7%。",
