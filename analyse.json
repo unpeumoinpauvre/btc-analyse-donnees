@@ -1,18 +1,26 @@
 {
- "at": 1797707296,
+ "at": 1797721696,
  "direction": "baissier",
  "prix_estime": 45200,
  "confiance": "moyenne",
  "raisons": [
-  "Tendance : vers 46 900 $, soit −1,5 % sur 7 jours, entre 42 500 $ et 48 700 $ cette semaine ; toujours loin sous les moyennes de 50 jours (60 300 $) et de 200 jours (69 000 $). Le fond reste baissier.",
+  "Tendance : vers 47 200 $, soit −1,0 % sur 7 jours, entre 42 500 $ et 48 700 $ cette semaine ; toujours loin sous les moyennes de 50 jours (60 300 $) et de 200 jours (69 000 $). Le fond reste baissier.",
   "ETF : 902 millions $ de sorties du 14 au 18 décembre, malgré 12,6 millions $ d'entrées vendredi ; 7,55 milliards $ sortis depuis janvier. Les paris à la baisse sur l'ETF de BlackRock étaient au record fin novembre.",
-  "Dérivés : 65 % des comptes parient sur la hausse et les positions ouvertes grossissent (+7,6 %) ; le rebond a forcé le rachat d'environ 400 millions $ de paris à la baisse. Un appui qui ne se répète pas forcément.",
+  "Dérivés : 65 % des comptes parient sur la hausse et les positions ouvertes grossissent (+7,2 %) ; le rebond a forcé le rachat d'environ 400 millions $ de paris à la baisse. Un appui qui ne se répète pas forcément.",
   "Macro : dollar à 106,3 (huitième semaine de hausse) et taux à 10 ans à 4,98 % pèsent ; des responsables de la Fed évoquent d'autres hausses en 2027. En face, Nasdaq 100 à +5,8 % sur la semaine. Inflation PCE mercredi 23.",
   "En soutien : 46 601 bitcoins ont quitté les plateformes du 9 au 15 décembre (CryptoQuant), plus gros retrait hebdomadaire en un an. Mais marchés fermés le 25 : peu d'échanges, donc des écarts amplifiés."
  ],
- "analyse": "Le Bitcoin se tasse vers 46 900 $, après un rebond porté par le rachat forcé d'environ 400 millions $ de paris à la baisse. Pour la semaine de Noël, le tableau ne change pas : 902 millions $ sortis des ETF en cinq séances, un dollar en hausse depuis huit semaines, des taux longs proches de 5 % et un indice de peur à 12. Avec peu d'échanges autour du 25 et l'inflation américaine mercredi, le prix le plus probable le samedi 26 décembre est vers 45 200 $.",
+ "analyse": "Le Bitcoin tient vers 47 200 $ ce week-end, après le rachat forcé d'environ 400 millions $ de paris à la baisse. La semaine de Noël s'ouvre sans changement : 902 millions $ sortis des ETF en cinq séances, un dollar en hausse depuis huit semaines, des taux longs proches de 5 % et un indice de peur à 12. Avec peu d'échanges autour du 25 et l'inflation américaine mercredi, le prix le plus probable le samedi 26 décembre est vers 45 200 $.",
  "changement": "Rien de nouveau depuis la dernière analyse.",
  "sources": [
+  {
+   "t": "Le rebond du week-end au-dessus de 47 000 $ et la pression vendeuse avant Noël (Bitcoin.com, 19 décembre)",
+   "u": "https://news.bitcoin.com/market-updates/bitcoins-weekend-price-rally-above-47k-masks-mounting-christmas-selling-pressure/"
+  },
+  {
+   "t": "Bitcoin à 47 119 $, indice de peur à 12, volumes en baisse (TokenPost, 19 décembre)",
+   "u": "https://www.tokenpost.com/news/investing/78830"
+  },
   {
    "t": "Analyse du week-end : Bitcoin vers 47 000 $, 227 millions $ de liquidations dont 76 % de paris à la baisse (KuCoin, 19 décembre)",
    "u": "https://www.kucoin.com/news/insight/BTC/6b26c0bd33dda90007d35a63"
@@ -134,7 +142,7 @@
    "u": "https://crypto-economy.com/bitcoin-breaks-above-46k-triggering-massive-short-squeeze/"
   }
  ],
- "recherches": 11,
+ "recherches": 12,
  "fond": {
   "at": 1797604034,
   "points": [
@@ -187,11 +195,11 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is easing back to around 46 900 $, after a rebound driven by the forced buyback of about 400 million $ of bearish bets. For Christmas week, the picture is unchanged: 902 million $ left the ETFs in five sessions, the dollar has risen for eight weeks, long-term yields are close to 5% and the fear index stands at 12. With thin trading around the 25th and US inflation due Wednesday, the most likely price on Saturday 26 December is around 45 200 $.",
+   "analyse": "Bitcoin is holding around 47 200 $ this weekend, after the forced buyback of about 400 million $ of bearish bets. Christmas week opens with nothing changed: 902 million $ left the ETFs in five sessions, the dollar has risen for eight weeks, long-term yields are close to 5% and the fear index stands at 12. With thin trading around the 25th and US inflation due Wednesday, the most likely price on Saturday 26 December is around 45 200 $.",
    "raisons": [
-    "Trend: around 46 900 $, down 1.5% over 7 days, between 42 500 $ and 48 700 $ this week; still far below the 50-day (60 300 $) and 200-day (69 000 $) averages. The underlying trend remains bearish.",
+    "Trend: around 47 200 $, down 1.0% over 7 days, between 42 500 $ and 48 700 $ this week; still far below the 50-day (60 300 $) and 200-day (69 000 $) averages. The underlying trend remains bearish.",
     "ETFs: 902 million $ of outflows from December 14 to 18, despite 12.6 million $ of inflows on Friday; 7.55 billion $ has left since January. Bearish bets on BlackRock's ETF were at a record at the end of November.",
-    "Derivatives: 65% of accounts are betting on a rise and open positions are growing (+7.6%); the rebound forced about 400 million $ of bearish bets to be bought back. That support will not necessarily repeat.",
+    "Derivatives: 65% of accounts are betting on a rise and open positions are growing (+7.2%); the rebound forced about 400 million $ of bearish bets to be bought back. That support will not necessarily repeat.",
     "Macro: the dollar at 106.3 (eighth weekly gain) and the 10-year yield at 4.98% weigh; Fed officials are pointing to more hikes in 2027. On the other side, the Nasdaq 100 gained 5.8% this week. PCE inflation on Wednesday 23.",
     "In support: 46 601 bitcoins left exchanges from December 9 to 15 (CryptoQuant), the largest weekly withdrawal in a year. But markets are closed on the 25th: thin trading, so swings are amplified."
    ],
@@ -208,11 +216,11 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin cede hasta unos 46 900 $, tras un rebote impulsado por la recompra forzosa de unos 400 millones $ de apuestas bajistas. Para la semana de Navidad, el panorama no cambia: 902 millones $ salieron de los ETF en cinco sesiones, el dólar sube desde hace ocho semanas, los tipos largos rozan el 5 % y el índice de miedo está en 12. Con pocos intercambios alrededor del 25 y la inflación estadounidense el miércoles, el precio más probable el sábado 26 de diciembre ronda los 45 200 $.",
+   "analyse": "El Bitcoin se mantiene en torno a 47 200 $ este fin de semana, tras la recompra forzosa de unos 400 millones $ de apuestas bajistas. La semana de Navidad empieza sin cambios: 902 millones $ salieron de los ETF en cinco sesiones, el dólar sube desde hace ocho semanas, los tipos largos rozan el 5 % y el índice de miedo está en 12. Con pocos intercambios alrededor del 25 y la inflación estadounidense el miércoles, el precio más probable el sábado 26 de diciembre ronda los 45 200 $.",
    "raisons": [
-    "Tendencia: en torno a 46 900 $, un −1,5 % en 7 días, entre 42 500 $ y 48 700 $ esta semana; sigue muy por debajo de las medias de 50 días (60 300 $) y de 200 días (69 000 $). El fondo sigue siendo bajista.",
+    "Tendencia: en torno a 47 200 $, un −1,0 % en 7 días, entre 42 500 $ y 48 700 $ esta semana; sigue muy por debajo de las medias de 50 días (60 300 $) y de 200 días (69 000 $). El fondo sigue siendo bajista.",
     "ETF: 902 millones $ de salidas del 14 al 18 de diciembre, pese a 12,6 millones $ de entradas el viernes; 7550 millones $ han salido desde enero. Las apuestas bajistas sobre el ETF de BlackRock marcaban récord a finales de noviembre.",
-    "Derivados: el 65 % de las cuentas apuesta por la subida y las posiciones abiertas crecen (+7,6 %); el rebote obligó a recomprar unos 400 millones $ de apuestas bajistas. Un apoyo que no tiene por qué repetirse.",
+    "Derivados: el 65 % de las cuentas apuesta por la subida y las posiciones abiertas crecen (+7,2 %); el rebote obligó a recomprar unos 400 millones $ de apuestas bajistas. Un apoyo que no tiene por qué repetirse.",
     "Macro: el dólar en 106,3 (octava semana de subida) y el tipo a 10 años en el 4,98 % pesan; responsables de la Fed hablan de más subidas en 2027. Enfrente, el Nasdaq 100 ganó un 5,8 % en la semana. Inflación PCE el miércoles 23.",
     "A favor: 46 601 bitcoins salieron de las plataformas del 9 al 15 de diciembre (CryptoQuant), la mayor retirada semanal en un año. Pero los mercados cierran el 25: poca negociación y, por tanto, movimientos ampliados."
    ],
@@ -229,11 +237,11 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin recua para perto de 46 900 $, depois de uma recuperação puxada pela recompra forçada de cerca de 400 milhões $ em apostas de baixa. Para a semana do Natal, o quadro não muda: 902 milhões $ saíram dos ETFs em cinco pregões, o dólar sobe há oito semanas, os juros longos estão perto de 5 % e o índice de medo está em 12. Com poucas negociações em torno do dia 25 e a inflação americana na quarta-feira, o preço mais provável no sábado, 26 de dezembro, fica perto de 45 200 $.",
+   "analyse": "O Bitcoin se mantém perto de 47 200 $ neste fim de semana, depois da recompra forçada de cerca de 400 milhões $ em apostas de baixa. A semana do Natal começa sem mudanças: 902 milhões $ saíram dos ETFs em cinco pregões, o dólar sobe há oito semanas, os juros longos estão perto de 5 % e o índice de medo está em 12. Com poucas negociações em torno do dia 25 e a inflação americana na quarta-feira, o preço mais provável no sábado, 26 de dezembro, fica perto de 45 200 $.",
    "raisons": [
-    "Tendência: perto de 46 900 $, queda de 1,5 % em 7 dias, entre 42 500 $ e 48 700 $ nesta semana; ainda muito abaixo das médias de 50 dias (60 300 $) e de 200 dias (69 000 $). O pano de fundo continua de baixa.",
+    "Tendência: perto de 47 200 $, queda de 1,0 % em 7 dias, entre 42 500 $ e 48 700 $ nesta semana; ainda muito abaixo das médias de 50 dias (60 300 $) e de 200 dias (69 000 $). O pano de fundo continua de baixa.",
     "ETFs: 902 milhões $ de saídas de 14 a 18 de dezembro, apesar de 12,6 milhões $ de entradas na sexta; 7,55 bilhões $ saíram desde janeiro. As apostas de baixa no ETF da BlackRock estavam em nível recorde no fim de novembro.",
-    "Derivativos: 65 % das contas apostam na alta e as posições abertas crescem (+7,6 %); a recuperação forçou a recompra de cerca de 400 milhões $ em apostas de baixa. Um apoio que não necessariamente se repete.",
+    "Derivativos: 65 % das contas apostam na alta e as posições abertas crescem (+7,2 %); a recuperação forçou a recompra de cerca de 400 milhões $ em apostas de baixa. Um apoio que não necessariamente se repete.",
     "Macro: o dólar em 106,3 (oitava semana de alta) e o juro de 10 anos em 4,98 % pesam; dirigentes do Fed falam em mais altas em 2027. Do outro lado, o Nasdaq 100 subiu 5,8 % na semana. Inflação PCE na quarta-feira, 23.",
     "A favor: 46 601 bitcoins saíram das corretoras de 9 a 15 de dezembro (CryptoQuant), a maior retirada semanal em um ano. Mas os mercados fecham no dia 25: poucos negócios e, portanto, oscilações ampliadas."
    ],
@@ -250,11 +258,11 @@
    ]
   },
   "zh": {
-   "analyse": "比特币回落至 46 900 $ 附近，此前的反弹由约 4 亿 $ 看跌押注被迫回补推动。圣诞周的整体情况没有变化：ETF 五个交易日流出 9.02 亿 $，美元连涨八周，长期利率接近 5%，恐惧指数为 12。25 日前后交易清淡，加上周三公布美国通胀数据，12 月 26 日（周六）最可能的价格在 45 200 $ 附近。",
+   "analyse": "本周末比特币守在 47 200 $ 附近，此前约 4 亿 $ 看跌押注被迫回补。圣诞周开局没有变化：ETF 五个交易日流出 9.02 亿 $，美元连涨八周，长期利率接近 5%，恐惧指数为 12。25 日前后交易清淡，加上周三公布美国通胀数据，12 月 26 日（周六）最可能的价格在 45 200 $ 附近。",
    "raisons": [
-    "趋势：价格在 46 900 $ 附近，7 天下跌 1.5%，本周在 42 500 $ 至 48 700 $ 之间波动；仍远低于 50 日均线（60 300 $）和 200 日均线（69 000 $）。大方向依然偏空。",
+    "趋势：价格在 47 200 $ 附近，7 天下跌 1.0%，本周在 42 500 $ 至 48 700 $ 之间波动；仍远低于 50 日均线（60 300 $）和 200 日均线（69 000 $）。大方向依然偏空。",
     "ETF：12 月 14 日至 18 日净流出 9.02 亿美元，尽管周五净流入 1260 万美元；今年 1 月以来已累计流出 75.5 亿美元。11 月底，针对贝莱德 ETF 的看跌押注处于纪录高位。",
-    "衍生品：65% 的账户押注上涨，未平仓头寸在增加（+7.6%）；这轮反弹迫使约 4 亿 $ 的看跌押注被回补。这种支撑未必会重现。",
+    "衍生品：65% 的账户押注上涨，未平仓头寸在增加（+7.2%）；这轮反弹迫使约 4 亿 $ 的看跌押注被回补。这种支撑未必会重现。",
     "宏观：美元指数 106.3（连续第八周上涨）和 10 年期美债收益率 4.98% 构成压力；美联储官员提到 2027 年还会加息。另一方面，纳斯达克 100 指数本周上涨 5.8%。PCE 通胀数据 23 日（周三）公布。",
     "支撑因素：12 月 9 日至 15 日有 46 601 枚比特币流出交易所（CryptoQuant），为一年来最大单周流出。但 25 日市场休市：交易清淡，波动因此被放大。"
    ],
