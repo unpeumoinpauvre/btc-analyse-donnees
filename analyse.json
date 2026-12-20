@@ -1,18 +1,30 @@
 {
- "at": 1797750654,
+ "at": 1797764900,
  "direction": "baissier",
  "prix_estime": 45300,
  "confiance": "moyenne",
  "raisons": [
-  "Tendance : 46 500 $, soit −2,4 % sur 7 jours et −21 % sur quatre semaines ; cours entre 42 500 $ et 48 700 $ cette semaine, loin sous les moyennes de 50 jours (59 700 $) et de 200 jours (68 900 $). Fond baissier.",
+  "Tendance : 46 400 $, soit −2,5 % sur 7 jours et −21 % sur quatre semaines ; cours entre 42 500 $ et 48 700 $ cette semaine, loin sous les moyennes de 50 jours (59 700 $) et de 200 jours (68 900 $). Fond baissier.",
   "ETF : 902 millions $ sortis du 14 au 18 décembre, après 571 millions $ d'entrées la semaine d'avant ; seul vendredi est positif (+12,6 millions $). Des stratégistes évoquent des ventes fiscales avant la fin de l'année.",
-  "Dérivés : 66 % des comptes parient sur la hausse, positions ouvertes en hausse de 6,1 % et décote sur Coinbase depuis 86 jours (−0,12 % le 18). Échéance d'options de 9,9 milliards $ le vendredi 25 à 9 h, heure de Paris.",
+  "Dérivés : 67 % des comptes parient sur la hausse, positions ouvertes en hausse de 6,0 % et décote sur Coinbase depuis 86 jours (−0,12 % le 18). Échéance d'options de 9,9 milliards $ le vendredi 25 à 9 h, heure de Paris.",
   "Macro : dollar à 106,3 (huitième hausse hebdomadaire), taux à 10 ans à 4,98 % ; le président de la Fed de New York juge d'autres hausses probables. Inflation PCE mercredi 23 (3,3 % attendu hors énergie et alimentation).",
   "Soutien : 46 601 bitcoins retirés des plateformes du 9 au 15 décembre, Nasdaq 100 à +5,8 % sur la semaine. Mais Wall Street ferme tôt le 24 et n'ouvre pas le 25 ; la dernière semaine de l'année a baissé 5 ans de suite."
  ],
- "analyse": "Le Bitcoin aborde la semaine de Noël vers 46 500 $, sans élan : le rebond de fin de semaine s'est arrêté sous 48 000 $. Les ETF ont perdu 902 millions $ en cinq séances, le dollar monte depuis huit semaines et les taux longs frôlent 5 %, et l'indice de peur reste à 13. Avec l'inflation américaine mercredi, une grosse échéance d'options vendredi et peu d'échanges autour du 25, les écarts peuvent s'amplifier. Le prix le plus probable le dimanche 27 décembre est vers 45 300 $.",
- "changement": "Nouvelle prévision de référence : échéance repoussée au dimanche 27 décembre, estimation à 45 300 $ contre 45 200 $ ; direction inchangée.",
+ "analyse": "Le Bitcoin recule doucement ce dimanche, vers 46 400 $, après un rebond de fin de semaine arrêté sous 48 000 $. Les ETF ont perdu 902 millions $ en cinq séances, le dollar monte depuis huit semaines et les taux longs frôlent 5 %, et l'indice de peur reste à 13. Avec l'inflation américaine mercredi, une grosse échéance d'options vendredi et peu d'échanges autour du 25, les écarts peuvent s'amplifier. Le prix le plus probable le dimanche 27 décembre est vers 45 300 $.",
+ "changement": "Rien de nouveau depuis la dernière analyse.",
  "sources": [
+  {
+   "t": "Bitcoin à 46 596 $, +12,6 millions $ sur les ETF vendredi, clôture hebdomadaire à surveiller (FinanceFeeds, 20 décembre)",
+   "u": "https://financefeeds.com/bitcoin-price-46600-sunday-needs-47601-for-green-week-etf-outflows-end-bull-51000-bear-42500/"
+  },
+  {
+   "t": "Bitcoin au-dessus de 46 000 $, 7,55 milliards $ de sorties des ETF en 2026 (Investing.com, 20 décembre)",
+   "u": "https://za.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-4637528"
+  },
+  {
+   "t": "Repli du week-end : de 47 129 $ vendredi soir à environ 46 400 $ dimanche (MarketIntelLabs, 20 décembre)",
+   "u": "https://marketintellabs.com/research/bitcoin-price-weekend-pullback"
+  },
   {
    "t": "Bitcoin à 46 429 $, capitalisation crypto à 1 750 milliards $ (TokenPost, 20 décembre)",
    "u": "https://www.tokenpost.com/news/investing/79000"
@@ -122,7 +134,7 @@
    "u": "https://247wallst.com/investing/cryptocurrency/2026/12/19/bitcoin-has-fallen-in-the-last-week-of-the-year-5-years-in-a-row-could-2026-be-different/"
   }
  ],
- "recherches": 29,
+ "recherches": 12,
  "fond": {
   "at": 1797604034,
   "points": [
@@ -170,15 +182,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin heads into Christmas week near 46 500 $ with little momentum: the late-week rebound stalled below 48 000 $. ETFs lost 902 million $ in five sessions, the dollar has been rising for eight weeks and long-term rates are close to 5%, while the fear index stays at 13. With US inflation on Wednesday, a large options expiry on Friday and thin trading around the 25th, price swings may be amplified. The most likely price on Sunday 27 December is around 45 300 $.",
+   "analyse": "Bitcoin is easing this Sunday, near 46 400 $, after a late-week rebound that stalled below 48 000 $. ETFs lost 902 million $ in five sessions, the dollar has been rising for eight weeks and long-term rates are close to 5%, while the fear index stays at 13. With US inflation on Wednesday, a large options expiry on Friday and thin trading around the 25th, price swings may be amplified. The most likely price on Sunday 27 December is around 45 300 $.",
    "raisons": [
-    "Trend: 46 500 $, down 2.4% over 7 days and 21% over four weeks; the price moved between 42 500 $ and 48 700 $ this week, far below the 50-day (59 700 $) and 200-day (68 900 $) averages. The underlying trend is down.",
+    "Trend: 46 400 $, down 2.5% over 7 days and 21% over four weeks; the price moved between 42 500 $ and 48 700 $ this week, far below the 50-day (59 700 $) and 200-day (68 900 $) averages. The underlying trend is down.",
     "ETFs: 902 million $ left from 14 to 18 December, after 571 million $ of inflows the week before; only Friday was positive (+12.6 million $). Strategists point to tax-related selling before year-end.",
-    "Derivatives: 66% of accounts bet on a rise, open positions are up 6.1% and Coinbase has traded at a discount for 86 days (−0.12% on the 18th). A 9.9 billion $ options expiry falls on Friday 25 at 9 a.m. Paris time.",
+    "Derivatives: 67% of accounts bet on a rise, open positions are up 6.0% and Coinbase has traded at a discount for 86 days (−0.12% on the 18th). A 9.9 billion $ options expiry falls on Friday 25 at 9 a.m. Paris time.",
     "Macro: dollar at 106.3 (eighth weekly gain), 10-year rate at 4.98%; the New York Fed president sees further hikes as likely. PCE inflation on Wednesday 23 (3.3% expected excluding energy and food).",
     "Supportive: 46,601 bitcoins left exchanges from 9 to 15 December, and the Nasdaq 100 gained 5.8% over the week. But Wall Street closes early on the 24th and stays shut on the 25th; the last week of the year has fallen 5 years in a row."
    ],
-   "changement": "New reference forecast: target date moved to Sunday 27 December, estimate at 45 300 $ versus 45 200 $; direction unchanged.",
+   "changement": "Nothing new since the last analysis.",
    "fond": [
     "Crash of December 2–5, 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest in nearly three years. On December 18, around 44 000 $, it is about 65% below its record of 126 300 $ (October 6, 2025).",
     "The Fed raised rates to 4.00–4.25% on December 9, its second hike of 2026, and projects two hikes in 2027. US inflation: 3.7% year on year in November.",
@@ -191,15 +203,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin llega a la semana de Navidad cerca de 46 500 $, sin impulso: el rebote del final de la semana se frenó por debajo de 48 000 $. Los ETF perdieron 902 millones $ en cinco sesiones, el dólar sube desde hace ocho semanas y los tipos a largo plazo rozan el 5 %, mientras el índice de miedo sigue en 13. Con la inflación estadounidense el miércoles, un gran vencimiento de opciones el viernes y poco volumen en torno al 25, los movimientos pueden amplificarse. El precio más probable el domingo 27 de diciembre ronda los 45 300 $.",
+   "analyse": "El Bitcoin retrocede suavemente este domingo, cerca de 46 400 $, tras un rebote de final de semana que se frenó por debajo de 48 000 $. Los ETF perdieron 902 millones $ en cinco sesiones, el dólar sube desde hace ocho semanas y los tipos a largo plazo rozan el 5 %, mientras el índice de miedo sigue en 13. Con la inflación estadounidense el miércoles, un gran vencimiento de opciones el viernes y poco volumen en torno al 25, los movimientos pueden amplificarse. El precio más probable el domingo 27 de diciembre ronda los 45 300 $.",
    "raisons": [
-    "Tendencia: 46 500 $, un −2,4 % en 7 días y un −21 % en cuatro semanas; el precio osciló entre 42 500 $ y 48 700 $ esta semana, muy por debajo de las medias de 50 días (59 700 $) y de 200 días (68 900 $). El fondo es bajista.",
+    "Tendencia: 46 400 $, un −2,5 % en 7 días y un −21 % en cuatro semanas; el precio osciló entre 42 500 $ y 48 700 $ esta semana, muy por debajo de las medias de 50 días (59 700 $) y de 200 días (68 900 $). El fondo es bajista.",
     "ETF: salieron 902 millones $ del 14 al 18 de diciembre, tras 571 millones $ de entradas la semana anterior; solo el viernes fue positivo (+12,6 millones $). Algunos estrategas hablan de ventas por motivos fiscales antes de fin de año.",
-    "Derivados: el 66 % de las cuentas apuesta por la subida, las posiciones abiertas crecen un 6,1 % y Coinbase cotiza con descuento desde hace 86 días (−0,12 % el 18). Vencimiento de opciones de 9900 millones $ el viernes 25 a las 9 h de París.",
+    "Derivados: el 67 % de las cuentas apuesta por la subida, las posiciones abiertas crecen un 6,0 % y Coinbase cotiza con descuento desde hace 86 días (−0,12 % el 18). Vencimiento de opciones de 9900 millones $ el viernes 25 a las 9 h de París.",
     "Macro: dólar en 106,3 (octava subida semanal), tipo a 10 años en el 4,98 %; el presidente de la Fed de Nueva York ve probables más subidas. Inflación PCE el miércoles 23 (se espera un 3,3 % sin energía ni alimentos).",
     "A favor: 46 601 bitcoins salieron de las plataformas del 9 al 15 de diciembre y el Nasdaq 100 ganó un 5,8 % en la semana. Pero Wall Street cierra antes el 24 y no abre el 25; la última semana del año ha caído 5 años seguidos."
    ],
-   "changement": "Nueva previsión de referencia: fecha objetivo trasladada al domingo 27 de diciembre, estimación en 45 300 $ frente a 45 200 $; dirección sin cambios.",
+   "changement": "Nada nuevo desde el último análisis.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo en casi tres años. El 18 de diciembre, cerca de 44 000 $, está un 65 % por debajo de su récord de 126 300 $ (6 de octubre de 2025).",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre, segunda subida de 2026, y prevé dos subidas en 2027. Inflación en EE. UU.: 3,7 % interanual en noviembre.",
@@ -212,15 +224,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin chega à semana do Natal perto de 46 500 $, sem fôlego: a recuperação do fim da semana parou abaixo de 48 000 $. Os ETFs perderam 902 milhões $ em cinco pregões, o dólar sobe há oito semanas e os juros longos estão perto de 5%, enquanto o índice de medo segue em 13. Com a inflação americana na quarta-feira, um grande vencimento de opções na sexta e poucos negócios em torno do dia 25, as oscilações podem ser ampliadas. O preço mais provável no domingo, 27 de dezembro, fica em torno de 45 300 $.",
+   "analyse": "O Bitcoin recua devagar neste domingo, perto de 46 400 $, depois de uma recuperação de fim de semana que parou abaixo de 48 000 $. Os ETFs perderam 902 milhões $ em cinco pregões, o dólar sobe há oito semanas e os juros longos estão perto de 5%, enquanto o índice de medo segue em 13. Com a inflação americana na quarta-feira, um grande vencimento de opções na sexta e poucos negócios em torno do dia 25, as oscilações podem ser ampliadas. O preço mais provável no domingo, 27 de dezembro, fica em torno de 45 300 $.",
    "raisons": [
-    "Tendência: 46 500 $, queda de 2,4% em 7 dias e de 21% em quatro semanas; o preço ficou entre 42 500 $ e 48 700 $ nesta semana, bem abaixo das médias de 50 dias (59 700 $) e de 200 dias (68 900 $). O fundo é de baixa.",
+    "Tendência: 46 400 $, queda de 2,5% em 7 dias e de 21% em quatro semanas; o preço ficou entre 42 500 $ e 48 700 $ nesta semana, bem abaixo das médias de 50 dias (59 700 $) e de 200 dias (68 900 $). O fundo é de baixa.",
     "ETFs: 902 milhões $ saíram de 14 a 18 de dezembro, depois de 571 milhões $ de entradas na semana anterior; só a sexta-feira foi positiva (+12,6 milhões $). Estrategistas falam em vendas por motivos fiscais antes do fim do ano.",
-    "Derivativos: 66% das contas apostam na alta, as posições abertas cresceram 6,1% e a Coinbase negocia com desconto há 86 dias (−0,12% no dia 18). Vencimento de opções de 9,9 bilhões $ na sexta-feira, 25, às 9h de Paris.",
+    "Derivativos: 67% das contas apostam na alta, as posições abertas cresceram 6,0% e a Coinbase negocia com desconto há 86 dias (−0,12% no dia 18). Vencimento de opções de 9,9 bilhões $ na sexta-feira, 25, às 9h de Paris.",
     "Macro: dólar em 106,3 (oitava alta semanal), juro de 10 anos em 4,98%; o presidente do Fed de Nova York vê novas altas como prováveis. Inflação PCE na quarta-feira, 23 (3,3% esperado sem energia e alimentos).",
     "A favor: 46.601 bitcoins saíram das corretoras de 9 a 15 de dezembro e o Nasdaq 100 subiu 5,8% na semana. Mas Wall Street fecha mais cedo no dia 24 e não abre no dia 25; a última semana do ano caiu 5 anos seguidos."
    ],
-   "changement": "Nova previsão de referência: data-alvo passou para domingo, 27 de dezembro, estimativa em 45 300 $ contra 45 200 $; direção inalterada.",
+   "changement": "Nada de novo desde a última análise.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de 58 900 $ para 40 800 $, seu menor nível em quase três anos. Em 18 de dezembro, perto de 44 000 $, está cerca de 65% abaixo do recorde de 126 300 $ (6 de outubro de 2025).",
     "O Fed elevou os juros para 4,00–4,25% em 9 de dezembro, segunda alta de 2026, e prevê duas altas em 2027. Inflação americana: 3,7% em 12 meses em novembro.",
@@ -233,15 +245,15 @@
    ]
   },
   "zh": {
-   "analyse": "比特币在 46 500 $ 附近进入圣诞周，动能不足：周末前的反弹在 48 000 $ 下方止步。ETF 在五个交易日内流出 9.02 亿美元，美元已连涨八周，长期利率接近 5%，恐惧指数仍为 13。周三将公布美国通胀数据，周五有大额期权到期，25 日前后交易清淡，价格波动可能被放大。12 月 27 日（周日）最可能的价格在 45 300 $ 附近。",
+   "analyse": "比特币本周日小幅回落至 46 400 $ 附近，此前周末前的反弹在 48 000 $ 下方止步。ETF 在五个交易日内流出 9.02 亿美元，美元已连涨八周，长期利率接近 5%，恐惧指数仍为 13。周三将公布美国通胀数据，周五有大额期权到期，25 日前后交易清淡，价格波动可能被放大。12 月 27 日（周日）最可能的价格在 45 300 $ 附近。",
    "raisons": [
-    "趋势：46 500 $，7 天下跌 2.4%，四周下跌 21%；本周价格在 42 500 $ 至 48 700 $ 之间，远低于 50 日均线（59 700 $）和 200 日均线（68 900 $）。大趋势仍然向下。",
+    "趋势：46 400 $，7 天下跌 2.5%，四周下跌 21%；本周价格在 42 500 $ 至 48 700 $ 之间，远低于 50 日均线（59 700 $）和 200 日均线（68 900 $）。大趋势仍然向下。",
     "ETF：12 月 14 日至 18 日流出 9.02 亿美元，而前一周为流入 5.71 亿美元；只有周五为正（+1260 万美元）。有策略师提到年底前出于税务考虑的卖出。",
-    "衍生品：66% 的账户押注上涨，未平仓头寸增加 6.1%，Coinbase 已连续 86 天折价（18 日为 −0.12%）。99 亿美元的期权将于 25 日周五巴黎时间 9 点到期。",
+    "衍生品：67% 的账户押注上涨，未平仓头寸增加 6.0%，Coinbase 已连续 86 天折价（18 日为 −0.12%）。99 亿美元的期权将于 25 日周五巴黎时间 9 点到期。",
     "宏观：美元指数 106.3（连续第八周上涨），10 年期利率 4.98%；纽约联储主席认为可能继续加息。PCE 通胀数据于 23 日周三公布（剔除能源和食品后预期为 3.3%）。",
     "支撑因素：12 月 9 日至 15 日有 46 601 枚比特币从交易平台提出，纳斯达克 100 指数本周上涨 5.8%。但华尔街 24 日提前收盘，25 日休市；一年的最后一周已连续 5 年下跌。"
    ],
-   "changement": "新的基准预测：目标日期改为 12 月 27 日（周日），估价 45 300 $，此前为 45 200 $；方向不变。",
+   "changement": "自上次分析以来没有新情况。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为近三年最低。12 月 18 日约为 44 000 $，比 126 300 $ 的历史纪录（2025 年 10 月 6 日）低约 65%。",
     "美联储 12 月 9 日将利率上调至 4.00–4.25%，为 2026 年第二次加息，并预计 2027 年再加息两次。美国 11 月通胀同比为 3.7%。",
