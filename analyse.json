@@ -1,16 +1,16 @@
 {
- "at": 1797793733,
+ "at": 1797793748,
  "direction": "baissier",
  "prix_estime": 45300,
  "confiance": "moyenne",
  "raisons": [
   "Tendance : 46 800 $, soit −1,6 % sur 7 jours et −21 % sur quatre semaines ; cours entre 42 500 $ et 48 700 $ cette semaine, loin sous les moyennes de 50 jours (59 700 $) et de 200 jours (68 900 $). Fond baissier.",
   "ETF : 902 millions $ sortis du 14 au 18 décembre, après 571 millions $ d'entrées la semaine d'avant ; seul vendredi est positif (+12,6 millions $). Des stratégistes évoquent des ventes fiscales avant la fin de l'année.",
-  "Dérivés : 69 % des comptes parient sur la hausse, positions ouvertes en hausse de 7,5 %, décote sur Coinbase depuis 86 jours. Vendredi 25 à 9 h de Paris, environ 12 milliards $ d'options arrivent à échéance, dont 10 sur Deribit.",
+  "Dérivés : 69 % des comptes parient sur la hausse, positions ouvertes en hausse de 7,5 %, décote sur Coinbase depuis 86 jours. Vendredi 25 à 9 h de Paris, environ 12 milliards $ d'options expirent, dont 10 sur Deribit.",
   "Macro : dollar à 106,3 (huitième hausse hebdomadaire), taux à 10 ans à 4,98 % ; le président de la Fed de New York juge d'autres hausses probables. Inflation PCE mercredi 23 (3,3 % attendu hors énergie et alimentation).",
   "Soutien : 46 601 bitcoins retirés des plateformes du 9 au 15 décembre, Nasdaq 100 à +5,8 % sur la semaine. Mais les volumes ont fondu de 49 % ce dimanche, Wall Street ferme tôt le 24 et n'ouvre pas le 25."
  ],
- "analyse": "Le Bitcoin remonte ce dimanche soir, vers 46 800 $, dans un marché très calme : les volumes ont chuté de moitié. Le fond reste lourd : 902 millions $ sortis des ETF en cinq séances, un dollar en hausse depuis huit semaines, des taux longs proches de 5 % et un indice de peur à 13. Avec l'inflation américaine mercredi, environ 12 milliards $ d'options à échéance vendredi et peu d'échanges autour du 25, les écarts peuvent s'amplifier. Le prix le plus probable le dimanche 27 décembre est vers 45 300 $.",
+ "analyse": "Le Bitcoin remonte ce dimanche soir, vers 46 800 $, dans un marché très calme : les volumes ont chuté de moitié. Le fond reste lourd : 902 millions $ sortis des ETF en cinq séances, un dollar en hausse depuis huit semaines et un indice de peur à 13. Avec l'inflation américaine mercredi, environ 12 milliards $ d'options à échéance vendredi et peu d'échanges autour du 25, les écarts peuvent s'amplifier. Le prix le plus probable le dimanche 27 décembre est vers 45 300 $.",
  "changement": "Rien de nouveau depuis la dernière analyse.",
  "sources": [
   {
@@ -246,7 +246,7 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is edging back up this Sunday evening, near 46 800 $, in a very quiet market: volumes have fallen by half. The backdrop remains heavy: 902 million $ left ETFs in five sessions, the dollar has been rising for eight weeks, long-term rates are close to 5% and the fear index stands at 13. With US inflation on Wednesday, about 12 billion $ of options expiring on Friday and thin trading around the 25th, price swings may be amplified. The most likely price on Sunday 27 December is around 45 300 $.",
+   "analyse": "Bitcoin is edging back up this Sunday evening, near 46 800 $, in a very quiet market: volumes have fallen by half. The backdrop remains heavy: 902 million $ left ETFs in five sessions, the dollar has been rising for eight weeks and the fear index stands at 13. With US inflation on Wednesday, about 12 billion $ of options expiring on Friday and thin trading around the 25th, price swings may be amplified. The most likely price on Sunday 27 December is around 45 300 $.",
    "raisons": [
     "Trend: 46 800 $, down 1.6% over 7 days and 21% over four weeks; the price moved between 42 500 $ and 48 700 $ this week, far below the 50-day (59 700 $) and 200-day (68 900 $) averages. The underlying trend is down.",
     "ETFs: 902 million $ left from 14 to 18 December, after 571 million $ of inflows the week before; only Friday was positive (+12.6 million $). Strategists point to tax-related selling before year-end.",
@@ -267,7 +267,7 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin repunta este domingo por la noche, cerca de 46 800 $, en un mercado muy tranquilo: los volúmenes han caído a la mitad. El fondo sigue siendo pesado: 902 millones $ salieron de los ETF en cinco sesiones, el dólar sube desde hace ocho semanas, los tipos a largo plazo rozan el 5 % y el índice de miedo está en 13. Con la inflación estadounidense el miércoles, unos 12 000 millones $ en opciones que vencen el viernes y poco volumen en torno al 25, los movimientos pueden amplificarse. El precio más probable el domingo 27 de diciembre ronda los 45 300 $.",
+   "analyse": "El Bitcoin repunta este domingo por la noche, cerca de 46 800 $, en un mercado muy tranquilo: los volúmenes han caído a la mitad. El fondo sigue siendo pesado: 902 millones $ salieron de los ETF en cinco sesiones, el dólar sube desde hace ocho semanas y el índice de miedo está en 13. Con la inflación estadounidense el miércoles, unos 12 000 millones $ en opciones que vencen el viernes y poco volumen en torno al 25, los movimientos pueden amplificarse. El precio más probable el domingo 27 de diciembre ronda los 45 300 $.",
    "raisons": [
     "Tendencia: 46 800 $, un −1,6 % en 7 días y un −21 % en cuatro semanas; el precio osciló entre 42 500 $ y 48 700 $ esta semana, muy por debajo de las medias de 50 días (59 700 $) y de 200 días (68 900 $). El fondo es bajista.",
     "ETF: salieron 902 millones $ del 14 al 18 de diciembre, tras 571 millones $ de entradas la semana anterior; solo el viernes fue positivo (+12,6 millones $). Algunos estrategas hablan de ventas por motivos fiscales antes de fin de año.",
@@ -288,7 +288,7 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin se recupera na noite deste domingo, perto de 46 800 $, em um mercado muito calmo: os volumes caíram pela metade. O pano de fundo segue pesado: 902 milhões $ saíram dos ETFs em cinco pregões, o dólar sobe há oito semanas, os juros longos estão perto de 5% e o índice de medo está em 13. Com a inflação americana na quarta-feira, cerca de 12 bilhões $ em opções vencendo na sexta e poucos negócios em torno do dia 25, as oscilações podem ser ampliadas. O preço mais provável no domingo, 27 de dezembro, fica em torno de 45 300 $.",
+   "analyse": "O Bitcoin se recupera na noite deste domingo, perto de 46 800 $, em um mercado muito calmo: os volumes caíram pela metade. O pano de fundo segue pesado: 902 milhões $ saíram dos ETFs em cinco pregões, o dólar sobe há oito semanas e o índice de medo está em 13. Com a inflação americana na quarta-feira, cerca de 12 bilhões $ em opções vencendo na sexta e poucos negócios em torno do dia 25, as oscilações podem ser ampliadas. O preço mais provável no domingo, 27 de dezembro, fica em torno de 45 300 $.",
    "raisons": [
     "Tendência: 46 800 $, queda de 1,6% em 7 dias e de 21% em quatro semanas; o preço ficou entre 42 500 $ e 48 700 $ nesta semana, bem abaixo das médias de 50 dias (59 700 $) e de 200 dias (68 900 $). O fundo é de baixa.",
     "ETFs: 902 milhões $ saíram de 14 a 18 de dezembro, depois de 571 milhões $ de entradas na semana anterior; só a sexta-feira foi positiva (+12,6 milhões $). Estrategistas falam em vendas por motivos fiscais antes do fim do ano.",
@@ -309,7 +309,7 @@
    ]
   },
   "zh": {
-   "analyse": "比特币本周日晚间小幅回升至 46 800 $ 附近，市场非常清淡：成交量减少了一半。大环境依然沉重：ETF 在五个交易日内流出 9.02 亿美元，美元已连涨八周，长期利率接近 5%，恐惧指数为 13。周三将公布美国通胀数据，周五约有 120 亿美元期权到期，25 日前后交易清淡，价格波动可能被放大。12 月 27 日（周日）最可能的价格在 45 300 $ 附近。",
+   "analyse": "比特币本周日晚间小幅回升至 46 800 $ 附近，市场非常清淡：成交量减少了一半。大环境依然沉重：ETF 在五个交易日内流出 9.02 亿美元，美元已连涨八周，恐惧指数为 13。周三将公布美国通胀数据，周五约有 120 亿美元期权到期，25 日前后交易清淡，价格波动可能被放大。12 月 27 日（周日）最可能的价格在 45 300 $ 附近。",
    "raisons": [
     "趋势：46 800 $，7 天下跌 1.6%，四周下跌 21%；本周价格在 42 500 $ 至 48 700 $ 之间，远低于 50 日均线（59 700 $）和 200 日均线（68 900 $）。大趋势仍然向下。",
     "ETF：12 月 14 日至 18 日流出 9.02 亿美元，而前一周为流入 5.71 亿美元；只有周五为正（+1260 万美元）。有策略师提到年底前出于税务考虑的卖出。",
