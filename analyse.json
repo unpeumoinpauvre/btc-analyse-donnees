@@ -1,5 +1,5 @@
 {
- "at": 1797880108,
+ "at": 1797880121,
  "direction": "baissier",
  "prix_estime": 45000,
  "confiance": "moyenne",
@@ -10,7 +10,7 @@
   "Dérivés : 75 % des comptes parient sur la hausse, positions ouvertes +11,8 % ; 270 millions $ de liquidations en 24 heures, dont 78 % d'acheteurs ; 12 milliards $ d'options expirent vendredi 25. Secousses possibles.",
   "Macro : taux à 10 ans à 5,03 %, Brent vers 90,3 $, dollar à 106,30 ; Wall Street monte (S&P 500 +0,5 %) sans entraîner le Bitcoin ; inflation PCE mercredi 23 (3,7 % attendu), marchés fermés vendredi."
  ],
- "analyse": "Le Bitcoin est repassé sous 45 000 $ ce lundi soir (vers 44 800 $), dans une peur extrême (indice à 14), alors que Wall Street monte. Pour la semaine de Noël, l'achat de 1 500 bitcoins par Strategy pèse peu face aux sorties des ETF (902 millions $ en cinq séances), à un taux à 10 ans au-dessus de 5 % et à un effet de levier qui gonfle. Inflation américaine mercredi, 12 milliards $ d'options vendredi, marchés fermés le 25 : écarts possibles. Le prix le plus probable le lundi 28 décembre est vers 45 000 $.",
+ "analyse": "Le Bitcoin est repassé sous 45 000 $ lundi soir, dans une peur extrême (indice à 14), alors que Wall Street monte. Cette semaine de Noël, l'achat de 1 500 bitcoins par Strategy pèse peu face aux sorties des ETF (902 millions $ en cinq séances), au taux à 10 ans au-dessus de 5 % et au levier qui gonfle. Inflation américaine mercredi, 12 milliards $ d'options vendredi, marchés fermés le 25 : écarts possibles. Le prix le plus probable le lundi 28 décembre est vers 45 000 $.",
  "changement": "Le cours est repassé sous 45 000 $ avec 270 millions $ de liquidations en 24 heures ; prévision inchangée à 45 000 $.",
  "sources": [
   {
@@ -377,7 +377,7 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin slipped back below 45 000 $ this Monday evening (near 44 800 $), amid extreme fear (index at 14), while Wall Street rises. For Christmas week, Strategy's purchase of 1 500 bitcoins weighs little against ETF outflows (902 million $ over five sessions), a 10-year yield above 5% and growing leverage. US inflation on Wednesday, 12 billion $ of options on Friday, markets closed on the 25th: sharp moves are possible. The most likely price on Monday 28 December is around 45 000 $.",
+   "analyse": "Bitcoin slipped back below 45 000 $ this Monday evening, amid extreme fear (index at 14), while Wall Street rises. For Christmas week, Strategy's purchase of 1 500 bitcoins weighs little against ETF outflows (902 million $ over five sessions), a 10-year yield above 5% and growing leverage. US inflation on Wednesday, 12 billion $ of options on Friday, markets closed on the 25th: sharp moves are possible. The most likely price on Monday 28 December is around 45 000 $.",
    "raisons": [
     "Trend: 44 800 $ this Monday evening, −4.5% in 24 hours and −2.2% over 7 days; price 24% below the 50-day average (59 000 $) and 35% below the 200-day average (68 800 $). The underlying trend is down.",
     "ETFs and companies: 902 million $ left the ETFs from 14 to 18 December; Strategy bought 1 500 bitcoins (68.3 million $) from 14 to 20 December, three times the previous week. Real but modest support.",
@@ -398,7 +398,7 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin ha vuelto a caer por debajo de 45 000 $ este lunes por la noche (hacia 44 800 $), en un clima de miedo extremo (índice en 14), mientras Wall Street sube. Para la semana de Navidad, la compra de 1 500 bitcoins por Strategy pesa poco frente a las salidas de los ETF (902 millones $ en cinco sesiones), un tipo a 10 años por encima del 5 % y un apalancamiento que crece. Inflación estadounidense el miércoles, 12 000 millones $ en opciones el viernes, mercados cerrados el 25: posibles sacudidas. El precio más probable el lunes 28 de diciembre ronda los 45 000 $.",
+   "analyse": "El Bitcoin ha vuelto a caer por debajo de 45 000 $ este lunes por la noche, en un clima de miedo extremo (índice en 14), mientras Wall Street sube. Para la semana de Navidad, la compra de 1 500 bitcoins por Strategy pesa poco frente a las salidas de los ETF (902 millones $ en cinco sesiones), un tipo a 10 años por encima del 5 % y un apalancamiento que crece. Inflación estadounidense el miércoles, 12 000 millones $ en opciones el viernes, mercados cerrados el 25: posibles sacudidas. El precio más probable el lunes 28 de diciembre ronda los 45 000 $.",
    "raisons": [
     "Tendencia: 44 800 $ este lunes por la noche, −4,5 % en 24 horas y −2,2 % en 7 días; precio un 24 % por debajo de la media de 50 días (59 000 $) y un 35 % por debajo de la de 200 días (68 800 $). Fondo bajista.",
     "ETF y empresas: 902 millones $ salieron de los ETF del 14 al 18 de diciembre; Strategy compró 1 500 bitcoins (68,3 millones $) del 14 al 20, el triple que la semana anterior. Apoyo real pero modesto.",
@@ -419,7 +419,7 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin voltou a ficar abaixo de 45 000 $ nesta segunda-feira à noite (perto de 44 800 $), em clima de medo extremo (índice em 14), enquanto Wall Street sobe. Para a semana do Natal, a compra de 1 500 bitcoins pela Strategy pesa pouco diante das saídas dos ETFs (902 milhões $ em cinco pregões), de um juro de 10 anos acima de 5 % e de uma alavancagem que cresce. Inflação americana na quarta-feira, 12 bilhões $ em opções na sexta-feira, mercados fechados no dia 25: oscilações possíveis. O preço mais provável na segunda-feira, 28 de dezembro, fica perto de 45 000 $.",
+   "analyse": "O Bitcoin voltou a ficar abaixo de 45 000 $ nesta segunda-feira à noite, em clima de medo extremo (índice em 14), enquanto Wall Street sobe. Para a semana do Natal, a compra de 1 500 bitcoins pela Strategy pesa pouco diante das saídas dos ETFs (902 milhões $ em cinco pregões), de um juro de 10 anos acima de 5 % e de uma alavancagem que cresce. Inflação americana na quarta-feira, 12 bilhões $ em opções na sexta-feira, mercados fechados no dia 25: oscilações possíveis. O preço mais provável na segunda-feira, 28 de dezembro, fica perto de 45 000 $.",
    "raisons": [
     "Tendência: 44 800 $ nesta segunda-feira à noite, −4,5 % em 24 horas e −2,2 % em 7 dias; preço 24 % abaixo da média de 50 dias (59 000 $) e 35 % abaixo da de 200 dias (68 800 $). Fundo de baixa.",
     "ETFs e empresas: 902 milhões $ saíram dos ETFs de 14 a 18 de dezembro; a Strategy comprou 1 500 bitcoins (68,3 milhões $) de 14 a 20, o triplo da semana anterior. Apoio real, mas modesto.",
@@ -440,7 +440,7 @@
    ]
   },
   "zh": {
-   "analyse": "本周一晚间，比特币再度跌破 45 000 $（约 44 800 $），市场处于极度恐惧（指数为 14），而华尔街继续上涨。圣诞周内，Strategy 买入 1 500 枚比特币，但相比 ETF 的资金流出（五个交易日 9.02 亿 $）、高于 5% 的 10 年期利率以及不断增加的杠杆，分量有限。周三公布美国通胀数据，周五有 120 亿 $ 期权到期，25 日市场休市：价格可能出现较大波动。12 月 28 日周一最可能的价格在 45 000 $ 附近。",
+   "analyse": "本周一晚间，比特币再度跌破 45 000 $，市场处于极度恐惧（指数为 14），而华尔街继续上涨。圣诞周内，Strategy 买入 1 500 枚比特币，但相比 ETF 的资金流出（五个交易日 9.02 亿 $）、高于 5% 的 10 年期利率以及不断增加的杠杆，分量有限。周三公布美国通胀数据，周五有 120 亿 $ 期权到期，25 日市场休市：价格可能出现较大波动。12 月 28 日周一最可能的价格在 45 000 $ 附近。",
    "raisons": [
     "趋势：本周一晚间为 44 800 $，24 小时内 −4.5%，7 天内 −2.2%；价格比 50 日均线（59 000 $）低 24%，比 200 日均线（68 800 $）低 35%。大趋势向下。",
     "ETF 与企业：12 月 14 日至 18 日 ETF 流出 9.02 亿 $；Strategy 在 14 日至 20 日买入 1 500 枚比特币（6 830 万 $），是前一周的三倍。支撑确实存在，但力度有限。",
