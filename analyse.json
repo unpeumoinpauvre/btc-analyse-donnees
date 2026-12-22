@@ -1,18 +1,38 @@
 {
- "at": 1797952275,
+ "at": 1797966558,
  "direction": "baissier",
  "prix_estime": 43800,
  "confiance": "moyenne",
  "raisons": [
-  "Tendance : 45 500 $ mardi après-midi, +0,7 % en 24 heures et +2,7 % en 7 jours ; cours 22 % sous la moyenne de 50 jours (58 400 $) et 34 % sous celle de 200 jours (68 700 $). Fond baissier.",
+  "Tendance : 45 300 $ mardi soir, +0,9 % en 24 heures et +2,1 % en 7 jours ; cours 22 % sous la moyenne de 50 jours (58 400 $) et 34 % sous celle de 200 jours (68 700 $). Fond baissier.",
   "ETF et entreprises : 826 millions $ sortis des ETF sur les cinq dernières séances, dont 216,7 millions $ lundi 21 ; en face, Strategy a acheté 1 500 bitcoins (68,3 millions $). Les sorties l'emportent.",
   "Chaîne et liquidités : les plateformes ont reçu 8 500 bitcoins nets en 7 jours au 20 décembre, dont 32 100 pour Binance (CoinGlass) ; stablecoins −0,5 % en 7 jours. Des vendeurs possibles, peu d'argent frais.",
   "Dérivés : 71 % des comptes parient sur la hausse, avec 100 millions $ de liquidations estimées vers 42 250 $ ; 9,9 à 12 milliards $ d'options échoient vendredi 25, écart attendu d'environ 9 % sur 7 jours.",
-  "Macro et saison : Nasdaq −1,1 % à l'ouverture mardi (puces), Brent vers 93,60 $ (+3,3 %), confiance des ménages à 92,2 contre environ 102 attendu ; inflation PCE mercredi 23, marchés fermés le 25. Climat défavorable."
+  "Macro et saison : Nasdaq −1,6 % à la mi-séance mardi (puces, Nvidia près de −5 %), pétrole américain +3,1 % à 84,20 $, confiance des ménages à 92,2 ; inflation PCE mercredi 23, marchés fermés le 25. Climat défavorable."
  ],
- "analyse": "Le Bitcoin tient vers 45 500 $ mardi après-midi, dans une peur extrême (indice à 12). Pour la semaine qui vient, le tableau reste lourd : 826 millions $ sortis des ETF en cinq séances, taux à 10 ans au-dessus de 5 %, pétrole en hausse vers 93 $ et valeurs technologiques en baisse après la loi américaine sur les puces. Inflation américaine mercredi, options vendredi, marchés fermés à Noël : les écarts peuvent être brusques. Le prix le plus probable le mardi 29 décembre est vers 43 800 $.",
- "changement": "Prévision inchangée : Nasdaq −1,1 % à l'ouverture, Brent au-dessus de 93 $ et confiance des ménages américains tombée à 92,2.",
+ "analyse": "Le Bitcoin tient vers 45 300 $ mardi soir, dans une peur extrême (indice à 12). Pour la semaine qui vient, le tableau reste lourd : 826 millions $ sortis des ETF en cinq séances, taux à 10 ans vers 5 %, pétrole en hausse et Nasdaq −1,6 % à la mi-séance après la loi américaine sur les puces. Inflation américaine mercredi, options vendredi, marchés fermés à Noël : les écarts peuvent être brusques. Le prix le plus probable le mardi 29 décembre est vers 43 800 $.",
+ "changement": "Prévision inchangée : Nasdaq −1,6 % à la mi-séance, Nvidia près de −5 % ; le Bitcoin tient vers 45 300 $.",
  "sources": [
+  {
+   "t": "Wall Street à la mi-séance : S&P 500 −0,8 %, Nasdaq −1,6 %, Nvidia près de −5 %, taux à 10 ans à 5,01 %, pétrole WTI +3,1 % à 84,21 $, Bitcoin vers 45 100 $ (TheStreet, 22 décembre)",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+  },
+  {
+   "t": "Le Bitcoin tient près de 45 000 $ pendant que les valeurs de puces reculent ; 85 millions $ de liquidations sur le Bitcoin en 24 heures (GNcrypto, 22 décembre)",
+   "u": "https://www.gncrypto.news/news/bitcoin-holds-near-45000-as-chip-stocks-slide-amid-etf-outflows/"
+  },
+  {
+   "t": "Mi-séance : Nasdaq −1,54 %, Nvidia −4,4 %, Marvell −9,5 %, taux à 10 ans à 4,98 % (The Motley Fool, 22 décembre)",
+   "u": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"
+  },
+  {
+   "t": "ETF Bitcoin : flux jour par jour du 14 au 21 décembre selon Farside ; options du 25 décembre sur Deribit (CryptoTicker, 22 décembre)",
+   "u": "https://cryptoticker.io/en/bitcoin-etf-outflows-blackrock-fidelity-price-below-45000/"
+  },
+  {
+   "t": "Indice des puces −6,2 %, S&P 500 −0,78 % et Nasdaq −1,40 % à 16 h 08 de Paris (Shattered, 22 décembre)",
+   "u": "https://shattered.io/wall-st-falls-chip-export-curbs-jolt-ai-trade-chips-index-6-2-percent-dec-22/"
+  },
   {
    "t": "Confiance des ménages américains : 92,2 en décembre contre 102,0 attendu, novembre révisé à 102,4 (Finwire, 22 décembre)",
    "u": "https://finwire.io/news/stock-markets-news/us-december-consumer-confidence-922-vs-1020-expected"
@@ -20,10 +40,6 @@
   {
    "t": "Le Brent dépasse 93 $ : +3,33 % à 93,63 $, un pétrolier touché au port de Bassora (The National, 22 décembre)",
    "u": "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/"
-  },
-  {
-   "t": "Ouverture de Wall Street : Nasdaq −1,2 %, S&P 500 −0,58 %, Nvidia −3,8 %, AMD −6,5 % après la loi sur les puces (Invezz, 22 décembre)",
-   "u": "https://invezz.com/news/2026/12/22/nasdaq-opens-lower-as-us-chip-export-curbs-hit-ai-stocks-and-revive-trade-concerns/"
   },
   {
    "t": "Wall Street recule après quatre hausses : Nasdaq −1,1 %, Brent à 94,2 $ (Oninvest, 22 décembre)",
@@ -48,10 +64,6 @@
   {
    "t": "Loi sur les puces : Sénat le 20 décembre, Chambre 331 voix contre 0 le 21, signature en attente ; taux à 10 ans à 5,02 % (Admiral Markets, 22 décembre)",
    "u": "https://admiralmarkets.com/analytics/traders-blog/why-is-the-stock-market-down-today-22-december-2026"
-  },
-  {
-   "t": "Nvidia et ASML reculent après le vote du Congrès sur les exportations de puces (Quartz, 22 décembre)",
-   "u": "https://qz.com/nvidia-asml-stock-congress-chip-export-controls-122226"
   },
   {
    "t": "Détroit d'Ormuz : l'Iran affirme que deux pétroliers de plus ont heurté des mines (Oilprice.com, 22 décembre)",
@@ -128,13 +140,9 @@
   {
    "t": "Le Bitcoin recule depuis son plus haut du week-end (47 400 $) ; Strategy : 855 000 BTC au coût moyen de 75 340 $ (Invezz, 21 décembre)",
    "u": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
-  },
-  {
-   "t": "Perspectives de la semaine du 21 décembre : Bitcoin −21 % sur quatre semaines, Nasdaq 100 +5,75 % (MQL5, 19 décembre)",
-   "u": "https://www.mql5.com/en/blogs/post/785395"
   }
  ],
- "recherches": 24,
+ "recherches": 12,
  "fond": {
   "at": 1797952275,
   "points": [
@@ -182,15 +190,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is holding near 45 500 $ on Tuesday afternoon, in extreme fear (index at 12). For the week ahead the picture stays heavy: 826 million $ left the ETFs in five sessions, the 10-year yield is above 5%, oil is rising toward 93 $ and tech stocks are falling after the US chip law. US inflation on Wednesday, options on Friday, markets closed for Christmas: moves can be sudden. The most likely price on Tuesday 29 December is around 43 800 $.",
+   "analyse": "Bitcoin is holding near 45 300 $ on Tuesday evening, in extreme fear (index at 12). For the week ahead the picture stays heavy: 826 million $ left the ETFs in five sessions, the 10-year yield is near 5%, oil is rising and the Nasdaq was down 1.6% at midday after the US chip law. US inflation on Wednesday, options on Friday, markets closed for Christmas: moves can be sudden. The most likely price on Tuesday 29 December is around 43 800 $.",
    "raisons": [
-    "Trend: 45 500 $ on Tuesday afternoon, +0.7% in 24 hours and +2.7% in 7 days; price 22% below the 50-day average (58 400 $) and 34% below the 200-day average (68 700 $). The underlying trend is down.",
+    "Trend: 45 300 $ on Tuesday evening, +0.9% in 24 hours and +2.1% in 7 days; price 22% below the 50-day average (58 400 $) and 34% below the 200-day average (68 700 $). The underlying trend is down.",
     "ETFs and companies: 826 million $ left the ETFs over the last five sessions, including 216.7 million $ on Monday 21; on the other side, Strategy bought 1 500 bitcoins (68.3 million $). Outflows outweigh.",
     "On-chain and liquidity: exchanges received a net 8 500 bitcoins in 7 days to 20 December, including 32 100 for Binance (CoinGlass); stablecoins −0.5% in 7 days. Possible sellers, little fresh money.",
     "Derivatives: 71% of accounts are betting on a rise, with 100 million $ of estimated liquidations near 42 250 $; 9.9 to 12 billion $ of options expire on Friday 25, expected move of about 9% over 7 days.",
-    "Macro and season: Nasdaq −1.1% at Tuesday's open (chips), Brent near 93.60 $ (+3.3%), consumer confidence at 92.2 versus about 102 expected; PCE inflation on Wednesday 23, markets closed on the 25th. Unfavourable climate."
+    "Macro and season: Nasdaq −1.6% at midday on Tuesday (chips, Nvidia down nearly 5%), US crude +3.1% at 84.20 $, consumer confidence at 92.2; PCE inflation on Wednesday 23, markets closed on the 25th. Unfavourable climate."
    ],
-   "changement": "Forecast unchanged: Nasdaq −1.1% at the open, Brent above 93 $ and US consumer confidence down to 92.2.",
+   "changement": "Forecast unchanged: Nasdaq −1.6% at midday, Nvidia down nearly 5%; Bitcoin is holding near 45 300 $.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest since January 2024. On 22 December, near 45 500 $, it is about 64% below its record of 126 080 $ (6 October 2025) and down about 24% over 30 days.",
     "The Fed raised rates to 4.00–4.25% on 9 December (12–0 vote). Next meeting on 26–27 January 2027: markets see an 85% chance of another hike (CME, 22 December); most major banks expect two hikes in 2027.",
@@ -203,15 +211,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin se mantiene cerca de 45 500 $ el martes por la tarde, en miedo extremo (índice en 12). Para la semana que viene el panorama sigue pesado: 826 millones $ salieron de los ETF en cinco sesiones, el bono a 10 años rinde más del 5 %, el petróleo sube hacia 93 $ y las tecnológicas caen tras la ley estadounidense sobre chips. Inflación de EE. UU. el miércoles, opciones el viernes, mercados cerrados en Navidad: los movimientos pueden ser bruscos. El precio más probable el martes 29 de diciembre ronda los 43 800 $.",
+   "analyse": "El Bitcoin se mantiene cerca de 45 300 $ el martes por la noche, en miedo extremo (índice en 12). Para la semana que viene el panorama sigue pesado: 826 millones $ salieron de los ETF en cinco sesiones, el bono a 10 años rinde cerca del 5 %, el petróleo sube y el Nasdaq caía un 1,6 % a media sesión tras la ley estadounidense sobre chips. Inflación de EE. UU. el miércoles, opciones el viernes, mercados cerrados en Navidad: los movimientos pueden ser bruscos. El precio más probable el martes 29 de diciembre ronda los 43 800 $.",
    "raisons": [
-    "Tendencia: 45 500 $ el martes por la tarde, +0,7 % en 24 horas y +2,7 % en 7 días; precio un 22 % bajo la media de 50 días (58 400 $) y un 34 % bajo la de 200 días (68 700 $). Fondo bajista.",
+    "Tendencia: 45 300 $ el martes por la noche, +0,9 % en 24 horas y +2,1 % en 7 días; precio un 22 % bajo la media de 50 días (58 400 $) y un 34 % bajo la de 200 días (68 700 $). Fondo bajista.",
     "ETF y empresas: 826 millones $ salieron de los ETF en las últimas cinco sesiones, de ellos 216,7 millones $ el lunes 21; enfrente, Strategy compró 1 500 bitcoins (68,3 millones $). Pesan más las salidas.",
     "Cadena y liquidez: las plataformas recibieron 8 500 bitcoins netos en 7 días al 20 de diciembre, de ellos 32 100 Binance (CoinGlass); stablecoins −0,5 % en 7 días. Posibles vendedores, poco dinero nuevo.",
     "Derivados: el 71 % de las cuentas apuesta al alza, con 100 millones $ de liquidaciones estimadas cerca de 42 250 $; vencen entre 9,9 y 12 mil millones $ en opciones el viernes 25, movimiento esperado de un 9 % en 7 días.",
-    "Macro y temporada: Nasdaq −1,1 % en la apertura del martes (chips), Brent cerca de 93,60 $ (+3,3 %), confianza del consumidor en 92,2 frente a unos 102 previstos; inflación PCE el miércoles 23, mercados cerrados el 25. Clima desfavorable."
+    "Macro y temporada: Nasdaq −1,6 % a media sesión del martes (chips, Nvidia cerca de −5 %), petróleo estadounidense +3,1 % a 84,20 $, confianza del consumidor en 92,2; inflación PCE el miércoles 23, mercados cerrados el 25. Clima desfavorable."
    ],
-   "changement": "Previsión sin cambios: Nasdaq −1,1 % en la apertura, Brent por encima de 93 $ y confianza del consumidor estadounidense en 92,2.",
+   "changement": "Previsión sin cambios: Nasdaq −1,6 % a media sesión, Nvidia cerca de −5 %; el Bitcoin se mantiene cerca de 45 300 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo desde enero de 2024. El 22 de diciembre, cerca de 45 500 $, está un 64 % por debajo de su récord de 126 080 $ (6 de octubre de 2025) y pierde un 24 % en 30 días.",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre (12 votos contra 0). Próxima reunión el 26 y 27 de enero de 2027: los mercados dan un 85 % de probabilidad a otra subida (CME, 22 de diciembre); la mayoría de los grandes bancos espera dos en 2027.",
@@ -224,15 +232,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin se mantém perto de 45 500 $ na tarde de terça-feira, em medo extremo (índice em 12). Para a semana que vem o quadro continua pesado: 826 milhões $ saíram dos ETFs em cinco pregões, o juro de 10 anos está acima de 5 %, o petróleo sobe para perto de 93 $ e as ações de tecnologia caem após a lei americana sobre chips. Inflação dos EUA na quarta, opções na sexta, mercados fechados no Natal: os movimentos podem ser bruscos. O preço mais provável na terça-feira, 29 de dezembro, fica em torno de 43 800 $.",
+   "analyse": "O Bitcoin se mantém perto de 45 300 $ na noite de terça-feira, em medo extremo (índice em 12). Para a semana que vem o quadro continua pesado: 826 milhões $ saíram dos ETFs em cinco pregões, o juro de 10 anos está perto de 5 %, o petróleo sobe e a Nasdaq caía 1,6 % no meio do pregão após a lei americana sobre chips. Inflação dos EUA na quarta, opções na sexta, mercados fechados no Natal: os movimentos podem ser bruscos. O preço mais provável na terça-feira, 29 de dezembro, fica em torno de 43 800 $.",
    "raisons": [
-    "Tendência: 45 500 $ na tarde de terça, +0,7 % em 24 horas e +2,7 % em 7 dias; preço 22 % abaixo da média de 50 dias (58 400 $) e 34 % abaixo da de 200 dias (68 700 $). Fundo de baixa.",
+    "Tendência: 45 300 $ na noite de terça, +0,9 % em 24 horas e +2,1 % em 7 dias; preço 22 % abaixo da média de 50 dias (58 400 $) e 34 % abaixo da de 200 dias (68 700 $). Fundo de baixa.",
     "ETFs e empresas: 826 milhões $ saíram dos ETFs nos últimos cinco pregões, sendo 216,7 milhões $ na segunda, dia 21; do outro lado, a Strategy comprou 1 500 bitcoins (68,3 milhões $). As saídas pesam mais.",
     "Rede e liquidez: as corretoras receberam 8 500 bitcoins líquidos em 7 dias até 20 de dezembro, sendo 32 100 na Binance (CoinGlass); stablecoins −0,5 % em 7 dias. Possíveis vendedores, pouco dinheiro novo.",
     "Derivativos: 71 % das contas apostam na alta, com 100 milhões $ de liquidações estimadas perto de 42 250 $; de 9,9 a 12 bilhões $ em opções vencem na sexta, dia 25, variação esperada de cerca de 9 % em 7 dias.",
-    "Macro e época: Nasdaq −1,1 % na abertura de terça (chips), Brent perto de 93,60 $ (+3,3 %), confiança do consumidor em 92,2 contra cerca de 102 esperados; inflação PCE na quarta, dia 23, mercados fechados no dia 25. Clima desfavorável."
+    "Macro e época: Nasdaq −1,6 % no meio do pregão de terça (chips, Nvidia perto de −5 %), petróleo americano +3,1 % a 84,20 $, confiança do consumidor em 92,2; inflação PCE na quarta, dia 23, mercados fechados no dia 25. Clima desfavorável."
    ],
-   "changement": "Previsão inalterada: Nasdaq −1,1 % na abertura, Brent acima de 93 $ e confiança do consumidor americano em 92,2.",
+   "changement": "Previsão inalterada: Nasdaq −1,6 % no meio do pregão, Nvidia perto de −5 %; o Bitcoin se mantém perto de 45 300 $.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Em 22 de dezembro, perto de 45 500 $, está cerca de 64 % abaixo do recorde de 126 080 $ (6 de outubro de 2025) e perde cerca de 24 % em 30 dias.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro (12 votos a 0). Próxima reunião em 26 e 27 de janeiro de 2027: os mercados veem 85 % de chance de nova alta (CME, 22 de dezembro); a maioria dos grandes bancos espera duas altas em 2027.",
@@ -245,15 +253,15 @@
    ]
   },
   "zh": {
-   "analyse": "周二下午比特币守在 45 500 $ 附近，市场处于极度恐惧（指数为 12）。未来一周局面依然沉重：ETF 五个交易日流出 8.26 亿美元，十年期美债收益率高于 5%，油价升向 93 $，美国芯片法案通过后科技股下跌。周三公布美国通胀，周五期权到期，圣诞节休市：行情可能突然波动。12 月 29 日（周二）最可能的价格在 43 800 $ 附近。",
+   "analyse": "周二晚间比特币守在 45 300 $ 附近，市场处于极度恐惧（指数为 12）。未来一周局面依然沉重：ETF 五个交易日流出 8.26 亿美元，十年期美债收益率在 5% 附近，油价上涨，美国芯片法案通过后纳斯达克午盘下跌 1.6%。周三公布美国通胀，周五期权到期，圣诞节休市：行情可能突然波动。12 月 29 日（周二）最可能的价格在 43 800 $ 附近。",
    "raisons": [
-    "趋势：周二下午 45 500 $，24 小时 +0.7%，7 天 +2.7%；价格比 50 日均线（58 400 $）低 22%，比 200 日均线（68 700 $）低 34%。大趋势向下。",
+    "趋势：周二晚间 45 300 $，24 小时 +0.9%，7 天 +2.1%；价格比 50 日均线（58 400 $）低 22%，比 200 日均线（68 700 $）低 34%。大趋势向下。",
     "ETF 与企业：最近五个交易日 ETF 流出 8.26 亿美元，其中 21 日周一流出 2.167 亿美元；另一边，Strategy 买入 1 500 枚比特币（6830 万美元）。流出占上风。",
     "链上与流动性：截至 12 月 20 日的 7 天内，交易所净流入 8 500 枚比特币，其中币安 32 100 枚（CoinGlass）；稳定币 7 天 −0.5%。潜在卖盘存在，新资金很少。",
     "衍生品：71% 的账户押注上涨，42 250 $ 附近估计有 1 亿美元清算；25 日周五有 99 亿至 120 亿美元期权到期，7 天预期波动约 9%。",
-    "宏观与季节：周二开盘纳斯达克 −1.1%（芯片股），布伦特原油约 93.60 $（+3.3%），消费者信心为 92.2，预期约 102；23 日周三公布 PCE 通胀，25 日休市。环境不利。"
+    "宏观与季节：周二午盘纳斯达克 −1.6%（芯片股，英伟达跌近 5%），美国原油 +3.1% 至 84.20 $，消费者信心为 92.2；23 日周三公布 PCE 通胀，25 日休市。环境不利。"
    ],
-   "changement": "预测不变：纳斯达克开盘 −1.1%，布伦特原油升破 93 $，美国消费者信心降至 92.2。",
+   "changement": "预测不变：纳斯达克午盘 −1.6%，英伟达跌近 5%；比特币守在 45 300 $ 附近。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 22 日约 45 500 $，比 126 080 $ 的历史高点（2025 年 10 月 6 日）低约 64%，30 天下跌约 24%。",
     "美联储 12 月 9 日加息至 4.00–4.25%（12 票对 0 票）。下次会议在 2027 年 1 月 26 日至 27 日：市场认为再次加息的概率为 85%（CME，12 月 22 日）；多数大型银行预计 2027 年加息两次。",
