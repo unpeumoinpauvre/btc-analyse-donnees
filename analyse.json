@@ -1,18 +1,34 @@
 {
- "at": 1797894585,
+ "at": 1797908912,
  "direction": "baissier",
  "prix_estime": 45000,
  "confiance": "moyenne",
  "raisons": [
-  "Tendance : 45 000 $ dans la nuit de lundi à mardi, −3,1 % en 24 heures et −1,6 % en 7 jours ; cours 24 % sous la moyenne de 50 jours (59 000 $) et 35 % sous celle de 200 jours (68 800 $). Fond baissier.",
-  "ETF et entreprises : 902 millions $ sortis des ETF du 14 au 18 décembre ; Strategy a acheté 1 500 bitcoins (68,3 millions $) du 14 au 20, trois fois plus que la semaine d'avant. Soutien réel mais modeste.",
+  "Tendance : 45 600 $ mardi avant l'aube, stable en 24 heures et +2,9 % en 7 jours ; cours 22 % sous la moyenne de 50 jours (58 400 $) et 34 % sous celle de 200 jours (68 700 $). Fond baissier.",
+  "ETF et entreprises : 902 millions $ sortis des ETF du 14 au 18 décembre, flux de lundi 21 pas encore publié ; Strategy a acheté 1 500 bitcoins (68,3 millions $) du 14 au 20. Soutien réel mais modeste.",
   "Chaîne et liquidités : 60 574 bitcoins déposés par jour sur les plateformes en décembre (+68,5 % sur novembre) ; les stablecoins reculent de 0,5 % en 7 jours, dont 2,3 milliards $ de USDT. Cela pèse sur le cours.",
-  "Dérivés : 76 % des comptes parient sur la hausse, positions ouvertes +9,9 %, financement à zéro ; 270 millions $ de liquidations lundi, dont 78 % d'acheteurs ; 12 milliards $ d'options vendredi 25. Secousses possibles.",
-  "Macro : taux à 10 ans à 5,02 %, Brent vers 90,8 $ ; Wall Street signe une quatrième hausse de suite (S&P 500 +0,66 %) sans entraîner le Bitcoin ; inflation PCE mercredi 23 (3,7 % attendu), marchés fermés vendredi."
+  "Dérivés : 76 % des comptes parient sur la hausse, positions ouvertes +7,2 %, financement légèrement positif (0,006 % par 8 heures) ; indice de peur à 12 ; 12 milliards $ d'options vendredi 25. Secousses possibles.",
+  "Macro : taux à 10 ans à 5,02 %, dollar à 106,15, Brent vers 90,7 $ ; l'Asie recule mardi (Kospi −2 %) après un vote américain sur les exportations de puces ; inflation PCE mercredi 23, marchés fermés vendredi."
  ],
- "analyse": "Le Bitcoin tourne autour de 45 000 $ dans la nuit de lundi à mardi, dans une peur extrême, alors que Wall Street a signé une quatrième hausse. Cette semaine de Noël, l'achat de 1 500 bitcoins par Strategy pèse peu face aux sorties des ETF (902 millions $ en cinq séances), au taux à 10 ans à 5,02 % et au levier élevé. Inflation américaine mercredi, 12 milliards $ d'options vendredi, marchés fermés le 25 : écarts possibles. Le prix le plus probable le lundi 28 décembre est vers 45 000 $.",
- "changement": "Wall Street a fini en hausse lundi (S&P 500 +0,66 %), taux à 10 ans à 5,02 % ; le Bitcoin reste vers 45 000 $, prévision inchangée.",
+ "analyse": "Le Bitcoin se stabilise vers 45 600 $ mardi avant l'aube, dans une peur extrême (indice à 12). Cette semaine de Noël, l'achat de 1 500 bitcoins par Strategy pèse peu face aux sorties des ETF (902 millions $ en cinq séances), au taux à 10 ans à 5,02 % et au levier élevé. Inflation américaine mercredi, 12 milliards $ d'options vendredi, marchés fermés le 25 : écarts possibles. Le prix le plus probable le lundi 28 décembre est vers 45 000 $.",
+ "changement": "L'Asie recule (Kospi −2 %) après un vote américain durcissant les exportations de puces ; Bitcoin stable vers 45 600 $, prévision inchangée.",
  "sources": [
+  {
+   "t": "Les Bourses d'Asie reculent après le vote d'une loi américaine sur les exportations de puces : Kospi −2 %, taux à 10 ans à 5,02 %, dollar à 106,15, Bitcoin vers 45 000 $ (Reuters via Investing.com, 22 décembre)",
+   "u": "https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298"
+  },
+  {
+   "t": "Marchés en direct : Wall Street en hausse pour la quatrième séance, Brent à 90,70 $, or à 3 622 $, Bitcoin vers 45 000 $ (ABC News, 22 décembre)",
+   "u": "https://abc.net.au/news/2026-12-22/asx-markets-business-live-news-dec22-2026/107523828"
+  },
+  {
+   "t": "Nuit de dimanche à lundi : Bitcoin −2,2 %, positions ouvertes +3,81 % pendant la baisse, financement positif (Cryptoyall, 21 décembre)",
+   "u": "https://cryptoyall.substack.com/p/the-mistake-of-calling-bitcoins-220"
+  },
+  {
+   "t": "Inflation PCE du 23 décembre : environ 82 % de chances de hausse de la Fed fin janvier sur les marchés de paris (FinancialMarkets.com, 20 décembre)",
+   "u": "https://www.financialmarkets.com/article/pce-lands-two-days-before-christmas-january-hike-odds-sit-near-82-cents"
+  },
   {
    "t": "Clôture de Wall Street : S&P 500 +0,66 % à 7 349, quatrième hausse de suite ; taux à 10 ans à 5,02 %, Brent vers 90,77 $ (The Company Chronicle, 21 décembre)",
    "u": "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
@@ -401,15 +417,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is hovering around 45 000 $ overnight from Monday to Tuesday, amid extreme fear, while Wall Street posted a fourth gain. For Christmas week, Strategy's purchase of 1 500 bitcoins weighs little against ETF outflows (902 million $ over five sessions), a 10-year yield at 5.02% and high leverage. US inflation on Wednesday, 12 billion $ of options on Friday, markets closed on the 25th: sharp moves are possible. The most likely price on Monday 28 December is around 45 000 $.",
+   "analyse": "Bitcoin is steadying near 45 600 $ before dawn on Tuesday, amid extreme fear (index at 12). For Christmas week, Strategy's purchase of 1 500 bitcoins weighs little against ETF outflows (902 million $ over five sessions), a 10-year yield at 5.02% and high leverage. US inflation on Wednesday, 12 billion $ of options on Friday, markets closed on the 25th: sharp moves are possible. The most likely price on Monday 28 December is around 45 000 $.",
    "raisons": [
-    "Trend: 45 000 $ overnight from Monday to Tuesday, −3.1% in 24 hours and −1.6% over 7 days; price 24% below the 50-day average (59 000 $) and 35% below the 200-day average (68 800 $). The underlying trend is down.",
-    "ETFs and companies: 902 million $ left the ETFs from 14 to 18 December; Strategy bought 1 500 bitcoins (68.3 million $) from 14 to 20 December, three times the previous week. Real but modest support.",
+    "Trend: 45 600 $ before dawn on Tuesday, flat over 24 hours and +2.9% over 7 days; price 22% below the 50-day average (58 400 $) and 34% below the 200-day average (68 700 $). The underlying trend is down.",
+    "ETFs and companies: 902 million $ left the ETFs from 14 to 18 December, Monday 21's flow not yet published; Strategy bought 1 500 bitcoins (68.3 million $) from 14 to 20 December. Real but modest support.",
     "On-chain and liquidity: 60 574 bitcoins deposited on exchanges per day in December (+68.5% versus November); stablecoins are down 0.5% over 7 days, including 2.3 billion $ of USDT. This weighs on the price.",
-    "Derivatives: 76% of accounts are betting on a rise, open interest +9.9%, funding at zero; 270 million $ of liquidations on Monday, 78% of them buyers; 12 billion $ of options on Friday 25. Jolts are possible.",
-    "Macro: 10-year yield at 5.02%, Brent near 90.8 $; Wall Street posted a fourth straight gain (S&P 500 +0.66%) without lifting Bitcoin; PCE inflation on Wednesday 23 (3.7% expected), markets closed on Friday."
+    "Derivatives: 76% of accounts are betting on a rise, open interest +7.2%, funding slightly positive (0.006% per 8 hours); fear index at 12; 12 billion $ of options on Friday 25. Jolts are possible.",
+    "Macro: 10-year yield at 5.02%, dollar at 106.15, Brent near 90.7 $; Asia is down on Tuesday (Kospi −2%) after a US vote on chip exports; PCE inflation on Wednesday 23, markets closed on Friday."
    ],
-   "changement": "Wall Street closed higher on Monday (S&P 500 +0.66%), 10-year yield at 5.02%; Bitcoin stays near 45 000 $, forecast unchanged.",
+   "changement": "Asia is down (Kospi −2%) after a US vote tightening chip exports; Bitcoin steady near 45 600 $, forecast unchanged.",
    "fond": [
     "Crash of December 2–5, 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest since January 2024. On December 20, near 46 200 $, it is about 63% below its record of roughly 126 100 $ (October 2025) and down nearly 47% since January.",
     "The Fed raised rates to 4.00–4.25% on December 9, its second hike of 2026. Its members are split between two and three hikes in 2027 and markets expect one as early as January. November PCE inflation, due on the 23rd: 3.7% expected (Oxford Economics).",
@@ -422,15 +438,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin ronda los 45 000 $ en la noche del lunes al martes, en un clima de miedo extremo, mientras Wall Street encadenó su cuarta subida. Para la semana de Navidad, la compra de 1 500 bitcoins por Strategy pesa poco frente a las salidas de los ETF (902 millones $ en cinco sesiones), un tipo a 10 años en el 5,02 % y un apalancamiento elevado. Inflación estadounidense el miércoles, 12 000 millones $ en opciones el viernes, mercados cerrados el 25: posibles sacudidas. El precio más probable el lunes 28 de diciembre ronda los 45 000 $.",
+   "analyse": "El Bitcoin se estabiliza cerca de 45 600 $ el martes antes del amanecer, en un clima de miedo extremo (índice en 12). Para la semana de Navidad, la compra de 1 500 bitcoins por Strategy pesa poco frente a las salidas de los ETF (902 millones $ en cinco sesiones), un tipo a 10 años en el 5,02 % y un apalancamiento elevado. Inflación estadounidense el miércoles, 12 000 millones $ en opciones el viernes, mercados cerrados el 25: posibles sacudidas. El precio más probable el lunes 28 de diciembre ronda los 45 000 $.",
    "raisons": [
-    "Tendencia: 45 000 $ en la noche del lunes al martes, −3,1 % en 24 horas y −1,6 % en 7 días; precio un 24 % por debajo de la media de 50 días (59 000 $) y un 35 % por debajo de la de 200 días (68 800 $). Fondo bajista.",
-    "ETF y empresas: 902 millones $ salieron de los ETF del 14 al 18 de diciembre; Strategy compró 1 500 bitcoins (68,3 millones $) del 14 al 20, el triple que la semana anterior. Apoyo real pero modesto.",
+    "Tendencia: 45 600 $ el martes antes del amanecer, estable en 24 horas y +2,9 % en 7 días; precio un 22 % por debajo de la media de 50 días (58 400 $) y un 34 % por debajo de la de 200 días (68 700 $). Fondo bajista.",
+    "ETF y empresas: 902 millones $ salieron de los ETF del 14 al 18 de diciembre, flujo del lunes 21 aún sin publicar; Strategy compró 1 500 bitcoins (68,3 millones $) del 14 al 20. Apoyo real pero modesto.",
     "Cadena y liquidez: 60 574 bitcoins depositados al día en las plataformas en diciembre (+68,5 % frente a noviembre); las stablecoins caen un 0,5 % en 7 días, de ellos 2 300 millones $ de USDT. Esto pesa sobre el precio.",
-    "Derivados: el 76 % de las cuentas apuesta al alza, posiciones abiertas +9,9 %, financiación en cero; 270 millones $ en liquidaciones el lunes, el 78 % de compradores; 12 000 millones $ en opciones el viernes 25. Posibles sacudidas.",
-    "Macro: tipo a 10 años en el 5,02 %, Brent hacia 90,8 $; Wall Street encadena su cuarta subida seguida (S&P 500 +0,66 %) sin arrastrar al Bitcoin; inflación PCE el miércoles 23 (se espera 3,7 %), mercados cerrados el viernes."
+    "Derivados: el 76 % de las cuentas apuesta al alza, posiciones abiertas +7,2 %, financiación ligeramente positiva (0,006 % cada 8 horas); índice de miedo en 12; 12 000 millones $ en opciones el viernes 25. Posibles sacudidas.",
+    "Macro: tipo a 10 años en el 5,02 %, dólar en 106,15, Brent hacia 90,7 $; Asia cae el martes (Kospi −2 %) tras una votación en EE. UU. sobre las exportaciones de chips; inflación PCE el miércoles 23, mercados cerrados el viernes."
    ],
-   "changement": "Wall Street cerró al alza el lunes (S&P 500 +0,66 %), tipo a 10 años en el 5,02 %; el Bitcoin sigue cerca de 45 000 $, previsión sin cambios.",
+   "changement": "Asia cae (Kospi −2 %) tras una votación en EE. UU. que endurece las exportaciones de chips; Bitcoin estable cerca de 45 600 $, previsión sin cambios.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo desde enero de 2024. El 20 de diciembre, cerca de 46 200 $, está un 63 % por debajo de su récord de unos 126 100 $ (octubre de 2025) y pierde casi un 47 % desde enero.",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre, segunda subida de 2026. Sus miembros dudan entre dos y tres subidas en 2027 y los mercados esperan una ya en enero. Inflación PCE de noviembre, el 23: se espera un 3,7 % interanual (Oxford Economics).",
@@ -443,15 +459,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin gira em torno de 45 000 $ na madrugada de segunda para terça-feira, em clima de medo extremo, enquanto Wall Street teve a quarta alta. Para a semana do Natal, a compra de 1 500 bitcoins pela Strategy pesa pouco diante das saídas dos ETFs (902 milhões $ em cinco pregões), de um juro de 10 anos em 5,02 % e de uma alavancagem elevada. Inflação americana na quarta-feira, 12 bilhões $ em opções na sexta-feira, mercados fechados no dia 25: oscilações possíveis. O preço mais provável na segunda-feira, 28 de dezembro, fica perto de 45 000 $.",
+   "analyse": "O Bitcoin se estabiliza perto de 45 600 $ na madrugada de terça-feira, em clima de medo extremo (índice em 12). Para a semana do Natal, a compra de 1 500 bitcoins pela Strategy pesa pouco diante das saídas dos ETFs (902 milhões $ em cinco pregões), de um juro de 10 anos em 5,02 % e de uma alavancagem elevada. Inflação americana na quarta-feira, 12 bilhões $ em opções na sexta-feira, mercados fechados no dia 25: oscilações possíveis. O preço mais provável na segunda-feira, 28 de dezembro, fica perto de 45 000 $.",
    "raisons": [
-    "Tendência: 45 000 $ na madrugada de segunda para terça-feira, −3,1 % em 24 horas e −1,6 % em 7 dias; preço 24 % abaixo da média de 50 dias (59 000 $) e 35 % abaixo da de 200 dias (68 800 $). Fundo de baixa.",
-    "ETFs e empresas: 902 milhões $ saíram dos ETFs de 14 a 18 de dezembro; a Strategy comprou 1 500 bitcoins (68,3 milhões $) de 14 a 20, o triplo da semana anterior. Apoio real, mas modesto.",
+    "Tendência: 45 600 $ na madrugada de terça-feira, estável em 24 horas e +2,9 % em 7 dias; preço 22 % abaixo da média de 50 dias (58 400 $) e 34 % abaixo da de 200 dias (68 700 $). Fundo de baixa.",
+    "ETFs e empresas: 902 milhões $ saíram dos ETFs de 14 a 18 de dezembro, fluxo de segunda-feira, 21, ainda não publicado; a Strategy comprou 1 500 bitcoins (68,3 milhões $) de 14 a 20. Apoio real, mas modesto.",
     "Rede e liquidez: 60 574 bitcoins depositados por dia nas corretoras em dezembro (+68,5 % sobre novembro); as stablecoins recuam 0,5 % em 7 dias, sendo 2,3 bilhões $ de USDT. Isso pesa sobre o preço.",
-    "Derivativos: 76 % das contas apostam na alta, posições abertas +9,9 %, financiamento em zero; 270 milhões $ em liquidações na segunda-feira, 78 % de compradores; 12 bilhões $ em opções na sexta-feira, 25. Solavancos possíveis.",
-    "Macro: juro de 10 anos em 5,02 %, Brent perto de 90,8 $; Wall Street tem a quarta alta seguida (S&P 500 +0,66 %) sem puxar o Bitcoin; inflação PCE na quarta-feira, 23 (3,7 % esperado), mercados fechados na sexta-feira."
+    "Derivativos: 76 % das contas apostam na alta, posições abertas +7,2 %, financiamento levemente positivo (0,006 % a cada 8 horas); índice de medo em 12; 12 bilhões $ em opções na sexta-feira, 25. Solavancos possíveis.",
+    "Macro: juro de 10 anos em 5,02 %, dólar em 106,15, Brent perto de 90,7 $; a Ásia recua na terça-feira (Kospi −2 %) após uma votação nos EUA sobre exportações de chips; inflação PCE na quarta-feira, 23, mercados fechados na sexta-feira."
    ],
-   "changement": "Wall Street fechou em alta na segunda-feira (S&P 500 +0,66 %), juro de 10 anos em 5,02 %; o Bitcoin segue perto de 45 000 $, previsão mantida.",
+   "changement": "A Ásia recua (Kospi −2 %) após uma votação nos EUA que endurece as exportações de chips; Bitcoin estável perto de 45 600 $, previsão mantida.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin passou de 58 900 $ para 40 800 $, mínima desde janeiro de 2024. Em 20 de dezembro, perto de 46 200 $, está cerca de 63% abaixo do recorde de cerca de 126 100 $ (outubro de 2025) e perde quase 47% desde janeiro.",
     "O Fed elevou os juros para 4,00–4,25% em 9 de dezembro, segunda alta de 2026. Seus membros se dividem entre duas e três altas em 2027 e os mercados esperam uma já em janeiro. Inflação PCE de novembro, no dia 23: 3,7% esperado em 12 meses (Oxford Economics).",
@@ -464,15 +480,15 @@
    ]
   },
   "zh": {
-   "analyse": "周一至周二夜间，比特币在 45 000 $ 附近徘徊，市场处于极度恐惧，而华尔街已第四次上涨。圣诞周内，Strategy 买入 1 500 枚比特币，但相比 ETF 的资金流出（五个交易日 9.02 亿 $）、5.02% 的 10 年期利率以及偏高的杠杆，分量有限。周三公布美国通胀数据，周五有 120 亿 $ 期权到期，25 日市场休市：价格可能出现较大波动。12 月 28 日周一最可能的价格在 45 000 $ 附近。",
+   "analyse": "周二凌晨，比特币在 45 600 $ 附近企稳，市场处于极度恐惧（指数为 12）。圣诞周内，Strategy 买入 1 500 枚比特币，但相比 ETF 的资金流出（五个交易日 9.02 亿 $）、5.02% 的 10 年期利率以及偏高的杠杆，分量有限。周三公布美国通胀数据，周五有 120 亿 $ 期权到期，25 日市场休市：价格可能出现较大波动。12 月 28 日周一最可能的价格在 45 000 $ 附近。",
    "raisons": [
-    "趋势：周一至周二夜间为 45 000 $，24 小时内 −3.1%，7 天内 −1.6%；价格比 50 日均线（59 000 $）低 24%，比 200 日均线（68 800 $）低 35%。大趋势向下。",
-    "ETF 与企业：12 月 14 日至 18 日 ETF 流出 9.02 亿 $；Strategy 在 14 日至 20 日买入 1 500 枚比特币（6 830 万 $），是前一周的三倍。支撑确实存在，但力度有限。",
+    "趋势：周二凌晨为 45 600 $，24 小时内持平，7 天内 +2.9%；价格比 50 日均线（58 400 $）低 22%，比 200 日均线（68 700 $）低 34%。大趋势向下。",
+    "ETF 与企业：12 月 14 日至 18 日 ETF 流出 9.02 亿 $，21 日周一的数据尚未公布；Strategy 在 14 日至 20 日买入 1 500 枚比特币（6 830 万 $）。支撑确实存在，但力度有限。",
     "链上与流动性：12 月每天有 60 574 枚比特币存入交易平台（比 11 月增加 68.5%）；稳定币 7 天内减少 0.5%，其中 USDT 减少 23 亿 $。这对价格构成压力。",
-    "衍生品：76% 的账户押注上涨，未平仓合约 +9.9%，资金费率为零；周一爆仓 2.7 亿 $，其中 78% 为多头；120 亿 $ 期权将于 25 日周五到期。可能出现震荡。",
-    "宏观：10 年期利率为 5.02%，布伦特原油约 90.8 $；华尔街连续第四个交易日上涨（标普 500 指数 +0.66%），但未带动比特币；PCE 通胀数据 23 日周三公布（预期 3.7%），周五休市。"
+    "衍生品：76% 的账户押注上涨，未平仓合约 +7.2%，资金费率略为正值（每 8 小时 0.006%）；恐惧指数为 12；120 亿 $ 期权将于 25 日周五到期。可能出现震荡。",
+    "宏观：10 年期利率为 5.02%，美元指数 106.15，布伦特原油约 90.7 $；美国就芯片出口进行表决后，亚洲股市周二下跌（韩国 Kospi −2%）；PCE 通胀数据 23 日周三公布，周五休市。"
    ],
-   "changement": "华尔街周一收高（标普 500 指数 +0.66%），10 年期利率为 5.02%；比特币仍在 45 000 $ 附近，预测维持不变。",
+   "changement": "美国表决收紧芯片出口后，亚洲股市下跌（韩国 Kospi −2%）；比特币稳定在 45 600 $ 附近，预测维持不变。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 20 日约为 46 200 $，比约 126 100 $ 的历史纪录（2025 年 10 月）低约 63%，今年以来下跌近 47%。",
     "美联储 12 月 9 日将利率上调至 4.00–4.25%，为 2026 年第二次加息。其成员对 2027 年加息两次还是三次意见不一，市场预计 1 月就会再次加息。11 月 PCE 通胀同比预计为 3.7%（牛津经济研究院），将于 23 日公布。",
