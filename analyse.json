@@ -1,18 +1,42 @@
 {
- "at": 1797980984,
+ "at": 1797995341,
  "direction": "baissier",
  "prix_estime": 47400,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 48 700 $ dans la nuit de mardi à mercredi, +8 % en 24 heures et +9,8 % en 7 jours, mais 17 % sous la moyenne de 50 jours (58 400 $). Le cours avait déjà touché 48 000 $ les 7 et 13 décembre avant de retomber.",
-  "Déclencheur : Anthropic a publié mardi 222 notes de cryptographie, dont une sur la protection du Bitcoin face au quantique ; environ 174 millions $ de paris à la baisse liquidés en 24 heures. Rebond fragile.",
+  "Tendance : 47 200 $ mercredi vers 4 h de Paris, après un pic près de 49 000 $ mardi soir ; +3,7 % en 24 heures et +7,1 % en 7 jours, mais 18 % sous la moyenne de 50 jours (57 800 $). Le rebond s'essouffle déjà.",
+  "Déclencheur : les notes de cryptographie publiées mardi par Anthropic ont fait liquider 256 millions $ de paris à la baisse en 24 heures ; depuis, 15 millions $ de paris à la hausse l'ont été en une heure. Rebond fragile.",
   "ETF et entreprises : 826 millions $ sortis des ETF en cinq séances, dont 216,7 millions $ lundi 21 ; le chiffre de mardi n'est pas encore publié. Strategy a acheté 1 500 bitcoins. Les sorties pèsent encore.",
-  "Dérivés : 68 % des comptes parient sur la hausse ; liquidations estimées : 85 millions $ vers 52 000 $ et près de 100 millions $ vers 42 250 $ ; 9,9 à 12 milliards $ d'options échoient vendredi 25. Écarts possibles.",
-  "Macro et saison : Nasdaq −1,1 % mardi en clôture, taux à 10 ans à 5,02 %, pétrole américain +3,3 % à 85,20 $ ; inflation PCE mercredi 23 à 14 h 30 de Paris, marchés fermés le 25. Climat défavorable."
+  "Dérivés : 66 % des comptes parient sur la hausse ; liquidations estimées : 85 millions $ vers 52 000 $ et près de 100 millions $ vers 42 250 $ ; environ 10 milliards $ d'options échoient vendredi 25. Écarts possibles.",
+  "Macro et saison : taux à 10 ans à 5,02 %, dollar à 106,1, Brent au-dessus de 91 $, Nasdaq −1,1 % mardi ; inflation PCE ce mercredi à 14 h 30 de Paris (3,7 % attendu), marchés fermés le 25. Climat défavorable."
  ],
- "analyse": "Le Bitcoin a bondi vers 48 700 $ dans la nuit de mardi à mercredi (+8 % en 24 heures) : les opérateurs relient ce rebond à des notes de cryptographie publiées par Anthropic, et les paris à la baisse ont été liquidés en chaîne. Pour la semaine, le fond reste lourd : sorties des ETF, taux à 10 ans vers 5 %, pétrole en hausse, inflation américaine mercredi, options vendredi. Un repli partiel est plausible. Le prix le plus probable le mardi 29 décembre est vers 47 400 $.",
- "changement": "Prévision relevée de 43 800 $ à 47 400 $ : le cours a bondi de 8 % en 24 heures, hors fourchette.",
+ "analyse": "Le Bitcoin est retombé vers 47 200 $ mercredi avant l'aube, après un pic près de 49 000 $ mardi soir : le rebond lié aux notes de cryptographie d'Anthropic perd de la vigueur. Pour la semaine, le fond reste lourd : sorties des ETF, taux à 10 ans vers 5 %, dollar fort, inflation américaine ce mercredi, grosse échéance d'options vendredi et marchés fermés pour Noël. De forts écarts restent possibles dans les deux sens. Le prix le plus probable le mardi 29 décembre est vers 47 400 $.",
+ "changement": "Le cours est retombé de près de 49 000 $ vers 47 200 $ ; la prévision reste à 47 400 $.",
  "sources": [
+  {
+   "t": "Liquidations sur 24 heures : 636 millions $ au total, dont 256 millions $ de paris à la baisse et 61,8 millions $ de paris à la hausse sur le Bitcoin (TokenPost, 23 décembre, 2 h 38 de Paris)",
+   "u": "https://www.tokenpost.com/news/investing/80898"
+  },
+  {
+   "t": "Bitcoin à 46 973 $ à 3 h 42 de Paris, +3,3 % en 24 heures ; 15,29 millions $ de paris à la hausse liquidés en une heure (EconoTimes, 23 décembre)",
+   "u": "https://econotimes.com/Bitcoin-Trades-at-46-973-as-Long-Liquidations-Reach-15-29-Million-1789082"
+  },
+  {
+   "t": "Dollar à 106,11, taux à 10 ans à 5,02 %, PCE attendu à 3,7 % sur un an, 82,7 % de chances de hausse de la Fed en janvier (PiQ Markets, 23 décembre)",
+   "u": "https://piqmarkets.com/story/dollar-steadies-near-21-month-high-ahead-of-us-pce-inflation-data"
+  },
+  {
+   "t": "Asie mercredi matin : Nikkei −0,57 %, Kospi +1,53 %, contrats S&P 500 −0,34 %, Brent à 91,18 $ (Business Standard, 23 décembre)",
+   "u": "https://www.business-standard.com/markets/news/stock-market-live-december-23-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-ipo-today-126122300081_1.html"
+  },
+  {
+   "t": "Loi sur les puces : « On verra », répond le président, qui dit examiner le texte (ABC7, 23 décembre)",
+   "u": "https://abc7news.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/"
+  },
+  {
+   "t": "Rebond du 22 décembre : 48 336,82 $ à 23 h 05 de Paris, premières notes d'Anthropic publiées à 19 h 49 de Paris (Bitcoin Foundation, 22 décembre)",
+   "u": "https://bitcoinfoundation.org/news/bitcoin/bitcoin-jumps-to-50k-as-anthropics-claude-notes-fuel-rally-narrative/"
+  },
   {
    "t": "Le Bitcoin dépasse 48 000 $ : pic à 48 337 $ à 23 h 05 de Paris, plus bas du jour à 44 587 $ ; Anthropic a publié 222 notes de cryptographie mardi ; précédent passage à 48 000 $ le 13 décembre (Bitcoin Magazine, 22 décembre)",
    "u": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-past-48000"
@@ -186,15 +210,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin jumped to around 48 700 $ overnight Tuesday to Wednesday (+8% in 24 hours): traders link the rebound to cryptography notes published by Anthropic, and bets on a fall were liquidated one after another. For the week, the backdrop remains heavy: ETF outflows, a 10-year yield near 5%, rising oil, US inflation on Wednesday, options on Friday. A partial pullback is plausible. The most likely price on Tuesday, December 29 is around 47 400 $.",
+   "analyse": "Bitcoin slipped back to around 47 200 $ before dawn on Wednesday, after peaking near 49 000 $ on Tuesday evening: the rebound tied to Anthropic's cryptography notes is losing steam. For the week, the backdrop remains heavy: ETF outflows, a 10-year yield near 5 %, a strong dollar, US inflation data this Wednesday, a large options expiry on Friday and markets closed for Christmas. Sharp swings remain possible in either direction. The most likely price on Tuesday 29 December is around 47 400 $.",
    "raisons": [
-    "Trend: 48 700 $ overnight Tuesday to Wednesday, +8% in 24 hours and +9.8% in 7 days, but 17% below the 50-day average (58 400 $). The price had already touched 48 000 $ on December 7 and 13 before falling back.",
-    "Trigger: on Tuesday Anthropic published 222 cryptography notes, one of them on protecting Bitcoin against quantum computing; about 174 million $ of bets on a fall were liquidated in 24 hours. A fragile rebound.",
-    "ETFs and companies: 826 million $ left the ETFs over the last five sessions, including 216.7 million $ on Monday 21; Tuesday's figure is not out yet. Strategy bought 1,500 bitcoins. The outflows still weigh.",
-    "Derivatives: 68% of accounts are betting on a rise; estimated liquidations of 85 million $ near 52 000 $ and close to 100 million $ near 42 250 $; 9.9 to 12 billion $ of options expire on Friday 25. Sharp swings are possible.",
-    "Macro and season: Nasdaq −1.1% at Tuesday's close, 10-year yield at 5.02%, US oil +3.3% at 85.20 $; PCE inflation on Wednesday 23 at 2:30 p.m. Paris time, markets closed on the 25th. An unfavourable backdrop."
+    "Trend: 47 200 $ on Wednesday around 4 a.m. Paris time, after a peak near 49 000 $ on Tuesday evening; +3.7 % in 24 hours and +7.1 % in 7 days, but 18 % below the 50-day average (57 800 $). The rebound is already fading.",
+    "Trigger: the cryptography notes Anthropic published on Tuesday led to 256 million $ of bearish bets being liquidated in 24 hours; since then, 15 million $ of bullish bets were liquidated in one hour. A fragile rebound.",
+    "ETFs and companies: 826 million $ left the ETFs over five sessions, including 216.7 million $ on Monday 21; Tuesday's figure is not yet published. Strategy bought 1 500 bitcoins. Outflows still weigh.",
+    "Derivatives: 66 % of accounts are betting on a rise; estimated liquidations: 85 million $ near 52 000 $ and almost 100 million $ near 42 250 $; about 10 billion $ of options expire on Friday 25. Sharp moves are possible.",
+    "Macro and season: 10-year yield at 5.02 %, dollar at 106.1, Brent above 91 $, Nasdaq −1.1 % on Tuesday; PCE inflation this Wednesday at 2:30 p.m. Paris time (3.7 % expected), markets closed on the 25th. Unfavourable climate."
    ],
-   "changement": "Forecast raised from 43 800 $ to 47 400 $: the price jumped 8% in 24 hours, outside the range.",
+   "changement": "The price fell back from nearly 49 000 $ to around 47 200 $; the forecast stays at 47 400 $.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest since January 2024. On 22 December, near 45 500 $, it is about 64% below its record of 126 080 $ (6 October 2025) and down about 24% over 30 days.",
     "The Fed raised rates to 4.00–4.25% on 9 December (12–0 vote). Next meeting on 26–27 January 2027: markets see an 85% chance of another hike (CME, 22 December); most major banks expect two hikes in 2027.",
@@ -207,15 +231,15 @@
    ]
   },
   "es": {
-   "analyse": "Bitcoin saltó hacia los 48 700 $ en la noche del martes al miércoles (+8 % en 24 horas): los operadores vinculan el rebote a unas notas de criptografía publicadas por Anthropic, y las apuestas a la baja se liquidaron en cadena. Para la semana, el fondo sigue siendo pesado: salidas de los ETF, tipo a 10 años cerca del 5 %, petróleo al alza, inflación estadounidense el miércoles, opciones el viernes. Un retroceso parcial es plausible. El precio más probable el martes 29 de diciembre ronda los 47 400 $.",
+   "analyse": "El Bitcoin volvió a caer hacia 47 200 $ el miércoles antes del amanecer, tras un pico cerca de 49 000 $ el martes por la noche: el rebote ligado a las notas de criptografía de Anthropic pierde fuerza. Para la semana, el fondo sigue pesado: salidas de los ETF, tipo a 10 años cerca del 5 %, dólar fuerte, inflación estadounidense este miércoles, gran vencimiento de opciones el viernes y mercados cerrados por Navidad. Siguen siendo posibles fuertes vaivenes en ambos sentidos. El precio más probable el martes 29 de diciembre está en torno a 47 400 $.",
    "raisons": [
-    "Tendencia: 48 700 $ en la noche del martes al miércoles, +8 % en 24 horas y +9,8 % en 7 días, pero un 17 % por debajo de la media de 50 días (58 400 $). El precio ya había tocado los 48 000 $ el 7 y el 13 de diciembre antes de recaer.",
-    "Detonante: Anthropic publicó el martes 222 notas de criptografía, una de ellas sobre la protección de Bitcoin frente a la computación cuántica; unos 174 millones $ de apuestas a la baja liquidados en 24 horas. Rebote frágil.",
-    "ETF y empresas: 826 millones $ salieron de los ETF en las cinco últimas sesiones, de ellos 216,7 millones $ el lunes 21; la cifra del martes aún no se ha publicado. Strategy compró 1 500 bitcoins. Las salidas siguen pesando.",
-    "Derivados: el 68 % de las cuentas apuesta por la subida; liquidaciones estimadas de 85 millones $ hacia 52 000 $ y de casi 100 millones $ hacia 42 250 $; entre 9,9 y 12 mil millones $ en opciones vencen el viernes 25. Posibles movimientos bruscos.",
-    "Macro y temporada: Nasdaq −1,1 % al cierre del martes, tipo a 10 años en el 5,02 %, petróleo estadounidense +3,3 % a 85,20 $; inflación PCE el miércoles 23 a las 14:30 de París, mercados cerrados el 25. Clima desfavorable."
+    "Tendencia: 47 200 $ el miércoles hacia las 4 h de París, tras un pico cerca de 49 000 $ el martes de noche; +3,7 % en 24 horas y +7,1 % en 7 días, pero un 18 % bajo la media de 50 días (57 800 $). El rebote ya flojea.",
+    "Detonante: las notas de criptografía publicadas el martes por Anthropic hicieron liquidar 256 millones $ de apuestas bajistas en 24 horas; después, 15 millones $ de apuestas alcistas en una hora. Rebote frágil.",
+    "ETF y empresas: 826 millones $ salieron de los ETF en cinco sesiones, de ellos 216,7 millones $ el lunes 21; la cifra del martes aún no se ha publicado. Strategy compró 1 500 bitcoins. Las salidas siguen pesando.",
+    "Derivados: el 66 % de las cuentas apuesta al alza; liquidaciones estimadas: 85 millones $ hacia 52 000 $ y casi 100 millones $ hacia 42 250 $; unos 10 000 millones $ en opciones vencen el viernes 25. Posibles vaivenes.",
+    "Macro y temporada: tipo a 10 años en el 5,02 %, dólar en 106,1, Brent sobre 91 $, Nasdaq −1,1 % el martes; inflación PCE este miércoles a las 14:30 de París (3,7 % esperado), mercados cerrados el 25. Clima desfavorable."
    ],
-   "changement": "Previsión elevada de 43 800 $ a 47 400 $: el precio saltó un 8 % en 24 horas, fuera del rango.",
+   "changement": "El precio volvió a caer de casi 49 000 $ hacia 47 200 $; la previsión se mantiene en 47 400 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo desde enero de 2024. El 22 de diciembre, cerca de 45 500 $, está un 64 % por debajo de su récord de 126 080 $ (6 de octubre de 2025) y pierde un 24 % en 30 días.",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre (12 votos contra 0). Próxima reunión el 26 y 27 de enero de 2027: los mercados dan un 85 % de probabilidad a otra subida (CME, 22 de diciembre); la mayoría de los grandes bancos espera dos en 2027.",
@@ -228,15 +252,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin saltou para perto de 48 700 $ na noite de terça para quarta (+8 % em 24 horas): os operadores ligam o repique a notas de criptografia publicadas pela Anthropic, e as apostas na queda foram liquidadas em cadeia. Para a semana, o pano de fundo continua pesado: saídas dos ETFs, juro de 10 anos perto de 5 %, petróleo em alta, inflação americana na quarta, opções na sexta. Um recuo parcial é plausível. O preço mais provável na terça, 29 de dezembro, é perto de 47 400 $.",
+   "analyse": "O Bitcoin recuou para perto de 47 200 $ na madrugada de quarta-feira, depois de um pico próximo de 49 000 $ na noite de terça: a recuperação ligada às notas de criptografia da Anthropic perde força. Para a semana, o pano de fundo continua pesado: saídas dos ETFs, juro de 10 anos perto de 5 %, dólar forte, inflação americana nesta quarta, grande vencimento de opções na sexta e mercados fechados no Natal. Fortes oscilações continuam possíveis nos dois sentidos. O preço mais provável na terça-feira, 29 de dezembro, fica em torno de 47 400 $.",
    "raisons": [
-    "Tendência: 48 700 $ na noite de terça para quarta, +8 % em 24 horas e +9,8 % em 7 dias, mas 17 % abaixo da média de 50 dias (58 400 $). O preço já tinha tocado 48 000 $ nos dias 7 e 13 de dezembro antes de recuar.",
-    "Gatilho: a Anthropic publicou na terça 222 notas de criptografia, uma delas sobre a proteção do Bitcoin contra a computação quântica; cerca de 174 milhões $ em apostas na queda liquidados em 24 horas. Repique frágil.",
-    "ETFs e empresas: 826 milhões $ saíram dos ETFs nos últimos cinco pregões, sendo 216,7 milhões $ na segunda, dia 21; o número de terça ainda não foi publicado. A Strategy comprou 1 500 bitcoins. As saídas ainda pesam.",
-    "Derivativos: 68 % das contas apostam na alta; liquidações estimadas de 85 milhões $ perto de 52 000 $ e de quase 100 milhões $ perto de 42 250 $; de 9,9 a 12 bilhões $ em opções vencem na sexta, dia 25. Oscilações bruscas são possíveis.",
-    "Macro e época: Nasdaq −1,1 % no fechamento de terça, juro de 10 anos em 5,02 %, petróleo americano +3,3 % a 85,20 $; inflação PCE na quarta, dia 23, às 14h30 de Paris, mercados fechados no dia 25. Clima desfavorável."
+    "Tendência: 47 200 $ na quarta por volta das 4 h de Paris, após um pico perto de 49 000 $ na noite de terça; +3,7 % em 24 horas e +7,1 % em 7 dias, mas 18 % abaixo da média de 50 dias (57 800 $). A alta já perde fôlego.",
+    "Gatilho: as notas de criptografia publicadas na terça pela Anthropic fizeram liquidar 256 milhões $ em apostas de baixa em 24 horas; depois, 15 milhões $ em apostas de alta em uma hora. Recuperação frágil.",
+    "ETFs e empresas: 826 milhões $ saíram dos ETFs em cinco pregões, sendo 216,7 milhões $ na segunda, 21; o número de terça ainda não foi publicado. A Strategy comprou 1 500 bitcoins. As saídas ainda pesam.",
+    "Derivativos: 66 % das contas apostam na alta; liquidações estimadas: 85 milhões $ perto de 52 000 $ e quase 100 milhões $ perto de 42 250 $; cerca de 10 bilhões $ em opções vencem na sexta, 25. Oscilações fortes possíveis.",
+    "Macro e época: juro de 10 anos em 5,02 %, dólar em 106,1, Brent acima de 91 $, Nasdaq −1,1 % na terça; inflação PCE nesta quarta às 14h30 de Paris (3,7 % esperado), mercados fechados no dia 25. Clima desfavorável."
    ],
-   "changement": "Previsão elevada de 43 800 $ para 47 400 $: o preço saltou 8 % em 24 horas, fora da faixa.",
+   "changement": "O preço recuou de quase 49 000 $ para perto de 47 200 $; a previsão segue em 47 400 $.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Em 22 de dezembro, perto de 45 500 $, está cerca de 64 % abaixo do recorde de 126 080 $ (6 de outubro de 2025) e perde cerca de 24 % em 30 dias.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro (12 votos a 0). Próxima reunião em 26 e 27 de janeiro de 2027: os mercados veem 85 % de chance de nova alta (CME, 22 de dezembro); a maioria dos grandes bancos espera duas altas em 2027.",
@@ -249,15 +273,15 @@
    ]
   },
   "zh": {
-   "analyse": "周二深夜至周三凌晨，比特币跳涨至约 48 700 $（24 小时上涨 8%）：交易员认为这轮反弹与 Anthropic 发布的密码学笔记有关，做空仓位接连被强制平仓。就未来一周而言，基本面依然沉重：ETF 资金流出、10 年期美债收益率接近 5%、油价上涨、周三公布美国通胀数据、周五期权到期。出现部分回落是合理的。12 月 29 日周二最可能的价格在 47 400 $ 附近。",
+   "analyse": "比特币在周三凌晨回落至约 47 200 $，此前周二晚间一度接近 49 000 $：由 Anthropic 密码学笔记带动的反弹正在减弱。就本周而言，基本面依然沉重：ETF 资金流出、10 年期美债收益率接近 5 %、美元走强、周三公布美国通胀数据、周五有大额期权到期，且圣诞节休市。两个方向上仍可能出现大幅波动。12 月 29 日（周二）最可能的价格约为 47 400 $。",
    "raisons": [
-    "趋势：周二深夜至周三凌晨比特币约 48 700 $，24 小时上涨 8%，7 天上涨 9.8%，但仍比 50 日均线（58 400 $）低 17%。12 月 7 日和 13 日价格曾触及 48 000 $，随后回落。",
-    "导火索：Anthropic 周二发布了 222 篇密码学笔记，其中一篇涉及比特币如何防范量子计算；24 小时内约 1.74 亿 $ 的做空仓位被强制平仓。反弹并不牢固。",
-    "ETF 与企业：最近五个交易日 ETF 流出 8.26 亿 $，其中 21 日周一流出 2.167 亿 $；周二的数据尚未公布。Strategy 买入了 1 500 枚比特币。资金流出仍是压力。",
-    "衍生品：68% 的账户押注上涨；预计 52 000 $ 附近有 8 500 万 $ 的强平盘，42 250 $ 附近有近 1 亿 $；99 亿至 120 亿 $ 的期权将于 25 日周五到期。价格可能剧烈波动。",
-    "宏观与季节：纳斯达克周二收盘下跌 1.1%，10 年期美债收益率 5.02%，美国原油上涨 3.3% 至 85.20 $；PCE 通胀数据将于 23 日周三巴黎时间 14:30 公布，25 日休市。环境不利。"
+    "趋势：周三巴黎时间凌晨 4 点左右为 47 200 $，周二晚间曾接近 49 000 $；24 小时上涨 3.7 %，7 天上涨 7.1 %，但仍比 50 日均线（57 800 $）低 18 %。反弹已显疲态。",
+    "导火索：Anthropic 周二发布的密码学笔记使 24 小时内 2.56 亿 $ 的看跌押注被强制平仓；此后一小时内又有 1500 万 $ 的看涨押注被平仓。反弹基础脆弱。",
+    "ETF 与企业：五个交易日内 ETF 流出 8.26 亿 $，其中 21 日周一流出 2.167 亿 $；周二的数据尚未公布。Strategy 买入 1 500 枚比特币。资金流出仍构成压力。",
+    "衍生品：66 % 的账户押注上涨；预计平仓量：52 000 $ 附近约 8500 万 $，42 250 $ 附近近 1 亿 $；约 100 亿 $ 的期权将于 25 日周五到期。可能出现剧烈波动。",
+    "宏观与季节：10 年期收益率 5.02 %，美元指数 106.1，布伦特原油高于 91 $，纳斯达克周二下跌 1.1 %；PCE 通胀数据于周三巴黎时间 14:30 公布（预期 3.7 %），25 日休市。环境不利。"
    ],
-   "changement": "预测由 43 800 $ 上调至 47 400 $：价格 24 小时内跳涨 8%，超出区间。",
+   "changement": "价格从近 49 000 $ 回落至约 47 200 $；预测维持在 47 400 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 22 日约 45 500 $，比 126 080 $ 的历史高点（2025 年 10 月 6 日）低约 64%，30 天下跌约 24%。",
     "美联储 12 月 9 日加息至 4.00–4.25%（12 票对 0 票）。下次会议在 2027 年 1 月 26 日至 27 日：市场认为再次加息的概率为 85%（CME，12 月 22 日）；多数大型银行预计 2027 年加息两次。",
