@@ -1,18 +1,46 @@
 {
- "at": 1798052935,
+ "at": 1798067345,
  "direction": "baissier",
  "prix_estime": 46300,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 47 000 $ mercredi soir, +6,6 % en 7 jours, mais près de 19 % sous la moyenne de 50 jours (57 800 $) ; le rebond de mardi a calé à 49 300 $, sous les 50 000 $. Le fond reste baissier.",
-  "ETF et entreprises : 652 millions $ sortis des ETF en cinq séances, dont 77,4 millions $ mardi 22, environ 2 milliards $ en décembre ; Strategy a acheté 1 500 bitcoins. Les sorties ralentissent mais pèsent encore.",
+  "Tendance : 46 900 $ dans la nuit de mercredi à jeudi, +6,6 % en 7 jours, mais près de 19 % sous la moyenne de 50 jours (57 800 $) ; le rebond de mardi a calé vers 49 500 $, sous les 50 000 $. Le fond reste baissier.",
+  "ETF et entreprises : 652 millions $ sortis des ETF en cinq séances, dont 77,3 millions $ mardi 22, environ 2 milliards $ en décembre ; Strategy a acheté 1 500 bitcoins. Les sorties ralentissent mais pèsent encore.",
   "Chaîne et liquidités : 58 % des bitcoins sont en perte (Glassnode) ; les plateformes ont perdu 3 700 bitcoins en 7 jours, mais les stablecoins reculent de 0,68 %. Peu d'argent frais : frein à la hausse.",
-  "Dérivés : 72 % des comptes parient sur la hausse ; 611 millions $ de positions liquidées en 24 heures, surtout des paris à la baisse ; plus de 9 milliards $ d'options échoient vendredi 25. Risque de secousse.",
-  "Macro et saison : inflation PCE à 3,8 % sur un an (3,7 % attendu), 85 % de chances de hausse de la Fed en janvier, taux à 10 ans vers 5,03 % ; marchés fermés les 25 décembre et 1er janvier, liquidité réduite."
+  "Dérivés : 72 % des comptes parient sur la hausse ; environ 10 milliards $ d'options échoient vendredi 25 à 9 h de Paris, soit 44 % des positions ouvertes sur Deribit. Risque de secousse.",
+  "Macro et saison : inflation PCE à 3,8 % sur un an (3,7 % attendu), 85 % de chances de hausse de la Fed en janvier ; Wall Street finit pourtant en hausse mercredi (Nasdaq +1,1 %). Marchés fermés le 25, liquidité réduite."
  ],
- "analyse": "Le Bitcoin vaut environ 47 000 $ mercredi soir : il a effacé son repli après une inflation américaine plus forte qu'attendu. Pour la semaine, le fond reste lourd : les ETF perdent encore de l'argent, 58 % des bitcoins sont en perte et les marchés donnent 85 % de chances à une hausse de la Fed en janvier. Avec les fêtes, les échanges seront minces et une grosse échéance d'options tombe vendredi : des écarts brusques restent possibles. Le prix le plus probable le mercredi 30 décembre est vers 46 300 $.",
- "changement": "Le Bitcoin remonte vers 47 000 $ malgré l'inflation ; chances de hausse de la Fed en janvier à 85 % ; prévision inchangée.",
+ "analyse": "Le Bitcoin vaut environ 46 900 $ dans la nuit de mercredi à jeudi : il a peu bougé alors que Wall Street a fini en hausse. Pour la semaine, le fond reste lourd : les ETF perdent encore de l'argent, 58 % des bitcoins sont en perte et une hausse de la Fed en janvier est jugée probable à 85 %. Avec les fêtes, les échanges seront minces et une grosse échéance d'options tombe vendredi : des écarts brusques restent possibles. Le prix le plus probable le mercredi 30 décembre est vers 46 300 $.",
+ "changement": "Wall Street finit en hausse mercredi (Nasdaq +1,1 %), le Bitcoin reste vers 46 900 $ ; prévision inchangée.",
  "sources": [
+  {
+   "t": "Clôture de Wall Street mercredi 23 : S&P 500 +0,8 % à 7 378,44, Nasdaq +1,1 % à 25 028,96, Dow +0,7 % (AP via Yahoo Finance, 23 décembre)",
+   "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html"
+  },
+  {
+   "t": "Bitcoin : pic à 49 500 $ mardi, plus bas de mercredi à 46 073 $ après l'inflation PCE (3,8 % sur un an), puis vers 46 800 $ ; 85 % de chances de hausse de la Fed en janvier (Bitcoin Magazine, 23 décembre)",
+   "u": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report"
+  },
+  {
+   "t": "Bitcoin +6,5 % en une semaine, vers 46 870 $ mercredi ; environ 10 milliards $ d'options le 25 sur Deribit, 44 % des positions ; ETF : 216,6 puis 77,3 millions $ de sorties (crypto.news, 23 décembre)",
+   "u": "https://crypto.news/bitcoin-weekly-price-50000-rally-christmas-expiry/"
+  },
+  {
+   "t": "Le rebond s'essouffle sous 50 000 $ : Bitcoin vers 46 750 $, 611 millions $ de liquidations, taux à 10 ans jusqu'à 5,032 % (Bitcoin.com, 23 décembre)",
+   "u": "https://news.bitcoin.com/market-updates/bitcoin-quantum-relief-rally-fades-us-inflation-hits-3-4-percent/"
+  },
+  {
+   "t": "Flux des ETF Bitcoin de décembre jour par jour, jusqu'au 22 décembre : −216,6 puis −77,3 millions $ (BTC Pulse, 23 décembre)",
+   "u": "https://btc-pulse.com/bitcoin/bitcoin-etf-flows-december-2026/"
+  },
+  {
+   "t": "Inflation PCE hors énergie et alimentation à 3,4 % ; Nvidia : note abaissée à AA- par S&P ; taux à 10 ans juste au-dessus de 5 % (24/7 Wall St., 23 décembre)",
+   "u": "https://247wallst.com/investing/2026/12/23/sp-500-today-what-investors-need-to-know-as-rate-hike-fears-grow/"
+  },
+  {
+   "t": "Rapport du 23 décembre : indice peur et avidité à 10 ; demandes d'allocations chômage américaines attendues le 24 (KuCoin, 23 décembre)",
+   "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-23-2026"
+  },
   {
    "t": "Bitcoin à 46 941 $ à 18 h 23 de Paris, environ +5 % en 24 heures ; 85 % de chances de hausse de la Fed en janvier contre 82,7 % la veille ; 611 millions $ de liquidations, dont 64 % de paris à la baisse (Bloomingbit, 23 décembre)",
    "u": "https://en.bloomingbit.io/feed/news/127229"
@@ -172,45 +200,9 @@
   {
    "t": "Fed : les grandes banques attendent une à trois hausses en 2027, 85 % de chances en janvier selon le CME (Reuters via Investing.com, 22 décembre)",
    "u": "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5099741"
-  },
-  {
-   "t": "ETF Bitcoin : 216,6 millions $ de sorties le 21 décembre, sept séances négatives sur huit (The Crypto Basic, 22 décembre)",
-   "u": "https://thecryptobasic.com/2026/12/22/bitcoin-etfs-lose-216-6-million-as-ethereum-etfs-record-third-consecutive-day-of-inflows/"
-  },
-  {
-   "t": "Puissance de minage au plus bas de cinq semaines (928 EH/s), prochaine difficulté estimée à −2,58 % vers le 26 (KuCoin, 21 décembre)",
-   "u": "https://www.kucoin.com/news/flash/bitcoin-hashrate-hits-five-week-low-as-miner-reserves-rise-86-btc"
-  },
-  {
-   "t": "Loi CLARITY : aucun vote prévu, Sénat ajourné le 20 décembre (DeFi Rate)",
-   "u": "https://defirate.com/odds/clarity-act/"
-  },
-  {
-   "t": "Metaplanet s'autorise à vendre jusqu'à 15 % de ses bitcoins et abandonne son objectif de 100 000 BTC (The Block, 4 décembre)",
-   "u": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
-  },
-  {
-   "t": "Glassnode : prix de revient du marché vers 51 000 $, coût moyen des détenteurs de long terme vers 47 000 $ (15 décembre)",
-   "u": "https://research.glassnode.com/the-week-onchain-week-50-2026/"
-  },
-  {
-   "t": "ETF Bitcoin : 216,7 millions $ sortis lundi 21 décembre, 7,67 milliards $ depuis janvier, 1,92 milliard $ en décembre (crypto.news, 22 décembre)",
-   "u": "https://crypto.news/bitcoin-price-historic-annual-loss-etf-outflows/"
-  },
-  {
-   "t": "Entreprises cotées : 70,32 millions $ d'achats nets sur la semaine, Strategy +1 500 BTC, Strive +40 BTC, Metaplanet rien (TokenPost, 21 décembre)",
-   "u": "https://www.tokenpost.com/news/investing/79737"
-  },
-  {
-   "t": "Semaine du 21 au 27 décembre : PCE et PIB mercredi, clôture à 13 h jeudi, marchés fermés vendredi, dernier jour des contrats CME le 24 (Vanderbilt Report)",
-   "u": "https://vanderbiltreport.com/week-ahead-december-21-27-2026/"
-  },
-  {
-   "t": "Le Bitcoin recule depuis son plus haut du week-end (47 400 $) ; Strategy : 855 000 BTC au coût moyen de 75 340 $ (Invezz, 21 décembre)",
-   "u": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
   }
  ],
- "recherches": 11,
+ "recherches": 12,
  "fond": {
   "at": 1797952275,
   "points": [
@@ -263,15 +255,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 47 000 $ on Wednesday evening: it has erased its dip after US inflation came in higher than expected. For the week, the backdrop stays heavy: ETFs are still losing money, 58% of bitcoins are at a loss and markets see an 85% chance of a Fed hike in January. With the holidays, trading will be thin and a large options expiry falls on Friday: sharp swings remain possible. The most likely price on Wednesday, December 30 is around 46 300 $.",
+   "analyse": "Bitcoin is worth about 46 900 $ in the night from Wednesday to Thursday: it barely moved while Wall Street closed higher. For the week, the backdrop remains heavy: ETFs are still losing money, 58% of bitcoins are held at a loss and a Fed hike in January is seen as 85% likely. With the holidays, trading will be thin and a large options expiry falls on Friday: sharp swings remain possible. The most likely price on Wednesday 30 December is around 46 300 $.",
    "raisons": [
-    "Trend: 47 000 $ on Wednesday evening, +6.6% over 7 days, but nearly 19% below the 50-day average (57 800 $); Tuesday's rebound stalled at 49 300 $, under 50 000 $. The underlying trend remains bearish.",
-    "ETFs and companies: 652 million $ left the ETFs over five sessions, including 77.4 million $ on Tuesday 22, about 2 billion $ in December; Strategy bought 1,500 bitcoins. Outflows are slowing but still weigh.",
-    "On-chain and liquidity: 58% of bitcoins are at a loss (Glassnode); exchanges lost 3,700 bitcoins in 7 days, but stablecoins shrank by 0.68%. Little fresh money: a brake on any rise.",
-    "Derivatives: 72% of accounts bet on a rise; 611 million $ of positions liquidated in 24 hours, mostly bets on a fall; more than 9 billion $ of options expire on Friday 25. Risk of a jolt.",
-    "Macro and season: PCE inflation at 3.8% year on year (3.7% expected), 85% chance of a Fed hike in January, 10-year yield near 5.03%; markets closed on December 25 and January 1, reduced liquidity."
+    "Trend: 46 900 $ in the night from Wednesday to Thursday, +6.6% over 7 days, but nearly 19% below the 50-day average (57 800 $); Tuesday's rebound stalled near 49 500 $, under 50 000 $. The underlying trend stays bearish.",
+    "ETFs and companies: 652 million $ left the ETFs in five sessions, including 77.3 million $ on Tuesday 22, about 2 billion $ in December; Strategy bought 1,500 bitcoins. Outflows are slowing but still weigh.",
+    "On-chain and liquidity: 58% of bitcoins are at a loss (Glassnode); exchanges lost 3,700 bitcoins in 7 days, but stablecoins are down 0.68%. Little fresh money: a brake on any rise.",
+    "Derivatives: 72% of accounts are betting on a rise; about 10 billion $ of options expire on Friday 25 at 9 a.m. Paris time, 44% of open positions on Deribit. Risk of a jolt.",
+    "Macro and season: PCE inflation at 3.8% over one year (3.7% expected), 85% chance of a Fed hike in January; Wall Street still closed higher on Wednesday (Nasdaq +1.1%). Markets closed on the 25th, thin liquidity."
    ],
-   "changement": "Bitcoin climbs back toward 47 000 $ despite the inflation figure; odds of a Fed hike in January at 85%; forecast unchanged.",
+   "changement": "Wall Street closed higher on Wednesday (Nasdaq +1.1%), Bitcoin stays near 46 900 $; forecast unchanged.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest since January 2024. On 22 December, near 45 500 $, it is about 64% below its record of 126 080 $ (6 October 2025) and down about 24% over 30 days.",
     "The Fed raised rates to 4.00–4.25% on 9 December (12–0 vote). Next meeting on 26–27 January 2027: markets see an 85% chance of another hike (CME, 22 December); most major banks expect two hikes in 2027.",
@@ -284,15 +276,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 47 000 $ el miércoles por la noche: ha borrado su retroceso tras una inflación estadounidense más alta de lo esperado. Para la semana, el fondo sigue pesado: los ETF siguen perdiendo dinero, el 58 % de los bitcoins está en pérdidas y los mercados dan un 85 % de probabilidad a una subida de la Fed en enero. Con las fiestas, habrá poco volumen y el viernes llega un gran vencimiento de opciones: siguen siendo posibles movimientos bruscos. El precio más probable el miércoles 30 de diciembre ronda los 46 300 $.",
+   "analyse": "El Bitcoin vale unos 46 900 $ en la noche del miércoles al jueves: apenas se ha movido mientras Wall Street cerraba al alza. Para la semana, el fondo sigue pesado: los ETF siguen perdiendo dinero, el 58 % de los bitcoins está en pérdidas y se da un 85 % de probabilidad a una subida de la Fed en enero. Con las fiestas, el volumen será escaso y el viernes vence un gran paquete de opciones: siguen siendo posibles movimientos bruscos. El precio más probable el miércoles 30 de diciembre ronda los 46 300 $.",
    "raisons": [
-    "Tendencia: 47 000 $ el miércoles por la noche, +6,6 % en 7 días, pero casi un 19 % por debajo de la media de 50 días (57 800 $); el rebote del martes se frenó en 49 300 $, bajo los 50 000 $. El fondo sigue bajista.",
-    "ETF y empresas: salieron 652 millones $ de los ETF en cinco sesiones, de ellos 77,4 millones $ el martes 22, unos 2 000 millones $ en diciembre; Strategy compró 1 500 bitcoins. Las salidas se frenan pero siguen pesando.",
-    "Cadena y liquidez: el 58 % de los bitcoins está en pérdidas (Glassnode); las plataformas perdieron 3 700 bitcoins en 7 días, pero las stablecoins bajan un 0,68 %. Poco dinero nuevo: freno a la subida.",
-    "Derivados: el 72 % de las cuentas apuesta al alza; 611 millones $ en posiciones liquidadas en 24 horas, sobre todo apuestas a la baja; más de 9 000 millones $ en opciones vencen el viernes 25. Riesgo de sacudida.",
-    "Macro y temporada: inflación PCE en 3,8 % anual (3,7 % esperado), 85 % de probabilidad de subida de la Fed en enero, tipo a 10 años cerca de 5,03 %; mercados cerrados el 25 de diciembre y el 1 de enero, liquidez reducida."
+    "Tendencia: 46 900 $ en la noche del miércoles al jueves, +6,6 % en 7 días, pero casi un 19 % por debajo de la media de 50 días (57 800 $); el rebote del martes se frenó cerca de 49 500 $, bajo los 50 000 $. El fondo sigue bajista.",
+    "ETF y empresas: 652 millones $ salieron de los ETF en cinco sesiones, de ellos 77,3 millones $ el martes 22, unos 2000 millones $ en diciembre; Strategy compró 1500 bitcoins. Las salidas se frenan pero aún pesan.",
+    "Cadena y liquidez: el 58 % de los bitcoins está en pérdidas (Glassnode); las plataformas perdieron 3700 bitcoins en 7 días, pero las stablecoins bajan un 0,68 %. Poco dinero nuevo: freno a la subida.",
+    "Derivados: el 72 % de las cuentas apuesta por la subida; unos 10 000 millones $ en opciones vencen el viernes 25 a las 9 h de París, el 44 % de las posiciones abiertas en Deribit. Riesgo de sacudida.",
+    "Macro y temporada: inflación PCE del 3,8 % anual (3,7 % previsto), 85 % de probabilidad de subida de la Fed en enero; aun así Wall Street cerró al alza el miércoles (Nasdaq +1,1 %). Mercados cerrados el 25, poca liquidez."
    ],
-   "changement": "El Bitcoin vuelve hacia 47 000 $ pese a la inflación; probabilidad de subida de la Fed en enero en el 85 %; previsión sin cambios.",
+   "changement": "Wall Street cerró al alza el miércoles (Nasdaq +1,1 %), el Bitcoin sigue cerca de 46 900 $; previsión sin cambios.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo desde enero de 2024. El 22 de diciembre, cerca de 45 500 $, está un 64 % por debajo de su récord de 126 080 $ (6 de octubre de 2025) y pierde un 24 % en 30 días.",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre (12 votos contra 0). Próxima reunión el 26 y 27 de enero de 2027: los mercados dan un 85 % de probabilidad a otra subida (CME, 22 de diciembre); la mayoría de los grandes bancos espera dos en 2027.",
@@ -305,15 +297,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 47 000 $ na quarta-feira à noite: apagou o recuo que veio depois de uma inflação americana mais alta que o esperado. Para a semana, o fundo continua pesado: os ETFs ainda perdem dinheiro, 58 % dos bitcoins estão no prejuízo e os mercados veem 85 % de chance de alta do Fed em janeiro. Com as festas, o volume será baixo e um grande vencimento de opções cai na sexta-feira: movimentos bruscos continuam possíveis. O preço mais provável na quarta-feira, 30 de dezembro, fica em torno de 46 300 $.",
+   "analyse": "O Bitcoin vale cerca de 46 900 $ na noite de quarta para quinta-feira: quase não se mexeu enquanto Wall Street fechou em alta. Para a semana, o pano de fundo continua pesado: os ETFs ainda perdem dinheiro, 58 % dos bitcoins estão no prejuízo e uma alta do Fed em janeiro é vista como 85 % provável. Com as festas, o volume será fraco e um grande vencimento de opções cai na sexta-feira: movimentos bruscos continuam possíveis. O preço mais provável na quarta-feira, 30 de dezembro, fica por volta de 46 300 $.",
    "raisons": [
-    "Tendência: 47 000 $ na quarta-feira à noite, +6,6 % em 7 dias, mas quase 19 % abaixo da média de 50 dias (57 800 $); a recuperação de terça-feira parou em 49 300 $, abaixo dos 50 000 $. O fundo continua de baixa.",
-    "ETFs e empresas: 652 milhões $ saíram dos ETFs em cinco pregões, sendo 77,4 milhões $ na terça, dia 22, cerca de 2 bilhões $ em dezembro; a Strategy comprou 1 500 bitcoins. As saídas desaceleram, mas ainda pesam.",
-    "Rede e liquidez: 58 % dos bitcoins estão no prejuízo (Glassnode); as corretoras perderam 3 700 bitcoins em 7 dias, mas as stablecoins recuam 0,68 %. Pouco dinheiro novo: freio para a alta.",
-    "Derivativos: 72 % das contas apostam na alta; 611 milhões $ em posições liquidadas em 24 horas, na maioria apostas na queda; mais de 9 bilhões $ em opções vencem na sexta, dia 25. Risco de solavanco.",
-    "Macro e época: inflação PCE em 3,8 % em um ano (3,7 % esperado), 85 % de chance de alta do Fed em janeiro, juro de 10 anos perto de 5,03 %; mercados fechados em 25 de dezembro e 1º de janeiro, liquidez reduzida."
+    "Tendência: 46 900 $ na noite de quarta para quinta, +6,6 % em 7 dias, mas quase 19 % abaixo da média de 50 dias (57 800 $); a recuperação de terça parou perto de 49 500 $, abaixo dos 50 000 $. O fundo segue de baixa.",
+    "ETFs e empresas: 652 milhões $ saíram dos ETFs em cinco pregões, sendo 77,3 milhões $ na terça, dia 22, cerca de 2 bilhões $ em dezembro; a Strategy comprou 1.500 bitcoins. As saídas desaceleram, mas ainda pesam.",
+    "Rede e liquidez: 58 % dos bitcoins estão no prejuízo (Glassnode); as corretoras perderam 3.700 bitcoins em 7 dias, mas as stablecoins recuam 0,68 %. Pouco dinheiro novo: freio para a alta.",
+    "Derivativos: 72 % das contas apostam na alta; cerca de 10 bilhões $ em opções vencem na sexta, dia 25, às 9 h de Paris, 44 % das posições abertas na Deribit. Risco de solavanco.",
+    "Macro e época do ano: inflação PCE de 3,8 % em um ano (3,7 % esperado), 85 % de chance de alta do Fed em janeiro; ainda assim Wall Street fechou em alta na quarta (Nasdaq +1,1 %). Mercados fechados no dia 25, liquidez reduzida."
    ],
-   "changement": "O Bitcoin volta para perto de 47 000 $ apesar da inflação; chance de alta do Fed em janeiro em 85 %; previsão inalterada.",
+   "changement": "Wall Street fechou em alta na quarta (Nasdaq +1,1 %), o Bitcoin segue perto de 46 900 $; previsão inalterada.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Em 22 de dezembro, perto de 45 500 $, está cerca de 64 % abaixo do recorde de 126 080 $ (6 de outubro de 2025) e perde cerca de 24 % em 30 dias.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro (12 votos a 0). Próxima reunião em 26 e 27 de janeiro de 2027: os mercados veem 85 % de chance de nova alta (CME, 22 de dezembro); a maioria dos grandes bancos espera duas altas em 2027.",
@@ -326,15 +318,15 @@
    ]
   },
   "zh": {
-   "analyse": "周三晚间比特币约为 47 000 $：美国通胀高于预期后出现的回落已被收复。就本周而言，基本面依然沉重：ETF 仍在流出资金，58% 的比特币处于亏损状态，市场认为美联储 1 月加息的概率为 85%。假期期间交易清淡，周五还有大额期权到期：仍可能出现剧烈波动。12 月 30 日周三最可能的价格在 46 300 $ 左右。",
+   "analyse": "周三夜间至周四凌晨，比特币约为 46 900 $：华尔街收涨，而比特币几乎没有变动。就未来一周而言，大环境依然沉重：ETF 资金仍在流出，58% 的比特币处于亏损状态，市场认为美联储 1 月加息的可能性为 85%。节日期间交易清淡，周五又有一大批期权到期，价格仍可能突然大幅波动。12 月 30 日周三最可能的价格在 46 300 $ 左右。",
    "raisons": [
-    "趋势：周三晚间 47 000 $，7 天上涨 6.6%，但仍比 50 日均线（57 800 $）低近 19%；周二的反弹在 49 300 $ 受阻，未能突破 50 000 $。大趋势仍偏空。",
-    "ETF 与企业：ETF 五个交易日流出 6.52 亿 $，其中 22 日周二流出 7740 万 $，12 月累计流出约 20 亿 $；Strategy 买入 1500 枚比特币。流出放缓，但仍构成压力。",
-    "链上与流动性：58% 的比特币处于亏损（Glassnode）；交易所 7 天内减少 3700 枚比特币，但稳定币规模下降 0.68%。新增资金不多，限制上涨空间。",
-    "衍生品：72% 的账户押注上涨；24 小时内 6.11 亿 $ 仓位被强平，以做空仓位为主；超过 90 亿 $ 期权将于 25 日周五到期。存在剧烈震荡的风险。",
-    "宏观与季节：PCE 通胀同比 3.8%（预期 3.7%），美联储 1 月加息概率 85%，10 年期美债收益率约 5.03%；12 月 25 日和 1 月 1 日休市，流动性偏低。"
+    "趋势：周三夜间至周四凌晨为 46 900 $，7 天上涨 6.6%，但比 50 日均线（57 800 $）低近 19%；周二的反弹在 49 500 $ 附近受阻，未能突破 50 000 $。大趋势仍然偏空。",
+    "ETF 与企业：五个交易日内 ETF 流出 6.52 亿 $，其中 22 日周二流出 7730 万 $，12 月累计约 20 亿 $；Strategy 买入 1500 枚比特币。流出放缓，但仍构成压力。",
+    "链上与流动性：58% 的比特币处于亏损状态（Glassnode）；交易平台 7 天内减少 3700 枚比特币，但稳定币规模下降 0.68%。新资金不多，限制上涨。",
+    "衍生品：72% 的账户押注上涨；约 100 亿 $ 期权将于 25 日周五巴黎时间 9 点到期，占 Deribit 未平仓头寸的 44%。存在剧烈波动的风险。",
+    "宏观与季节：PCE 通胀同比 3.8%（预期 3.7%），美联储 1 月加息概率为 85%；华尔街周三仍收涨（纳斯达克 +1.1%）。25 日休市，流动性偏低。"
    ],
-   "changement": "尽管通胀偏高，比特币仍回升至 47 000 $ 附近；美联储 1 月加息概率为 85%；预测不变。",
+   "changement": "华尔街周三收涨（纳斯达克 +1.1%），比特币仍在 46 900 $ 附近；预测不变。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 22 日约 45 500 $，比 126 080 $ 的历史高点（2025 年 10 月 6 日）低约 64%，30 天下跌约 24%。",
     "美联储 12 月 9 日加息至 4.00–4.25%（12 票对 0 票）。下次会议在 2027 年 1 月 26 日至 27 日：市场认为再次加息的概率为 85%（CME，12 月 22 日）；多数大型银行预计 2027 年加息两次。",
