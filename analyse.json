@@ -1,11 +1,11 @@
 {
- "at": 1797995341,
+ "at": 1797995351,
  "direction": "baissier",
  "prix_estime": 47400,
  "confiance": "faible",
  "raisons": [
   "Tendance : 47 200 $ mercredi vers 4 h de Paris, après un pic près de 49 000 $ mardi soir ; +3,7 % en 24 heures et +7,1 % en 7 jours, mais 18 % sous la moyenne de 50 jours (57 800 $). Le rebond s'essouffle déjà.",
-  "Déclencheur : les notes de cryptographie publiées mardi par Anthropic ont fait liquider 256 millions $ de paris à la baisse en 24 heures ; depuis, 15 millions $ de paris à la hausse l'ont été en une heure. Rebond fragile.",
+  "Déclencheur : les notes de cryptographie publiées mardi par Anthropic ont liquidé 256 millions $ de paris à la baisse en 24 heures ; depuis, 15 millions $ de paris à la hausse l'ont été en une heure. Rebond fragile.",
   "ETF et entreprises : 826 millions $ sortis des ETF en cinq séances, dont 216,7 millions $ lundi 21 ; le chiffre de mardi n'est pas encore publié. Strategy a acheté 1 500 bitcoins. Les sorties pèsent encore.",
   "Dérivés : 66 % des comptes parient sur la hausse ; liquidations estimées : 85 millions $ vers 52 000 $ et près de 100 millions $ vers 42 250 $ ; environ 10 milliards $ d'options échoient vendredi 25. Écarts possibles.",
   "Macro et saison : taux à 10 ans à 5,02 %, dollar à 106,1, Brent au-dessus de 91 $, Nasdaq −1,1 % mardi ; inflation PCE ce mercredi à 14 h 30 de Paris (3,7 % attendu), marchés fermés le 25. Climat défavorable."
@@ -216,7 +216,7 @@
     "Trigger: the cryptography notes Anthropic published on Tuesday led to 256 million $ of bearish bets being liquidated in 24 hours; since then, 15 million $ of bullish bets were liquidated in one hour. A fragile rebound.",
     "ETFs and companies: 826 million $ left the ETFs over five sessions, including 216.7 million $ on Monday 21; Tuesday's figure is not yet published. Strategy bought 1 500 bitcoins. Outflows still weigh.",
     "Derivatives: 66 % of accounts are betting on a rise; estimated liquidations: 85 million $ near 52 000 $ and almost 100 million $ near 42 250 $; about 10 billion $ of options expire on Friday 25. Sharp moves are possible.",
-    "Macro and season: 10-year yield at 5.02 %, dollar at 106.1, Brent above 91 $, Nasdaq −1.1 % on Tuesday; PCE inflation this Wednesday at 2:30 p.m. Paris time (3.7 % expected), markets closed on the 25th. Unfavourable climate."
+    "Macro and season: 10-year yield at 5.02 %, dollar at 106.1, Brent above 91 $, Nasdaq −1.1 % on Tuesday; PCE inflation Wednesday at 2:30 p.m. Paris time (3.7 % expected), markets closed on the 25th. Unfavourable climate."
    ],
    "changement": "The price fell back from nearly 49 000 $ to around 47 200 $; the forecast stays at 47 400 $.",
    "fond": [
@@ -257,7 +257,7 @@
     "Tendência: 47 200 $ na quarta por volta das 4 h de Paris, após um pico perto de 49 000 $ na noite de terça; +3,7 % em 24 horas e +7,1 % em 7 dias, mas 18 % abaixo da média de 50 dias (57 800 $). A alta já perde fôlego.",
     "Gatilho: as notas de criptografia publicadas na terça pela Anthropic fizeram liquidar 256 milhões $ em apostas de baixa em 24 horas; depois, 15 milhões $ em apostas de alta em uma hora. Recuperação frágil.",
     "ETFs e empresas: 826 milhões $ saíram dos ETFs em cinco pregões, sendo 216,7 milhões $ na segunda, 21; o número de terça ainda não foi publicado. A Strategy comprou 1 500 bitcoins. As saídas ainda pesam.",
-    "Derivativos: 66 % das contas apostam na alta; liquidações estimadas: 85 milhões $ perto de 52 000 $ e quase 100 milhões $ perto de 42 250 $; cerca de 10 bilhões $ em opções vencem na sexta, 25. Oscilações fortes possíveis.",
+    "Derivativos: 66 % das contas apostam na alta; liquidações estimadas: 85 milhões $ perto de 52 000 $ e quase 100 milhões $ perto de 42 250 $; cerca de 10 bilhões $ em opções vencem na sexta, 25. Oscilações possíveis.",
     "Macro e época: juro de 10 anos em 5,02 %, dólar em 106,1, Brent acima de 91 $, Nasdaq −1,1 % na terça; inflação PCE nesta quarta às 14h30 de Paris (3,7 % esperado), mercados fechados no dia 25. Clima desfavorável."
    ],
    "changement": "O preço recuou de quase 49 000 $ para perto de 47 200 $; a previsão segue em 47 400 $.",
