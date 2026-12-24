@@ -1,18 +1,86 @@
 {
- "at": 1798110533,
+ "at": 1798125065,
  "direction": "neutre",
  "prix_estime": 47000,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 48 300 $ jeudi midi, +7,7 % en 7 jours, mais près de 16 % sous la moyenne de 50 jours (57 200 $) et sous le prix de revient moyen du marché (environ 49 700 $). Résistance à 48 800 $ : fond encore baissier.",
+  "Tendance : 49 000 $ jeudi après-midi, +9,3 % en 7 jours, mais 14 % sous la moyenne de 50 jours (57 200 $) et sous le prix de revient moyen du marché (environ 49 700 $). Résistance vers 51 000 $ : fond encore baissier.",
   "ETF : 19,8 millions $ entrés mercredi 23, première entrée après deux séances de sorties ; 351 millions $ sortis en cinq séances, contre 902 millions la semaine du 14. La pression vendeuse faiblit.",
   "Chaîne et liquidités : les portefeuilles de 10 à 10 000 bitcoins en ont racheté plus de 80 000 du 17 au 23 (Santiment), mais les stablecoins reculent de 0,49 % en 7 jours. Soutien réel, argent frais rare.",
-  "Dérivés : 9 milliards $ d'options échoient vendredi à 9 h de Paris ; 68 % des comptes parient sur la hausse et le Bitcoin restait moins cher sur Coinbase le 22 (−0,12 %). Risque de secousse, demande américaine faible.",
-  "Macro et saison : 86 % de chances de hausse de la Fed en janvier, taux à 10 ans à 5,01 %, dollar à 106,2 ; Wall Street ferme à 19 h de Paris jeudi. Marchés fermés le 25 et le 1er, compte rendu de la Fed le 30."
+  "Dérivés : 9 milliards $ d'options échoient vendredi à 9 h de Paris ; 65 % des comptes parient sur la hausse et les positions ouvertes sont au plus haut depuis août (402 100 bitcoins). Risque de secousse, marché creux.",
+  "Macro et saison : 86 % de chances de hausse de la Fed en janvier, taux à 10 ans à 5,03 %, dollar à 106,2 ; Wall Street ferme à 19 h de Paris jeudi. Marchés fermés le 25 et le 1er, compte rendu de la Fed le 30."
  ],
- "analyse": "Le Bitcoin vaut environ 48 300 $ jeudi midi, en hausse de 2,3 % sur 24 heures. Pour la semaine, les forces s'équilibrent : les ETF ont retrouvé une petite entrée d'argent et les gros portefeuilles rachètent, mais les taux élevés, une hausse de la Fed jugée probable à 86 % et un dollar fort pèsent toujours. Les fêtes amincissent les échanges et environ 9 milliards $ d'options échoient vendredi : des écarts brusques restent possibles. Le prix le plus probable le jeudi 31 décembre est vers 47 000 $.",
- "changement": "Le cours remonte vers 48 300 $ à la mi-journée, sans fait nouveau important : la prévision reste à 47 000 $.",
+ "analyse": "Le Bitcoin vaut environ 49 000 $ jeudi après-midi, en hausse de 5 % sur 24 heures. Pour la semaine, les forces s'équilibrent : les ETF ont retrouvé une petite entrée d'argent et les gros portefeuilles rachètent, mais les taux élevés, une hausse de la Fed jugée probable à 86 % et un dollar fort pèsent toujours. Les fêtes amincissent les échanges et environ 9 milliards $ d'options échoient vendredi : des écarts brusques restent possibles. Le prix le plus probable le jeudi 31 décembre est vers 47 000 $.",
+ "changement": "Le cours grimpe vers 49 000 $ en séance écourtée, sans fait nouveau important : la prévision reste à 47 000 $.",
  "sources": [
+  {
+   "t": "Bitcoin au-dessus de 49 000 $, +5,37 % en 24 heures, données HTX (TechFlow, 24 décembre, 15 h 52 de Paris)",
+   "u": "https://www.techflowpost.com/en-US/newsletter/151132/btc-49-000-24-5-37"
+  },
+  {
+   "t": "Bitcoin vers 48 650 $ jeudi à 14 h 40 de Paris, pic à 49 588 $ dans la semaine ; ETF : +19,8 millions $ ; environ 10 milliards $ d'options le 25 (Finwire, 24 décembre)",
+   "u": "https://finwire.io/news/crypto-news/bitcoin-price-nears-50000-before-10b-christmas-expiry"
+  },
+  {
+   "t": "Options Deribit du 25 décembre : 195 222 BTC (environ 9,3 milliards $), « max pain » à 60 000 $ ; flux des ETF des 18, 21, 22 et 23 décembre (CryptoTicker, 24 décembre)",
+   "u": "https://cryptoticker.io/en/bitcoin-price-47500-etf-inflows-options-expiry/"
+  },
+  {
+   "t": "Positions ouvertes sur les contrats perpétuels : 402 100 BTC, plus haut depuis le 6 août ; financement à 0,027 % (TokenPost, 24 décembre)",
+   "u": "https://www.tokenpost.com/news/investing/81749"
+  },
+  {
+   "t": "Avant l'ouverture du 24 : contrats S&P 500 +0,3 %, taux à 10 ans à 5,03 %, dollar à 106,17, or à 3 659 $, contrats Bitcoin vers 48 925 $ (TheStreet Pro, 24 décembre)",
+   "u": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+  },
+  {
+   "t": "Matinée du 24 : dollar à 106,30, yen à 161,97, Brent entre 87,41 et 88,53 $ ; trêve avec la Chine jusqu'au 10 juillet 2027 ; 11 navires touchés par des mines à Ormuz ; compte rendu de la Fed le 30 (Newsquawk, 24 décembre)",
+   "u": "https://www.newsquawk.com/headlines/daily-us-opening-news---24th-december-2026"
+  },
+  {
+   "t": "Séance écourtée du 24 : S&P 500 +0,38 %, VIX à 15,68 mercredi contre 25,4 le 15 ; loi sur les puces votée mais contestée par le président (24/7 Wall St., 24 décembre)",
+   "u": "https://247wallst.com/investing/2026/12/24/stock-market-today-a-holiday-shortened-day-starts-the-santa-claus-rally-period/"
+  },
+  {
+   "t": "PCE de novembre : 3,8 % sur un an, 3,4 % hors énergie et alimentation, plus haut de trois ans ; 181 000 inscriptions au chômage ; environ 85 % de chances de hausse de la Fed en janvier (1Trader, 24 décembre)",
+   "u": "https://1trader.com/en/forex-news-2026-12-24/"
+  },
+  {
+   "t": "Brent −6,03 % à 88,24 $ mercredi : pas d'action militaire prévue contre l'Iran, stocks américains en hausse ; 64,3 % de chances de deux hausses de la Fed d'ici mars (FX Broker Trust, 24 décembre)",
+   "u": "https://www.fxbrokertrust.com/insights/profittaking-caps-gold-before-christmas-us-oil-slides-nearly-4"
+  },
+  {
+   "t": "Rapport hebdomadaire Glassnode : 42,1 % des bitcoins en gain, positions ouvertes sur options au record de 656 700 BTC, environ 1 milliard $ sorti des ETF sur la semaine (TechFlow, 23 décembre)",
+   "u": "https://www.techflowpost.com/en-US/article/36342/glassnode-glassnode"
+  },
+  {
+   "t": "Liquidations du 22 au 23 décembre : environ 305 millions $ sur le Bitcoin, dont 229 millions $ de paris à la baisse (Bitcoin Foundation, 23 décembre)",
+   "u": "https://bitcoinfoundation.org/news/bitcoin/bitcoin-nears-50k-as-229m-in-short-liquidations-accelerate-rally/"
+  },
+  {
+   "t": "Notes de recherche sur la cryptographie publiées le 22 décembre, dont une sur la protection du Bitcoin contre l'ordinateur quantique (Crypto Briefing, 22 décembre)",
+   "u": "https://cryptobriefing.com/anthropic-bitcoin-quantum-upgrade-risk/"
+  },
+  {
+   "t": "Puissance de minage : 928 EH/s, plus bas depuis le 15 novembre ; difficulté attendue en baisse de 2,58 % vers le 26 décembre (crypto.news, 21 décembre)",
+   "u": "https://crypto.news/bitcoin-hashrate-five-week-low-miner-reserves-rise/"
+  },
+  {
+   "t": "Banques centrales : Banque du Japon à 1,5 % le 18 décembre, Banque d'Angleterre à 4 % (vote 5 contre 4), BCE relevée en décembre, prochaine hausse possible en mars (Reuters via Euronext, 18 décembre)",
+   "u": "https://live.euronext.com/en/financial-news/global-central-banks-enter-2027-different-hike-speeds"
+  },
+  {
+   "t": "Loi CLARITY : vote de procédure rejeté au Sénat le 15 septembre (49 contre 50) ; règles de la FDIC sur les stablecoins en vigueur le 18 janvier 2027 (Crypto Briefing, 11 décembre)",
+   "u": "https://cryptobriefing.com/sec-cftc-advance-crypto-rules-2027"
+  },
+  {
+   "t": "Entreprises : GameStop n'a plus de bitcoins, Smarter Web en a vendu 805 le 7 décembre, Metaplanet s'autorise à vendre jusqu'à 15 % des siens (Crypto Briefing, 9 décembre)",
+   "u": "https://cryptobriefing.com/gamestop-smarter-web-sell-bitcoin-metaplanet"
+  },
+  {
+   "t": "Semaine de Noël à Wall Street : clôture à 19 h de Paris le 24, fermeture le 25, marché obligataire écourté le 31 et fermé le 1er janvier (Quartz, 21 décembre)",
+   "u": "https://qz.com/things-to-know-about-wall-streets-holiday-shortened-christmas-week"
+  },
   {
    "t": "Bitcoin au-dessus de 48 000 $, plus haut à 48 300 $ depuis le 13 décembre ; environ 10 milliards $ d'options sur Deribit pendant les fêtes (FX Leaders, 24 décembre)",
    "u": "https://www.fxleaders.com/news/2026/12/24/bitcoin-clears-48000-as-ai-cryptography-notes-clash-with-hot-inflation-data/"
@@ -210,18 +278,18 @@
    "u": "https://farside.co.uk/btc/"
   }
  ],
- "recherches": 11,
+ "recherches": 22,
  "fond": {
-  "at": 1797952275,
+  "at": 1798125065,
   "points": [
-   "Krach du 2 au 5 décembre 2026 : le Bitcoin est passé de 58 900 $ à 40 800 $, son plus bas depuis janvier 2024. Le 22 décembre, vers 45 500 $, il est environ 64 % sous son record de 126 080 $ (6 octobre 2025) et perd environ 24 % sur 30 jours.",
-   "La Fed a relevé ses taux à 4,00–4,25 % le 9 décembre (vote 12 contre 0). Prochaine réunion les 26 et 27 janvier 2027 : les marchés donnent 85 % de chances à une nouvelle hausse (CME, 22 décembre) ; la plupart des grandes banques en attendent deux en 2027.",
-   "Économie américaine : la confiance des ménages (Conference Board) est tombée à 92,2 en décembre, contre 102,4 en novembre (chiffre publié le 22). Inflation PCE de novembre attendue le 23 à 3,7 % sur un an, et 3,2 à 3,3 % hors énergie et alimentation.",
-   "Banques centrales : la BCE a porté son taux à 2,75 % le 17 décembre, la Banque d'Angleterre l'a laissé à 4,00 % (vote 5 contre 4, hausse possible en février) et la Banque du Japon l'a relevé à 1,5 % le 18, plus haut depuis 1995, en annonçant d'autres hausses.",
-   "Marchés : taux américain à 10 ans à 5,02 % le 21 décembre, dollar près d'un plus haut de 21 mois. Le Congrès a voté le 21 (331 voix contre 0 à la Chambre) un durcissement des exportations de puces d'IA, en attente de signature ; Nvidia perd environ 4 % le 22.",
-   "Pétrole : le Brent monte à 93,63 $ le 22 décembre (+3,3 %), après +5,5 % la semaine précédente. Les attaques de pétroliers s'étendent du détroit d'Ormuz au port irakien de Bassora. Un pétrole cher entretient la crainte d'inflation et de hausses de taux.",
-   "ETF Bitcoin américains : 216,7 millions $ sortis le 21 décembre, sorties sur sept des huit dernières séances, 1,92 milliard $ en décembre et 7,67 milliards $ depuis janvier. Stablecoins : 277,5 milliards $ le 20, soit 36,9 milliards $ sous le sommet de mai.",
-   "Strategy détient 855 000 bitcoins au coût moyen de 75 340 $ (21 décembre) ; Metaplanet s'autorise depuis le 4 décembre à vendre jusqu'à 15 % des siens. Puissance de minage au plus bas de cinq semaines le 21. Loi CLARITY : aucun vote prévu au Sénat."
+   "Krach du 2 au 5 décembre 2026 : le Bitcoin est passé de 58 900 $ à 40 800 $, plus bas depuis janvier 2024. Le 24, vers 49 000 $, il est environ 61 % sous son record de 126 080 $ (6 octobre 2025). Seuls 42,1 % des bitcoins sont en gain (Glassnode, 23 décembre).",
+   "La Fed a relevé ses taux à 4,00–4,25 % le 9 décembre (vote 12 contre 0). Prochaine réunion les 26 et 27 janvier 2027 : environ 85 % de chances d'une nouvelle hausse (CME, 23 décembre), 64 % de chances de deux hausses d'ici mars. Compte rendu le 30 décembre.",
+   "Inflation américaine : l'indice PCE de novembre, publié le 23 décembre, monte à 3,8 % sur un an (3,7 % attendu) et à 3,4 % hors énergie et alimentation, record de trois ans. Inscriptions au chômage : 181 000, moins que prévu. Cela appuie une hausse de taux.",
+   "Banques centrales : la BCE a porté son taux à 2,75 % le 17 décembre, la Banque d'Angleterre l'a laissé à 4,00 % (vote 5 contre 4, hausse possible en février) et la Banque du Japon l'a relevé à 1,5 % le 18, plus haut depuis 1995. Le dollar vaut 162 yens le 24.",
+   "Marchés : taux américain à 10 ans à 5,03 % et dollar à 106,2 le 24 décembre, près d'un plus haut de 21 mois. La trêve commerciale avec la Chine est prolongée jusqu'au 10 juillet 2027 (annoncé le 23). La loi sur les exportations de puces d'IA n'est pas signée.",
+   "Pétrole : le Brent est retombé vers 88 $ le 23 décembre, après 93,63 $ le 22 : pas d'action militaire américaine prévue contre l'Iran, stocks américains en hausse. L'Iran signale 11 navires touchés par des mines en deux jours au détroit d'Ormuz.",
+   "ETF Bitcoin américains : 19,8 millions $ entrés le 23 décembre, après 216,7 puis 77,4 millions $ sortis les 21 et 22 ; environ 2 milliards $ sortis en décembre. Stablecoins : 277,05 milliards $ le 23, en baisse de 0,95 % sur 30 jours.",
+   "Strategy détient 855 000 bitcoins au coût moyen de 75 340 $ (21 décembre) ; Metaplanet s'autorise depuis le 4 décembre à vendre jusqu'à 15 % des siens. Puissance de minage au plus bas de cinq semaines le 21. Loi CLARITY bloquée au Sénat depuis le 15 septembre."
   ]
  },
  "etf": [
@@ -263,87 +331,87 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 48 300 $ at midday Thursday, up 2.3% over 24 hours. For the week ahead, the forces balance out: ETFs have seen a small inflow again and large wallets are buying back, but high rates, a Fed hike seen as 86% likely and a strong dollar still weigh. The holidays are thinning out trading and about 9 billion $ of options expire on Friday: sharp swings remain possible. The most likely price on Thursday, December 31 is around 47 000 $.",
+   "analyse": "Bitcoin is worth about 49 000 $ on Thursday afternoon, up 5% over 24 hours. For the week ahead, the forces balance out: ETFs have seen a small inflow again and large wallets are buying back, but high rates, a Fed hike seen as 86% likely and a strong dollar still weigh. The holidays are thinning out trading and about 9 billion $ of options expire on Friday: sharp swings remain possible. The most likely price on Thursday, December 31 is around 47 000 $.",
    "raisons": [
-    "Trend: 48 300 $ at midday Thursday, +7.7% over 7 days, but nearly 16% below the 50-day average (57 200 $) and below the market's average cost basis (about 49 700 $). Resistance at 48 800 $: the backdrop is still bearish.",
+    "Trend: 49 000 $ on Thursday afternoon, +9.3% over 7 days, but 14% below the 50-day average (57 200 $) and below the market's average cost basis (about 49 700 $). Resistance near 51 000 $: the backdrop is still bearish.",
     "ETFs: 19.8 million $ came in on Wednesday 23, the first inflow after two sessions of outflows; 351 million $ left over five sessions, versus 902 million in the week of the 14th. Selling pressure is easing.",
     "On-chain and liquidity: wallets holding 10 to 10,000 bitcoins bought back more than 80,000 from the 17th to the 23rd (Santiment), but stablecoins are down 0.49% in 7 days. Real support, little fresh money.",
-    "Derivatives: 9 billion $ of options expire Friday at 9 a.m. Paris time; 68% of accounts are betting on a rise and Bitcoin was still cheaper on Coinbase on the 22nd (−0.12%). Risk of a jolt, weak US demand.",
-    "Macro and season: 86% odds of a Fed hike in January, 10-year yield at 5.01%, dollar at 106.2; Wall Street closes at 7 p.m. Paris time on Thursday. Markets closed on the 25th and the 1st, Fed minutes on the 30th."
+    "Derivatives: 9 billion $ of options expire Friday at 9 a.m. Paris time; 65% of accounts are betting on a rise and open positions are at their highest since August (402,100 bitcoins). Risk of a jolt in a thin market.",
+    "Macro and season: 86% odds of a Fed hike in January, 10-year yield at 5.03%, dollar at 106.2; Wall Street closes at 7 p.m. Paris time on Thursday. Markets closed on the 25th and the 1st, Fed minutes on the 30th."
    ],
-   "changement": "The price is back up near 48 300 $ at midday, with no major new development: the forecast stays at 47 000 $.",
+   "changement": "The price climbs towards 49 000 $ in a shortened session, with no major new development: the forecast stays at 47 000 $.",
    "fond": [
-    "Crash of 2–5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest since January 2024. On 22 December, near 45 500 $, it is about 64% below its record of 126 080 $ (6 October 2025) and down about 24% over 30 days.",
-    "The Fed raised rates to 4.00–4.25% on 9 December (12–0 vote). Next meeting on 26–27 January 2027: markets see an 85% chance of another hike (CME, 22 December); most major banks expect two hikes in 2027.",
-    "US economy: consumer confidence (Conference Board) fell to 92.2 in December from 102.4 in November (released on the 22nd). November PCE inflation, due on the 23rd, is expected at 3.7% year on year, and 3.2 to 3.3% excluding energy and food.",
-    "Central banks: the ECB raised its rate to 2.75% on 17 December, the Bank of England held at 4.00% (5–4 vote, a hike possible in February) and the Bank of Japan raised to 1.5% on the 18th, the highest since 1995, signalling more hikes.",
-    "Markets: US 10-year yield at 5.02% on 21 December, dollar near a 21-month high. Congress voted on the 21st (331–0 in the House) to tighten AI chip exports, awaiting signature; Nvidia is down about 4% on the 22nd.",
-    "Oil: Brent rises to 93.63 $ on 22 December (+3.3%), after +5.5% the previous week. Tanker attacks are spreading from the Strait of Hormuz to Iraq's port of Basra. Expensive oil keeps fears of inflation and rate hikes alive.",
-    "US Bitcoin ETFs: 216.7 million $ left on 21 December, outflows on seven of the last eight sessions, 1.92 billion $ in December and 7.67 billion $ since January. Stablecoins: 277.5 billion $ on the 20th, 36.9 billion $ below the May peak.",
-    "Strategy holds 855 000 bitcoins at an average cost of 75 340 $ (21 December); since 4 December Metaplanet has allowed itself to sell up to 15% of its own. Mining power at a five-week low on the 21st. CLARITY Act: no Senate vote scheduled."
+    "Crash of 2–5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest since January 2024. On 24 December, near 49 000 $, it is about 61% below its record of 126 080 $ (6 October 2025). Only 42.1% of bitcoins are in profit (Glassnode, 23 December).",
+    "The Fed raised rates to 4.00–4.25% on 9 December (12–0 vote). Next meeting on 26–27 January 2027: about an 85% chance of another hike (CME, 23 December) and a 64% chance of two hikes by March. Minutes are published on 30 December.",
+    "US inflation: the November PCE index, released on 23 December, rose to 3.8% year on year (3.7% expected) and to 3.4% excluding energy and food, a three-year high. Jobless claims: 181,000, fewer than expected. This strengthens the case for a rate hike.",
+    "Central banks: the ECB raised its rate to 2.75% on 17 December, the Bank of England held at 4.00% (5–4 vote, a hike possible in February) and the Bank of Japan raised to 1.5% on the 18th, the highest since 1995. The dollar is worth nearly 162 yen on the 24th.",
+    "Markets: US 10-year yield at 5.03% and dollar at 106.2 on 24 December, near a 21-month high. The US–China trade truce has been extended to 10 July 2027 (announced on the 23rd). The bill tightening AI chip exports is still unsigned.",
+    "Oil: Brent fell back to around 88 $ on 23 December, from 93.63 $ on the 22nd: no US military action against Iran is planned for now and US inventories rose. Iran reports 11 ships hit by mines in two days in the Strait of Hormuz.",
+    "US Bitcoin ETFs: 19.8 million $ came in on 23 December, after 216.7 then 77.4 million $ left on the 21st and 22nd; about 2 billion $ has left in December. Stablecoins: 277.05 billion $ on the 23rd, down 0.95% over 30 days.",
+    "Strategy holds 855 000 bitcoins at an average cost of 75 340 $ (21 December); since 4 December Metaplanet has allowed itself to sell up to 15% of its own. Mining power at a five-week low on the 21st. CLARITY Act stalled in the Senate since 15 September."
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 48 300 $ el jueves a mediodía, un 2,3 % más en 24 horas. Para la semana, las fuerzas se equilibran: los ETF han vuelto a registrar una pequeña entrada de dinero y las grandes carteras recompran, pero los tipos altos, una subida de la Fed que se considera probable en un 86 % y un dólar fuerte siguen pesando. Las fiestas reducen el volumen de operaciones y unos 9 000 millones $ en opciones vencen el viernes: siguen siendo posibles movimientos bruscos. El precio más probable el jueves 31 de diciembre ronda los 47 000 $.",
+   "analyse": "El Bitcoin vale unos 49 000 $ el jueves por la tarde, un 5 % más en 24 horas. Para la semana, las fuerzas se equilibran: los ETF han vuelto a registrar una pequeña entrada de dinero y las grandes carteras recompran, pero los tipos altos, una subida de la Fed que se considera probable en un 86 % y un dólar fuerte siguen pesando. Las fiestas reducen el volumen de operaciones y unos 9 000 millones $ en opciones vencen el viernes: siguen siendo posibles movimientos bruscos. El precio más probable el jueves 31 de diciembre ronda los 47 000 $.",
    "raisons": [
-    "Tendencia: 48 300 $ el jueves a mediodía, +7,7 % en 7 días, pero casi un 16 % por debajo de la media de 50 días (57 200 $) y por debajo del precio medio de coste del mercado (unos 49 700 $). Resistencia en 48 800 $: fondo todavía bajista.",
+    "Tendencia: 49 000 $ el jueves por la tarde, +9,3 % en 7 días, pero un 14 % por debajo de la media de 50 días (57 200 $) y por debajo del precio medio de coste del mercado (unos 49 700 $). Resistencia hacia 51 000 $: fondo todavía bajista.",
     "ETF: 19,8 millones $ entraron el miércoles 23, primera entrada tras dos sesiones de salidas; 351 millones $ salieron en cinco sesiones, frente a 902 millones la semana del 14. La presión vendedora cede.",
     "Cadena y liquidez: las carteras de 10 a 10 000 bitcoins recompraron más de 80 000 del 17 al 23 (Santiment), pero las stablecoins bajan un 0,49 % en 7 días. Apoyo real, poco dinero nuevo.",
-    "Derivados: 9 000 millones $ en opciones vencen el viernes a las 9 h de París; el 68 % de las cuentas apuesta por la subida y el Bitcoin seguía más barato en Coinbase el día 22 (−0,12 %). Riesgo de sacudida, demanda estadounidense débil.",
-    "Macro y temporada: 86 % de probabilidad de subida de la Fed en enero, tipo a 10 años en el 5,01 %, dólar en 106,2; Wall Street cierra a las 19 h de París el jueves. Mercados cerrados el 25 y el 1, actas de la Fed el 30."
+    "Derivados: 9 000 millones $ en opciones vencen el viernes a las 9 h de París; el 65 % de las cuentas apuesta por la subida y las posiciones abiertas están en máximos desde agosto (402 100 bitcoins). Riesgo de sacudida en un mercado con poco volumen.",
+    "Macro y temporada: 86 % de probabilidad de subida de la Fed en enero, tipo a 10 años en el 5,03 %, dólar en 106,2; Wall Street cierra a las 19 h de París el jueves. Mercados cerrados el 25 y el 1, actas de la Fed el 30."
    ],
-   "changement": "El precio vuelve a subir hacia los 48 300 $ a mediodía, sin ninguna novedad importante: la previsión se mantiene en 47 000 $.",
+   "changement": "El precio sube hacia los 49 000 $ en una sesión reducida, sin ninguna novedad importante: la previsión se mantiene en 47 000 $.",
    "fond": [
-    "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo desde enero de 2024. El 22 de diciembre, cerca de 45 500 $, está un 64 % por debajo de su récord de 126 080 $ (6 de octubre de 2025) y pierde un 24 % en 30 días.",
-    "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre (12 votos contra 0). Próxima reunión el 26 y 27 de enero de 2027: los mercados dan un 85 % de probabilidad a otra subida (CME, 22 de diciembre); la mayoría de los grandes bancos espera dos en 2027.",
-    "Economía de EE. UU.: la confianza del consumidor (Conference Board) cayó a 92,2 en diciembre desde 102,4 en noviembre (dato publicado el 22). La inflación PCE de noviembre, el 23, se espera en 3,7 % interanual, y 3,2 a 3,3 % sin energía ni alimentos.",
-    "Bancos centrales: el BCE subió su tipo al 2,75 % el 17 de diciembre, el Banco de Inglaterra lo mantuvo en 4,00 % (5 votos contra 4, posible subida en febrero) y el Banco de Japón lo subió al 1,5 % el 18, máximo desde 1995, anunciando más subidas.",
-    "Mercados: bono estadounidense a 10 años en 5,02 % el 21 de diciembre, dólar cerca de un máximo de 21 meses. El Congreso votó el 21 (331 a 0 en la Cámara) endurecer las exportaciones de chips de IA, a la espera de firma; Nvidia cae un 4 % el 22.",
-    "Petróleo: el Brent sube a 93,63 $ el 22 de diciembre (+3,3 %), tras +5,5 % la semana anterior. Los ataques a petroleros se extienden del estrecho de Ormuz al puerto iraquí de Basora. Un petróleo caro mantiene el temor a la inflación y a subidas de tipos.",
-    "ETF de Bitcoin de EE. UU.: 216,7 millones $ salieron el 21 de diciembre, salidas en siete de las últimas ocho sesiones, 1,92 mil millones $ en diciembre y 7,67 mil millones $ desde enero. Stablecoins: 277,5 mil millones $ el 20, 36,9 mil millones $ bajo el pico de mayo.",
-    "Strategy posee 855 000 bitcoins a un coste medio de 75 340 $ (21 de diciembre); Metaplanet se permite desde el 4 de diciembre vender hasta el 15 % de los suyos. Potencia de minado en mínimos de cinco semanas el 21. Ley CLARITY: sin votación prevista en el Senado."
+    "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo desde enero de 2024. El 24 de diciembre, cerca de 49 000 $, está un 61 % por debajo de su récord de 126 080 $ (6 de octubre de 2025). Solo el 42,1 % de los bitcoins está en ganancias (Glassnode, 23 de diciembre).",
+    "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre (12 votos contra 0). Próxima reunión el 26 y 27 de enero de 2027: cerca de un 85 % de probabilidad de otra subida (CME, 23 de diciembre) y un 64 % de dos subidas hasta marzo. Las actas se publican el 30 de diciembre.",
+    "Inflación de EE. UU.: el índice PCE de noviembre, publicado el 23 de diciembre, sube al 3,8 % interanual (3,7 % esperado) y al 3,4 % sin energía ni alimentos, máximo de tres años. Solicitudes de subsidio de desempleo: 181 000, menos de lo previsto. Esto refuerza el escenario de una subida de tipos.",
+    "Bancos centrales: el BCE subió su tipo al 2,75 % el 17 de diciembre, el Banco de Inglaterra lo mantuvo en 4,00 % (5 votos contra 4, posible subida en febrero) y el Banco de Japón lo subió al 1,5 % el 18, máximo desde 1995. El dólar vale casi 162 yenes el día 24.",
+    "Mercados: bono estadounidense a 10 años en 5,03 % y dólar en 106,2 el 24 de diciembre, cerca de un máximo de 21 meses. La tregua comercial entre EE. UU. y China se prorroga hasta el 10 de julio de 2027 (anuncio del 23). La ley que endurece las exportaciones de chips de IA sigue sin firmarse.",
+    "Petróleo: el Brent volvió a caer hacia 88 $ el 23 de diciembre, desde 93,63 $ el 22: no se prevé por ahora una acción militar de EE. UU. contra Irán y las reservas estadounidenses suben. Irán informa de 11 buques alcanzados por minas en dos días en el estrecho de Ormuz.",
+    "ETF de Bitcoin de EE. UU.: 19,8 millones $ entraron el 23 de diciembre, tras salidas de 216,7 y 77,4 millones $ los días 21 y 22; unos 2 000 millones $ han salido en diciembre. Stablecoins: 277 050 millones $ el 23, un 0,95 % menos en 30 días.",
+    "Strategy posee 855 000 bitcoins a un coste medio de 75 340 $ (21 de diciembre); Metaplanet se permite desde el 4 de diciembre vender hasta el 15 % de los suyos. Potencia de minado en mínimos de cinco semanas el 21. Ley CLARITY bloqueada en el Senado desde el 15 de septiembre."
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 48 300 $ na quinta-feira ao meio-dia, alta de 2,3 % em 24 horas. Para a semana, as forças se equilibram: os ETFs voltaram a ter uma pequena entrada de dinheiro e as grandes carteiras estão recomprando, mas os juros altos, uma alta do Fed vista como 86 % provável e um dólar forte continuam pesando. As festas reduzem o volume de negócios e cerca de 9 bilhões $ em opções vencem na sexta-feira: movimentos bruscos continuam possíveis. O preço mais provável na quinta-feira, 31 de dezembro, fica em torno de 47 000 $.",
+   "analyse": "O Bitcoin vale cerca de 49 000 $ na quinta-feira à tarde, alta de 5 % em 24 horas. Para a semana, as forças se equilibram: os ETFs voltaram a ter uma pequena entrada de dinheiro e as grandes carteiras estão recomprando, mas os juros altos, uma alta do Fed vista como 86 % provável e um dólar forte continuam pesando. As festas reduzem o volume de negócios e cerca de 9 bilhões $ em opções vencem na sexta-feira: movimentos bruscos continuam possíveis. O preço mais provável na quinta-feira, 31 de dezembro, fica em torno de 47 000 $.",
    "raisons": [
-    "Tendência: 48 300 $ na quinta-feira ao meio-dia, +7,7 % em 7 dias, mas quase 16 % abaixo da média de 50 dias (57 200 $) e abaixo do preço médio de custo do mercado (cerca de 49 700 $). Resistência em 48 800 $: o fundo ainda é de baixa.",
+    "Tendência: 49 000 $ na quinta-feira à tarde, +9,3 % em 7 dias, mas 14 % abaixo da média de 50 dias (57 200 $) e abaixo do preço médio de custo do mercado (cerca de 49 700 $). Resistência perto de 51 000 $: o fundo ainda é de baixa.",
     "ETFs: 19,8 milhões $ entraram na quarta-feira 23, primeira entrada após duas sessões de saídas; 351 milhões $ saíram em cinco sessões, contra 902 milhões na semana do dia 14. A pressão vendedora diminui.",
     "Rede e liquidez: as carteiras de 10 a 10 000 bitcoins recompraram mais de 80 000 do dia 17 ao 23 (Santiment), mas as stablecoins recuam 0,49 % em 7 dias. Apoio real, pouco dinheiro novo.",
-    "Derivativos: 9 bilhões $ em opções vencem na sexta-feira às 9 h de Paris; 68 % das contas apostam na alta e o Bitcoin seguia mais barato na Coinbase no dia 22 (−0,12 %). Risco de solavanco, demanda americana fraca.",
-    "Macro e época do ano: 86 % de chance de alta do Fed em janeiro, juro de 10 anos em 5,01 %, dólar em 106,2; Wall Street fecha às 19 h de Paris na quinta-feira. Mercados fechados nos dias 25 e 1º, ata do Fed no dia 30."
+    "Derivativos: 9 bilhões $ em opções vencem na sexta-feira às 9 h de Paris; 65 % das contas apostam na alta e as posições em aberto estão no maior nível desde agosto (402 100 bitcoins). Risco de solavanco em um mercado com pouco volume.",
+    "Macro e época do ano: 86 % de chance de alta do Fed em janeiro, juro de 10 anos em 5,03 %, dólar em 106,2; Wall Street fecha às 19 h de Paris na quinta-feira. Mercados fechados nos dias 25 e 1º, ata do Fed no dia 30."
    ],
-   "changement": "O preço volta a subir para perto de 48 300 $ ao meio-dia, sem nenhum fato novo importante: a previsão continua em 47 000 $.",
+   "changement": "O preço sobe para perto de 49 000 $ em pregão reduzido, sem nenhum fato novo importante: a previsão continua em 47 000 $.",
    "fond": [
-    "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Em 22 de dezembro, perto de 45 500 $, está cerca de 64 % abaixo do recorde de 126 080 $ (6 de outubro de 2025) e perde cerca de 24 % em 30 dias.",
-    "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro (12 votos a 0). Próxima reunião em 26 e 27 de janeiro de 2027: os mercados veem 85 % de chance de nova alta (CME, 22 de dezembro); a maioria dos grandes bancos espera duas altas em 2027.",
-    "Economia dos EUA: a confiança do consumidor (Conference Board) caiu para 92,2 em dezembro, ante 102,4 em novembro (dado divulgado no dia 22). A inflação PCE de novembro, no dia 23, é esperada em 3,7 % em um ano, e 3,2 a 3,3 % sem energia e alimentos.",
-    "Bancos centrais: o BCE elevou sua taxa para 2,75 % em 17 de dezembro, o Banco da Inglaterra a manteve em 4,00 % (5 votos a 4, alta possível em fevereiro) e o Banco do Japão a elevou para 1,5 % no dia 18, a maior desde 1995, sinalizando novas altas.",
-    "Mercados: juro americano de 10 anos em 5,02 % em 21 de dezembro, dólar perto da máxima de 21 meses. O Congresso aprovou no dia 21 (331 a 0 na Câmara) o endurecimento das exportações de chips de IA, à espera de sanção; a Nvidia cai cerca de 4 % no dia 22.",
-    "Petróleo: o Brent sobe para 93,63 $ em 22 de dezembro (+3,3 %), após +5,5 % na semana anterior. Os ataques a petroleiros se espalham do estreito de Ormuz para o porto iraquiano de Basra. Petróleo caro mantém o temor de inflação e de altas de juros.",
-    "ETFs de Bitcoin dos EUA: 216,7 milhões $ saíram em 21 de dezembro, saídas em sete dos últimos oito pregões, 1,92 bilhão $ em dezembro e 7,67 bilhões $ desde janeiro. Stablecoins: 277,5 bilhões $ no dia 20, 36,9 bilhões $ abaixo do pico de maio.",
-    "A Strategy detém 855 000 bitcoins ao custo médio de 75 340 $ (21 de dezembro); a Metaplanet se permite desde 4 de dezembro vender até 15 % dos seus. Poder de mineração no menor nível em cinco semanas no dia 21. Lei CLARITY: nenhuma votação prevista no Senado."
+    "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Em 24 de dezembro, perto de 49 000 $, está cerca de 61 % abaixo do recorde de 126 080 $ (6 de outubro de 2025). Apenas 42,1 % dos bitcoins estão no lucro (Glassnode, 23 de dezembro).",
+    "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro (12 votos a 0). Próxima reunião em 26 e 27 de janeiro de 2027: cerca de 85 % de chance de nova alta (CME, 23 de dezembro) e 64 % de chance de duas altas até março. A ata sai em 30 de dezembro.",
+    "Inflação dos EUA: o índice PCE de novembro, divulgado em 23 de dezembro, sobe para 3,8 % em um ano (3,7 % esperado) e para 3,4 % sem energia e alimentos, o maior nível em três anos. Pedidos de seguro-desemprego: 181 000, menos que o previsto. Isso reforça o cenário de alta dos juros.",
+    "Bancos centrais: o BCE elevou sua taxa para 2,75 % em 17 de dezembro, o Banco da Inglaterra a manteve em 4,00 % (5 votos a 4, alta possível em fevereiro) e o Banco do Japão a elevou para 1,5 % no dia 18, a maior desde 1995. O dólar vale quase 162 ienes no dia 24.",
+    "Mercados: juro americano de 10 anos em 5,03 % e dólar em 106,2 em 24 de dezembro, perto da máxima de 21 meses. A trégua comercial entre EUA e China foi prorrogada até 10 de julho de 2027 (anúncio do dia 23). A lei que endurece as exportações de chips de IA ainda não foi sancionada.",
+    "Petróleo: o Brent voltou a cair para perto de 88 $ em 23 de dezembro, após 93,63 $ no dia 22: não há ação militar americana prevista por ora contra o Irã e os estoques dos EUA subiram. O Irã relata 11 navios atingidos por minas em dois dias no estreito de Ormuz.",
+    "ETFs de Bitcoin dos EUA: 19,8 milhões $ entraram em 23 de dezembro, após saídas de 216,7 e 77,4 milhões $ nos dias 21 e 22; cerca de 2 bilhões $ saíram em dezembro. Stablecoins: 277,05 bilhões $ no dia 23, queda de 0,95 % em 30 dias.",
+    "A Strategy detém 855 000 bitcoins ao custo médio de 75 340 $ (21 de dezembro); a Metaplanet se permite desde 4 de dezembro vender até 15 % dos seus. Poder de mineração no menor nível em cinco semanas no dia 21. Lei CLARITY travada no Senado desde 15 de setembro."
    ]
   },
   "zh": {
-   "analyse": "周四中午比特币约为 48 300 $，24 小时上涨 2.3%。就未来一周而言，多空力量大致平衡：ETF 重新出现小幅资金流入，大户钱包也在回购，但高利率、市场认为概率达 86% 的美联储加息以及强势美元仍在施压。假期使交易清淡，周五又有约 90 亿 $ 的期权到期：仍可能出现剧烈波动。12 月 31 日周四最可能的价格在 47 000 $ 左右。",
+   "analyse": "周四下午比特币约为 49 000 $，24 小时上涨 5%。就未来一周而言，多空力量大致平衡：ETF 重新出现小幅资金流入，大户钱包也在回购，但高利率、市场认为概率达 86% 的美联储加息以及强势美元仍在施压。假期使交易清淡，周五又有约 90 亿 $ 的期权到期：仍可能出现剧烈波动。12 月 31 日周四最可能的价格在 47 000 $ 左右。",
    "raisons": [
-    "趋势：周四中午比特币报 48 300 $，7 天上涨 7.7%，但仍比 50 日均线（57 200 $）低近 16%，也低于市场平均持仓成本（约 49 700 $）。上方阻力在 48 800 $：大趋势依然偏空。",
+    "趋势：周四下午比特币报 49 000 $，7 天上涨 9.3%，但仍比 50 日均线（57 200 $）低 14%，也低于市场平均持仓成本（约 49 700 $）。上方阻力在 51 000 $ 附近：大趋势依然偏空。",
     "ETF：23 日周三流入 1980 万 $，为连续两个交易日流出后的首次流入；五个交易日共流出 3.51 亿 $，而 14 日当周为 9.02 亿 $。抛压正在减弱。",
     "链上与流动性：持有 10 至 10 000 枚比特币的钱包在 17 日至 23 日回购超过 80 000 枚（Santiment），但稳定币 7 天减少 0.49%。支撑真实存在，新增资金稀少。",
-    "衍生品：90 亿 $ 的期权将于周五巴黎时间 9 点到期；68% 的账户押注上涨，而 22 日比特币在 Coinbase 上仍然更便宜（−0.12%）。有剧烈波动的风险，美国需求疲弱。",
-    "宏观与季节：美联储 1 月加息的概率为 86%，10 年期美债收益率 5.01%，美元指数 106.2；华尔街周四于巴黎时间 19 点收盘。25 日和 1 日休市，30 日公布美联储会议纪要。"
+    "衍生品：90 亿 $ 的期权将于周五巴黎时间 9 点到期；65% 的账户押注上涨，未平仓合约为 8 月以来最高（402 100 枚比特币）。在交易清淡的市场中有剧烈波动的风险。",
+    "宏观与季节：美联储 1 月加息的概率为 86%，10 年期美债收益率 5.03%，美元指数 106.2；华尔街周四于巴黎时间 19 点收盘。25 日和 1 日休市，30 日公布美联储会议纪要。"
    ],
-   "changement": "中午价格回升至 48 300 $ 附近，没有重要的新消息：预测维持在 47 000 $。",
+   "changement": "在缩短的交易时段中，价格升向 49 000 $，没有重要的新消息：预测维持在 47 000 $。",
    "fond": [
-    "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 22 日约 45 500 $，比 126 080 $ 的历史高点（2025 年 10 月 6 日）低约 64%，30 天下跌约 24%。",
-    "美联储 12 月 9 日加息至 4.00–4.25%（12 票对 0 票）。下次会议在 2027 年 1 月 26 日至 27 日：市场认为再次加息的概率为 85%（CME，12 月 22 日）；多数大型银行预计 2027 年加息两次。",
-    "美国经济：12 月消费者信心指数（世界大型企业联合会）降至 92.2，11 月为 102.4（22 日公布）。23 日公布的 11 月 PCE 通胀预计同比 3.7%，剔除能源和食品后为 3.2% 至 3.3%。",
-    "各国央行：欧洲央行 12 月 17 日加息至 2.75%，英国央行维持 4.00%（5 票对 4 票，2 月可能加息），日本央行 18 日加息至 1.5%，为 1995 年以来最高，并表示还将加息。",
-    "市场：12 月 21 日十年期美债收益率为 5.02%，美元接近 21 个月高点。国会 21 日表决通过收紧 AI 芯片出口的法案（众议院 331 票对 0 票），尚待签署；英伟达 22 日下跌约 4%。",
-    "石油：12 月 22 日布伦特原油升至 93.63 $（+3.3%），此前一周上涨 5.5%。油轮遇袭事件从霍尔木兹海峡蔓延到伊拉克巴士拉港。油价高企使市场继续担心通胀和加息。",
-    "美国比特币 ETF：12 月 21 日流出 2.167 亿美元，最近八个交易日中有七天流出，12 月流出 19.2 亿美元，今年以来流出 76.7 亿美元。稳定币：20 日为 2775 亿美元，比 5 月高点低 369 亿美元。",
-    "Strategy 持有 855 000 枚比特币，平均成本 75 340 $（12 月 21 日）；Metaplanet 自 12 月 4 日起允许出售最多 15% 的持仓。21 日算力降至五周低点。CLARITY 法案：参议院未安排表决。"
+    "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 24 日约 49 000 $，比 126 080 $ 的历史高点（2025 年 10 月 6 日）低约 61%。只有 42.1% 的比特币处于盈利状态（Glassnode，12 月 23 日）。",
+    "美联储 12 月 9 日加息至 4.00–4.25%（12 票对 0 票）。下次会议在 2027 年 1 月 26 日至 27 日：再次加息的概率约为 85%（CME，12 月 23 日），到 3 月累计加息两次的概率为 64%。会议纪要将于 12 月 30 日公布。",
+    "美国通胀：12 月 23 日公布的 11 月 PCE 指数同比升至 3.8%（预期 3.7%），剔除能源和食品后为 3.4%，为三年来最高。初请失业金人数为 181 000，低于预期。这增强了加息的可能性。",
+    "各国央行：欧洲央行 12 月 17 日加息至 2.75%，英国央行维持 4.00%（5 票对 4 票，2 月可能加息），日本央行 18 日加息至 1.5%，为 1995 年以来最高。24 日 1 美元约兑 162 日元。",
+    "市场：12 月 24 日十年期美债收益率为 5.03%，美元指数 106.2，接近 21 个月高点。中美贸易休战延长至 2027 年 7 月 10 日（23 日宣布）。收紧 AI 芯片出口的法案仍未签署。",
+    "石油：12 月 23 日布伦特原油回落至 88 $ 左右，22 日为 93.63 $：美国暂无对伊朗采取军事行动的计划，美国原油库存上升。伊朗称两天内有 11 艘船只在霍尔木兹海峡触雷。",
+    "美国比特币 ETF：12 月 23 日流入 1980 万 $，此前 21 日和 22 日分别流出 2.167 亿 $ 和 7740 万 $；12 月累计流出约 20 亿 $。稳定币：23 日为 2770.5 亿 $，30 天减少 0.95%。",
+    "Strategy 持有 855 000 枚比特币，平均成本 75 340 $（12 月 21 日）；Metaplanet 自 12 月 4 日起允许出售最多 15% 的持仓。21 日算力降至五周低点。CLARITY 法案自 9 月 15 日起在参议院受阻。"
    ]
   }
  }
