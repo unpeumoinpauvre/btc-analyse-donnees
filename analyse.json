@@ -1,18 +1,34 @@
 {
- "at": 1798096245,
+ "at": 1798110533,
  "direction": "neutre",
  "prix_estime": 47000,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 47 600 $ jeudi matin, +6,2 % en 7 jours, mais 17 % sous la moyenne de 50 jours (57 200 $) et sous le prix de revient moyen du marché (environ 49 700 $). Le rebond bute sous 50 000 $ : fond encore baissier.",
+  "Tendance : 48 300 $ jeudi midi, +7,7 % en 7 jours, mais près de 16 % sous la moyenne de 50 jours (57 200 $) et sous le prix de revient moyen du marché (environ 49 700 $). Résistance à 48 800 $ : fond encore baissier.",
   "ETF : 19,8 millions $ entrés mercredi 23, première entrée après deux séances de sorties ; 351 millions $ sortis en cinq séances, contre 902 millions la semaine du 14. La pression vendeuse faiblit.",
   "Chaîne et liquidités : les portefeuilles de 10 à 10 000 bitcoins en ont racheté plus de 80 000 du 17 au 23 (Santiment), mais les stablecoins reculent de 0,49 % en 7 jours. Soutien réel, argent frais rare.",
-  "Dérivés : environ 9 milliards $ d'options échoient vendredi 25 à 9 h de Paris ; 71 % des comptes parient sur la hausse et le Bitcoin reste moins cher sur Coinbase (−0,12 %). Risque de secousse, demande américaine faible.",
-  "Macro et saison : 86 % de chances de hausse de la Fed en janvier, taux à 10 ans à 5,03 %, dollar à 106,2 ; Wall Street au plus haut depuis le 3 décembre. Marchés fermés le 25 et le 1er, compte rendu de la Fed le 30."
+  "Dérivés : 9 milliards $ d'options échoient vendredi à 9 h de Paris ; 68 % des comptes parient sur la hausse et le Bitcoin restait moins cher sur Coinbase le 22 (−0,12 %). Risque de secousse, demande américaine faible.",
+  "Macro et saison : 86 % de chances de hausse de la Fed en janvier, taux à 10 ans à 5,01 %, dollar à 106,2 ; Wall Street ferme à 19 h de Paris jeudi. Marchés fermés le 25 et le 1er, compte rendu de la Fed le 30."
  ],
- "analyse": "Le Bitcoin vaut environ 47 600 $ jeudi matin. Pour la semaine, les forces s'équilibrent : les ETF ont retrouvé une petite entrée d'argent et les gros portefeuilles rachètent, mais les taux élevés, une hausse de la Fed jugée probable à 86 % et un dollar fort pèsent toujours. Les fêtes amincissent les échanges et environ 9 milliards $ d'options échoient vendredi : des écarts brusques restent possibles. Le prix le plus probable le jeudi 31 décembre est vers 47 000 $.",
- "changement": "Prévision relevée de 46 300 $ à 47 000 $, désormais neutre : les ETF repassent en entrée nette mercredi et les gros portefeuilles rachètent.",
+ "analyse": "Le Bitcoin vaut environ 48 300 $ jeudi midi, en hausse de 2,3 % sur 24 heures. Pour la semaine, les forces s'équilibrent : les ETF ont retrouvé une petite entrée d'argent et les gros portefeuilles rachètent, mais les taux élevés, une hausse de la Fed jugée probable à 86 % et un dollar fort pèsent toujours. Les fêtes amincissent les échanges et environ 9 milliards $ d'options échoient vendredi : des écarts brusques restent possibles. Le prix le plus probable le jeudi 31 décembre est vers 47 000 $.",
+ "changement": "Le cours remonte vers 48 300 $ à la mi-journée, sans fait nouveau important : la prévision reste à 47 000 $.",
  "sources": [
+  {
+   "t": "Bitcoin au-dessus de 48 000 $, plus haut à 48 300 $ depuis le 13 décembre ; environ 10 milliards $ d'options sur Deribit pendant les fêtes (FX Leaders, 24 décembre)",
+   "u": "https://www.fxleaders.com/news/2026/12/24/bitcoin-clears-48000-as-ai-cryptography-notes-clash-with-hot-inflation-data/"
+  },
+  {
+   "t": "Dollar : creux à 106,17 jeudi après 106,37 la veille ; or vers 3 657 $ ; taux à 10 ans à 5,011 % ; 85 à 86 % de chances de hausse de la Fed en janvier (FX Broker Trust, 24 décembre)",
+   "u": "https://www.fxbrokertrust.com/insights/spot-gold-rebounds-above-us3650-as-us-dollar-rally-pauses"
+  },
+  {
+   "t": "Avant l'ouverture du 24 : contrats en hausse, Brent à 87,77 $, or à 3 670 $ ; clôture à 19 h de Paris, marchés fermés le 25, réouverture lundi 28 (Premarket Daily, 24 décembre)",
+   "u": "https://premarketdaily.com/2026/12/24/stock-futures-climb-on-china-trade-truce-while-crude-oil-extends-its-slide/"
+  },
+  {
+   "t": "Contrats sur le Dow vers 50 635 (+0,30 %) jeudi matin ; la trêve commerciale compense les craintes sur les puces (FX Leaders, 24 décembre)",
+   "u": "https://www.fxleaders.com/news/2026/12/24/dow-futures-steady-near-50635-as-trade-truce-extension-offsets-chip-curb-jitters/"
+  },
   {
    "t": "ETF Bitcoin : 19,8 millions $ d'entrées nettes le 23 décembre, IBIT +58,7 millions $, GBTC −39,2 millions $, données Farside (KuCoin, 24 décembre)",
    "u": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-19-8m-net-inflow-ethereum-etfs-record-13-7m-net-outflow-on-dec-23"
@@ -194,7 +210,7 @@
    "u": "https://farside.co.uk/btc/"
   }
  ],
- "recherches": 29,
+ "recherches": 11,
  "fond": {
   "at": 1797952275,
   "points": [
@@ -247,15 +263,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 47 600 $ on Thursday morning. For the week ahead, the forces balance out: ETFs have seen a small inflow again and large wallets are buying back, but high yields, a Fed hike seen as 86% likely and a strong dollar still weigh. The holidays are thinning trading and about 9 billion $ of options expire on Friday, so sharp swings remain possible. The most likely price on Thursday 31 December is around 47 000 $.",
+   "analyse": "Bitcoin is worth about 48 300 $ at midday Thursday, up 2.3% over 24 hours. For the week ahead, the forces balance out: ETFs have seen a small inflow again and large wallets are buying back, but high rates, a Fed hike seen as 86% likely and a strong dollar still weigh. The holidays are thinning out trading and about 9 billion $ of options expire on Friday: sharp swings remain possible. The most likely price on Thursday, December 31 is around 47 000 $.",
    "raisons": [
-    "Trend: 47 600 $ on Thursday morning, +6.2% in 7 days, but 17% below the 50-day average (57 200 $) and below the market's average cost basis (about 49 700 $). The rebound stalls under 50 000 $: the backdrop is still bearish.",
+    "Trend: 48 300 $ at midday Thursday, +7.7% over 7 days, but nearly 16% below the 50-day average (57 200 $) and below the market's average cost basis (about 49 700 $). Resistance at 48 800 $: the backdrop is still bearish.",
     "ETFs: 19.8 million $ came in on Wednesday 23, the first inflow after two sessions of outflows; 351 million $ left over five sessions, versus 902 million in the week of the 14th. Selling pressure is easing.",
     "On-chain and liquidity: wallets holding 10 to 10,000 bitcoins bought back more than 80,000 from the 17th to the 23rd (Santiment), but stablecoins are down 0.49% in 7 days. Real support, little fresh money.",
-    "Derivatives: about 9 billion $ of options expire on Friday 25 at 9 a.m. Paris time; 71% of accounts are betting on a rise and Bitcoin stays cheaper on Coinbase (−0.12%). Risk of a jolt, weak US demand.",
-    "Macro and season: 86% odds of a Fed hike in January, 10-year yield at 5.03%, dollar at 106.2; Wall Street at its highest since 3 December. Markets closed on the 25th and the 1st, Fed minutes on the 30th."
+    "Derivatives: 9 billion $ of options expire Friday at 9 a.m. Paris time; 68% of accounts are betting on a rise and Bitcoin was still cheaper on Coinbase on the 22nd (−0.12%). Risk of a jolt, weak US demand.",
+    "Macro and season: 86% odds of a Fed hike in January, 10-year yield at 5.01%, dollar at 106.2; Wall Street closes at 7 p.m. Paris time on Thursday. Markets closed on the 25th and the 1st, Fed minutes on the 30th."
    ],
-   "changement": "Forecast raised from 46 300 $ to 47 000 $, now neutral: ETFs returned to a net inflow on Wednesday and large wallets are buying back.",
+   "changement": "The price is back up near 48 300 $ at midday, with no major new development: the forecast stays at 47 000 $.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest since January 2024. On 22 December, near 45 500 $, it is about 64% below its record of 126 080 $ (6 October 2025) and down about 24% over 30 days.",
     "The Fed raised rates to 4.00–4.25% on 9 December (12–0 vote). Next meeting on 26–27 January 2027: markets see an 85% chance of another hike (CME, 22 December); most major banks expect two hikes in 2027.",
@@ -268,15 +284,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 47 600 $ el jueves por la mañana. Para la semana, las fuerzas se equilibran: los ETF han vuelto a registrar una pequeña entrada de dinero y las grandes carteras recompran, pero los tipos altos, una subida de la Fed considerada probable al 86 % y un dólar fuerte siguen pesando. Las fiestas reducen los intercambios y unos 9 000 millones $ en opciones vencen el viernes: siguen siendo posibles movimientos bruscos. El precio más probable el jueves 31 de diciembre ronda los 47 000 $.",
+   "analyse": "El Bitcoin vale unos 48 300 $ el jueves a mediodía, un 2,3 % más en 24 horas. Para la semana, las fuerzas se equilibran: los ETF han vuelto a registrar una pequeña entrada de dinero y las grandes carteras recompran, pero los tipos altos, una subida de la Fed que se considera probable en un 86 % y un dólar fuerte siguen pesando. Las fiestas reducen el volumen de operaciones y unos 9 000 millones $ en opciones vencen el viernes: siguen siendo posibles movimientos bruscos. El precio más probable el jueves 31 de diciembre ronda los 47 000 $.",
    "raisons": [
-    "Tendencia: 47 600 $ el jueves por la mañana, +6,2 % en 7 días, pero un 17 % por debajo de la media de 50 días (57 200 $) y bajo el coste medio del mercado (unos 49 700 $). El rebote se frena bajo 50 000 $: fondo aún bajista.",
+    "Tendencia: 48 300 $ el jueves a mediodía, +7,7 % en 7 días, pero casi un 16 % por debajo de la media de 50 días (57 200 $) y por debajo del precio medio de coste del mercado (unos 49 700 $). Resistencia en 48 800 $: fondo todavía bajista.",
     "ETF: 19,8 millones $ entraron el miércoles 23, primera entrada tras dos sesiones de salidas; 351 millones $ salieron en cinco sesiones, frente a 902 millones la semana del 14. La presión vendedora cede.",
     "Cadena y liquidez: las carteras de 10 a 10 000 bitcoins recompraron más de 80 000 del 17 al 23 (Santiment), pero las stablecoins bajan un 0,49 % en 7 días. Apoyo real, poco dinero nuevo.",
-    "Derivados: unos 9 000 millones $ en opciones vencen el viernes 25 a las 9 h de París; el 71 % de las cuentas apuesta al alza y el Bitcoin sigue más barato en Coinbase (−0,12 %). Riesgo de sacudida, demanda estadounidense débil.",
-    "Macro y temporada: 86 % de probabilidad de subida de la Fed en enero, bono a 10 años al 5,03 %, dólar en 106,2; Wall Street en máximos desde el 3 de diciembre. Mercados cerrados el 25 y el 1, actas de la Fed el 30."
+    "Derivados: 9 000 millones $ en opciones vencen el viernes a las 9 h de París; el 68 % de las cuentas apuesta por la subida y el Bitcoin seguía más barato en Coinbase el día 22 (−0,12 %). Riesgo de sacudida, demanda estadounidense débil.",
+    "Macro y temporada: 86 % de probabilidad de subida de la Fed en enero, tipo a 10 años en el 5,01 %, dólar en 106,2; Wall Street cierra a las 19 h de París el jueves. Mercados cerrados el 25 y el 1, actas de la Fed el 30."
    ],
-   "changement": "Previsión elevada de 46 300 $ a 47 000 $, ahora neutral: los ETF vuelven a entradas netas el miércoles y las grandes carteras recompran.",
+   "changement": "El precio vuelve a subir hacia los 48 300 $ a mediodía, sin ninguna novedad importante: la previsión se mantiene en 47 000 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo desde enero de 2024. El 22 de diciembre, cerca de 45 500 $, está un 64 % por debajo de su récord de 126 080 $ (6 de octubre de 2025) y pierde un 24 % en 30 días.",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre (12 votos contra 0). Próxima reunión el 26 y 27 de enero de 2027: los mercados dan un 85 % de probabilidad a otra subida (CME, 22 de diciembre); la mayoría de los grandes bancos espera dos en 2027.",
@@ -289,15 +305,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 47 600 $ na manhã de quinta-feira. Para a semana, as forças se equilibram: os ETFs voltaram a ter uma pequena entrada de dinheiro e as grandes carteiras estão recomprando, mas os juros altos, uma alta do Fed vista como 86 % provável e um dólar forte continuam pesando. As festas reduzem as negociações e cerca de 9 bilhões $ em opções vencem na sexta-feira: movimentos bruscos continuam possíveis. O preço mais provável na quinta-feira, 31 de dezembro, fica em torno de 47 000 $.",
+   "analyse": "O Bitcoin vale cerca de 48 300 $ na quinta-feira ao meio-dia, alta de 2,3 % em 24 horas. Para a semana, as forças se equilibram: os ETFs voltaram a ter uma pequena entrada de dinheiro e as grandes carteiras estão recomprando, mas os juros altos, uma alta do Fed vista como 86 % provável e um dólar forte continuam pesando. As festas reduzem o volume de negócios e cerca de 9 bilhões $ em opções vencem na sexta-feira: movimentos bruscos continuam possíveis. O preço mais provável na quinta-feira, 31 de dezembro, fica em torno de 47 000 $.",
    "raisons": [
-    "Tendência: 47 600 $ na manhã de quinta, +6,2 % em 7 dias, mas 17 % abaixo da média de 50 dias (57 200 $) e abaixo do custo médio do mercado (cerca de 49 700 $). A recuperação trava abaixo de 50 000 $: fundo ainda de baixa.",
+    "Tendência: 48 300 $ na quinta-feira ao meio-dia, +7,7 % em 7 dias, mas quase 16 % abaixo da média de 50 dias (57 200 $) e abaixo do preço médio de custo do mercado (cerca de 49 700 $). Resistência em 48 800 $: o fundo ainda é de baixa.",
     "ETFs: 19,8 milhões $ entraram na quarta-feira 23, primeira entrada após duas sessões de saídas; 351 milhões $ saíram em cinco sessões, contra 902 milhões na semana do dia 14. A pressão vendedora diminui.",
     "Rede e liquidez: as carteiras de 10 a 10 000 bitcoins recompraram mais de 80 000 do dia 17 ao 23 (Santiment), mas as stablecoins recuam 0,49 % em 7 dias. Apoio real, pouco dinheiro novo.",
-    "Derivativos: cerca de 9 bilhões $ em opções vencem na sexta-feira 25 às 9 h de Paris; 71 % das contas apostam na alta e o Bitcoin segue mais barato na Coinbase (−0,12 %). Risco de solavanco, demanda americana fraca.",
-    "Macro e época: 86 % de chance de alta do Fed em janeiro, juro de 10 anos em 5,03 %, dólar em 106,2; Wall Street no nível mais alto desde 3 de dezembro. Mercados fechados nos dias 25 e 1º, ata do Fed no dia 30."
+    "Derivativos: 9 bilhões $ em opções vencem na sexta-feira às 9 h de Paris; 68 % das contas apostam na alta e o Bitcoin seguia mais barato na Coinbase no dia 22 (−0,12 %). Risco de solavanco, demanda americana fraca.",
+    "Macro e época do ano: 86 % de chance de alta do Fed em janeiro, juro de 10 anos em 5,01 %, dólar em 106,2; Wall Street fecha às 19 h de Paris na quinta-feira. Mercados fechados nos dias 25 e 1º, ata do Fed no dia 30."
    ],
-   "changement": "Previsão elevada de 46 300 $ para 47 000 $, agora neutra: os ETFs voltaram a ter entrada líquida na quarta-feira e as grandes carteiras recompram.",
+   "changement": "O preço volta a subir para perto de 48 300 $ ao meio-dia, sem nenhum fato novo importante: a previsão continua em 47 000 $.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Em 22 de dezembro, perto de 45 500 $, está cerca de 64 % abaixo do recorde de 126 080 $ (6 de outubro de 2025) e perde cerca de 24 % em 30 dias.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro (12 votos a 0). Próxima reunião em 26 e 27 de janeiro de 2027: os mercados veem 85 % de chance de nova alta (CME, 22 de dezembro); a maioria dos grandes bancos espera duas altas em 2027.",
@@ -310,15 +326,15 @@
    ]
   },
   "zh": {
-   "analyse": "周四上午比特币约为 47 600 $。就未来一周而言，多空力量大致平衡：ETF 重新出现小幅资金流入，大额钱包也在回购，但高利率、市场认为概率达 86% 的美联储加息以及强势美元仍在施压。假期使交易清淡，周五约有 90 亿 $ 期权到期，价格仍可能剧烈波动。12 月 31 日（周四）最可能的价格在 47 000 $ 附近。",
+   "analyse": "周四中午比特币约为 48 300 $，24 小时上涨 2.3%。就未来一周而言，多空力量大致平衡：ETF 重新出现小幅资金流入，大户钱包也在回购，但高利率、市场认为概率达 86% 的美联储加息以及强势美元仍在施压。假期使交易清淡，周五又有约 90 亿 $ 的期权到期：仍可能出现剧烈波动。12 月 31 日周四最可能的价格在 47 000 $ 左右。",
    "raisons": [
-    "趋势：周四上午 47 600 $，7 天上涨 6.2%，但比 50 日均线（57 200 $）低 17%，也低于市场平均持仓成本（约 49 700 $）。反弹在 50 000 $ 下方受阻：大势仍偏空。",
+    "趋势：周四中午比特币报 48 300 $，7 天上涨 7.7%，但仍比 50 日均线（57 200 $）低近 16%，也低于市场平均持仓成本（约 49 700 $）。上方阻力在 48 800 $：大趋势依然偏空。",
     "ETF：23 日周三流入 1980 万 $，为连续两个交易日流出后的首次流入；五个交易日共流出 3.51 亿 $，而 14 日当周为 9.02 亿 $。抛压正在减弱。",
     "链上与流动性：持有 10 至 10 000 枚比特币的钱包在 17 日至 23 日回购超过 80 000 枚（Santiment），但稳定币 7 天减少 0.49%。支撑真实存在，新增资金稀少。",
-    "衍生品：约 90 亿 $ 期权将于 25 日周五巴黎时间 9 点到期；71% 的账户押注上涨，比特币在 Coinbase 上仍更便宜（−0.12%）。有震荡风险，美国需求疲弱。",
-    "宏观与季节：美联储 1 月加息概率 86%，10 年期美债收益率 5.03%，美元指数 106.2；华尔街创 12 月 3 日以来新高。25 日和 1 日休市，30 日公布美联储会议纪要。"
+    "衍生品：90 亿 $ 的期权将于周五巴黎时间 9 点到期；68% 的账户押注上涨，而 22 日比特币在 Coinbase 上仍然更便宜（−0.12%）。有剧烈波动的风险，美国需求疲弱。",
+    "宏观与季节：美联储 1 月加息的概率为 86%，10 年期美债收益率 5.01%，美元指数 106.2；华尔街周四于巴黎时间 19 点收盘。25 日和 1 日休市，30 日公布美联储会议纪要。"
    ],
-   "changement": "预测由 46 300 $ 上调至 47 000 $，现为中性：ETF 周三重现净流入，大额钱包正在回购。",
+   "changement": "中午价格回升至 48 300 $ 附近，没有重要的新消息：预测维持在 47 000 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 22 日约 45 500 $，比 126 080 $ 的历史高点（2025 年 10 月 6 日）低约 64%，30 天下跌约 24%。",
     "美联储 12 月 9 日加息至 4.00–4.25%（12 票对 0 票）。下次会议在 2027 年 1 月 26 日至 27 日：市场认为再次加息的概率为 85%（CME，12 月 22 日）；多数大型银行预计 2027 年加息两次。",
