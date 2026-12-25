@@ -1,18 +1,42 @@
 {
- "at": 1798153917,
+ "at": 1798168168,
  "direction": "neutre",
  "prix_estime": 47000,
  "confiance": "faible",
  "raisons": [
-  "Tendance : environ 49 600 $ dans la nuit de jeudi à vendredi, près de +11 % en 7 jours, mais 13 % sous la moyenne de 50 jours (57 200 $) et au prix de revient moyen du marché (49 700 $). Résistance vers 51 000 $.",
-  "ETF : 19,8 millions $ entrés mercredi 23 après deux séances de sorties ; 274,1 millions $ sortis en trois séances, contre 902 millions la semaine du 14. Bourse fermée vendredi : pas de nouveaux flux avant lundi 28.",
+  "Tendance : environ 49 400 $ vendredi à l'aube, +8 % en 7 jours, mais 13 % sous la moyenne de 50 jours (56 700 $) et juste sous le prix de revient moyen du marché (49 700 $). Résistance vers 51 000 $.",
+  "ETF : 19,8 millions $ entrés mercredi 23 après deux séances de sorties ; 274,1 millions $ sortis en trois séances, contre 902 millions la semaine du 14. Chiffre de jeudi 24 pas encore publié ; Bourse fermée vendredi.",
   "Chaîne et liquidités : les portefeuilles de 10 à 10 000 bitcoins en ont racheté plus de 80 000 du 17 au 23 (Santiment), mais les stablecoins reculent de 0,49 % en 7 jours. Soutien réel, argent frais rare.",
-  "Dérivés : environ 10 milliards $ d'options échoient vendredi à 9 h de Paris ; 283,6 millions $ de positions liquidées en 24 heures, à 82,5 % des paris à la baisse. Hausse due à des rachats forcés, en marché creux.",
-  "Macro et saison : Wall Street finit en hausse jeudi (S&P 500 à 7 431, plus haut depuis le 13 novembre), mais 85 % de chances de hausse de la Fed en janvier. Marchés fermés le 25 et le 1er, compte rendu de la Fed le 30."
+  "Dérivés : environ 9,5 milliards $ d'options échoient vendredi à 9 h de Paris sur Deribit ; près de 300 millions $ de positions liquidées en 24 heures. Hausse due à des rachats forcés, en marché creux.",
+  "Macro : Wall Street a fini en hausse jeudi (S&P 500 à 7 431), mais 85 % de chances de hausse de la Fed en janvier. Inflation de Tokyo à 3,1 % en décembre. Marchés fermés le 25 et le 1er, compte rendu de la Fed le 30."
  ],
- "analyse": "Le Bitcoin vaut environ 49 600 $ dans la nuit de jeudi à vendredi, après avoir frôlé 50 000 $ grâce à des paris à la baisse fermés de force. Pour la semaine, les forces s'équilibrent : ETF et gros portefeuilles soutiennent le cours, mais les taux élevés et une hausse de la Fed jugée probable à 85 % pèsent. Environ 10 milliards $ d'options échoient vendredi matin : des écarts brusques restent possibles. Le prix le plus probable le jeudi 31 décembre est vers 47 000 $.",
- "changement": "Le Bitcoin a frôlé 50 000 $ jeudi, au plus haut depuis le 9 décembre : la prévision reste à 47 000 $.",
+ "analyse": "Le Bitcoin vaut environ 49 400 $ vendredi à l'aube, après avoir frôlé 50 000 $ jeudi grâce à des paris à la baisse fermés de force. Pour la semaine, les forces s'équilibrent : ETF et gros portefeuilles soutiennent le cours, mais les taux élevés et une hausse de la Fed jugée probable à 85 % pèsent. Environ 9,5 milliards $ d'options échoient vendredi à 9 h, en marché creux : des écarts brusques restent possibles. Le prix le plus probable le jeudi 31 décembre est vers 47 000 $.",
+ "changement": "L'inflation de Tokyo ressort à 3,1 % en décembre, sous les 3,2 % attendus ; le Bitcoin reste vers 49 400 $.",
  "sources": [
+  {
+   "t": "Bitcoin à 49 382 $, +4,88 % en 24 heures ; environ 300 millions $ de liquidations ; 10 à 12 milliards $ d'options le 25 (IT Times, 25 décembre, 3 h de Paris)",
+   "u": "https://www.ittimes.com/news/articleView.html?idxno=88678"
+  },
+  {
+   "t": "Environ 9,48 milliards $ d'options Bitcoin échoient sur Deribit le 25 décembre à 9 h de Paris (ChainCatcher, 25 décembre)",
+   "u": "https://www.chaincatcher.com/en/article/2315369"
+  },
+  {
+   "t": "Bitcoin +5,01 % en 24 heures, au-dessus de 49 000 $, données SoSoValue (ChainCatcher, 25 décembre, 3 h 41 de Paris)",
+   "u": "https://www.chaincatcher.com/en/article/2315385"
+  },
+  {
+   "t": "Bitcoin à 49 370 $, entre 46 850 $ et 49 926 $ jeudi ; environ 300 millions $ de liquidations en 24 heures ; ETF : +19,8 millions $ à la dernière séance (Around Prague, 25 décembre)",
+   "u": "https://aroundprague.cz/en/news/us/why-is-bitcoin-up-today-dip-buyers-and-a-short-squeeze-push-btc-toward-50-000"
+  },
+  {
+   "t": "Inflation de Tokyo en décembre : 3,1 % hors produits frais contre 3,2 % attendu et 2,9 % en novembre ; Banque du Japon à 1,50 % depuis le 18 (FX Broker Trust, 25 décembre)",
+   "u": "https://www.fxbrokertrust.com/insights/tokyo-core-inflation-tops-3-but-falls-short-of-forecasts"
+  },
+  {
+   "t": "Inflation de Tokyo : 3,1 % en décembre, 2,6 % hors produits frais et énergie (PiQ Markets, 25 décembre)",
+   "u": "https://piqmarkets.com/story/tokyo-core-inflation-accelerates-to-3-1-in-december"
+  },
   {
    "t": "Clôture du 24 décembre : S&P 500 +0,71 % à 7 431, plus haut depuis le 13 novembre ; contrats Bitcoin vers 49 550 $ après un passage au-dessus de 50 000 $, une première depuis le 9 décembre ; marchés fermés le 25 (Global View, 24 décembre, 22 h 21 de Paris)",
    "u": "https://global-view.com/market-desk/christmas-eve-market-wrap-santa-rally"
@@ -242,15 +266,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 49 600 $ overnight from Thursday to Friday, after coming close to 50 000 $ as bearish bets were forcibly closed. For the week ahead, the forces balance out: ETFs and large wallets are supporting the price, but high interest rates and a Fed hike seen as 85 % likely weigh on it. About 10 billion $ of options expire Friday morning: sharp swings remain possible. The most likely price on Thursday, December 31 is around 47 000 $.",
+   "analyse": "Bitcoin is worth about 49 400 $ at dawn on Friday, after nearly touching 50 000 $ on Thursday as bets on a fall were forcibly closed. For the week, the forces balance out: ETFs and large wallets support the price, but high interest rates and a Fed hike seen as 85 % likely weigh on it. About 9.5 billion $ of options expire this Friday at 9 a.m. Paris time, in a thin market: sharp swings remain possible. The most likely price on Thursday 31 December is around 47 000 $.",
    "raisons": [
-    "Trend: about 49 600 $ overnight from Thursday to Friday, nearly +11 % in 7 days, but 13 % below the 50-day average (57 200 $) and level with the market's average cost basis (49 700 $). Resistance near 51 000 $.",
-    "ETFs: 19.8 million $ came in on Wednesday the 23rd after two sessions of outflows; 274.1 million $ left over three sessions, versus 902 million the week of the 14th. Markets closed Friday: no new flows before Monday the 28th.",
-    "On-chain and liquidity: wallets holding 10 to 10,000 bitcoins bought back more than 80,000 from the 17th to the 23rd (Santiment), but stablecoins are down 0.49 % in 7 days. Real support, little fresh money.",
-    "Derivatives: about 10 billion $ of options expire Friday at 9 a.m. Paris time; 283.6 million $ of positions liquidated in 24 hours, 82.5 % of them bearish bets. The rise comes from forced buybacks in a thin market.",
-    "Macro and season: Wall Street closed higher on Thursday (S&P 500 at 7,431, its highest since November 13), but there is an 85 % chance of a Fed hike in January. Markets closed on the 25th and the 1st, Fed minutes on the 30th."
+    "Trend: about 49 400 $ at dawn on Friday, +8 % in 7 days, but 13 % below the 50-day average (56 700 $) and just under the market's average cost price (49 700 $). Resistance near 51 000 $.",
+    "ETFs: 19.8 million $ came in on Wednesday 23 after two sessions of outflows; 274.1 million $ left over three sessions, versus 902 million in the week of the 14th. Thursday 24's figure is not yet published; stock market closed Friday.",
+    "On-chain and liquidity: wallets holding 10 to 10 000 bitcoins bought back more than 80 000 from the 17th to the 23rd (Santiment), but stablecoins are down 0.49 % in 7 days. Real support, little fresh money.",
+    "Derivatives: about 9.5 billion $ of options expire Friday at 9 a.m. Paris time on Deribit; nearly 300 million $ of positions liquidated in 24 hours. The rise came from forced buybacks, in a thin market.",
+    "Macro: Wall Street closed higher on Thursday (S&P 500 at 7 431), but there is an 85 % chance of a Fed hike in January. Tokyo inflation at 3.1 % in December. Markets closed on the 25th and the 1st, Fed minutes on the 30th."
    ],
-   "changement": "Bitcoin came close to 50 000 $ on Thursday, its highest since December 9: the forecast stays at 47 000 $.",
+   "changement": "Tokyo inflation came in at 3.1 % in December, below the 3.2 % expected; Bitcoin stays near 49 400 $.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest since January 2024. On 24 December, near 49 000 $, it is about 61% below its record of 126 080 $ (6 October 2025). Only 42.1% of bitcoins are in profit (Glassnode, 23 December).",
     "The Fed raised rates to 4.00–4.25% on 9 December (12–0 vote). Next meeting on 26–27 January 2027: about an 85% chance of another hike (CME, 23 December) and a 64% chance of two hikes by March. Minutes are published on 30 December.",
@@ -263,15 +287,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 49 600 $ en la noche del jueves al viernes, tras rozar los 50 000 $ gracias a apuestas bajistas cerradas a la fuerza. Para la semana, las fuerzas se equilibran: los ETF y las grandes carteras sostienen el precio, pero los tipos altos y una subida de la Fed considerada probable al 85 % pesan. Unos 10 000 millones $ en opciones vencen el viernes por la mañana: siguen siendo posibles movimientos bruscos. El precio más probable el jueves 31 de diciembre ronda los 47 000 $.",
+   "analyse": "El Bitcoin vale unos 49 400 $ el viernes al amanecer, tras rozar los 50 000 $ el jueves gracias al cierre forzoso de apuestas a la baja. Para la semana, las fuerzas se equilibran: los ETF y las grandes carteras sostienen el precio, pero pesan los tipos altos y una subida de la Fed considerada probable en un 85 %. Unos 9,5 mil millones $ en opciones vencen este viernes a las 9 h de París, con poco volumen: siguen siendo posibles movimientos bruscos. El precio más probable el jueves 31 de diciembre ronda los 47 000 $.",
    "raisons": [
-    "Tendencia: unos 49 600 $ en la noche del jueves al viernes, casi +11 % en 7 días, pero un 13 % por debajo de la media de 50 días (57 200 $) y a la altura del coste medio del mercado (49 700 $). Resistencia hacia 51 000 $.",
-    "ETF: 19,8 millones $ entraron el miércoles 23 tras dos sesiones de salidas; 274,1 millones $ salieron en tres sesiones, frente a 902 millones la semana del 14. Bolsa cerrada el viernes: no habrá nuevos flujos antes del lunes 28.",
+    "Tendencia: unos 49 400 $ el viernes al amanecer, +8 % en 7 días, pero un 13 % por debajo de la media de 50 días (56 700 $) y justo por debajo del precio de coste medio del mercado (49 700 $). Resistencia hacia 51 000 $.",
+    "ETF: 19,8 millones $ entraron el miércoles 23 tras dos sesiones de salidas; 274,1 millones $ salieron en tres sesiones, frente a 902 millones la semana del 14. La cifra del jueves 24 aún no se ha publicado; Bolsa cerrada el viernes.",
     "Cadena y liquidez: las carteras de 10 a 10 000 bitcoins recompraron más de 80 000 del 17 al 23 (Santiment), pero las stablecoins bajan un 0,49 % en 7 días. Apoyo real, poco dinero nuevo.",
-    "Derivados: unos 10 000 millones $ en opciones vencen el viernes a las 9 h de París; 283,6 millones $ en posiciones liquidadas en 24 horas, el 82,5 % apuestas bajistas. La subida se debe a recompras forzadas, en un mercado con poco volumen.",
-    "Macro y temporada: Wall Street cerró al alza el jueves (S&P 500 en 7 431, máximo desde el 13 de noviembre), pero hay un 85 % de probabilidad de subida de la Fed en enero. Mercados cerrados el 25 y el 1, actas de la Fed el 30."
+    "Derivados: unos 9,5 mil millones $ en opciones vencen el viernes a las 9 h de París en Deribit; cerca de 300 millones $ en posiciones liquidadas en 24 horas. La subida se debe a recompras forzosas, con poco volumen.",
+    "Macro: Wall Street cerró al alza el jueves (S&P 500 en 7 431), pero hay un 85 % de probabilidad de subida de la Fed en enero. Inflación de Tokio en el 3,1 % en diciembre. Mercados cerrados el 25 y el 1, actas de la Fed el 30."
    ],
-   "changement": "El Bitcoin rozó los 50 000 $ el jueves, su nivel más alto desde el 9 de diciembre: la previsión sigue en 47 000 $.",
+   "changement": "La inflación de Tokio fue del 3,1 % en diciembre, por debajo del 3,2 % esperado; el Bitcoin sigue cerca de 49 400 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo desde enero de 2024. El 24 de diciembre, cerca de 49 000 $, está un 61 % por debajo de su récord de 126 080 $ (6 de octubre de 2025). Solo el 42,1 % de los bitcoins está en ganancias (Glassnode, 23 de diciembre).",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre (12 votos contra 0). Próxima reunión el 26 y 27 de enero de 2027: cerca de un 85 % de probabilidad de otra subida (CME, 23 de diciembre) y un 64 % de dos subidas hasta marzo. Las actas se publican el 30 de diciembre.",
@@ -284,15 +308,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 49 600 $ na madrugada de quinta para sexta-feira, depois de chegar perto de 50 000 $ graças a apostas na queda fechadas à força. Para a semana, as forças se equilibram: os ETFs e as grandes carteiras sustentam o preço, mas os juros altos e uma alta do Fed vista como 85 % provável pesam. Cerca de 10 bilhões $ em opções vencem na sexta-feira de manhã: movimentos bruscos continuam possíveis. O preço mais provável na quinta-feira, 31 de dezembro, fica em torno de 47 000 $.",
+   "analyse": "O Bitcoin vale cerca de 49 400 $ na madrugada de sexta-feira, depois de quase tocar 50 000 $ na quinta, com apostas na queda fechadas à força. Para a semana, as forças se equilibram: os ETFs e as grandes carteiras sustentam o preço, mas pesam os juros altos e uma alta do Fed vista como 85 % provável. Cerca de 9,5 bilhões $ em opções vencem nesta sexta às 9 h de Paris, com mercado esvaziado: movimentos bruscos continuam possíveis. O preço mais provável na quinta-feira, 31 de dezembro, fica perto de 47 000 $.",
    "raisons": [
-    "Tendência: cerca de 49 600 $ na madrugada de quinta para sexta-feira, quase +11 % em 7 dias, mas 13 % abaixo da média de 50 dias (57 200 $) e no nível do custo médio do mercado (49 700 $). Resistência perto de 51 000 $.",
-    "ETFs: 19,8 milhões $ entraram na quarta-feira, 23, após duas sessões de saídas; 274,1 milhões $ saíram em três sessões, contra 902 milhões na semana do dia 14. Bolsa fechada na sexta: sem novos fluxos antes de segunda, 28.",
-    "Rede e liquidez: as carteiras de 10 a 10 000 bitcoins recompraram mais de 80 000 do dia 17 ao 23 (Santiment), mas as stablecoins recuam 0,49 % em 7 dias. Apoio real, pouco dinheiro novo.",
-    "Derivativos: cerca de 10 bilhões $ em opções vencem na sexta-feira às 9 h de Paris; 283,6 milhões $ em posições liquidadas em 24 horas, 82,5 % delas apostas na queda. A alta vem de recompras forçadas, em um mercado com pouco volume.",
-    "Macro e época do ano: Wall Street fechou em alta na quinta-feira (S&P 500 em 7 431, maior nível desde 13 de novembro), mas há 85 % de chance de alta do Fed em janeiro. Mercados fechados nos dias 25 e 1º, ata do Fed no dia 30."
+    "Tendência: cerca de 49 400 $ na madrugada de sexta, +8 % em 7 dias, mas 13 % abaixo da média de 50 dias (56 700 $) e logo abaixo do preço de custo médio do mercado (49 700 $). Resistência perto de 51 000 $.",
+    "ETFs: 19,8 milhões $ entraram na quarta, dia 23, após duas sessões de saídas; 274,1 milhões $ saíram em três sessões, contra 902 milhões na semana do dia 14. O número de quinta, 24, ainda não saiu; Bolsa fechada na sexta.",
+    "Rede e liquidez: as carteiras de 10 a 10 000 bitcoins recompraram mais de 80 000 de 17 a 23 (Santiment), mas as stablecoins recuam 0,49 % em 7 dias. Apoio real, pouco dinheiro novo.",
+    "Derivativos: cerca de 9,5 bilhões $ em opções vencem na sexta às 9 h de Paris na Deribit; quase 300 milhões $ em posições liquidadas em 24 horas. A alta veio de recompras forçadas, com mercado esvaziado.",
+    "Macro: Wall Street fechou em alta na quinta (S&P 500 em 7 431), mas há 85 % de chance de alta do Fed em janeiro. Inflação de Tóquio em 3,1 % em dezembro. Mercados fechados nos dias 25 e 1º, ata do Fed no dia 30."
    ],
-   "changement": "O Bitcoin chegou perto de 50 000 $ na quinta-feira, maior nível desde 9 de dezembro: a previsão continua em 47 000 $.",
+   "changement": "A inflação de Tóquio ficou em 3,1 % em dezembro, abaixo dos 3,2 % esperados; o Bitcoin segue perto de 49 400 $.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Em 24 de dezembro, perto de 49 000 $, está cerca de 61 % abaixo do recorde de 126 080 $ (6 de outubro de 2025). Apenas 42,1 % dos bitcoins estão no lucro (Glassnode, 23 de dezembro).",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro (12 votos a 0). Próxima reunião em 26 e 27 de janeiro de 2027: cerca de 85 % de chance de nova alta (CME, 23 de dezembro) e 64 % de chance de duas altas até março. A ata sai em 30 de dezembro.",
@@ -305,15 +329,15 @@
    ]
   },
   "zh": {
-   "analyse": "周四至周五夜间，比特币价格约为 49 600 $，此前一度逼近 50 000 $，原因是看跌仓位被强制平仓。就未来一周而言，多空力量大致平衡：ETF 和大额钱包支撑价格，但高利率以及市场认为概率达 85 % 的美联储加息构成压力。约 100 亿 $ 的期权将于周五上午到期，价格仍可能剧烈波动。12 月 31 日周四最可能的价格在 47 000 $ 附近。",
+   "analyse": "周五凌晨比特币约为 49 400 $，周四因看跌仓位被强制平仓而一度逼近 50 000 $。就未来一周而言，多空力量大致平衡：ETF 和大额钱包支撑价格，但高利率以及市场认为美联储有 85 % 的可能加息构成压力。约 95 亿 $ 的期权将于本周五巴黎时间 9 点到期，市场交投清淡，仍可能出现剧烈波动。12 月 31 日（周四）最可能的价格在 47 000 $ 附近。",
    "raisons": [
-    "趋势：周四至周五夜间约 49 600 $，7 天上涨近 11 %，但比 50 日均线（57 200 $）低 13 %，与市场平均持仓成本（49 700 $）持平。阻力位在 51 000 $ 附近。",
-    "ETF：23 日周三净流入 1 980 万 $，此前连续两个交易日净流出；三个交易日共流出 2.741 亿 $，而 14 日当周流出 9.02 亿。周五股市休市：28 日周一之前不会有新的资金流数据。",
-    "链上与流动性：持有 10 至 10 000 枚比特币的钱包在 17 日至 23 日回购了 8 万多枚（Santiment），但稳定币 7 天内减少 0.49 %。支撑真实存在，新增资金稀少。",
-    "衍生品：约 100 亿 $ 的期权将于周五巴黎时间 9 点到期；24 小时内有 2.836 亿 $ 仓位被强平，其中 82.5 % 为看跌仓位。上涨源于清淡市场中的被迫回补。",
-    "宏观与季节因素：周四华尔街收高（标普 500 指数报 7 431 点，为 11 月 13 日以来最高），但美联储 1 月加息的概率为 85 %。25 日和 1 日休市，美联储会议纪要 30 日公布。"
+    "趋势：周五凌晨约 49 400 $，7 天上涨 8 %，但比 50 日均线（56 700 $）低 13 %，略低于市场平均成本价（49 700 $）。阻力位在 51 000 $ 附近。",
+    "ETF：连续两个交易日流出后，23 日（周三）流入 1 980 万 $；三个交易日合计流出 2.741 亿 $，而 14 日当周流出 9.02 亿 $。24 日（周四）的数据尚未公布；周五股市休市。",
+    "链上与流动性：持有 10 至 10 000 枚比特币的钱包在 17 日至 23 日买回 8 万多枚（Santiment），但稳定币 7 天减少 0.49 %。支撑是真实的，新增资金却很少。",
+    "衍生品：约 95 亿 $ 的期权将于周五巴黎时间 9 点在 Deribit 到期；24 小时内近 3 亿 $ 仓位被强制平仓。上涨来自被迫回补，且市场交投清淡。",
+    "宏观：华尔街周四收高（标普 500 指数报 7 431），但美联储 1 月加息的可能性为 85 %。东京 12 月通胀率为 3.1 %。25 日和 1 日休市，美联储会议纪要 30 日公布。"
    ],
-   "changement": "比特币周四逼近 50 000 $，为 12 月 9 日以来最高：预测维持在 47 000 $。",
+   "changement": "东京 12 月通胀率为 3.1 %，低于预期的 3.2 %；比特币仍在 49 400 $ 附近。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 24 日约 49 000 $，比 126 080 $ 的历史高点（2025 年 10 月 6 日）低约 61%。只有 42.1% 的比特币处于盈利状态（Glassnode，12 月 23 日）。",
     "美联储 12 月 9 日加息至 4.00–4.25%（12 票对 0 票）。下次会议在 2027 年 1 月 26 日至 27 日：再次加息的概率约为 85%（CME，12 月 23 日），到 3 月累计加息两次的概率为 64%。会议纪要将于 12 月 30 日公布。",
