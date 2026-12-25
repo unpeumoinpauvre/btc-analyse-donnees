@@ -1,18 +1,38 @@
 {
- "at": 1798182680,
+ "at": 1798196920,
  "direction": "neutre",
  "prix_estime": 49000,
  "confiance": "faible",
  "raisons": [
-  "Tendance : environ 49 700 $ vendredi matin, +8,7 % en 7 jours mais −17 % en 30 jours ; le cours reste 12 % sous sa moyenne de 50 jours (56 700 $). Plus haut de la semaine : 49 900 $ ; résistance vers 51 000 $.",
+  "Tendance : environ 50 400 $ vendredi midi, plus haut depuis le 10 décembre, +10,3 % en 7 jours ; le cours reste 11 % sous sa moyenne de 50 jours (56 700 $). Résistance vers 51 000 $ (plus haut du 9 décembre : 51 100 $).",
   "ETF : 281,7 millions $ entrés jeudi 24 ; la semaine finit à +7,6 millions $, contre 902 millions sortis la semaine d'avant. Strategy a acheté 1 500 bitcoins (annonce du 21). Un appui pour la semaine.",
   "Chaîne et liquidités : les bitcoins gardés sur les plateformes passent de 2,68 à 2,63 millions (CoinGlass, 23 décembre), donc moins de vendeurs ; mais les stablecoins reculent de 0,49 % en 7 jours : peu d'argent frais.",
-  "Dérivés : positions ouvertes au plus haut depuis le 6 août (402 100 bitcoins), financement positif depuis 321 heures, décote sur Coinbase (−0,14 % le 23). Hausse à crédit, donc fragile, après les options de ce vendredi.",
+  "Dérivés : 260 millions $ de paris à la baisse liquidés en 24 heures (CoinGlass, 25 décembre) ; positions ouvertes au plus haut depuis le 6 août, financement toujours positif. Hausse à crédit, donc fragile en marché creux.",
   "Macro et saison : taux à 10 ans à 5,03 %, hausse de la Fed probable à 85 % en janvier, compte rendu le 30. Du 24 au 31 décembre, le Bitcoin a baissé 10 années sur 13 (médiane −1,5 %). Marchés fermés le 1er janvier."
  ],
- "analyse": "Le Bitcoin vaut environ 49 700 $ vendredi matin, en hausse de 8,7 % sur sept jours. Pour la semaine à venir, les appuis se renforcent : 281,7 millions $ sont entrés dans les ETF jeudi et les bitcoins quittent les plateformes. Mais la hausse repose sur des paris à crédit en marché creux, sous 51 000 $, avec des taux élevés et une fin d'année souvent hésitante. Le prix le plus probable le vendredi 1er janvier est vers 49 000 $.",
- "changement": "Passage de référence : 281,7 millions $ entrés dans les ETF jeudi ; prévision relevée à 49 000 $ pour le 1er janvier.",
+ "analyse": "Le Bitcoin vaut environ 50 400 $ vendredi midi, au plus haut depuis le 10 décembre, en hausse de 10,3 % sur sept jours. Pour la semaine à venir, les appuis tiennent : 281,7 millions $ sont entrés dans les ETF jeudi et les bitcoins quittent les plateformes. Mais la hausse repose sur des paris à crédit en marché creux, sous la résistance de 51 000 $, avec des taux élevés et une fin d'année souvent hésitante. Le prix le plus probable le vendredi 1er janvier est vers 49 000 $.",
+ "changement": "Le Bitcoin a repassé 50 000 $, plus haut depuis le 10 décembre ; prévision inchangée à 49 000 $ pour le 1er janvier.",
  "sources": [
+  {
+   "t": "Bitcoin à 50 200 $ sur Bitstamp, plus haut depuis le 10 décembre ; 260 millions $ de paris à la baisse liquidés en 24 heures, données CoinGlass (Cointelegraph, 25 décembre, 10 h 42 de Paris)",
+   "u": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
+  },
+  {
+   "t": "Le Bitcoin dépasse 50 000 $ vendredi matin en Europe ; pétrole en baisse pour le deuxième jour, grosse échéance d'options en volumes faibles (CoinDesk, 25 décembre)",
+   "u": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+  },
+  {
+   "t": "Bitcoin vers 50 297 $ à 11 h 07 de Paris, après un plus haut de 49 918,90 $ jeudi et une clôture à 47 004,60 $ mercredi (TokenPost, 25 décembre)",
+   "u": "https://www.tokenpost.com/news/investing/82257"
+  },
+  {
+   "t": "Bitcoin à 50 084 $ à 10 h 35 de Paris ; résistances à 51 100 $ (plus haut du 9 décembre) et 51 800 $, support à 47 500 $ (BBN Times, 25 décembre)",
+   "u": "https://www.bbntimes.com/financial/financial-bitcoin-price-today-btc-50000-christmas-day"
+  },
+  {
+   "t": "Options : environ 9 milliards $ à échéance le 25 décembre sur Deribit, 41 % des positions ; volatilité attendue à une semaine vers 60 % ; volumes au comptant 18 % sous novembre (Zhitong via Longbridge, 25 décembre)",
+   "u": "https://longbridge.com/en/news/309733956"
+  },
   {
    "t": "ETF Bitcoin : +281,7 millions $ le 24 décembre (FBTC +140,8, IBIT +135,7), semaine à +7,6 millions $ contre −902,4 la précédente, données Farside (NewsBTC, 25 décembre)",
    "u": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/"
@@ -114,7 +134,7 @@
    "u": "https://qz.com/things-to-know-about-wall-streets-holiday-shortened-christmas-week"
   }
  ],
- "recherches": 29,
+ "recherches": 12,
  "fond": {
   "at": 1798125065,
   "points": [
@@ -167,15 +187,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 49 700 $ on Friday morning, up 8.7 % over seven days. For the week ahead, support is getting stronger: 281.7 million $ flowed into the ETFs on Thursday and bitcoins are leaving exchanges. But the rise rests on leveraged bets in a thin market, below 51 000 $, with high interest rates and a year-end that is often hesitant. The most likely price on Friday 1 January is around 49 000 $.",
+   "analyse": "Bitcoin is worth about 50 400 $ at midday on Friday, its highest since 10 December, up 10.3 % over seven days. For the week ahead, support is holding: 281.7 million $ flowed into the ETFs on Thursday and bitcoins are leaving exchanges. But the rise rests on leveraged bets in a thin market, below resistance at 51 000 $, with high interest rates and a year-end that is often hesitant. The most likely price on Friday 1 January is around 49 000 $.",
    "raisons": [
-    "Trend: about 49 700 $ on Friday morning, +8.7 % in 7 days but −17 % in 30 days; the price is still 12 % below its 50-day average (56 700 $). High of the week: 49 900 $; resistance near 51 000 $.",
+    "Trend: about 50 400 $ at midday on Friday, the highest since 10 December, +10.3 % in 7 days; the price is still 11 % below its 50-day average (56 700 $). Resistance near 51 000 $ (high of 9 December: 51 100 $).",
     "ETFs: 281.7 million $ came in on Thursday 24; the week ends at +7.6 million $, versus 902 million out the week before. Strategy bought 1 500 bitcoins (announced on the 21st). A support for the week.",
     "On-chain and liquidity: bitcoins held on exchanges fell from 2.68 to 2.63 million (CoinGlass, 23 December), so fewer sellers; but stablecoins are down 0.49 % in 7 days: little fresh money.",
-    "Derivatives: open positions at their highest since 6 August (402 100 bitcoins), funding positive for 321 hours, discount on Coinbase (−0.14 % on the 23rd). A rise built on leverage, so fragile, after this Friday's options expiry.",
+    "Derivatives: 260 million $ of bets on a fall liquidated in 24 hours (CoinGlass, 25 December); open positions at their highest since 6 August, funding still positive. A rise built on leverage, so fragile in a thin market.",
     "Macro and season: 10-year yield at 5.03 %, a Fed hike seen as 85 % likely in January, minutes on the 30th. From 24 to 31 December, Bitcoin fell in 10 years out of 13 (median −1.5 %). Markets closed on 1 January."
    ],
-   "changement": "Reference run: 281.7 million $ flowed into the ETFs on Thursday; forecast raised to 49 000 $ for 1 January.",
+   "changement": "Bitcoin has moved back above 50 000 $, its highest since 10 December; forecast unchanged at 49 000 $ for 1 January.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest since January 2024. On 24 December, near 49 000 $, it is about 61% below its record of 126 080 $ (6 October 2025). Only 42.1% of bitcoins are in profit (Glassnode, 23 December).",
     "The Fed raised rates to 4.00–4.25% on 9 December (12–0 vote). Next meeting on 26–27 January 2027: about an 85% chance of another hike (CME, 23 December) and a 64% chance of two hikes by March. Minutes are published on 30 December.",
@@ -188,15 +208,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 49 700 $ el viernes por la mañana, un 8,7 % más que hace siete días. Para la semana que viene, los apoyos se refuerzan: el jueves entraron 281,7 millones $ en los ETF y los bitcoins salen de las plataformas. Pero la subida se apoya en apuestas apalancadas con poco volumen, por debajo de 51 000 $, con tipos altos y un fin de año a menudo indeciso. El precio más probable el viernes 1 de enero ronda los 49 000 $.",
+   "analyse": "El Bitcoin vale unos 50 400 $ el viernes a mediodía, su nivel más alto desde el 10 de diciembre, un 10,3 % más que hace siete días. Para la semana que viene, los apoyos aguantan: el jueves entraron 281,7 millones $ en los ETF y los bitcoins salen de las plataformas. Pero la subida se apoya en apuestas apalancadas con poco volumen, por debajo de la resistencia de 51 000 $, con tipos altos y un fin de año a menudo indeciso. El precio más probable el viernes 1 de enero ronda los 49 000 $.",
    "raisons": [
-    "Tendencia: unos 49 700 $ el viernes por la mañana, +8,7 % en 7 días pero −17 % en 30 días; el precio sigue un 12 % por debajo de su media de 50 días (56 700 $). Máximo de la semana: 49 900 $; resistencia hacia 51 000 $.",
+    "Tendencia: unos 50 400 $ el viernes a mediodía, máximo desde el 10 de diciembre, +10,3 % en 7 días; el precio sigue un 11 % por debajo de su media de 50 días (56 700 $). Resistencia hacia 51 000 $ (máximo del 9 de diciembre: 51 100 $).",
     "ETF: 281,7 millones $ entraron el jueves 24; la semana termina en +7,6 millones $, frente a 902 millones de salidas la semana anterior. Strategy compró 1 500 bitcoins (anuncio del 21). Un apoyo para la semana.",
     "Cadena y liquidez: los bitcoins guardados en las plataformas pasan de 2,68 a 2,63 millones (CoinGlass, 23 de diciembre), es decir, menos vendedores; pero las stablecoins bajan un 0,49 % en 7 días: poco dinero nuevo.",
-    "Derivados: posiciones abiertas en máximos desde el 6 de agosto (402 100 bitcoins), financiación positiva desde hace 321 horas, descuento en Coinbase (−0,14 % el 23). Subida apalancada, por tanto frágil, tras las opciones de este viernes.",
+    "Derivados: 260 millones $ de apuestas a la baja liquidadas en 24 horas (CoinGlass, 25 de diciembre); posiciones abiertas en máximos desde el 6 de agosto, financiación aún positiva. Subida apalancada, por tanto frágil con poco volumen.",
     "Macro y estacionalidad: bono a 10 años en 5,03 %, subida de la Fed probable en un 85 % en enero, actas el 30. Del 24 al 31 de diciembre, el Bitcoin bajó 10 años de 13 (mediana −1,5 %). Mercados cerrados el 1 de enero."
    ],
-   "changement": "Pasada de referencia: 281,7 millones $ entraron en los ETF el jueves; previsión elevada a 49 000 $ para el 1 de enero.",
+   "changement": "El Bitcoin ha vuelto a superar los 50 000 $, máximo desde el 10 de diciembre; previsión sin cambios en 49 000 $ para el 1 de enero.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo desde enero de 2024. El 24 de diciembre, cerca de 49 000 $, está un 61 % por debajo de su récord de 126 080 $ (6 de octubre de 2025). Solo el 42,1 % de los bitcoins está en ganancias (Glassnode, 23 de diciembre).",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre (12 votos contra 0). Próxima reunión el 26 y 27 de enero de 2027: cerca de un 85 % de probabilidad de otra subida (CME, 23 de diciembre) y un 64 % de dos subidas hasta marzo. Las actas se publican el 30 de diciembre.",
@@ -209,15 +229,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 49 700 $ na manhã de sexta-feira, alta de 8,7 % em sete dias. Para a semana que vem, os apoios ficam mais fortes: 281,7 milhões $ entraram nos ETFs na quinta e os bitcoins estão saindo das corretoras. Mas a alta se apoia em apostas alavancadas com mercado esvaziado, abaixo de 51 000 $, com juros altos e um fim de ano muitas vezes indeciso. O preço mais provável na sexta-feira, 1º de janeiro, fica perto de 49 000 $.",
+   "analyse": "O Bitcoin vale cerca de 50 400 $ ao meio-dia de sexta-feira, o maior nível desde 10 de dezembro, alta de 10,3 % em sete dias. Para a semana que vem, os apoios se mantêm: 281,7 milhões $ entraram nos ETFs na quinta e os bitcoins estão saindo das corretoras. Mas a alta se apoia em apostas alavancadas com mercado esvaziado, abaixo da resistência de 51 000 $, com juros altos e um fim de ano muitas vezes indeciso. O preço mais provável na sexta-feira, 1º de janeiro, fica perto de 49 000 $.",
    "raisons": [
-    "Tendência: cerca de 49 700 $ na manhã de sexta, +8,7 % em 7 dias, mas −17 % em 30 dias; o preço segue 12 % abaixo da média de 50 dias (56 700 $). Máxima da semana: 49 900 $; resistência perto de 51 000 $.",
+    "Tendência: cerca de 50 400 $ ao meio-dia de sexta, máxima desde 10 de dezembro, +10,3 % em 7 dias; o preço segue 11 % abaixo da média de 50 dias (56 700 $). Resistência perto de 51 000 $ (máxima de 9 de dezembro: 51 100 $).",
     "ETFs: 281,7 milhões $ entraram na quinta, dia 24; a semana termina em +7,6 milhões $, contra 902 milhões de saídas na semana anterior. A Strategy comprou 1 500 bitcoins (anúncio do dia 21). Um apoio para a semana.",
     "Rede e liquidez: os bitcoins guardados nas corretoras passam de 2,68 para 2,63 milhões (CoinGlass, 23 de dezembro), ou seja, menos vendedores; mas as stablecoins recuam 0,49 % em 7 dias: pouco dinheiro novo.",
-    "Derivativos: posições abertas no maior nível desde 6 de agosto (402 100 bitcoins), financiamento positivo há 321 horas, desconto na Coinbase (−0,14 % no dia 23). Alta alavancada, portanto frágil, depois das opções desta sexta.",
+    "Derivativos: 260 milhões $ em apostas na queda liquidadas em 24 horas (CoinGlass, 25 de dezembro); posições abertas no maior nível desde 6 de agosto, financiamento ainda positivo. Alta alavancada, portanto frágil com mercado esvaziado.",
     "Macro e sazonalidade: juro de 10 anos em 5,03 %, alta do Fed com 85 % de chance em janeiro, ata no dia 30. De 24 a 31 de dezembro, o Bitcoin caiu em 10 de 13 anos (mediana −1,5 %). Mercados fechados em 1º de janeiro."
    ],
-   "changement": "Rodada de referência: 281,7 milhões $ entraram nos ETFs na quinta; previsão elevada para 49 000 $ em 1º de janeiro.",
+   "changement": "O Bitcoin voltou a superar 50 000 $, maior nível desde 10 de dezembro; previsão mantida em 49 000 $ para 1º de janeiro.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Em 24 de dezembro, perto de 49 000 $, está cerca de 61 % abaixo do recorde de 126 080 $ (6 de outubro de 2025). Apenas 42,1 % dos bitcoins estão no lucro (Glassnode, 23 de dezembro).",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro (12 votos a 0). Próxima reunião em 26 e 27 de janeiro de 2027: cerca de 85 % de chance de nova alta (CME, 23 de dezembro) e 64 % de chance de duas altas até março. A ata sai em 30 de dezembro.",
@@ -230,15 +250,15 @@
    ]
   },
   "zh": {
-   "analyse": "周五上午比特币约为 49 700 $，7 天上涨 8.7 %。就未来一周而言，支撑有所增强：周四有 2.817 亿 $ 流入 ETF，比特币也在流出交易所。但这轮上涨建立在杠杆押注之上，市场交投清淡，价格仍在 51 000 $ 下方，利率偏高，年底行情也常常犹豫不定。1 月 1 日（周五）最可能的价格在 49 000 $ 附近。",
+   "analyse": "周五中午比特币约为 50 400 $，为 12 月 10 日以来最高，7 天上涨 10.3 %。就未来一周而言，支撑依然稳固：周四有 2.817 亿 $ 流入 ETF，比特币也在流出交易所。但这轮上涨建立在杠杆押注之上，市场交投清淡，价格仍在 51 000 $ 阻力位下方，利率偏高，年底行情也常常犹豫不定。1 月 1 日（周五）最可能的价格在 49 000 $ 附近。",
    "raisons": [
-    "趋势：周五上午约 49 700 $，7 天上涨 8.7 %，但 30 天下跌 17 %；价格仍比 50 日均线（56 700 $）低 12 %。本周高点 49 900 $；阻力位在 51 000 $ 附近。",
+    "趋势：周五中午约 50 400 $，为 12 月 10 日以来最高，7 天上涨 10.3 %；价格仍比 50 日均线（56 700 $）低 11 %。阻力位在 51 000 $ 附近（12 月 9 日高点为 51 100 $）。",
     "ETF：24 日（周四）流入 2.817 亿 $；本周合计净流入 760 万 $，而前一周流出 9.02 亿 $。Strategy 买入 1 500 枚比特币（21 日公布）。这对未来一周是支撑。",
     "链上与流动性：交易所持有的比特币从 268 万枚降至 263 万枚（CoinGlass，12 月 23 日），卖方减少；但稳定币 7 天减少 0.49 %：新增资金很少。",
-    "衍生品：未平仓合约为 8 月 6 日以来最高（402 100 枚比特币），资金费率已连续 321 小时为正，Coinbase 出现折价（23 日为 −0.14 %）。上涨靠杠杆推动，因此脆弱，本周五期权到期后尤其如此。",
+    "衍生品：24 小时内有 2.6 亿 $ 的看跌押注被强制平仓（CoinGlass，12 月 25 日）；未平仓合约为 8 月 6 日以来最高，资金费率仍为正。上涨靠杠杆推动，在交投清淡的市场中因此脆弱。",
     "宏观与季节性：十年期美债收益率 5.03 %，美联储 1 月加息的可能性为 85 %，会议纪要 30 日公布。12 月 24 日至 31 日，比特币在 13 年中有 10 年下跌（中位数 −1.5 %）。1 月 1 日休市。"
    ],
-   "changement": "基准分析：周四有 2.817 亿 $ 流入 ETF；1 月 1 日的预测价上调至 49 000 $。",
+   "changement": "比特币重回 50 000 $ 上方，为 12 月 10 日以来最高；1 月 1 日的预测价维持在 49 000 $ 不变。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 24 日约 49 000 $，比 126 080 $ 的历史高点（2025 年 10 月 6 日）低约 61%。只有 42.1% 的比特币处于盈利状态（Glassnode，12 月 23 日）。",
     "美联储 12 月 9 日加息至 4.00–4.25%（12 票对 0 票）。下次会议在 2027 年 1 月 26 日至 27 日：再次加息的概率约为 85%（CME，12 月 23 日），到 3 月累计加息两次的概率为 64%。会议纪要将于 12 月 30 日公布。",
