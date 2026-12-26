@@ -1,33 +1,101 @@
 {
- "at": 1798254527,
+ "at": 1798269044,
  "direction": "neutre",
- "prix_estime": 49000,
+ "prix_estime": 48300,
  "confiance": "faible",
  "raisons": [
-  "Tendance : environ 49 600 $ samedi avant l'aube, +0,4 % en 24 heures et +5,3 % en 7 jours, après un plus haut à 50 900 $ vendredi. Il reste 12 % sous sa moyenne de 50 jours (56 100 $). Résistance vers 51 000 $.",
-  "ETF : 281,7 millions $ entrés jeudi 24 ; la semaine finit à +7,6 millions $, contre 902 millions sortis la semaine d'avant. Réouverture lundi 28 : premier vrai test. Strategy a acheté 1 500 bitcoins (annonce du 21).",
-  "Chaîne : les bitcoins sur les plateformes passent de 2,68 à 2,63 millions (CoinGlass, 23 décembre), donc moins de vendeurs ; mais après un krach, le cours a refait un plus bas 6 fois sur 7 (Glassnode, 22 décembre).",
-  "Dérivés : après 481 millions $ liquidés vendredi, dont 325 millions de paris à la baisse (CoinGlass, 25 décembre), le financement est revenu à zéro. La hausse par rachats forcés s'essouffle, avec peu de volumes.",
-  "Macro : taux à 10 ans à 5,03 %, hausse de la Fed probable à 85 % en janvier, compte rendu le 30. L'Iran dit que 4 pétroliers ont heurté des mines vendredi près d'Ormuz, sans confirmation. Marchés fermés le 1er janvier."
+  "Tendance : 48 900 $ samedi matin, +4 % en 7 jours mais −19 % en 30 jours, après un plus haut à 50 900 $ vendredi. Le cours reste 13 % sous sa moyenne de 50 jours (56 100 $) ; volumes à 0,69 fois la normale.",
+  "ETF et entreprises : +20,2 millions $ sur les 5 dernières séances, soit un flux presque nul malgré les 281,7 millions $ du 24. Reprise lundi 28. Strategy a acheté 1 500 bitcoins (annonce du 21) : soutien modeste.",
+  "Chaîne : 13 800 bitcoins sortis des plateformes en une semaine (CryptoQuant, 23 décembre), signe de moins de vendeurs. Mais les acheteurs récents, entrés vers 61 400 $ en moyenne, perdent 20 % : frein aux rebonds.",
+  "Liquidités et dérivés : les stablecoins reculent de 0,45 % en 7 jours, à 277,4 milliards $ (25 décembre), donc moins d'argent frais. Financement proche de zéro ; prochaine grosse échéance d'options le 29 janvier.",
+  "Macro et calendrier : taux à 10 ans à 5,03 %, contre 4,98 % une semaine avant ; compte rendu de la Fed mercredi 30, marchés fermés le 1er janvier. Du 24 au 31 décembre, le Bitcoin a baissé 10 années sur 13."
  ],
- "analyse": "Le Bitcoin vaut environ 49 600 $ samedi avant l'aube, sous les 50 000 $ repassés brièvement à Noël. Pour la semaine à venir, les appuis tiennent : 281,7 millions $ sont entrés dans les ETF jeudi et les bitcoins quittent les plateformes. Mais la hausse venait de paris à la baisse rachetés de force, les volumes sont faibles, les taux élevés et la peur reste extrême (indice à 15). Le prix le plus probable le vendredi 1er janvier est vers 49 000 $.",
- "changement": "Le cours glisse vers 49 600 $ ; l'Iran annonce quatre pétroliers touchés vendredi près d'Ormuz, non confirmé ; prévision inchangée.",
+ "analyse": "Le Bitcoin vaut environ 48 900 $ samedi matin, repassé sous 49 000 $ après son pic de Noël à 50 900 $. Pour la semaine à venir, des soutiens existent : les bitcoins quittent les plateformes et les ETF ont racheté jeudi. Mais sur cinq séances leur flux est presque nul, les stablecoins reculent, les taux restent élevés avant le compte rendu de la Fed mercredi, et la fin d'année est souvent faible. Le prix le plus probable le samedi 2 janvier est vers 48 300 $.",
+ "changement": "Le cours repasse sous 49 000 $ samedi ; prévision abaissée de 49 000 $ à 48 300 $ pour le 2 janvier.",
  "sources": [
   {
-   "t": "Ormuz : les Gardiens de la révolution disent que quatre pétroliers ont explosé sur des mines vendredi 25, deux à l'est puis deux à l'ouest du détroit ; aucune confirmation indépendante (Business Standard, 26 décembre, 3 h 08 de Paris)",
-   "u": "https://www.business-standard.com/world-news/iran-reports-4-tanker-explosions-near-strait-of-hormuz-blames-naval-mines-126122600041_1.html"
+   "t": "Bitcoin à 49 043 $ sur Binance samedi matin : −1,3 % en 24 heures, +4,26 % en 7 jours, −19,35 % en 30 jours ; volumes à 0,69 fois la moyenne ; moyennes de 50 et 200 jours à 55 744 $ et 68 204 $ (The Cryptonomist, 26 décembre, 7 h 05)",
+   "u": "https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026/"
   },
   {
-   "t": "Pétrole : Brent à 90,80 $ jeudi 24, marchés fermés vendredi ; beaucoup d'annonces iraniennes non confirmées par les autorités maritimes ; deux pétroliers touchés jeudi près d'Oman confirmés par l'UKMTO (IBTimes Australie, 25 décembre)",
-   "u": "https://www.ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866"
+   "t": "Bitcoin sous 49 000 $ : 48 918 $ sur Binance samedi à 5 h 13 de Paris, −1,02 % en une heure (TokenPost, 26 décembre)",
+   "u": "https://www.tokenpost.com/news/investing/82450"
   },
   {
-   "t": "Bitcoin à 49 446 $ vendredi à 21 h 07 de Paris, +8,06 % en 7 jours ; indice de peur à 15 ; ETF : environ −1,7 milliard $ en décembre, reprise des séances lundi 28 (Agentic Blog, 26 décembre)",
-   "u": "https://github.com/elixirevo/agentic-blog/releases/tag/post-2026-12-26-crypto-briefing"
+   "t": "Samedi : chute de 1 402 $ en moins de trois heures, qui efface la hausse de vendredi ; appuis vers 48 740 $ puis 48 200 $, résistance à 49 600 $ (The Crypto Basic, 26 décembre, 6 h 56 de Paris)",
+   "u": "https://thecryptobasic.com/2026/12/26/average-binance-trade-jumps-74-as-bitcoin-falls-below-49000/"
   },
   {
-   "t": "Compte rendu de la Fed mercredi 30 décembre à 20 h de Paris ; marchés fermés vendredi 1er janvier ; emploi américain le 8 janvier, inflation le 13 (Regards of Wall Street, mis à jour le 23 décembre)",
-   "u": "https://www.regardsofwallstreet.com/news/fomc-minutes-december-30-2026-what-time-january-hike"
+   "t": "ETF Bitcoin : −216,6 millions $ le 21, −77,3 le 22, +19,8 le 23, +281,7 le 24 ; semaine à +7,6 millions $ ; environ −1,7 milliard $ en décembre, données Farside (Cryptopolitan, 26 décembre)",
+   "u": "https://www.cryptopolitan.com/bitcoin-etfs-holiday-week-green-282m-inflow/"
+  },
+  {
+   "t": "ETF Bitcoin : +20,2 millions $ sur cinq séances ; positions ouvertes à 24,0 milliards $, presque inchangées ; 89 % de chances de hausse de la Fed en janvier selon les marchés de paris (Ted Pillows, 25 décembre)",
+   "u": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-c17"
+  },
+  {
+   "t": "Sorties nettes des plateformes : 13 800 bitcoins en une semaine, contre 2 500 la semaine d'avant, données CryptoQuant (KuCoin, 23 décembre)",
+   "u": "https://www.kucoin.com/news/flash/bitcoin-net-exchange-outflow-hits-13-800-btc-in-a-week-spot-etfs-continue-to-lose-13-404-btc"
+  },
+  {
+   "t": "Prix de revient des acheteurs récents : 61 404 $, perte latente de 19,9 %, 47 jours de suite sous ce seuil ; indicateur MVRV négatif depuis 21 jours, données CryptoQuant (crypto.news, 25 décembre)",
+   "u": "https://crypto.news/bitcoin-mvrv-z-score-stays-negative-for-21-days-despite-price-recovery"
+  },
+  {
+   "t": "Détenteurs de long terme : 1,84 million de bitcoins déplacés en 30 jours, record depuis 2020 ; 0,6 % seulement des pièces déplacées les 16 et 17 décembre sont allées vers les plateformes (NewsBTC, 20 décembre)",
+   "u": "https://www.newsbtc.com/bitcoin-news/bitcoin-long-term-holders-1-84-million-btc/"
+  },
+  {
+   "t": "Stablecoins : 277,37 milliards $, −0,45 % en 7 jours ; USDT à 169,54 milliards $ (−1,96 milliard), USDC à 69,19 milliards $ (TokenPost, 25 décembre)",
+   "u": "https://tokenpost.com/news/investing/82209"
+  },
+  {
+   "t": "Options : 9,69 milliards $ échus le 25 décembre ; prochaine grosse échéance le 29 janvier, 4,13 milliards $, prix « max pain » à 52 000 $ ; financement à 0,0050 % (FinanceFeeds, 25 décembre)",
+   "u": "https://financefeeds.com/bitcoin-price-50000-christmas-day/"
+  },
+  {
+   "t": "Prime Coinbase vers −0,13 le 23 décembre ; SOPR à 0,93, données CryptoQuant (Stocktwits, 24 décembre)",
+   "u": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-santa-rally-2026-coinbase-premium-us-demand/cNdkk94Ra7m"
+  },
+  {
+   "t": "Semaine du 28 décembre : 183 milliards $ d'emprunts du Trésor lundi et mardi, compte rendu de la Fed mercredi 30 à 20 h de Paris, marchés fermés vendredi 1er janvier ; S&P 500 +1,78 % sur la semaine (Kalkine, 24 décembre)",
+   "u": "https://kalkine.com/news/general-news/what-will-the-last-four-trading-days-of-2026-look-like-for-wall-street"
+  },
+  {
+   "t": "Bilan de la semaine : dollar vers 106,05, première pause après huit semaines de hausse ; taux à 10 ans à 5,03 % contre 4,98 % ; Nasdaq +1,2 % ; or à 3 635,80 $ ; Brent à 90,80 $ (Global-View, 26 décembre)",
+   "u": "https://global-view.com/week-in-review-christmas-week-rally/"
+  },
+  {
+   "t": "Du 24 au 31 décembre, le Bitcoin a baissé 10 années sur 13 depuis 2013, dont les cinq dernières (24/7 Wall St. via Yahoo Finance, 19 décembre)",
+   "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fallen-last-week-5-204936185.html"
+  },
+  {
+   "t": "Coinbase : faille de dépôt exploitée le 25 décembre, environ 85,6 millions $ de fonds de l'entreprise volés selon Lookonchain ; fonds des clients non touchés, faille corrigée (CryptoSlate, 25 décembre)",
+   "u": "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/"
+  },
+  {
+   "t": "Ormuz : l'Iran parle de six pétroliers en feu après avoir heurté des mines ; rien de vérifié de façon indépendante (The Hawk, 26 décembre)",
+   "u": "https://www.thehawk.in/news/world/middle-east/iran-claims-six-oil-tankers-caught-fire-after-striking-naval-mines-in-strait-of-hormuz"
+  },
+  {
+   "t": "Ormuz et golfe : six incidents relevés par l'UKMTO en deux jours ; Washington conteste l'explication des mines (Periskopi, 25 décembre)",
+   "u": "https://periskopi.com/en/2026/12/tensions-strait-hormuz-oil-tankers-attacked"
+  },
+  {
+   "t": "Minage : difficulté attendue en baisse de 5,54 % le 26 décembre, après −7,18 % le 12 ; revenu de 22,42 $ par pétahash et par jour (KuCoin, 24 décembre)",
+   "u": "https://www.kucoin.com/news/flash/bitcoin-miners-could-earn-6-more-btc-if-difficulty-drops-on-dec-26"
+  },
+  {
+   "t": "Coinbase, perspectives 2027 : 16 signaux sur 23 annoncent des rendements sous la moyenne à 90 jours ; prix de revient moyen du marché à 51 900 $ début décembre (Benzinga, 24 décembre)",
+   "u": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64436108/coinbases-2027-outlook-expect-weak-bitcoin-returns-in-the-next-90-days"
+  },
+  {
+   "t": "Or : 3 657,90 $ l'once, presque −2 % sur la semaine (FinancialContent, 24 décembre)",
+   "u": "https://www.financialcontent.com/article/nnwire-2026-12-24-gold-ends-the-week-down-christmas-recovery-at-risk"
+  },
+  {
+   "t": "Bitcoin à Noël : 49 300 $, contre 87 235 $ en 2025 et 99 299 $ en 2024 ; deux Noëls de suite en baisse, une première depuis 2013 (Cryptonews.net, 25 décembre)",
+   "u": "https://cryptonews.net/news/bitcoin/33948361/"
   },
   {
    "t": "Liquidations en 24 heures : 481,5 millions $, dont 325,2 millions $ de paris à la baisse ; bitcoin : 265,2 millions $ ; prix de revient moyen du marché à 49 490 $, données CoinGlass et Glassnode (CryptoSlate, 25 décembre, 16 h de Paris)",
@@ -38,139 +106,19 @@
    "u": "https://en.bloomingbit.io/feed/news/127371"
   },
   {
-   "t": "Bitcoin : +11,6 % sur la semaine, −15,5 % sur le mois ; RSI journalier à 49 ; résistances à 51 000 $ puis 52 000 $, appuis à 47 500 $ et 42 000 $ (BigGo Finance, 25 décembre, mis à jour à 22 h 01 de Paris)",
-   "u": "https://finance.biggo.com/news/8f240d98-1723-4c4c-abee-e96b18666a78"
-  },
-  {
-   "t": "Bitcoin à 49 941 $, entre 48 160 $ et 50 633 $ sur 24 heures, +13 % en 7 jours selon CoinGecko ; ETF : +281,7 millions $ le 24 décembre (Altcoin Buzz, 25 décembre, 14 h 37 de Paris)",
-   "u": "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-shorts"
-  },
-  {
-   "t": "Bitcoin retombé sous 50 000 $ après un plus haut vers 50 700 $ sur Coinbase ; ETF fermés jusqu'à lundi 28 (GlobalEye24, 25 décembre, 16 h 11 de Paris)",
-   "u": "https://globaleye24.com/news/bitcoin-briefly-tops-50-700-on-thin-christmas-trading-6998"
-  },
-  {
-   "t": "Ormuz : l'Iran parle de 14 navires touchés par des mines en deux jours ; le Trésor américain dément ; rien de vérifié de façon indépendante (The Defense Post, 25 décembre)",
-   "u": "https://thedefensepost.com/2026/12/25/us-says-iran-is-lying-about-tankers-hitting-mines-in-strait-of-hormuz/"
-  },
-  {
-   "t": "Clôtures du Bitcoin : 44 995 $ lundi 21, 48 022 $ mardi, 47 005 $ mercredi, 49 202 $ jeudi ; ETF : environ −1,7 milliard $ en décembre ; taux à 10 ans vers 5,04 % (VuFine, 25 décembre)",
-   "u": "https://vufine.com/bitcoin-price-today-december-25-2026/"
-  },
-  {
    "t": "Bitcoin à 49 433 $ à 15 h 38 de Paris sur Coinbase, repassé sous 50 000 $ vers 14 h ; plus haut de 24 heures à 50 937 $ sur Kraken (MLQ, 25 décembre)",
    "u": "https://mlq.ai/news/bitcoin-tops-50000-on-christmas-day-then-slips-back-below-it"
-  },
-  {
-   "t": "Bitcoin à 49 471 $ à 16 h 07 de Paris ; volumes sur Coinbase à environ un quart de ceux du 9 décembre ; décote Coinbase de −0,06 % ; achats des gros porteurs à lire avec prudence (The Currency Analytics, 25 décembre)",
-   "u": "https://thecurrencyanalytics.com/bitcoin/bitcoin-50000-thin-volume-whale-accumulation-316522"
-  },
-  {
-   "t": "Liquidations en 24 heures : 462,3 millions $, dont 342,8 millions $ de paris à la baisse ; bitcoin : 251 millions $, données CoinGlass (The Crypto Times, 25 décembre, 12 h 56 de Paris)",
-   "u": "https://www.cryptotimes.io/2026/12/25/bitcoin-price-today-btc-retakes-50k-on-christmas-day-wiping-out-343m-in-bearish-bets/"
-  },
-  {
-   "t": "Contrats perpétuels à 12 h 06 de Paris : positions ouvertes +4,98 % en 24 heures, financement à 0,0099 % par 8 heures, 59,2 % de comptes acheteurs (TokenPost, 25 décembre)",
-   "u": "https://www.tokenpost.com/news/investing/82272"
-  },
-  {
-   "t": "Iran, 25 décembre : Téhéran parle de 12 à 14 navires touchés par des mines près d'Ormuz, chiffres contestés par le Trésor américain et non vérifiés (Gulf News, fil du jour)",
-   "u": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
-  },
-  {
-   "t": "Bitcoin sur Coinbase : plus haut du matin à 50 681 $, 50 312 $ à 13 h de Paris ; gros porteurs : plus de 80 000 bitcoins ajoutés du 17 au 23 décembre, données Santiment (Bitcoinist, 25 décembre)",
-   "u": "https://bitcoinist.com/bitcoin-price-50000-whale-accumulation"
-  },
-  {
-   "t": "Liquidations en 24 heures : 458 millions $, dont 339 millions $ de paris à la baisse ; positions ouvertes : 782 800 BTC contre 790 100, financement à 0,0057 %, données CoinGlass (ETHNews, 25 décembre, 13 h 42 de Paris)",
-   "u": "https://ethnews.com/bitcoins-50000-bounce-masks-a-drop-in-btc-futures-exposure"
-  },
-  {
-   "t": "Bitcoin vers 50 200 $ à 13 h 24 de Paris ; environ 9 milliards $ d'options échues à 9 h sur Deribit ; reprise des ETF lundi 28, compte rendu de la Fed mercredi 30 (FX Leaders, 25 décembre)",
-   "u": "https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/"
-  },
-  {
-   "t": "Bitcoin à 50 325 $ à 13 h 45 de Paris, plus haut du jour à 50 651 $, selon AP et CoinMarketCap (Shattered, 25 décembre)",
-   "u": "https://shattered.io/bitcoin-above-50000-christmas-rally-five-sources-five-prices-dec-25/"
-  },
-  {
-   "t": "50 000 $ franchis à 8 h 51 de Paris sur Binance, puis repli à 49 590 $ ; 375 millions $ de liquidations en 24 heures, données CoinGlass (NewsBTC, 25 décembre)",
-   "u": "https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas"
-  },
-  {
-   "t": "Pétrole : Brent à 90,80 $ jeudi en clôture, +0,9 % sur la semaine ; pétrolier touché au large d'Oman ; marché fermé vendredi (The National, 25 décembre)",
-   "u": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
-  },
-  {
-   "t": "Bitcoin à 50 200 $ sur Bitstamp, plus haut depuis le 10 décembre ; 260 millions $ de paris à la baisse liquidés en 24 heures, données CoinGlass (Cointelegraph, 25 décembre, 10 h 42 de Paris)",
-   "u": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds"
-  },
-  {
-   "t": "Le Bitcoin dépasse 50 000 $ vendredi matin en Europe ; pétrole en baisse pour le deuxième jour, grosse échéance d'options en volumes faibles (CoinDesk, 25 décembre)",
-   "u": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
-  },
-  {
-   "t": "Options : environ 9 milliards $ à échéance le 25 décembre sur Deribit, 41 % des positions ; volatilité attendue à une semaine vers 60 % ; volumes au comptant 18 % sous novembre (Zhitong via Longbridge, 25 décembre)",
-   "u": "https://longbridge.com/en/news/309733956"
-  },
-  {
-   "t": "ETF Bitcoin : +281,7 millions $ le 24 décembre (FBTC +140,8, IBIT +135,7), semaine à +7,6 millions $ contre −902,4 la précédente, données Farside (NewsBTC, 25 décembre)",
-   "u": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/"
-  },
-  {
-   "t": "Bitcoin à 49 520 $ jeudi à 16 h 29 de Paris : +9,35 % en 7 jours, −17,09 % en 30 jours, volumes à 0,92 fois la médiane (CoinMarketCap, 24 décembre)",
-   "u": "https://coinmarketcap.com/top-stories/6b2d3b2c132d002d808e10cc/"
-  },
-  {
-   "t": "Moyennes exponentielles de 50 jours à 55 939 $ et de 200 jours à 68 208 $, RSI à 44 ; bitcoins sur les plateformes : de 2,68 à 2,63 millions, données CoinGlass (FXStreet, 24 décembre)",
-   "u": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-bullish-on-chain-etf-signals-position-btc-for-a-comeback-202612241053"
-  },
-  {
-   "t": "Semaine : plus haut à 49 588 $ sur Binance, plus bas à 42 478 $ le 16 décembre ; moyenne de 20 jours à 46 372 $ ; ETF : −7,67 milliards $ en 2026 au 21 décembre (Finwire, 23 décembre)",
-   "u": "https://finwire.io/news/crypto-news/bitcoin-gains-65-in-a-week-as-50000-rally-fades"
-  },
-  {
-   "t": "Stablecoins : 277,05 milliards $ le 23 décembre, −0,49 % en 7 jours, −0,95 % en 30 jours ; USDT 169,70 milliards $, USDC 68,97 milliards $, données DefiLlama (Au79 Macro Research)",
-   "u": "https://martyau79.substack.com/p/23dec2026-crypto-and-macro-liquidity"
-  },
-  {
-   "t": "Positions ouvertes sur les contrats perpétuels : 402 100 BTC, plus haut depuis le 6 août ; financement à 0,027 %, positif depuis 321 heures (TokenPost, 24 décembre)",
-   "u": "https://www.tokenpost.com/news/investing/81749"
-  },
-  {
-   "t": "Décote sur Coinbase de −0,066 % le 19 à −0,1378 % le 23 décembre ; fonds à effet de levier sur le CME : 4 237 contrats à la hausse contre 9 510 à la baisse au 21 décembre (TokenPost, 24 décembre)",
-   "u": "https://www.tokenpost.com/news/investing/81870"
-  },
-  {
-   "t": "Prime Coinbase à −0,13 mercredi ; SOPR à 0,93 ; pertes réalisées d'environ 4,55 milliards $ (StockTwits via Yahoo Finance, 24 décembre)",
-   "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-santa-rally-faces-hurdle-060549117.html"
   },
   {
    "t": "Options : mouvement attendu d'environ 9,7 % par semaine, 2,68 fois la médiane ; DVOL à 65,8 le 21 décembre ; volatilité implicite du 1er janvier vers 62 % (Hokanews, 22 décembre)",
    "u": "https://www.hokanews.com/2026/12/bitcoin-options-price-weekly-move-at.html"
   },
   {
-   "t": "Options Deribit : 63 720 BTC sur l'échéance de janvier 2027 et 69 828 BTC sur celle de mars ; échéance du 25 décembre à 204 085 BTC (DC Forecasts, 10 décembre)",
-   "u": "https://www.dcforecasts.com/analysis/bitcoin-options-open-interest-42-percent-2027-contracts/"
-  },
-  {
-   "t": "Deux échéances à Noël : contrats CME de décembre réglés le 24 à 17 h de Paris, options Deribit le 25 à 9 h de Paris (209 588 BTC, ratio ventes/achats de 0,73) (24/7 Wall St., 20 décembre)",
-   "u": "https://247wallst.com/investing/cryptocurrency/2026/12/20/bitcoin-faces-two-major-options-expiries-over-christmas-could-volatility-return/"
-  },
-  {
    "t": "Strategy : 1 500 bitcoins achetés à 45 551 $, total de 855 000 ; entreprises cotées : 70,32 millions $ d'achats nets sur la semaine (KuCoin, 21 décembre)",
    "u": "https://www.kucoin.com/news/flash/strategy-buys-1-500-btc-for-6-83m-listed-firms-net-70-32m-in-bitcoin-purchases"
-  },
-  {
-   "t": "Minage : difficulté attendue en baisse de 5,54 % le 26 décembre, après −7,18 % le 12 ; revenu par unité de puissance en baisse de 20,8 % sur 30 jours (Bloomingbit, 24 décembre)",
-   "u": "https://en.bloomingbit.io/feed/news/127303"
-  },
-  {
-   "t": "Profondeur des carnets d'ordres : environ 244 millions $ à 1 % du prix ; dépôts sur les plateformes de 60 574 BTC par jour jusqu'au 18 décembre (CapWolf, 22 décembre)",
-   "u": "https://capwolf.com/bitcoin-christmas-deposits-test-holiday-pattern-this-decemberanalyzing-conflicting-category-instructions/"
   }
  ],
- "recherches": 12,
+ "recherches": 28,
  "fond": {
   "at": 1798125065,
   "points": [
@@ -218,15 +166,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 49 600 $ before dawn on Saturday, below the 50 000 $ mark it briefly reclaimed at Christmas. For the week ahead, the supports hold: 281.7 million $ flowed into ETFs on Thursday and bitcoins are leaving exchanges. But the rise came from forced buybacks of bearish bets, volumes are thin, rates are high and fear remains extreme (index at 15). The most likely price on Friday, January 1 is around 49 000 $.",
+   "analyse": "Bitcoin is worth about 48 900 $ on Saturday morning, back below 49 000 $ after its Christmas peak at 50 900 $. For the week ahead, there is some support: bitcoins are leaving exchanges and ETFs bought again on Thursday. But over five sessions their flow is almost zero, stablecoins are shrinking, rates remain high ahead of the Fed minutes on Wednesday, and the end of the year is often weak. The most likely price on Saturday, January 2 is around 48 300 $.",
    "raisons": [
-    "Trend: about 49 600 $ before dawn on Saturday, +0.4% in 24 hours and +5.3% in 7 days, after a high of 50 900 $ on Friday. It is still 12% below its 50-day average (56 100 $). Resistance near 51 000 $.",
-    "ETFs: 281.7 million $ came in on Thursday the 24th; the week ends at +7.6 million $, versus 902 million out the week before. Trading resumes Monday the 28th: the first real test. Strategy bought 1,500 bitcoins (announced on the 21st).",
-    "On-chain: bitcoins held on exchanges fell from 2.68 to 2.63 million (CoinGlass, December 23), so fewer sellers; but after a crash, the price has made a new low 6 times out of 7 (Glassnode, December 22).",
-    "Derivatives: after 481 million $ liquidated on Friday, including 325 million of bearish bets (CoinGlass, December 25), funding is back to zero. The rise driven by forced buybacks is running out of steam, on thin volumes.",
-    "Macro: 10-year yield at 5.03%, an 85% chance of a Fed hike in January, minutes on the 30th. Iran says 4 tankers hit mines on Friday near Hormuz, unconfirmed. Markets closed on January 1."
+    "Trend: 48 900 $ on Saturday morning, +4% over 7 days but −19% over 30 days, after a high of 50 900 $ on Friday. The price is still 13% below its 50-day average (56 100 $); volumes at 0.69 times normal.",
+    "ETFs and companies: +20.2 million $ over the last 5 sessions, an almost flat flow despite the 281.7 million $ of the 24th. Trading resumes Monday 28. Strategy bought 1,500 bitcoins (announced on the 21st): modest support.",
+    "On-chain: 13,800 bitcoins left exchanges in one week (CryptoQuant, December 23), a sign of fewer sellers. But recent buyers, who came in around 61 400 $ on average, are down 20%: a brake on rebounds.",
+    "Liquidity and derivatives: stablecoins fell 0.45% in 7 days, to 277.4 billion $ (December 25), meaning less fresh money. Funding is close to zero; the next big options expiry is on January 29.",
+    "Macro and calendar: 10-year yield at 5.03%, versus 4.98% a week earlier; Fed minutes on Wednesday 30, markets closed on January 1. From December 24 to 31, Bitcoin has fallen in 10 years out of 13."
    ],
-   "changement": "The price slips to about 49 600 $; Iran reports four tankers hit on Friday near Hormuz, unconfirmed; forecast unchanged.",
+   "changement": "The price is back below 49 000 $ on Saturday; forecast lowered from 49 000 $ to 48 300 $ for January 2.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest since January 2024. On 24 December, near 49 000 $, it is about 61% below its record of 126 080 $ (6 October 2025). Only 42.1% of bitcoins are in profit (Glassnode, 23 December).",
     "The Fed raised rates to 4.00–4.25% on 9 December (12–0 vote). Next meeting on 26–27 January 2027: about an 85% chance of another hike (CME, 23 December) and a 64% chance of two hikes by March. Minutes are published on 30 December.",
@@ -239,15 +187,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 49 600 $ el sábado antes del amanecer, por debajo de los 50 000 $ que recuperó brevemente en Navidad. Para la semana que viene, los apoyos aguantan: 281,7 millones $ entraron en los ETF el jueves y los bitcoins salen de las plataformas. Pero la subida vino de apuestas bajistas recompradas a la fuerza, los volúmenes son bajos, los tipos altos y el miedo sigue siendo extremo (índice en 15). El precio más probable el viernes 1 de enero ronda los 49 000 $.",
+   "analyse": "El Bitcoin vale unos 48 900 $ el sábado por la mañana, de nuevo por debajo de 49 000 $ tras su pico de Navidad en 50 900 $. Para la semana que viene hay apoyos: los bitcoins salen de las plataformas y los ETF volvieron a comprar el jueves. Pero en cinco sesiones su flujo es casi nulo, las stablecoins retroceden, los tipos siguen altos antes de las actas de la Fed del miércoles, y el fin de año suele ser débil. El precio más probable el sábado 2 de enero ronda los 48 300 $.",
    "raisons": [
-    "Tendencia: unos 49 600 $ el sábado antes del amanecer, +0,4 % en 24 horas y +5,3 % en 7 días, tras un máximo de 50 900 $ el viernes. Sigue un 12 % por debajo de su media de 50 días (56 100 $). Resistencia hacia 51 000 $.",
-    "ETF: 281,7 millones $ entraron el jueves 24; la semana acaba en +7,6 millones $, frente a 902 millones de salidas la anterior. Reapertura el lunes 28: primera prueba de verdad. Strategy compró 1 500 bitcoins (anuncio del 21).",
-    "Cadena: los bitcoins en las plataformas pasan de 2,68 a 2,63 millones (CoinGlass, 23 de diciembre), es decir, menos vendedores; pero tras un desplome, el precio marcó un nuevo mínimo 6 veces de 7 (Glassnode, 22 de diciembre).",
-    "Derivados: tras 481 millones $ liquidados el viernes, de ellos 325 millones de apuestas bajistas (CoinGlass, 25 de diciembre), la financiación ha vuelto a cero. La subida por recompras forzadas pierde fuerza, con poco volumen.",
-    "Macro: bono a 10 años en el 5,03 %, subida de la Fed probable al 85 % en enero, actas el día 30. Irán dice que 4 petroleros chocaron con minas el viernes cerca de Ormuz, sin confirmar. Mercados cerrados el 1 de enero."
+    "Tendencia: 48 900 $ el sábado por la mañana, +4 % en 7 días pero −19 % en 30 días, tras un máximo de 50 900 $ el viernes. El precio sigue un 13 % por debajo de su media de 50 días (56 100 $); volumen a 0,69 veces lo normal.",
+    "ETF y empresas: +20,2 millones $ en las 5 últimas sesiones, un flujo casi nulo pese a los 281,7 millones $ del día 24. Reapertura el lunes 28. Strategy compró 1 500 bitcoins (anuncio del 21): apoyo modesto.",
+    "Cadena: 13 800 bitcoins salieron de las plataformas en una semana (CryptoQuant, 23 de diciembre), señal de menos vendedores. Pero los compradores recientes, que entraron hacia 61 400 $ de media, pierden un 20 %: freno a los rebotes.",
+    "Liquidez y derivados: las stablecoins bajan un 0,45 % en 7 días, a 277,4 mil millones $ (25 de diciembre), es decir, menos dinero nuevo. Financiación cercana a cero; próximo gran vencimiento de opciones el 29 de enero.",
+    "Macro y calendario: tipo a 10 años en el 5,03 %, frente al 4,98 % una semana antes; actas de la Fed el miércoles 30, mercados cerrados el 1 de enero. Del 24 al 31 de diciembre, el Bitcoin ha bajado 10 años de 13."
    ],
-   "changement": "El precio baja hacia 49 600 $; Irán anuncia cuatro petroleros alcanzados el viernes cerca de Ormuz, sin confirmar; previsión sin cambios.",
+   "changement": "El precio vuelve a caer bajo 49 000 $ el sábado; previsión rebajada de 49 000 $ a 48 300 $ para el 2 de enero.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo desde enero de 2024. El 24 de diciembre, cerca de 49 000 $, está un 61 % por debajo de su récord de 126 080 $ (6 de octubre de 2025). Solo el 42,1 % de los bitcoins está en ganancias (Glassnode, 23 de diciembre).",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre (12 votos contra 0). Próxima reunión el 26 y 27 de enero de 2027: cerca de un 85 % de probabilidad de otra subida (CME, 23 de diciembre) y un 64 % de dos subidas hasta marzo. Las actas se publican el 30 de diciembre.",
@@ -260,15 +208,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 49 600 $ na madrugada de sábado, abaixo dos 50 000 $ que retomou por pouco tempo no Natal. Para a semana que vem, os apoios se mantêm: 281,7 milhões $ entraram nos ETFs na quinta-feira e os bitcoins estão saindo das corretoras. Mas a alta veio de apostas na queda recompradas à força, os volumes são baixos, os juros altos e o medo continua extremo (índice em 15). O preço mais provável na sexta-feira, 1º de janeiro, fica perto de 49 000 $.",
+   "analyse": "O Bitcoin vale cerca de 48 900 $ na manhã de sábado, de volta abaixo de 49 000 $ depois do pico de Natal em 50 900 $. Para a semana que vem, há apoios: os bitcoins estão saindo das corretoras e os ETFs voltaram a comprar na quinta-feira. Mas em cinco pregões o fluxo deles é quase nulo, as stablecoins recuam, os juros seguem altos antes da ata do Fed na quarta-feira, e o fim de ano costuma ser fraco. O preço mais provável no sábado, 2 de janeiro, fica perto de 48 300 $.",
    "raisons": [
-    "Tendência: cerca de 49 600 $ na madrugada de sábado, +0,4 % em 24 horas e +5,3 % em 7 dias, depois de uma máxima de 50 900 $ na sexta. Continua 12 % abaixo da média de 50 dias (56 100 $). Resistência perto de 51 000 $.",
-    "ETFs: 281,7 milhões $ entraram na quinta, dia 24; a semana fecha em +7,6 milhões $, contra 902 milhões de saídas na anterior. Reabertura na segunda, dia 28: o primeiro teste de verdade. A Strategy comprou 1 500 bitcoins (anúncio do dia 21).",
-    "Rede: os bitcoins nas corretoras caem de 2,68 para 2,63 milhões (CoinGlass, 23 de dezembro), ou seja, menos vendedores; mas depois de um crash, o preço fez nova mínima 6 vezes em 7 (Glassnode, 22 de dezembro).",
-    "Derivativos: depois de 481 milhões $ liquidados na sexta, sendo 325 milhões de apostas na queda (CoinGlass, 25 de dezembro), o financiamento voltou a zero. A alta por recompras forçadas perde fôlego, com pouco volume.",
-    "Macro: juro de 10 anos em 5,03 %, alta do Fed provável em 85 % em janeiro, ata no dia 30. O Irã diz que 4 petroleiros bateram em minas na sexta perto de Ormuz, sem confirmação. Mercados fechados em 1º de janeiro."
+    "Tendência: 48 900 $ na manhã de sábado, +4 % em 7 dias, mas −19 % em 30 dias, depois de uma máxima de 50 900 $ na sexta-feira. O preço segue 13 % abaixo da média de 50 dias (56 100 $); volume a 0,69 vez o normal.",
+    "ETFs e empresas: +20,2 milhões $ nos 5 últimos pregões, um fluxo quase nulo apesar dos 281,7 milhões $ do dia 24. Retomada na segunda-feira, 28. A Strategy comprou 1 500 bitcoins (anúncio do dia 21): apoio modesto.",
+    "Rede: 13 800 bitcoins saíram das corretoras em uma semana (CryptoQuant, 23 de dezembro), sinal de menos vendedores. Mas os compradores recentes, que entraram perto de 61 400 $ em média, perdem 20 %: freio para as altas.",
+    "Liquidez e derivativos: as stablecoins recuam 0,45 % em 7 dias, para 277,4 bilhões $ (25 de dezembro), ou seja, menos dinheiro novo. Financiamento perto de zero; próximo grande vencimento de opções em 29 de janeiro.",
+    "Macro e calendário: juro de 10 anos em 5,03 %, contra 4,98 % uma semana antes; ata do Fed na quarta-feira, 30, mercados fechados em 1º de janeiro. De 24 a 31 de dezembro, o Bitcoin caiu em 10 anos de 13."
    ],
-   "changement": "O preço recua para perto de 49 600 $; o Irã anuncia quatro petroleiros atingidos na sexta perto de Ormuz, sem confirmação; previsão mantida.",
+   "changement": "O preço volta a ficar abaixo de 49 000 $ no sábado; previsão reduzida de 49 000 $ para 48 300 $ para 2 de janeiro.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Em 24 de dezembro, perto de 49 000 $, está cerca de 61 % abaixo do recorde de 126 080 $ (6 de outubro de 2025). Apenas 42,1 % dos bitcoins estão no lucro (Glassnode, 23 de dezembro).",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro (12 votos a 0). Próxima reunião em 26 e 27 de janeiro de 2027: cerca de 85 % de chance de nova alta (CME, 23 de dezembro) e 64 % de chance de duas altas até março. A ata sai em 30 de dezembro.",
@@ -281,15 +229,15 @@
    ]
   },
   "zh": {
-   "analyse": "周六凌晨，比特币约为 49 600 $，低于圣诞节一度重回的 50 000 $。未来一周，支撑仍在：周四有 2.817 亿 $ 流入 ETF，比特币持续流出交易所。但这轮上涨来自空头被迫回补，成交清淡，利率偏高，市场仍处于极度恐惧（指数为 15）。1 月 1 日周五最可能的价格在 49 000 $ 附近。",
+   "analyse": "周六上午比特币约为 48 900 $，在圣诞节冲高至 50 900 $ 后重新跌回 49 000 $ 下方。未来一周仍有支撑：比特币持续流出交易所，ETF 周四恢复买入。但近五个交易日 ETF 资金流几乎为零，稳定币规模下降，在周三美联储会议纪要公布前利率仍处高位，而且年末行情往往偏弱。1 月 2 日（周六）最可能的价格在 48 300 $ 附近。",
    "raisons": [
-    "趋势：周六凌晨约 49 600 $，24 小时 +0.4%，7 天 +5.3%，周五曾高见 50 900 $。仍比 50 日均线（56 100 $）低 12%。阻力位在 51 000 $ 附近。",
-    "ETF：24 日周四流入 2.817 亿 $；全周收于 +760 万 $，前一周为流出 9.02 亿 $。28 日周一恢复交易，是第一次真正的考验。Strategy 买入 1 500 枚比特币（21 日公布）。",
-    "链上：交易所的比特币从 268 万枚降至 263 万枚（CoinGlass，12 月 23 日），卖方减少；但暴跌之后，价格 7 次中有 6 次再创新低（Glassnode，12 月 22 日）。",
-    "衍生品：周五有 4.81 亿 $ 被强平，其中 3.25 亿为空头（CoinGlass，12 月 25 日），之后资金费率回到零。靠空头回补推动的上涨后劲不足，成交清淡。",
-    "宏观：10 年期美债收益率 5.03%，美联储 1 月加息概率 85%，30 日公布会议纪要。伊朗称周五有 4 艘油轮在霍尔木兹附近触雷，未获证实。1 月 1 日休市。"
+    "趋势：周六上午 48 900 $，7 天上涨 4%，但 30 天下跌 19%，周五曾触及 50 900 $ 的高点。价格仍比 50 日均线（56 100 $）低 13%；成交量为正常水平的 0.69 倍。",
+    "ETF 与企业：最近 5 个交易日合计 +2020 万 $，尽管 24 日流入 2.817 亿 $，整体资金流几乎为零。28 日周一恢复交易。Strategy 买入 1 500 枚比特币（21 日公布）：支撑有限。",
+    "链上：一周内有 13 800 枚比特币流出交易所（CryptoQuant，12 月 23 日），说明卖方减少。但近期买家平均成本约 61 400 $，目前亏损 20%：这会拖累反弹。",
+    "流动性与衍生品：稳定币 7 天减少 0.45%，降至 2774 亿 $（12 月 25 日），意味着新增资金减少。资金费率接近零；下一个大型期权到期日是 1 月 29 日。",
+    "宏观与日程：10 年期美债收益率为 5.03%，一周前为 4.98%；美联储会议纪要 30 日周三公布，1 月 1 日休市。12 月 24 日至 31 日期间，比特币在 13 年中有 10 年下跌。"
    ],
-   "changement": "价格回落至约 49 600 $；伊朗称周五有四艘油轮在霍尔木兹附近被击中，未获证实；预测不变。",
+   "changement": "周六价格重新跌破 49 000 $；1 月 2 日的预测由 49 000 $ 下调至 48 300 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 24 日约 49 000 $，比 126 080 $ 的历史高点（2025 年 10 月 6 日）低约 61%。只有 42.1% 的比特币处于盈利状态（Glassnode，12 月 23 日）。",
     "美联储 12 月 9 日加息至 4.00–4.25%（12 票对 0 票）。下次会议在 2027 年 1 月 26 日至 27 日：再次加息的概率约为 85%（CME，12 月 23 日），到 3 月累计加息两次的概率为 64%。会议纪要将于 12 月 30 日公布。",
