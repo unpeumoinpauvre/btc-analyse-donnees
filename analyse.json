@@ -1,18 +1,50 @@
 {
- "at": 1798269044,
+ "at": 1798283325,
  "direction": "neutre",
  "prix_estime": 48300,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 48 900 $ samedi matin, +4 % en 7 jours mais −19 % en 30 jours, après un plus haut à 50 900 $ vendredi. Le cours reste 13 % sous sa moyenne de 50 jours (56 100 $) ; volumes à 0,69 fois la normale.",
+  "Tendance : 49 400 $ samedi midi, +4,9 % en 7 jours mais environ −19 % en 30 jours, après un plus haut à 50 900 $ vendredi. Le cours reste 12 % sous sa moyenne de 50 jours (56 100 $) ; indice de peur à 15 sur 100.",
   "ETF et entreprises : +20,2 millions $ sur les 5 dernières séances, soit un flux presque nul malgré les 281,7 millions $ du 24. Reprise lundi 28. Strategy a acheté 1 500 bitcoins (annonce du 21) : soutien modeste.",
   "Chaîne : 13 800 bitcoins sortis des plateformes en une semaine (CryptoQuant, 23 décembre), signe de moins de vendeurs. Mais les acheteurs récents, entrés vers 61 400 $ en moyenne, perdent 20 % : frein aux rebonds.",
   "Liquidités et dérivés : les stablecoins reculent de 0,45 % en 7 jours, à 277,4 milliards $ (25 décembre), donc moins d'argent frais. Financement proche de zéro ; prochaine grosse échéance d'options le 29 janvier.",
   "Macro et calendrier : taux à 10 ans à 5,03 %, contre 4,98 % une semaine avant ; compte rendu de la Fed mercredi 30, marchés fermés le 1er janvier. Du 24 au 31 décembre, le Bitcoin a baissé 10 années sur 13."
  ],
- "analyse": "Le Bitcoin vaut environ 48 900 $ samedi matin, repassé sous 49 000 $ après son pic de Noël à 50 900 $. Pour la semaine à venir, des soutiens existent : les bitcoins quittent les plateformes et les ETF ont racheté jeudi. Mais sur cinq séances leur flux est presque nul, les stablecoins reculent, les taux restent élevés avant le compte rendu de la Fed mercredi, et la fin d'année est souvent faible. Le prix le plus probable le samedi 2 janvier est vers 48 300 $.",
- "changement": "Le cours repasse sous 49 000 $ samedi ; prévision abaissée de 49 000 $ à 48 300 $ pour le 2 janvier.",
+ "analyse": "Le Bitcoin vaut environ 49 400 $ samedi midi, après un creux vers 48 800 $ dans la nuit et un pic de Noël à 50 900 $. Pour la semaine à venir, des soutiens existent : les bitcoins quittent les plateformes et les ETF ont racheté jeudi. Mais sur cinq séances leur flux est presque nul, les stablecoins reculent, les taux restent élevés avant le compte rendu de la Fed mercredi, et la fin d'année est souvent faible. Le prix le plus probable le samedi 2 janvier est vers 48 300 $.",
+ "changement": "Le cours est remonté vers 49 400 $ samedi midi ; prévision inchangée à 48 300 $ pour le 2 janvier.",
  "sources": [
+  {
+   "t": "Bitcoin tombé à 48 826 $ sur Binance samedi à 5 h 08 de Paris (−1,31 % en une heure), 9,68 millions $ de paris à la hausse liquidés (EconoTimes, 26 décembre)",
+   "u": "https://econotimes.com/Bitcoin-BTC-Drops-1-31-as-Long-Liquidations-Reach-9-68-Million-1789864"
+  },
+  {
+   "t": "Marché crypto : 1 810 milliards $, −3,27 % ; liquidations de 202,3 millions $ en 24 heures, dont 108,7 millions $ de paris à la baisse (TokenPost, 26 décembre, 6 h 09 de Paris)",
+   "u": "https://www.tokenpost.com/news/investing/82454"
+  },
+  {
+   "t": "Bitcoin vers 49 300 $ samedi matin, un peu plus de 5 % de hausse en 7 jours ; indice de peur à 15 sur 100 ; Bourses et ETF fermés ce week-end (CryptoTicker, 26 décembre)",
+   "u": "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+  },
+  {
+   "t": "Coinbase confirme la faille de dépôt : fonds de l'entreprise pris, montant « faible » non chiffré, fonds des clients non touchés, faille corrigée (TokenPost, 26 décembre, 9 h 20 de Paris)",
+   "u": "https://www.tokenpost.com/news/technology/82469"
+  },
+  {
+   "t": "Minage : puissance de calcul passée sous 1 ZH/s, plus de 14 % sous son pic, données CryptoQuant (Bloomingbit, 26 décembre)",
+   "u": "https://en.bloomingbit.io/feed/news/127403"
+  },
+  {
+   "t": "Mineurs cotés : environ 99 100 bitcoins vendus par dix grands groupes en 2026, contre 30 600 en 2025 ; difficulté à 145,09 billions (The Cryptonomist, 26 décembre)",
+   "u": "https://en.cryptonomist.ch/2026/12/26/bitcoin-mining-profitability/"
+  },
+  {
+   "t": "Ormuz : l'Iran dit que quatre pétroliers ont explosé vendredi sur des mines et prévient que ses actions ne se limiteront pas au détroit (Xinhua, 26 décembre)",
+   "u": "https://english.news.cn/20261226/cdbc968530a1442ea79d54233237fdcf/c.html"
+  },
+  {
+   "t": "Semaine du 28 décembre : 183 milliards $ d'emprunts du Trésor lundi et mardi, compte rendu de la Fed mercredi 30 à 20 h de Paris, inscriptions au chômage jeudi, marchés fermés le 1er janvier ; 85 % de chances de hausse de la Fed le 27 janvier (Global-View, 26 décembre)",
+   "u": "https://global-view.com/gv-radar-new-year-fed-minutes/"
+  },
   {
    "t": "Bitcoin à 49 043 $ sur Binance samedi matin : −1,3 % en 24 heures, +4,26 % en 7 jours, −19,35 % en 30 jours ; volumes à 0,69 fois la moyenne ; moyennes de 50 et 200 jours à 55 744 $ et 68 204 $ (The Cryptonomist, 26 décembre, 7 h 05)",
    "u": "https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026/"
@@ -118,7 +150,7 @@
    "u": "https://www.kucoin.com/news/flash/strategy-buys-1-500-btc-for-6-83m-listed-firms-net-70-32m-in-bitcoin-purchases"
   }
  ],
- "recherches": 28,
+ "recherches": 12,
  "fond": {
   "at": 1798125065,
   "points": [
@@ -166,15 +198,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 48 900 $ on Saturday morning, back below 49 000 $ after its Christmas peak at 50 900 $. For the week ahead, there is some support: bitcoins are leaving exchanges and ETFs bought again on Thursday. But over five sessions their flow is almost zero, stablecoins are shrinking, rates remain high ahead of the Fed minutes on Wednesday, and the end of the year is often weak. The most likely price on Saturday, January 2 is around 48 300 $.",
+   "analyse": "Bitcoin is worth about 49 400 $ at midday Saturday, after a low near 48 800 $ overnight and a Christmas peak at 50 900 $. For the week ahead, there is some support: bitcoins are leaving exchanges and ETFs bought again on Thursday. But over five sessions their flow is almost zero, stablecoins are shrinking, rates remain high ahead of the Fed minutes on Wednesday, and the end of the year is often weak. The most likely price on Saturday, January 2 is around 48 300 $.",
    "raisons": [
-    "Trend: 48 900 $ on Saturday morning, +4% over 7 days but −19% over 30 days, after a high of 50 900 $ on Friday. The price is still 13% below its 50-day average (56 100 $); volumes at 0.69 times normal.",
+    "Trend: 49 400 $ at midday Saturday, +4.9% over 7 days but about −19% over 30 days, after a high of 50 900 $ on Friday. The price is still 12% below its 50-day average (56 100 $); fear index at 15 out of 100.",
     "ETFs and companies: +20.2 million $ over the last 5 sessions, an almost flat flow despite the 281.7 million $ of the 24th. Trading resumes Monday 28. Strategy bought 1,500 bitcoins (announced on the 21st): modest support.",
     "On-chain: 13,800 bitcoins left exchanges in one week (CryptoQuant, December 23), a sign of fewer sellers. But recent buyers, who came in around 61 400 $ on average, are down 20%: a brake on rebounds.",
     "Liquidity and derivatives: stablecoins fell 0.45% in 7 days, to 277.4 billion $ (December 25), meaning less fresh money. Funding is close to zero; the next big options expiry is on January 29.",
     "Macro and calendar: 10-year yield at 5.03%, versus 4.98% a week earlier; Fed minutes on Wednesday 30, markets closed on January 1. From December 24 to 31, Bitcoin has fallen in 10 years out of 13."
    ],
-   "changement": "The price is back below 49 000 $ on Saturday; forecast lowered from 49 000 $ to 48 300 $ for January 2.",
+   "changement": "The price is back up near 49 400 $ at midday Saturday; forecast unchanged at 48 300 $ for January 2.",
    "fond": [
     "Crash of 2–5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $, its lowest since January 2024. On 24 December, near 49 000 $, it is about 61% below its record of 126 080 $ (6 October 2025). Only 42.1% of bitcoins are in profit (Glassnode, 23 December).",
     "The Fed raised rates to 4.00–4.25% on 9 December (12–0 vote). Next meeting on 26–27 January 2027: about an 85% chance of another hike (CME, 23 December) and a 64% chance of two hikes by March. Minutes are published on 30 December.",
@@ -187,15 +219,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 48 900 $ el sábado por la mañana, de nuevo por debajo de 49 000 $ tras su pico de Navidad en 50 900 $. Para la semana que viene hay apoyos: los bitcoins salen de las plataformas y los ETF volvieron a comprar el jueves. Pero en cinco sesiones su flujo es casi nulo, las stablecoins retroceden, los tipos siguen altos antes de las actas de la Fed del miércoles, y el fin de año suele ser débil. El precio más probable el sábado 2 de enero ronda los 48 300 $.",
+   "analyse": "El Bitcoin vale unos 49 400 $ el sábado a mediodía, tras un mínimo cerca de 48 800 $ durante la noche y un pico de Navidad en 50 900 $. Para la semana que viene hay apoyos: los bitcoins salen de las plataformas y los ETF volvieron a comprar el jueves. Pero en cinco sesiones su flujo es casi nulo, las stablecoins retroceden, los tipos siguen altos antes de las actas de la Fed del miércoles, y el fin de año suele ser débil. El precio más probable el sábado 2 de enero ronda los 48 300 $.",
    "raisons": [
-    "Tendencia: 48 900 $ el sábado por la mañana, +4 % en 7 días pero −19 % en 30 días, tras un máximo de 50 900 $ el viernes. El precio sigue un 13 % por debajo de su media de 50 días (56 100 $); volumen a 0,69 veces lo normal.",
+    "Tendencia: 49 400 $ el sábado a mediodía, +4,9 % en 7 días pero cerca de −19 % en 30 días, tras un máximo de 50 900 $ el viernes. El precio sigue un 12 % por debajo de su media de 50 días (56 100 $); índice de miedo en 15 sobre 100.",
     "ETF y empresas: +20,2 millones $ en las 5 últimas sesiones, un flujo casi nulo pese a los 281,7 millones $ del día 24. Reapertura el lunes 28. Strategy compró 1 500 bitcoins (anuncio del 21): apoyo modesto.",
     "Cadena: 13 800 bitcoins salieron de las plataformas en una semana (CryptoQuant, 23 de diciembre), señal de menos vendedores. Pero los compradores recientes, que entraron hacia 61 400 $ de media, pierden un 20 %: freno a los rebotes.",
     "Liquidez y derivados: las stablecoins bajan un 0,45 % en 7 días, a 277,4 mil millones $ (25 de diciembre), es decir, menos dinero nuevo. Financiación cercana a cero; próximo gran vencimiento de opciones el 29 de enero.",
     "Macro y calendario: tipo a 10 años en el 5,03 %, frente al 4,98 % una semana antes; actas de la Fed el miércoles 30, mercados cerrados el 1 de enero. Del 24 al 31 de diciembre, el Bitcoin ha bajado 10 años de 13."
    ],
-   "changement": "El precio vuelve a caer bajo 49 000 $ el sábado; previsión rebajada de 49 000 $ a 48 300 $ para el 2 de enero.",
+   "changement": "El precio ha vuelto a subir hacia 49 400 $ el sábado a mediodía; previsión sin cambios en 48 300 $ para el 2 de enero.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $, su mínimo desde enero de 2024. El 24 de diciembre, cerca de 49 000 $, está un 61 % por debajo de su récord de 126 080 $ (6 de octubre de 2025). Solo el 42,1 % de los bitcoins está en ganancias (Glassnode, 23 de diciembre).",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre (12 votos contra 0). Próxima reunión el 26 y 27 de enero de 2027: cerca de un 85 % de probabilidad de otra subida (CME, 23 de diciembre) y un 64 % de dos subidas hasta marzo. Las actas se publican el 30 de diciembre.",
@@ -208,15 +240,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 48 900 $ na manhã de sábado, de volta abaixo de 49 000 $ depois do pico de Natal em 50 900 $. Para a semana que vem, há apoios: os bitcoins estão saindo das corretoras e os ETFs voltaram a comprar na quinta-feira. Mas em cinco pregões o fluxo deles é quase nulo, as stablecoins recuam, os juros seguem altos antes da ata do Fed na quarta-feira, e o fim de ano costuma ser fraco. O preço mais provável no sábado, 2 de janeiro, fica perto de 48 300 $.",
+   "analyse": "O Bitcoin vale cerca de 49 400 $ ao meio-dia de sábado, depois de uma mínima perto de 48 800 $ durante a noite e de um pico de Natal em 50 900 $. Para a semana que vem, há apoios: os bitcoins estão saindo das corretoras e os ETFs voltaram a comprar na quinta-feira. Mas em cinco pregões o fluxo deles é quase nulo, as stablecoins recuam, os juros seguem altos antes da ata do Fed na quarta-feira, e o fim de ano costuma ser fraco. O preço mais provável no sábado, 2 de janeiro, fica perto de 48 300 $.",
    "raisons": [
-    "Tendência: 48 900 $ na manhã de sábado, +4 % em 7 dias, mas −19 % em 30 dias, depois de uma máxima de 50 900 $ na sexta-feira. O preço segue 13 % abaixo da média de 50 dias (56 100 $); volume a 0,69 vez o normal.",
+    "Tendência: 49 400 $ ao meio-dia de sábado, +4,9 % em 7 dias, mas cerca de −19 % em 30 dias, depois de uma máxima de 50 900 $ na sexta-feira. O preço segue 12 % abaixo da média de 50 dias (56 100 $); índice de medo em 15 de 100.",
     "ETFs e empresas: +20,2 milhões $ nos 5 últimos pregões, um fluxo quase nulo apesar dos 281,7 milhões $ do dia 24. Retomada na segunda-feira, 28. A Strategy comprou 1 500 bitcoins (anúncio do dia 21): apoio modesto.",
     "Rede: 13 800 bitcoins saíram das corretoras em uma semana (CryptoQuant, 23 de dezembro), sinal de menos vendedores. Mas os compradores recentes, que entraram perto de 61 400 $ em média, perdem 20 %: freio para as altas.",
     "Liquidez e derivativos: as stablecoins recuam 0,45 % em 7 dias, para 277,4 bilhões $ (25 de dezembro), ou seja, menos dinheiro novo. Financiamento perto de zero; próximo grande vencimento de opções em 29 de janeiro.",
     "Macro e calendário: juro de 10 anos em 5,03 %, contra 4,98 % uma semana antes; ata do Fed na quarta-feira, 30, mercados fechados em 1º de janeiro. De 24 a 31 de dezembro, o Bitcoin caiu em 10 anos de 13."
    ],
-   "changement": "O preço volta a ficar abaixo de 49 000 $ no sábado; previsão reduzida de 49 000 $ para 48 300 $ para 2 de janeiro.",
+   "changement": "O preço voltou a subir para perto de 49 400 $ ao meio-dia de sábado; previsão mantida em 48 300 $ para 2 de janeiro.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $, o menor nível desde janeiro de 2024. Em 24 de dezembro, perto de 49 000 $, está cerca de 61 % abaixo do recorde de 126 080 $ (6 de outubro de 2025). Apenas 42,1 % dos bitcoins estão no lucro (Glassnode, 23 de dezembro).",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro (12 votos a 0). Próxima reunião em 26 e 27 de janeiro de 2027: cerca de 85 % de chance de nova alta (CME, 23 de dezembro) e 64 % de chance de duas altas até março. A ata sai em 30 de dezembro.",
@@ -229,15 +261,15 @@
    ]
   },
   "zh": {
-   "analyse": "周六上午比特币约为 48 900 $，在圣诞节冲高至 50 900 $ 后重新跌回 49 000 $ 下方。未来一周仍有支撑：比特币持续流出交易所，ETF 周四恢复买入。但近五个交易日 ETF 资金流几乎为零，稳定币规模下降，在周三美联储会议纪要公布前利率仍处高位，而且年末行情往往偏弱。1 月 2 日（周六）最可能的价格在 48 300 $ 附近。",
+   "analyse": "周六中午比特币约为 49 400 $，此前夜间一度跌至 48 800 $ 附近，圣诞节曾冲高至 50 900 $。未来一周仍有支撑：比特币持续流出交易所，ETF 周四恢复买入。但近五个交易日 ETF 资金流几乎为零，稳定币规模下降，在周三美联储会议纪要公布前利率仍处高位，而且年末行情往往偏弱。1 月 2 日（周六）最可能的价格在 48 300 $ 附近。",
    "raisons": [
-    "趋势：周六上午 48 900 $，7 天上涨 4%，但 30 天下跌 19%，周五曾触及 50 900 $ 的高点。价格仍比 50 日均线（56 100 $）低 13%；成交量为正常水平的 0.69 倍。",
+    "趋势：周六中午 49 400 $，7 天上涨 4.9%，但 30 天下跌约 19%，周五曾触及 50 900 $ 的高点。价格仍比 50 日均线（56 100 $）低 12%；恐惧指数为 15（满分 100）。",
     "ETF 与企业：最近 5 个交易日合计 +2020 万 $，尽管 24 日流入 2.817 亿 $，整体资金流几乎为零。28 日周一恢复交易。Strategy 买入 1 500 枚比特币（21 日公布）：支撑有限。",
     "链上：一周内有 13 800 枚比特币流出交易所（CryptoQuant，12 月 23 日），说明卖方减少。但近期买家平均成本约 61 400 $，目前亏损 20%：这会拖累反弹。",
     "流动性与衍生品：稳定币 7 天减少 0.45%，降至 2774 亿 $（12 月 25 日），意味着新增资金减少。资金费率接近零；下一个大型期权到期日是 1 月 29 日。",
     "宏观与日程：10 年期美债收益率为 5.03%，一周前为 4.98%；美联储会议纪要 30 日周三公布，1 月 1 日休市。12 月 24 日至 31 日期间，比特币在 13 年中有 10 年下跌。"
    ],
-   "changement": "周六价格重新跌破 49 000 $；1 月 2 日的预测由 49 000 $ 下调至 48 300 $。",
+   "changement": "周六中午价格回升至 49 400 $ 附近；1 月 2 日的预测维持在 48 300 $ 不变。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $，为 2024 年 1 月以来最低。12 月 24 日约 49 000 $，比 126 080 $ 的历史高点（2025 年 10 月 6 日）低约 61%。只有 42.1% 的比特币处于盈利状态（Glassnode，12 月 23 日）。",
     "美联储 12 月 9 日加息至 4.00–4.25%（12 票对 0 票）。下次会议在 2027 年 1 月 26 日至 27 日：再次加息的概率约为 85%（CME，12 月 23 日），到 3 月累计加息两次的概率为 64%。会议纪要将于 12 月 30 日公布。",
