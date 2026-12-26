@@ -1,18 +1,42 @@
 {
- "at": 1798312115,
+ "at": 1798326516,
  "direction": "neutre",
  "prix_estime": 48300,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 49 400 $ samedi soir, +5,0 % en 7 jours mais environ −19 % en 30 jours, après un plus haut à 50 900 $ vendredi. Le cours reste 12 % sous sa moyenne de 50 jours (56 100 $) ; indice de peur à 15 sur 100.",
+  "Tendance : 49 300 $ dans la nuit de samedi à dimanche, +4,7 % en 7 jours mais environ −19 % en 30 jours, après un plus haut à 50 900 $ vendredi. Le cours reste 12 % sous sa moyenne de 50 jours (56 100 $) ; indice de peur à 15 sur 100.",
   "ETF et entreprises : +20,2 millions $ sur les 5 dernières séances, soit un flux presque nul malgré les 281,7 millions $ du 24. Reprise lundi 28. Strategy a acheté 1 500 bitcoins (annonce du 21) : soutien modeste.",
   "Chaîne : 13 800 bitcoins sortis des plateformes en une semaine (CryptoQuant, 23 décembre), signe de moins de vendeurs. Mais les acheteurs récents, entrés vers 61 400 $ en moyenne, perdent 20 % : frein aux rebonds.",
   "Liquidités et dérivés : les stablecoins reculent de 0,45 % en 7 jours, à 277,4 milliards $ (25 décembre), donc moins d'argent frais. Financement proche de zéro ; prochaine grosse échéance d'options le 29 janvier.",
   "Macro et calendrier : taux à 10 ans à 5,03 %, contre 4,98 % une semaine avant ; compte rendu de la Fed mercredi 30, marchés fermés le 1er janvier. Du 24 au 31 décembre, le Bitcoin a baissé 10 années sur 13."
  ],
- "analyse": "Le Bitcoin vaut environ 49 400 $ samedi soir, presque inchangé depuis l'après-midi. Pour la semaine à venir, des soutiens existent : les bitcoins quittent les plateformes et les ETF ont racheté jeudi. Mais sur cinq séances leur flux est presque nul, les stablecoins reculent, les taux restent élevés avant le compte rendu de la Fed mercredi, et la fin d'année est souvent faible. Le prix le plus probable le samedi 2 janvier est vers 48 300 $.",
+ "analyse": "Le Bitcoin vaut environ 49 300 $ dans la nuit de samedi à dimanche, dans un marché de week-end très calme. Pour la semaine à venir, des soutiens existent : les bitcoins quittent les plateformes et les ETF ont racheté jeudi. Mais sur cinq séances leur flux est presque nul, les stablecoins reculent, les taux restent élevés avant le compte rendu de la Fed mercredi, et la fin d'année est souvent faible. Le prix le plus probable le samedi 2 janvier est vers 48 300 $.",
  "changement": "Rien de nouveau depuis la dernière analyse.",
  "sources": [
+  {
+   "t": "Bitcoin à 49 362 $ samedi soir, −1,0 % sur la journée, +5,3 % en 7 jours ; ETF : +281,7 millions $ le 24, +7,6 millions $ sur la semaine (Motley Fool via Yahoo Finance, 26 décembre)",
+   "u": "https://finance.yahoo.com/markets/crypto/articles/crypto-market-today-dec-26-221603448.html"
+  },
+  {
+   "t": "Clôture de Noël à 49 907 $ sur Binance, 16e de suite sous 50 000 $ ; samedi, achats au marché en baisse de 48 % par rapport à vendredi (Startup Fortune, 26 décembre)",
+   "u": "https://startupfortune.com/bitcoin-missed-a-50000-close-by-93-and-buyers-thinned-out-the-next-day/"
+  },
+  {
+   "t": "Fin d'année sur 11 ans : gain moyen de 6,4 % mais médian de 0,2 %, hausse 6 fois sur 11 ; liquidité proche du prix en baisse de 29 %, données Kaiko (CoinDesk, 26 décembre)",
+   "u": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+  },
+  {
+   "t": "ETF Bitcoin : −7,45 milliards $ en 2026 au 24 décembre, dont −1,70 milliard $ en décembre, données Farside (Cryptonews, 26 décembre)",
+   "u": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026"
+  },
+  {
+   "t": "Bitcoin à 49 596 $ samedi à 19 h 10 de Paris, −43,4 % depuis le 1er janvier 2026 (FinanceFeeds, 26 décembre)",
+   "u": "https://financefeeds.com/crypto-market-2026-scoreboard-bitcoin-down-43-ether-47-xrp-56-with-five-days-left"
+  },
+  {
+   "t": "Bitcoin à 49 193 $ samedi à 13 h 22 de Paris ; volume de 20,22 milliards $, −44 % ; indice de peur à 15 sur 100 (TokenPost, 26 décembre)",
+   "u": "https://www.tokenpost.com/news/investing/82498"
+  },
   {
    "t": "Bitcoin à 49 267 $ sur Coinbase samedi vers 14 h de Paris : −1,0 % en 24 heures (entre 48 620 $ et 50 240 $), +4,7 % en 7 jours, environ −17 % en décembre ; indice de peur à 15 sur 100 (BBN Times, 26 décembre)",
    "u": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-slips-back-to-49-000-as-extreme-fear-outlasts-the-christmas-rally"
@@ -226,11 +250,6 @@
  },
  "etf": [
   {
-   "date": "2026-12-17",
-   "flux_musd": -89.4,
-   "source": "https://www.kucoin.com/news/flash/us-bitcoin-spot-etfs-see-89-4m-net-outflow-ethereum-etfs-see-49-2m-net-inflow-on-dec-17"
-  },
-  {
    "date": "2026-12-18",
    "flux_musd": 12.6,
    "source": "https://www.kucoin.com/news/flash/us-spot-bitcoin-etf-sees-12-6m-net-inflow-ethereum-etf-gains-43m"
@@ -258,9 +277,9 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 49 400 $ on Saturday evening, almost unchanged since the afternoon. For the week ahead, there is some support: bitcoins are leaving exchanges and ETFs bought again on Thursday. But over five sessions their flow is almost zero, stablecoins are shrinking, rates remain high ahead of the Fed minutes on Wednesday, and the end of the year is often weak. The most likely price on Saturday, January 2 is around 48 300 $.",
+   "analyse": "Bitcoin is worth about 49 300 $ overnight from Saturday to Sunday, in a very quiet weekend market. For the week ahead, there is some support: bitcoins are leaving exchanges and ETFs bought again on Thursday. But over five sessions their flow is almost zero, stablecoins are shrinking, rates remain high ahead of the Fed minutes on Wednesday, and the end of the year is often weak. The most likely price on Saturday, January 2 is around 48 300 $.",
    "raisons": [
-    "Trend: 49 400 $ on Saturday evening, +5.0% over 7 days but about −19% over 30 days, after a high of 50 900 $ on Friday. The price is still 12% below its 50-day average (56 100 $); fear index at 15 out of 100.",
+    "Trend: 49 300 $ overnight from Saturday to Sunday, +4.7% over 7 days but about −19% over 30 days, after a high of 50 900 $ on Friday. The price is still 12% below its 50-day average (56 100 $); fear index at 15 out of 100.",
     "ETFs and companies: +20.2 million $ over the last 5 sessions, an almost flat flow despite the 281.7 million $ of the 24th. Trading resumes Monday 28. Strategy bought 1,500 bitcoins (announced on the 21st): modest support.",
     "On-chain: 13,800 bitcoins left exchanges in one week (CryptoQuant, December 23), a sign of fewer sellers. But recent buyers, who came in around 61 400 $ on average, are down 20%: a brake on rebounds.",
     "Liquidity and derivatives: stablecoins fell 0.45% in 7 days, to 277.4 billion $ (December 25), meaning less fresh money. Funding is close to zero; the next big options expiry is on January 29.",
@@ -279,9 +298,9 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 49 400 $ el sábado por la noche, casi sin cambios desde la tarde. Para la semana que viene hay apoyos: los bitcoins salen de las plataformas y los ETF volvieron a comprar el jueves. Pero en cinco sesiones su flujo es casi nulo, las stablecoins retroceden, los tipos siguen altos antes de las actas de la Fed del miércoles, y el fin de año suele ser débil. El precio más probable el sábado 2 de enero ronda los 48 300 $.",
+   "analyse": "El Bitcoin vale unos 49 300 $ en la noche del sábado al domingo, en un mercado de fin de semana muy tranquilo. Para la semana que viene hay apoyos: los bitcoins salen de las plataformas y los ETF volvieron a comprar el jueves. Pero en cinco sesiones su flujo es casi nulo, las stablecoins retroceden, los tipos siguen altos antes de las actas de la Fed del miércoles, y el fin de año suele ser débil. El precio más probable el sábado 2 de enero ronda los 48 300 $.",
    "raisons": [
-    "Tendencia: 49 400 $ el sábado por la noche, +5,0 % en 7 días pero cerca de −19 % en 30 días, tras un máximo de 50 900 $ el viernes. El precio sigue un 12 % por debajo de su media de 50 días (56 100 $); índice de miedo en 15 sobre 100.",
+    "Tendencia: 49 300 $ en la noche del sábado al domingo, +4,7 % en 7 días pero cerca de −19 % en 30 días, tras un máximo de 50 900 $ el viernes. El precio sigue un 12 % por debajo de su media de 50 días (56 100 $); índice de miedo en 15 sobre 100.",
     "ETF y empresas: +20,2 millones $ en las 5 últimas sesiones, un flujo casi nulo pese a los 281,7 millones $ del día 24. Reapertura el lunes 28. Strategy compró 1 500 bitcoins (anuncio del 21): apoyo modesto.",
     "Cadena: 13 800 bitcoins salieron de las plataformas en una semana (CryptoQuant, 23 de diciembre), señal de menos vendedores. Pero los compradores recientes, que entraron hacia 61 400 $ de media, pierden un 20 %: freno a los rebotes.",
     "Liquidez y derivados: las stablecoins bajan un 0,45 % en 7 días, a 277,4 mil millones $ (25 de diciembre), es decir, menos dinero nuevo. Financiación cercana a cero; próximo gran vencimiento de opciones el 29 de enero.",
@@ -300,9 +319,9 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 49 400 $ na noite de sábado, quase sem mudança desde a tarde. Para a semana que vem, há apoios: os bitcoins estão saindo das corretoras e os ETFs voltaram a comprar na quinta-feira. Mas em cinco pregões o fluxo deles é quase nulo, as stablecoins recuam, os juros seguem altos antes da ata do Fed na quarta-feira, e o fim de ano costuma ser fraco. O preço mais provável no sábado, 2 de janeiro, fica perto de 48 300 $.",
+   "analyse": "O Bitcoin vale cerca de 49 300 $ na madrugada de sábado para domingo, em um mercado de fim de semana muito calmo. Para a semana que vem, há apoios: os bitcoins estão saindo das corretoras e os ETFs voltaram a comprar na quinta-feira. Mas em cinco pregões o fluxo deles é quase nulo, as stablecoins recuam, os juros seguem altos antes da ata do Fed na quarta-feira, e o fim de ano costuma ser fraco. O preço mais provável no sábado, 2 de janeiro, fica perto de 48 300 $.",
    "raisons": [
-    "Tendência: 49 400 $ na noite de sábado, +5,0 % em 7 dias, mas cerca de −19 % em 30 dias, depois de uma máxima de 50 900 $ na sexta-feira. O preço segue 12 % abaixo da média de 50 dias (56 100 $); índice de medo em 15 de 100.",
+    "Tendência: 49 300 $ na madrugada de sábado para domingo, +4,7 % em 7 dias, mas cerca de −19 % em 30 dias, depois de uma máxima de 50 900 $ na sexta-feira. O preço segue 12 % abaixo da média de 50 dias (56 100 $); índice de medo em 15 de 100.",
     "ETFs e empresas: +20,2 milhões $ nos 5 últimos pregões, um fluxo quase nulo apesar dos 281,7 milhões $ do dia 24. Retomada na segunda-feira, 28. A Strategy comprou 1 500 bitcoins (anúncio do dia 21): apoio modesto.",
     "Rede: 13 800 bitcoins saíram das corretoras em uma semana (CryptoQuant, 23 de dezembro), sinal de menos vendedores. Mas os compradores recentes, que entraram perto de 61 400 $ em média, perdem 20 %: freio para as altas.",
     "Liquidez e derivativos: as stablecoins recuam 0,45 % em 7 dias, para 277,4 bilhões $ (25 de dezembro), ou seja, menos dinheiro novo. Financiamento perto de zero; próximo grande vencimento de opções em 29 de janeiro.",
@@ -321,9 +340,9 @@
    ]
   },
   "zh": {
-   "analyse": "周六晚间比特币约为 49 400 $，与下午相比几乎没有变化。未来一周仍有支撑：比特币持续流出交易所，ETF 周四恢复买入。但近五个交易日 ETF 资金流几乎为零，稳定币规模下降，在周三美联储会议纪要公布前利率仍处高位，而且年末行情往往偏弱。1 月 2 日（周六）最可能的价格在 48 300 $ 附近。",
+   "analyse": "周六至周日夜间比特币约为 49 300 $，周末市场十分清淡。未来一周仍有支撑：比特币持续流出交易所，ETF 周四恢复买入。但近五个交易日 ETF 资金流几乎为零，稳定币规模下降，在周三美联储会议纪要公布前利率仍处高位，而且年末行情往往偏弱。1 月 2 日（周六）最可能的价格在 48 300 $ 附近。",
    "raisons": [
-    "趋势：周六晚间 49 400 $，7 天上涨 5.0%，但 30 天下跌约 19%，周五曾触及 50 900 $ 的高点。价格仍比 50 日均线（56 100 $）低 12%；恐惧指数为 15（满分 100）。",
+    "趋势：周六至周日夜间 49 300 $，7 天上涨 4.7%，但 30 天下跌约 19%，周五曾触及 50 900 $ 的高点。价格仍比 50 日均线（56 100 $）低 12%；恐惧指数为 15（满分 100）。",
     "ETF 与企业：最近 5 个交易日合计 +2020 万 $，尽管 24 日流入 2.817 亿 $，整体资金流几乎为零。28 日周一恢复交易。Strategy 买入 1 500 枚比特币（21 日公布）：支撑有限。",
     "链上：一周内有 13 800 枚比特币流出交易所（CryptoQuant，12 月 23 日），说明卖方减少。但近期买家平均成本约 61 400 $，目前亏损 20%：这会拖累反弹。",
     "流动性与衍生品：稳定币 7 天减少 0.45%，降至 2774 亿 $（12 月 25 日），意味着新增资金减少。资金费率接近零；下一个大型期权到期日是 1 月 29 日。",
