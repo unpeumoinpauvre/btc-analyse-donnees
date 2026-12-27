@@ -1,5 +1,5 @@
 {
- "at": 1798412917,
+ "at": 1798412929,
  "direction": "baissier",
  "prix_estime": 48400,
  "confiance": "faible",
@@ -8,9 +8,9 @@
   "ETF et entreprises : +20,2 millions $ sur les 5 dernières séances, flux presque nul malgré 281,7 millions $ le 24. Paris à la baisse record sur l'ETF IBIT au 15 décembre. Strategy a acheté 1 500 bitcoins (annonce du 21).",
   "Chaîne : les ventes à perte ont fondu de 95 % en 20 jours (Glassnode, 25 décembre), 13 800 bitcoins ont quitté les plateformes en une semaine et la difficulté de minage a baissé de 5,94 % dimanche. Cela limite la baisse.",
   "Dérivés, liquidités : financement près de zéro, options du 1er janvier penchant à la baisse (« max pain » à 47 000 $), gros ordres de vente entre 49 250 et 49 750 $ ; stablecoins −0,45 % en 7 jours. Rebond fragile.",
-  "Macro et calendrier : taux à 10 ans à 5,03 %, 86 % de chances de hausse de la Fed en janvier, Brent à 90,80 $ et quatre pétroliers touchés près d'Ormuz selon l'Iran dimanche. Compte rendu de la Fed mercredi, marchés fermés le 1er."
+  "Macro et calendrier : taux à 10 ans à 5,03 %, 86 % de chances de hausse de la Fed en janvier, Brent à 90,80 $, quatre pétroliers touchés près d'Ormuz selon l'Iran. Compte rendu de la Fed mercredi, marchés fermés le 1er."
  ],
- "analyse": "Le Bitcoin vaut environ 49 400 $ dans la nuit de dimanche à lundi, revenu sous 50 000 $ dans un marché de fêtes calme. Pour la semaine à venir, la pression des vendeurs faiblit : les ventes à perte ont fondu et les bitcoins quittent les plateformes. Mais le cours bute sous 50 800 $, le financement est proche de zéro, les stablecoins reculent et les taux restent élevés avant le compte rendu de la Fed mercredi. Le prix le plus probable le dimanche 3 janvier est vers 48 400 $.",
+ "analyse": "Le Bitcoin vaut environ 49 400 $ dans la nuit de dimanche à lundi, revenu sous 50 000 $ dans un marché de fêtes calme. Cette semaine, la pression des vendeurs faiblit : les ventes à perte ont fondu et les bitcoins quittent les plateformes. Mais le cours bute sous 50 800 $, le financement est proche de zéro, les stablecoins reculent et les taux restent élevés avant le compte rendu de la Fed mercredi. Le prix le plus probable le dimanche 3 janvier est vers 48 400 $.",
  "changement": "Cours revenu vers 49 400 $ dimanche soir ; l'Iran annonce quatre pétroliers touchés près d'Ormuz ; prévision inchangée.",
  "sources": [
   {
@@ -229,7 +229,7 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 49 400 $ in the night from Sunday to Monday, back below 50 000 $ in a quiet holiday market. For the week ahead, selling pressure is easing: loss-making sales have shrunk and bitcoins are leaving exchanges. But the price is stalling below 50 800 $, funding is close to zero, stablecoins are declining and interest rates remain high ahead of the Fed minutes on Wednesday. The most likely price on Sunday 3 January is around 48 400 $.",
+   "analyse": "Bitcoin is worth about 49 400 $ in the night from Sunday to Monday, back below 50 000 $ in a quiet holiday market. This week, selling pressure is easing: loss-making sales have shrunk and bitcoins are leaving exchanges. But the price is stalling below 50 800 $, funding is close to zero, stablecoins are declining and interest rates remain high ahead of the Fed minutes on Wednesday. The most likely price on Sunday 3 January is around 48 400 $.",
    "raisons": [
     "Trend: 49 400 $ in the night from Sunday to Monday, about +6% over 7 days. The price has slipped back below 50 000 $ and remains 11% below its 50-day average (55 600 $): the rebound has not broken the month's decline.",
     "ETFs and companies: +20.2 million $ over the last 5 sessions, an almost flat flow despite 281.7 million $ on the 24th. Record bets against the IBIT ETF as of 15 December. Strategy bought 1 500 bitcoins (announced on the 21st).",
@@ -250,7 +250,7 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 49 400 $ en la noche del domingo al lunes, de nuevo por debajo de 50 000 $ en un mercado festivo tranquilo. Para la semana que viene, la presión de los vendedores se debilita: las ventas con pérdidas se han reducido y los bitcoins salen de las plataformas. Pero el precio choca por debajo de 50 800 $, la financiación está cerca de cero, las stablecoins retroceden y los tipos siguen altos antes de las actas de la Fed del miércoles. El precio más probable el domingo 3 de enero ronda los 48 400 $.",
+   "analyse": "El Bitcoin vale unos 49 400 $ en la noche del domingo al lunes, de nuevo por debajo de 50 000 $ en un mercado festivo tranquilo. Esta semana, la presión de los vendedores se debilita: las ventas con pérdidas se han reducido y los bitcoins salen de las plataformas. Pero el precio choca por debajo de 50 800 $, la financiación está cerca de cero, las stablecoins retroceden y los tipos siguen altos antes de las actas de la Fed del miércoles. El precio más probable el domingo 3 de enero ronda los 48 400 $.",
    "raisons": [
     "Tendencia: 49 400 $ en la noche del domingo al lunes, cerca de +6 % en 7 días. El precio ha vuelto a caer por debajo de 50 000 $ y sigue un 11 % por debajo de su media de 50 días (55 600 $): el rebote no ha roto la caída del mes.",
     "ETF y empresas: +20,2 millones $ en las últimas 5 sesiones, un flujo casi nulo pese a los 281,7 millones $ del día 24. Apuestas bajistas récord sobre el ETF IBIT al 15 de diciembre. Strategy compró 1 500 bitcoins (anuncio del 21).",
@@ -271,7 +271,7 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 49 400 $ na madrugada de domingo para segunda, de volta abaixo de 50 000 $ em um mercado de fim de ano calmo. Para a semana que vem, a pressão dos vendedores diminui: as vendas com prejuízo encolheram e os bitcoins estão saindo das corretoras. Mas o preço esbarra abaixo de 50 800 $, o financiamento está perto de zero, as stablecoins recuam e os juros seguem altos antes da ata do Fed na quarta-feira. O preço mais provável no domingo, 3 de janeiro, fica em torno de 48 400 $.",
+   "analyse": "O Bitcoin vale cerca de 49 400 $ na madrugada de domingo para segunda, de volta abaixo de 50 000 $ em um mercado de fim de ano calmo. Nesta semana, a pressão dos vendedores diminui: as vendas com prejuízo encolheram e os bitcoins estão saindo das corretoras. Mas o preço esbarra abaixo de 50 800 $, o financiamento está perto de zero, as stablecoins recuam e os juros seguem altos antes da ata do Fed na quarta-feira. O preço mais provável no domingo, 3 de janeiro, fica em torno de 48 400 $.",
    "raisons": [
     "Tendência: 49 400 $ na madrugada de domingo para segunda, cerca de +6 % em 7 dias. O preço voltou a ficar abaixo de 50 000 $ e segue 11 % abaixo da média de 50 dias (55 600 $): a recuperação não quebrou a queda do mês.",
     "ETFs e empresas: +20,2 milhões $ nos últimos 5 pregões, fluxo quase nulo apesar dos 281,7 milhões $ do dia 24. Apostas na queda recordes no ETF IBIT em 15 de dezembro. A Strategy comprou 1 500 bitcoins (anúncio do dia 21).",
@@ -292,7 +292,7 @@
    ]
   },
   "zh": {
-   "analyse": "周日深夜至周一凌晨，比特币约为 49 400 $，在清淡的假期市场中重新跌破 50 000 $。未来一周，卖方压力正在减弱：亏损抛售大幅减少，比特币持续流出交易平台。但价格在 50 800 $ 下方受阻，资金费率接近零，稳定币在减少，而且在周三美联储会议纪要公布之前，利率仍处高位。1 月 3 日周日最可能的价格在 48 400 $ 左右。",
+   "analyse": "周日深夜至周一凌晨，比特币约为 49 400 $，在清淡的假期市场中重新跌破 50 000 $。本周，卖方压力正在减弱：亏损抛售大幅减少，比特币持续流出交易平台。但价格在 50 800 $ 下方受阻，资金费率接近零，稳定币在减少，而且在周三美联储会议纪要公布之前，利率仍处高位。1 月 3 日周日最可能的价格在 48 400 $ 左右。",
    "raisons": [
     "趋势：周日深夜至周一凌晨为 49 400 $，7 天上涨约 6%。价格重新跌破 50 000 $，仍比 50 日均线（55 600 $）低 11%：反弹并未扭转本月的跌势。",
     "ETF 与企业：最近 5 个交易日净流入 20.2 百万 $，尽管 24 日流入 281.7 百万 $，整体几乎为零。截至 12 月 15 日，做空 IBIT ETF 的头寸创纪录。Strategy 买入 1 500 枚比特币（21 日公布）。",
