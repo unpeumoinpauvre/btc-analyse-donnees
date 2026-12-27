@@ -1,5 +1,5 @@
 {
- "at": 1798384161,
+ "at": 1798384172,
  "direction": "baissier",
  "prix_estime": 48400,
  "confiance": "faible",
@@ -11,7 +11,7 @@
   "Macro et calendrier : taux à 10 ans à 5,03 %, dollar vers 106, 86 % de chances de hausse de la Fed en janvier. 183 milliards $ d'emprunts du Trésor lundi et mardi, compte rendu de la Fed mercredi, marchés fermés le 1er."
  ],
  "analyse": "Le Bitcoin vaut environ 49 800 $ dimanche après-midi, dans un marché de fêtes très calme. Pour la semaine à venir, la pression des vendeurs faiblit : les ventes à perte ont fondu et les bitcoins quittent les plateformes. Mais le rebond bute toujours sous 51 000 $, le financement est retombé près de zéro, les stablecoins reculent et les taux restent élevés avant le compte rendu de la Fed mercredi. Le prix le plus probable le dimanche 3 janvier est vers 48 400 $.",
- "changement": "Cours stable vers 49 800 $ ; financement retombé près de zéro et options du 1er janvier tournées vers la baisse ; prévision inchangée à 48 400 $.",
+ "changement": "Cours stable vers 49 800 $ ; financement retombé près de zéro, options du 1er janvier orientées à la baisse ; prévision inchangée.",
  "sources": [
   {
    "t": "Bitcoin à 49 799 $ dimanche à 14 h 06 de Paris, +1,03 % en 24 heures ; marché crypto à 1 810 milliards $ ; 51,5 millions $ de liquidations en 24 heures, dont 30,1 millions $ de paris à la baisse (TokenPost, 27 décembre)",
@@ -193,7 +193,7 @@
     "Derivatives and liquidity: funding fell back to near zero on Sunday, 1 January options are dominated by bets on a fall (1.33 to 1, “max pain” at 47 000 $); stablecoins −0.45% over 7 days. A fragile rebound.",
     "Macro and calendar: 10-year yield at 5.03%, dollar near 106, 86% chance of a Fed hike in January. 183 billion $ of Treasury borrowing on Monday and Tuesday, Fed minutes on Wednesday, markets closed on the 1st."
    ],
-   "changement": "Price steady near 49 800 $; funding back to near zero and 1 January options tilted to the downside; forecast unchanged at 48 400 $.",
+   "changement": "Price steady near 49 800 $; funding back to near zero, 1 January options tilted to the downside; forecast unchanged.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 26th, near 49 400 $, it is 44% below its end-2025 close (87 500 $) and about 61% below its October 2025 record. The fear index stands at 15 out of 100.",
     "The Fed raised rates to 4.00–4.25% on December 9. Next meeting on January 26–27, 2027: about 85% odds of a hike (CME, December 23). Most big banks expect hikes in January and March. Minutes due on December 30.",
@@ -214,7 +214,7 @@
     "Derivados y liquidez: la financiación volvió a casi cero el domingo y en las opciones del 1 de enero dominan las apuestas bajistas (1,33 a 1, «max pain» en 47 000 $); stablecoins −0,45 % en 7 días. Rebote frágil.",
     "Macro y calendario: tipo a 10 años en 5,03 %, dólar cerca de 106, 86 % de probabilidad de subida de la Fed en enero. 183 000 millones $ de emisiones del Tesoro lunes y martes, actas de la Fed el miércoles, mercados cerrados el día 1."
    ],
-   "changement": "Precio estable cerca de 49 800 $; financiación de nuevo casi en cero y opciones del 1 de enero inclinadas a la baja; previsión sin cambios en 48 400 $.",
+   "changement": "Precio estable cerca de 49 800 $; financiación de nuevo casi en cero, opciones del 1 de enero inclinadas a la baja; previsión sin cambios.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 26, cerca de 49 400 $, está un 44 % bajo su cierre de 2025 (87 500 $) y un 61 % bajo su récord de octubre de 2025. El índice de miedo está en 15 sobre 100.",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre. Próxima reunión el 26 y 27 de enero de 2027: cerca del 85 % de probabilidad de subida (CME, 23 de diciembre). La mayoría de los grandes bancos espera subidas en enero y marzo. Actas el 30 de diciembre.",
@@ -235,7 +235,7 @@
     "Derivativos e liquidez: o financiamento voltou a quase zero no domingo e nas opções de 1º de janeiro predominam as apostas na queda (1,33 para 1, “max pain” em 47 000 $); stablecoins −0,45 % em 7 dias. Recuperação frágil.",
     "Macro e calendário: juro de 10 anos em 5,03 %, dólar perto de 106, 86 % de chance de alta do Fed em janeiro. 183 bilhões $ em leilões do Tesouro na segunda e na terça, ata do Fed na quarta, mercados fechados no dia 1º."
    ],
-   "changement": "Preço estável perto de 49 800 $; financiamento de volta a quase zero e opções de 1º de janeiro inclinadas para a queda; previsão mantida em 48 400 $.",
+   "changement": "Preço estável perto de 49 800 $; financiamento de volta a quase zero, opções de 1º de janeiro inclinadas para a queda; previsão mantida.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 26, perto de 49 400 $, está 44 % abaixo do fechamento de 2025 (87 500 $) e cerca de 61 % abaixo do recorde de outubro de 2025. O índice de medo está em 15 de 100.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro. Próxima reunião em 26 e 27 de janeiro de 2027: cerca de 85 % de chance de alta (CME, 23 de dezembro). A maioria dos grandes bancos espera altas em janeiro e março. Ata em 30 de dezembro.",
@@ -256,7 +256,7 @@
     "衍生品与流动性：周日资金费率回落至接近零，1 月 1 日到期的期权以看跌为主（看跌与看涨之比为 1.33，“最大痛点”在 47 000 $）；稳定币 7 天下降 0.45%。反弹脆弱。",
     "宏观与日程：10 年期利率 5.03%，美元指数约 106，美联储 1 月加息概率 86%。周一和周二美国财政部发债 1 830 亿 $，周三公布美联储会议纪要，1 日休市。"
    ],
-   "changement": "价格稳定在 49 800 $ 附近；资金费率回落至接近零，1 月 1 日期权偏向看跌；预测维持 48 400 $ 不变。",
+   "changement": "价格稳定在 49 800 $ 附近；资金费率回落至接近零，1 月 1 日期权偏向看跌；预测维持不变。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。26 日约为 49 400 $，比 2025 年底收盘价（87 500 $）低 44%，比 2025 年 10 月的历史高点低约 61%。恐惧指数为 15（满分 100）。",
     "美联储 12 月 9 日加息至 4.00–4.25%。下次会议在 2027 年 1 月 26 日至 27 日：加息概率约 85%（CME，12 月 23 日）。多数大型银行预计 1 月和 3 月都会加息。会议纪要将于 12 月 30 日公布。",
