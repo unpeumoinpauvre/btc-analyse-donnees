@@ -1,21 +1,37 @@
 {
- "at": 1798370331,
+ "at": 1798384161,
  "direction": "baissier",
  "prix_estime": 48400,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 49 800 $ dimanche midi, environ +7 % en 7 jours. Mais le cours a buté vers 50 800 $ vendredi et reste 10 % sous sa moyenne de 50 jours (55 600 $) : le rebond n'a pas cassé la baisse du mois.",
+  "Tendance : 49 800 $ dimanche après-midi, environ +7 % en 7 jours. Mais le cours a buté vers 50 800 $ vendredi et reste 10 % sous sa moyenne de 50 jours (55 600 $) : le rebond n'a pas cassé la baisse du mois.",
   "ETF et entreprises : +20,2 millions $ sur les 5 dernières séances, flux presque nul malgré 281,7 millions $ le 24. Paris à la baisse record sur l'ETF IBIT au 15 décembre. Strategy a acheté 1 500 bitcoins (annonce du 21).",
   "Chaîne : les ventes à perte ont fondu de 95 % en 20 jours (Glassnode, 25 décembre), 13 800 bitcoins ont quitté les plateformes en une semaine et la difficulté de minage a baissé de 5,94 % dimanche. Cela limite la baisse.",
-  "Dérivés et liquidités : positions ouvertes en hausse de 25 % du 15 au 25 décembre, alors que la part des achats au comptant sur Binance est au plus bas depuis 14 mois ; stablecoins −0,45 % en 7 jours. Rebond fragile.",
+  "Dérivés et liquidités : financement retombé près de zéro dimanche, options du 1er janvier dominées par les paris à la baisse (1,33 pour 1, « max pain » à 47 000 $) ; stablecoins −0,45 % en 7 jours. Rebond fragile.",
   "Macro et calendrier : taux à 10 ans à 5,03 %, dollar vers 106, 86 % de chances de hausse de la Fed en janvier. 183 milliards $ d'emprunts du Trésor lundi et mardi, compte rendu de la Fed mercredi, marchés fermés le 1er."
  ],
- "analyse": "Le Bitcoin vaut environ 49 800 $ dimanche midi, dans un marché de fêtes très calme. Pour la semaine à venir, la pression des vendeurs faiblit : les ventes à perte ont fondu et les bitcoins quittent les plateformes. Mais le rebond bute toujours sous 51 000 $, les achats au comptant et les stablecoins reculent, et les taux restent élevés avant le compte rendu de la Fed mercredi. Le prix le plus probable le dimanche 3 janvier est vers 48 400 $.",
- "changement": "Cours remonté vers 49 800 $ et difficulté de minage en baisse de 5,94 % dimanche ; prévision inchangée à 48 400 $.",
+ "analyse": "Le Bitcoin vaut environ 49 800 $ dimanche après-midi, dans un marché de fêtes très calme. Pour la semaine à venir, la pression des vendeurs faiblit : les ventes à perte ont fondu et les bitcoins quittent les plateformes. Mais le rebond bute toujours sous 51 000 $, le financement est retombé près de zéro, les stablecoins reculent et les taux restent élevés avant le compte rendu de la Fed mercredi. Le prix le plus probable le dimanche 3 janvier est vers 48 400 $.",
+ "changement": "Cours stable vers 49 800 $ ; financement retombé près de zéro et options du 1er janvier tournées vers la baisse ; prévision inchangée à 48 400 $.",
  "sources": [
   {
-   "t": "Bitcoin à 49 792 $ dimanche à 9 h 57 de Paris ; marché crypto à 1 800 milliards $, +1 % ; plus haut local de 50 800 $ le 25 décembre (TokenPost, 27 décembre)",
-   "u": "https://www.tokenpost.com/news/investing/82608"
+   "t": "Bitcoin à 49 799 $ dimanche à 14 h 06 de Paris, +1,03 % en 24 heures ; marché crypto à 1 810 milliards $ ; 51,5 millions $ de liquidations en 24 heures, dont 30,1 millions $ de paris à la baisse (TokenPost, 27 décembre)",
+   "u": "https://www.tokenpost.com/news/investing/82663"
+  },
+  {
+   "t": "Financement du Bitcoin à 0,0007 % (pondéré par les positions) et −0,0002 % (pondéré par les volumes) par 8 heures dimanche à 15 h 33 de Paris (TokenPost, 27 décembre)",
+   "u": "https://www.tokenpost.com/news/investing/82678"
+  },
+  {
+   "t": "Options Deribit : 17 441 bitcoins échoient le 1er janvier, 1,33 option de vente pour 1 d'achat, « max pain » à 47 000 $ ; 84 289 bitcoins le 29 janvier, « max pain » à 52 000 $ ; volatilité DVOL à 61,6 (CryptoTicker, 27 décembre)",
+   "u": "https://cryptoticker.io/en/new-year-options-put-skew-bitcoin-price-49300/"
+  },
+  {
+   "t": "Bitcoin à 49 814 $ dimanche à 14 h 07 de Paris, +7,4 % en 7 jours ; ETF : +7,6 millions $ sur la semaine, données Farside ; reprise des séances lundi 28 (The Company Chronicle, 27 décembre)",
+   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-27-2026"
+  },
+  {
+   "t": "Semaine du 28 décembre : emprunts du Trésor lundi et mardi, compte rendu de la Fed mercredi à 20 h de Paris, inscriptions au chômage jeudi, Bourse fermée le 1er janvier (HK MoneyClub, 27 décembre)",
+   "u": "https://www.hkmoneyclub.com/en/2026/12/27/the-week-ahead-fed-december-minutes-due-tesla-deliveries-poised-for-record-as-us-stocks-wrap-up-year/"
   },
   {
    "t": "Bitcoin vers 49 680 $ dimanche à 11 h 53 de Paris, environ +7 % sur la semaine ; volume de 13 milliards $ en 24 heures ; indice de peur à 13 sur 100 (crypto.news, 27 décembre)",
@@ -24,10 +40,6 @@
   {
    "t": "Minage : difficulté en baisse de 5,94 % dimanche à 6 h 08 de Paris, deuxième baisse de suite, environ −12,7 % depuis fin novembre (NewsBTC, 27 décembre)",
    "u": "https://www.newsbtc.com/bitcoin-news/bitcoin-mining-difficulty-power-cost"
-  },
-  {
-   "t": "Liquidations : 152 millions $ en 24 heures sur le marché crypto, dont 73,4 millions $ sur le Bitcoin, données MyToken (KuCoin, 27 décembre)",
-   "u": "https://www.kucoin.com/news/flash/data-152m-in-crypto-futures-liquidations-in-24-hours"
   },
   {
    "t": "Semaine de fêtes : plus bas de 45 003 $ le 22 décembre, plus haut de 50 651 $ le 25 (COINOTAG, 27 décembre)",
@@ -60,10 +72,6 @@
   {
    "t": "Prime Coinbase à −0,09 % le 26 décembre ; fonds à effet de levier du CME : 9 510 contrats vendeurs contre 4 237 acheteurs au 21 décembre ; dollar à 106,06 le 24 (TokenPost, 26 décembre)",
    "u": "https://tokenpost.com/news/investing/82500"
-  },
-  {
-   "t": "Financement à 0,0069 % par 8 heures ; 58,2 % de comptes acheteurs (TokenPost, 26 décembre, minuit de Paris)",
-   "u": "https://tokenpost.com/news/investing/82544"
   },
   {
    "t": "Options : 9,7 milliards $ échus le 25 décembre à 49 697 $, soit 17,2 % sous le prix « max pain » de 60 000 $ (CoinTurk, 27 décembre)",
@@ -134,7 +142,7 @@
    "u": "https://www.kucoin.com/news/flash/strategy-buys-1-500-btc-for-6-83m-listed-firms-net-70-32m-in-bitcoin-purchases"
   }
  ],
- "recherches": 12,
+ "recherches": 11,
  "fond": {
   "at": 1798297835,
   "points": [
@@ -177,15 +185,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 49 800 $ at midday on Sunday, in a very quiet holiday market. For the week ahead, selling pressure is easing: loss-making sales have shrunk and bitcoins are leaving exchanges. But the rebound is still stalling below 51 000 $, spot buying and stablecoins are declining, and interest rates remain high ahead of the Fed minutes on Wednesday. The most likely price on Sunday 3 January is around 48 400 $.",
+   "analyse": "Bitcoin is worth about 49 800 $ on Sunday afternoon, in a very quiet holiday market. For the week ahead, selling pressure is easing: loss-making sales have shrunk and bitcoins are leaving exchanges. But the rebound is still stalling below 51 000 $, funding has fallen back to near zero, stablecoins are declining and interest rates remain high ahead of the Fed minutes on Wednesday. The most likely price on Sunday 3 January is around 48 400 $.",
    "raisons": [
-    "Trend: 49 800 $ at midday on Sunday, about +7% over 7 days. But the price stalled near 50 800 $ on Friday and remains 10% below its 50-day average (55 600 $): the rebound has not broken the month's decline.",
+    "Trend: 49 800 $ on Sunday afternoon, about +7% over 7 days. But the price stalled near 50 800 $ on Friday and remains 10% below its 50-day average (55 600 $): the rebound has not broken the month's decline.",
     "ETFs and companies: +20.2 million $ over the last 5 sessions, an almost flat flow despite 281.7 million $ on the 24th. Record bets against the IBIT ETF as of 15 December. Strategy bought 1 500 bitcoins (announced on the 21st).",
     "On-chain: loss-making sales have shrunk by 95% in 20 days (Glassnode, 25 December), 13 800 bitcoins left exchanges in one week and mining difficulty fell 5.94% on Sunday. This limits the downside.",
-    "Derivatives and liquidity: open positions rose 25% from 15 to 25 December, while the share of spot buying on Binance is at its lowest in 14 months; stablecoins −0.45% over 7 days. A fragile rebound.",
+    "Derivatives and liquidity: funding fell back to near zero on Sunday, 1 January options are dominated by bets on a fall (1.33 to 1, “max pain” at 47 000 $); stablecoins −0.45% over 7 days. A fragile rebound.",
     "Macro and calendar: 10-year yield at 5.03%, dollar near 106, 86% chance of a Fed hike in January. 183 billion $ of Treasury borrowing on Monday and Tuesday, Fed minutes on Wednesday, markets closed on the 1st."
    ],
-   "changement": "Price back up near 49 800 $ and mining difficulty down 5.94% on Sunday; forecast unchanged at 48 400 $.",
+   "changement": "Price steady near 49 800 $; funding back to near zero and 1 January options tilted to the downside; forecast unchanged at 48 400 $.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 26th, near 49 400 $, it is 44% below its end-2025 close (87 500 $) and about 61% below its October 2025 record. The fear index stands at 15 out of 100.",
     "The Fed raised rates to 4.00–4.25% on December 9. Next meeting on January 26–27, 2027: about 85% odds of a hike (CME, December 23). Most big banks expect hikes in January and March. Minutes due on December 30.",
@@ -198,15 +206,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 49 800 $ el domingo al mediodía, en un mercado festivo muy tranquilo. Para la semana que viene, la presión de los vendedores se debilita: las ventas con pérdidas se han reducido y los bitcoins salen de las plataformas. Pero el rebote sigue chocando por debajo de los 51 000 $, las compras al contado y las stablecoins retroceden, y los tipos siguen altos antes de las actas de la Fed del miércoles. El precio más probable el domingo 3 de enero ronda los 48 400 $.",
+   "analyse": "El Bitcoin vale unos 49 800 $ el domingo por la tarde, en un mercado festivo muy tranquilo. Para la semana que viene, la presión de los vendedores se debilita: las ventas con pérdidas se han reducido y los bitcoins salen de las plataformas. Pero el rebote sigue chocando por debajo de los 51 000 $, la financiación ha vuelto a casi cero, las stablecoins retroceden y los tipos siguen altos antes de las actas de la Fed del miércoles. El precio más probable el domingo 3 de enero ronda los 48 400 $.",
    "raisons": [
-    "Tendencia: 49 800 $ el domingo al mediodía, cerca de +7 % en 7 días. Pero el precio chocó cerca de los 50 800 $ el viernes y sigue un 10 % por debajo de su media de 50 días (55 600 $): el rebote no ha roto la caída del mes.",
+    "Tendencia: 49 800 $ el domingo por la tarde, cerca de +7 % en 7 días. Pero el precio chocó cerca de los 50 800 $ el viernes y sigue un 10 % por debajo de su media de 50 días (55 600 $): el rebote no ha roto la caída del mes.",
     "ETF y empresas: +20,2 millones $ en las últimas 5 sesiones, un flujo casi nulo pese a los 281,7 millones $ del día 24. Apuestas bajistas récord sobre el ETF IBIT al 15 de diciembre. Strategy compró 1 500 bitcoins (anuncio del 21).",
     "Cadena: las ventas con pérdidas se han reducido un 95 % en 20 días (Glassnode, 25 de diciembre), 13 800 bitcoins salieron de las plataformas en una semana y la dificultad de minado bajó un 5,94 % el domingo. Eso limita la caída.",
-    "Derivados y liquidez: las posiciones abiertas subieron un 25 % del 15 al 25 de diciembre, mientras la parte de compras al contado en Binance está en su mínimo de 14 meses; stablecoins −0,45 % en 7 días. Rebote frágil.",
+    "Derivados y liquidez: la financiación volvió a casi cero el domingo y en las opciones del 1 de enero dominan las apuestas bajistas (1,33 a 1, «max pain» en 47 000 $); stablecoins −0,45 % en 7 días. Rebote frágil.",
     "Macro y calendario: tipo a 10 años en 5,03 %, dólar cerca de 106, 86 % de probabilidad de subida de la Fed en enero. 183 000 millones $ de emisiones del Tesoro lunes y martes, actas de la Fed el miércoles, mercados cerrados el día 1."
    ],
-   "changement": "El precio vuelve hacia los 49 800 $ y la dificultad de minado baja un 5,94 % el domingo; previsión sin cambios en 48 400 $.",
+   "changement": "Precio estable cerca de 49 800 $; financiación de nuevo casi en cero y opciones del 1 de enero inclinadas a la baja; previsión sin cambios en 48 400 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 26, cerca de 49 400 $, está un 44 % bajo su cierre de 2025 (87 500 $) y un 61 % bajo su récord de octubre de 2025. El índice de miedo está en 15 sobre 100.",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre. Próxima reunión el 26 y 27 de enero de 2027: cerca del 85 % de probabilidad de subida (CME, 23 de diciembre). La mayoría de los grandes bancos espera subidas en enero y marzo. Actas el 30 de diciembre.",
@@ -219,15 +227,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 49 800 $ ao meio-dia de domingo, em um mercado de fim de ano muito calmo. Para a semana que vem, a pressão dos vendedores diminui: as vendas com prejuízo encolheram e os bitcoins estão saindo das corretoras. Mas a recuperação continua travando abaixo de 51 000 $, as compras à vista e as stablecoins recuam, e os juros seguem altos antes da ata do Fed na quarta-feira. O preço mais provável no domingo, 3 de janeiro, fica em torno de 48 400 $.",
+   "analyse": "O Bitcoin vale cerca de 49 800 $ na tarde de domingo, em um mercado de fim de ano muito calmo. Para a semana que vem, a pressão dos vendedores diminui: as vendas com prejuízo encolheram e os bitcoins estão saindo das corretoras. Mas a recuperação continua travando abaixo de 51 000 $, o financiamento voltou a quase zero, as stablecoins recuam e os juros seguem altos antes da ata do Fed na quarta-feira. O preço mais provável no domingo, 3 de janeiro, fica em torno de 48 400 $.",
    "raisons": [
-    "Tendência: 49 800 $ ao meio-dia de domingo, cerca de +7 % em 7 dias. Mas o preço esbarrou perto de 50 800 $ na sexta-feira e segue 10 % abaixo da média de 50 dias (55 600 $): a recuperação não quebrou a queda do mês.",
+    "Tendência: 49 800 $ na tarde de domingo, cerca de +7 % em 7 dias. Mas o preço esbarrou perto de 50 800 $ na sexta-feira e segue 10 % abaixo da média de 50 dias (55 600 $): a recuperação não quebrou a queda do mês.",
     "ETFs e empresas: +20,2 milhões $ nos últimos 5 pregões, fluxo quase nulo apesar dos 281,7 milhões $ do dia 24. Apostas na queda recordes no ETF IBIT em 15 de dezembro. A Strategy comprou 1 500 bitcoins (anúncio do dia 21).",
     "Rede: as vendas com prejuízo encolheram 95 % em 20 dias (Glassnode, 25 de dezembro), 13 800 bitcoins saíram das corretoras em uma semana e a dificuldade de mineração caiu 5,94 % no domingo. Isso limita a queda.",
-    "Derivativos e liquidez: as posições abertas subiram 25 % de 15 a 25 de dezembro, enquanto a fatia das compras à vista na Binance está no menor nível em 14 meses; stablecoins −0,45 % em 7 dias. Recuperação frágil.",
+    "Derivativos e liquidez: o financiamento voltou a quase zero no domingo e nas opções de 1º de janeiro predominam as apostas na queda (1,33 para 1, “max pain” em 47 000 $); stablecoins −0,45 % em 7 dias. Recuperação frágil.",
     "Macro e calendário: juro de 10 anos em 5,03 %, dólar perto de 106, 86 % de chance de alta do Fed em janeiro. 183 bilhões $ em leilões do Tesouro na segunda e na terça, ata do Fed na quarta, mercados fechados no dia 1º."
    ],
-   "changement": "Preço de volta a cerca de 49 800 $ e dificuldade de mineração em queda de 5,94 % no domingo; previsão mantida em 48 400 $.",
+   "changement": "Preço estável perto de 49 800 $; financiamento de volta a quase zero e opções de 1º de janeiro inclinadas para a queda; previsão mantida em 48 400 $.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 26, perto de 49 400 $, está 44 % abaixo do fechamento de 2025 (87 500 $) e cerca de 61 % abaixo do recorde de outubro de 2025. O índice de medo está em 15 de 100.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro. Próxima reunião em 26 e 27 de janeiro de 2027: cerca de 85 % de chance de alta (CME, 23 de dezembro). A maioria dos grandes bancos espera altas em janeiro e março. Ata em 30 de dezembro.",
@@ -240,15 +248,15 @@
    ]
   },
   "zh": {
-   "analyse": "周日中午比特币约为 49 800 $，假期市场非常清淡。未来一周，卖方压力正在减弱：亏损抛售大幅减少，比特币持续流出交易平台。但反弹仍在 51 000 $ 下方受阻，现货买盘和稳定币都在回落，而且在周三美联储会议纪要公布之前，利率仍处高位。1 月 3 日周日最可能的价格在 48 400 $ 左右。",
+   "analyse": "周日下午比特币约为 49 800 $，假期市场非常清淡。未来一周，卖方压力正在减弱：亏损抛售大幅减少，比特币持续流出交易平台。但反弹仍在 51 000 $ 下方受阻，资金费率回落至接近零，稳定币在减少，而且在周三美联储会议纪要公布之前，利率仍处高位。1 月 3 日周日最可能的价格在 48 400 $ 左右。",
    "raisons": [
-    "趋势：周日中午 49 800 $，7 天上涨约 7%。但价格周五在 50 800 $ 附近受阻，仍比 50 日均线（55 600 $）低 10%：反弹并未扭转本月的跌势。",
+    "趋势：周日下午 49 800 $，7 天上涨约 7%。但价格周五在 50 800 $ 附近受阻，仍比 50 日均线（55 600 $）低 10%：反弹并未扭转本月的跌势。",
     "ETF 与企业：最近 5 个交易日净流入 20.2 百万 $，尽管 24 日流入 281.7 百万 $，整体几乎为零。截至 12 月 15 日，做空 IBIT ETF 的头寸创纪录。Strategy 买入 1 500 枚比特币（21 日公布）。",
     "链上：亏损抛售在 20 天内减少 95%（Glassnode，12 月 25 日），一周内有 13 800 枚比特币流出交易平台，周日挖矿难度下降 5.94%。这限制了下跌空间。",
-    "衍生品与流动性：12 月 15 日至 25 日未平仓头寸增加 25%，而币安现货买盘占比处于 14 个月来最低；稳定币 7 天下降 0.45%。反弹脆弱。",
+    "衍生品与流动性：周日资金费率回落至接近零，1 月 1 日到期的期权以看跌为主（看跌与看涨之比为 1.33，“最大痛点”在 47 000 $）；稳定币 7 天下降 0.45%。反弹脆弱。",
     "宏观与日程：10 年期利率 5.03%，美元指数约 106，美联储 1 月加息概率 86%。周一和周二美国财政部发债 1 830 亿 $，周三公布美联储会议纪要，1 日休市。"
    ],
-   "changement": "价格回升至 49 800 $ 附近，周日挖矿难度下降 5.94%；预测维持 48 400 $ 不变。",
+   "changement": "价格稳定在 49 800 $ 附近；资金费率回落至接近零，1 月 1 日期权偏向看跌；预测维持 48 400 $ 不变。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。26 日约为 49 400 $，比 2025 年底收盘价（87 500 $）低 44%，比 2025 年 10 月的历史高点低约 61%。恐惧指数为 15（满分 100）。",
     "美联储 12 月 9 日加息至 4.00–4.25%。下次会议在 2027 年 1 月 26 日至 27 日：加息概率约 85%（CME，12 月 23 日）。多数大型银行预计 1 月和 3 月都会加息。会议纪要将于 12 月 30 日公布。",
