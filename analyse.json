@@ -1,5 +1,5 @@
 {
- "at": 1798499338,
+ "at": 1798499352,
  "direction": "baissier",
  "prix_estime": 47600,
  "confiance": "faible",
@@ -10,7 +10,7 @@
   "Demande : Strategy n'a acheté aucun bitcoin du 21 au 27 décembre, les ETF n'ont reçu que 7,6 millions $ sur la semaine de Noël et la prime Coinbase est négative depuis 95 jours. Les acheteurs américains manquent.",
   "Dérivés et macro : 63 % des comptes parient à la hausse, « max pain » à 47 000 $ le 1er janvier, taux à 10 ans à 5,04 %, dollar près de son plus haut de 21 mois. Compte rendu de la Fed mercredi, marchés fermés vendredi."
  ],
- "analyse": "Le Bitcoin vaut environ 48 700 $ dans la nuit de lundi à mardi. Wall Street a fini en légère baisse après la frappe américaine sur Cuba, et Washington dit ne prévoir aucune autre action militaire à ce stade. Pour la semaine, les vendeurs à perte se font rares, ce qui limite la baisse. Mais les bitcoins déplacés par Mt. Gox inquiètent, Strategy a cessé ses achats, et le compte rendu de la Fed mercredi tombe dans un marché peu actif. Le prix le plus probable le lundi 4 janvier est vers 47 600 $.",
+ "analyse": "Le Bitcoin vaut 48 700 $ dans la nuit de lundi. Wall Street a fini en légère baisse après la frappe sur Cuba, et Washington dit ne prévoir aucune autre action militaire à ce stade. Pour la semaine, les vendeurs à perte se font rares, ce qui limite la baisse. Mais les bitcoins déplacés par Mt. Gox inquiètent, Strategy a cessé ses achats, et le compte rendu de la Fed mercredi tombe dans un marché peu actif. Le prix le plus probable le lundi 4 janvier est vers 47 600 $.",
  "changement": "Wall Street limite sa baisse (S&P 500 −0,16 %) et le Bitcoin tient 48 700 $ ; prévision inchangée à 47 600 $.",
  "sources": [
   {
@@ -188,7 +188,7 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 48 700 $ overnight from Monday to Tuesday. Wall Street closed slightly lower after the US strike on Cuba, and Washington says no further military action is planned at present. For the week, sellers at a loss are becoming rare, which limits the downside. But the bitcoins moved by Mt. Gox are a worry, Strategy has stopped buying, and the Fed minutes on Wednesday land in a thin market. The most likely price on Monday, January 4 is around 47 600 $.",
+   "analyse": "Bitcoin is worth 48 700 $ on Monday night. Wall Street closed slightly lower after the strike on Cuba, and Washington says no further military action is planned at present. For the week, sellers at a loss are becoming rare, which limits the downside. But the bitcoins moved by Mt. Gox are a worry, Strategy has stopped buying, and the Fed minutes on Wednesday land in a thin market. The most likely price on Monday, January 4 is around 47 600 $.",
    "raisons": [
     "Trend: 48 700 $ overnight from Monday to Tuesday, −1.8% in 24 hours, +8.1% in 7 days. Rejected below 50 000 $ and 12% under its 50-day average (55 100 $): the underlying downtrend is still in place.",
     "Mt. Gox: 34,358 bitcoins (1.66 billion $) moved to unknown addresses, nearly everything it has left. No transfer to an exchange has been established and the trustee is silent: the fear of selling weighs.",
@@ -209,7 +209,7 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 48 700 $ en la noche del lunes al martes. Wall Street cerró con una ligera baja tras el ataque estadounidense a Cuba, y Washington dice que no prevé ninguna otra acción militar por ahora. Para la semana, los vendedores con pérdidas escasean, lo que limita la caída. Pero los bitcoins movidos por Mt. Gox inquietan, Strategy ha dejado de comprar y las actas de la Fed del miércoles llegan a un mercado poco activo. El precio más probable el lunes 4 de enero ronda los 47 600 $.",
+   "analyse": "El Bitcoin vale 48 700 $ en la noche del lunes. Wall Street cerró con una ligera baja tras el ataque a Cuba, y Washington dice que no prevé ninguna otra acción militar por ahora. Para la semana, los vendedores con pérdidas escasean, lo que limita la caída. Pero los bitcoins movidos por Mt. Gox inquietan, Strategy ha dejado de comprar y las actas de la Fed del miércoles llegan a un mercado poco activo. El precio más probable el lunes 4 de enero ronda los 47 600 $.",
    "raisons": [
     "Tendencia: 48 700 $ en la noche del lunes al martes, −1,8 % en 24 horas, +8,1 % en 7 días. Rechazado por debajo de 50 000 $ y un 12 % bajo su media de 50 días (55 100 $): la tendencia bajista de fondo sigue vigente.",
     "Mt. Gox: 34 358 bitcoins (1660 millones $) trasladados a direcciones desconocidas, casi todo lo que le queda. No consta ningún envío a una plataforma y el administrador guarda silencio: pesa el temor a ventas.",
@@ -230,7 +230,7 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 48 700 $ na madrugada de segunda para terça. Wall Street fechou em leve queda após o ataque americano a Cuba, e Washington diz não prever nenhuma outra ação militar por enquanto. Para a semana, os vendedores com prejuízo estão ficando raros, o que limita a queda. Mas os bitcoins movidos pela Mt. Gox preocupam, a Strategy parou de comprar e a ata do Fed na quarta-feira sai em um mercado pouco ativo. O preço mais provável na segunda-feira, 4 de janeiro, fica perto de 47 600 $.",
+   "analyse": "O Bitcoin vale 48 700 $ na noite de segunda-feira. Wall Street fechou em leve queda após o ataque a Cuba, e Washington diz não prever nenhuma outra ação militar por enquanto. Para a semana, os vendedores com prejuízo estão ficando raros, o que limita a queda. Mas os bitcoins movidos pela Mt. Gox preocupam, a Strategy parou de comprar e a ata do Fed na quarta-feira sai em um mercado pouco ativo. O preço mais provável na segunda-feira, 4 de janeiro, fica perto de 47 600 $.",
    "raisons": [
     "Tendência: 48 700 $ na madrugada de segunda para terça, −1,8 % em 24 horas, +8,1 % em 7 dias. Rejeitado abaixo de 50 000 $ e 12 % abaixo da média de 50 dias (55 100 $): a tendência de baixa de fundo continua.",
     "Mt. Gox: 34 358 bitcoins (1,66 bilhão $) movidos para endereços desconhecidos, quase tudo o que lhe resta. Nenhum envio a uma corretora foi comprovado e o administrador não se pronuncia: o medo de vendas pesa.",
@@ -251,7 +251,7 @@
    ]
   },
   "zh": {
-   "analyse": "周一至周二夜间，比特币约为 48 700 $。美国打击古巴后，华尔街小幅收跌，华盛顿表示目前没有进一步军事行动的计划。就本周而言，亏本卖出的人越来越少，这限制了跌幅。但 Mt. Gox 转移的比特币令人担忧，Strategy 已停止买入，周三公布的美联储会议纪要又恰逢市场交投清淡。1 月 4 日星期一最可能的价格在 47 600 $ 左右。",
+   "analyse": "周一夜间，比特币报 48 700 $。古巴遭打击后，华尔街小幅收跌，华盛顿表示目前没有进一步军事行动的计划。就本周而言，亏本卖出的人越来越少，这限制了跌幅。但 Mt. Gox 转移的比特币令人担忧，Strategy 已停止买入，周三公布的美联储会议纪要又恰逢市场交投清淡。1 月 4 日星期一最可能的价格在 47 600 $ 左右。",
    "raisons": [
     "趋势：周一至周二夜间报 48 700 $，24 小时下跌 1.8%，7 天上涨 8.1%。在 50 000 $ 下方受阻，比 50 日均线（55 100 $）低 12%：中期下跌趋势仍未改变。",
     "Mt. Gox：34 358 枚比特币（16.6 亿 $）被转入未知地址，几乎是其剩余的全部。目前没有证实转入交易所，受托人也未作说明：对抛售的担忧构成压力。",
