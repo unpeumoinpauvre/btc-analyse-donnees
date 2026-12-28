@@ -1,123 +1,143 @@
 {
- "at": 1798456175,
+ "at": 1798470690,
  "direction": "baissier",
  "prix_estime": 47600,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 48 200 $ lundi midi, −3,2 % en 24 heures, +7 % en 7 jours mais −17 % en 30 jours. Rejeté sous 50 000 $ et 12 % sous sa moyenne de 50 jours (55 100 $) : la baisse de fond reste en place.",
-  "Mt. Gox : 34 358 bitcoins (1,66 milliard $) déplacés dimanche soir vers des adresses inconnues, premier mouvement depuis juin. Aucun envoi vers une plateforme n'est établi, mais la crainte de ventes pèse.",
-  "Cuba : frappe américaine sur La Havane lundi vers 8 h de Paris ; le Bitcoin a touché 47 700 $ puis repris 48 200 $. Opération dite limitée, mais c'est un risque de plus dans un marché peu actif.",
-  "ETF et chaîne : +7,6 millions $ sur la semaine de Noël après −902 millions $, prime Coinbase négative depuis 95 jours ; mais ventes à perte en recul de 95 % en 20 jours et 13 800 bitcoins sortis des plateformes.",
-  "Dérivés et macro : 63 % des comptes parient à la hausse, « max pain » à 47 000 $ le 1er janvier, contrats sur le S&P 500 −0,6 %, taux à 10 ans à 5,01 %. Compte rendu de la Fed mercredi, marchés fermés vendredi."
+  "Tendance : 48 500 $ lundi après-midi, −2,8 % en 24 heures, +7,6 % en 7 jours mais environ −17 % en 30 jours. Rejeté sous 50 000 $ et 12 % sous sa moyenne de 50 jours (55 100 $) : la baisse de fond reste en place.",
+  "Mt. Gox : 34 358 bitcoins (1,66 milliard $) déplacés vers des adresses inconnues, presque tout ce qui lui reste. Aucun envoi vers une plateforme n'est établi et le syndic ne dit rien : la crainte de ventes pèse.",
+  "Cuba et Wall Street : après la frappe américaine sur La Havane, Cuba promet de riposter à toute nouvelle attaque. En début de séance, le S&P 500 perd 0,7 % et le Nasdaq 1,2 % : le goût du risque recule.",
+  "Demande : Strategy n'a acheté aucun bitcoin du 21 au 27 décembre, les ETF n'ont reçu que 7,6 millions $ sur la semaine de Noël et la prime Coinbase est négative depuis 95 jours. Les acheteurs américains manquent.",
+  "Dérivés et macro : 64 % des comptes parient à la hausse, « max pain » à 47 000 $ le 1er janvier, taux à 10 ans à 5,02 %. Compte rendu de la Fed mercredi à 20 h de Paris, marchés fermés vendredi."
  ],
- "analyse": "Le Bitcoin vaut environ 48 200 $ lundi midi, après un creux à 47 700 $ : Mt. Gox a déplacé 34 358 bitcoins et les États-Unis ont frappé Cuba. Pour la semaine, les vendeurs à perte se font rares, ce qui limite la baisse. Mais la demande américaine reste faible, et le compte rendu de la Fed mercredi puis l'échéance d'options du 1er janvier tombent dans un marché peu actif, fermé vendredi. Le prix le plus probable le lundi 4 janvier est vers 47 600 $.",
- "changement": "Mt. Gox a déplacé 34 358 bitcoins et les États-Unis ont frappé Cuba : creux à 47 700 $, prévision inchangée à 47 600 $.",
+ "analyse": "Le Bitcoin vaut environ 48 500 $ lundi après-midi, après un creux à 47 700 $ : Mt. Gox a déplacé 34 358 bitcoins et les États-Unis ont frappé Cuba. Pour la semaine, les vendeurs à perte se font rares, ce qui limite la baisse. Mais Wall Street recule, Strategy a cessé ses achats, et le compte rendu de la Fed mercredi puis l'échéance d'options du 1er janvier tombent dans un marché peu actif, fermé vendredi. Le prix le plus probable le lundi 4 janvier est vers 47 600 $.",
+ "changement": "Wall Street a ouvert en baisse (Nasdaq −1,2 %) et Strategy n'a acheté aucun bitcoin la semaine dernière ; prévision inchangée à 47 600 $.",
  "sources": [
   {
-   "t": "Mt. Gox : environ 34 358 bitcoins (1,66 milliard $) déplacés en deux lots vers des adresses non identifiées dimanche vers 23 h 27, heure de New York ; premier mouvement depuis le 2 juin ; remboursements à finir avant le 31 octobre 2027 (The Block, 28 décembre)",
+   "t": "Mt. Gox : environ 34 358 bitcoins (1,66 milliard $) déplacés en deux lots vers des adresses non identifiées ; premier mouvement depuis le 2 juin (The Block, 28 décembre)",
    "u": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
   },
   {
-   "t": "Frappe américaine sur quatre entrepôts à La Havane lundi à 2 h, heure de New York ; opération dite limitée, aucune autre frappe prévue selon deux responsables ; Cuba dénonce une violation du droit international (CBS News, 28 décembre)",
-   "u": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+   "t": "Mt. Gox : deux lots de 24 052 et 10 306 bitcoins à dix minutes d'intervalle ; le syndic n'a donné aucune explication (CoinDesk, 28 décembre)",
+   "u": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
   },
   {
-   "t": "Bitcoin tombé à environ 47 690 $ peu avant 9 h de Paris (−3,8 % en 24 heures), puis revenu à 48 190 $ ; la baisse avait commencé avant l'annonce, après le mouvement de Mt. Gox (Finbold, 28 décembre)",
+   "t": "Mt. Gox détenait 34 387,51 bitcoins au 2 décembre ; remboursements repoussés au 31 octobre 2027 ; un transfert ne prouve ni dépôt sur une plateforme ni vente (CryptoPotato, 28 décembre)",
+   "u": "https://cryptopotato.com/bitcoin-tanks-to-48k-as-mt-gox-moves-btc-again-and-us-cuba-tensions-escalate/"
+  },
+  {
+   "t": "Cuba dit qu'elle « répondra avec force » à toute nouvelle attaque ; aucune riposte armée signalée, une personne blessée ; aucune autre frappe prévue selon deux responsables américains (CBS News, 28 décembre, 14 h 31 de Paris)",
+   "u": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/"
+  },
+  {
+   "t": "Wall Street lundi vers 15 h 38 de Paris : S&P 500 −0,68 %, Nasdaq −1,22 %, Dow Jones −0,41 %, taux à 10 ans à 5,02 %, or à 3 602 $, bitcoin à 48 424 $ (Yahoo Finance, 28 décembre)",
+   "u": "https://finance.yahoo.com/markets/article/us-strikes-against-cuba-pushing-stocks-lower-at-market-open-143854144.html"
+  },
+  {
+   "t": "Séance du 28 décembre : Nvidia −2 %, Micron −3 % après le refus de Trump de signer la loi sur les puces, qui s'appliquera quand même ; dollar en hausse d'environ 8 % en 2026 ; vols vers Cuba annulés (Yahoo Finance, direct)",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+  },
+  {
+   "t": "Loi sur les exportations de puces d'IA : votée à l'unanimité par la Chambre le 21 décembre, Trump annonce le 27 qu'il la laissera s'appliquer sans la signer ; Pékin menace de « contre-mesures résolues » (TrendForce, 28 décembre)",
+   "u": "https://trendforce.com/news/2026/12/28/news-trump-wont-sign-ai-chip-export-bill-over-concerns-about-china-ties-but-will-let-it-become-law-on-january-1"
+  },
+  {
+   "t": "Strategy : aucun achat ni vente de bitcoins du 21 au 27 décembre ; 855 000 bitcoins détenus, prix moyen d'environ 75 340 $ (document 8-K déposé à la SEC, 28 décembre)",
+   "u": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
+  },
+  {
+   "t": "Strategy fait une pause après trois semaines d'achats et consacre 242,6 millions $ au rachat de ses actions STRC ; action MSTR vers −3,9 % avant l'ouverture (Bitcoin Magazine, 28 décembre)",
+   "u": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases"
+  },
+  {
+   "t": "Bitcoin à 48 293 $ lundi vers 14 h 08 de Paris, −2,6 % en 24 heures et +7,3 % en 7 jours ; creux à 47 646 $ ; difficulté de minage en baisse de 5,94 % dimanche (The Company Chronicle, 28 décembre)",
+   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
+  },
+  {
+   "t": "Bitcoin : fourchette de 24 heures de 48 233 $ à 50 285 $, 216,75 millions $ de liquidations en 24 heures, dont environ 103 millions $ sur le bitcoin ; résistance de 48 700 $ à 51 000 $ selon Glassnode (Crypto Times, 28 décembre)",
+   "u": "https://www.cryptotimes.io/2026/12/28/bitcoin-price-quantum-exposed-supply-falls-1-77m-btc/"
+  },
+  {
+   "t": "Bitcoin tombé à environ 47 690 $ peu avant 9 h de Paris, puis revenu à 48 190 $ ; la baisse avait commencé avant l'annonce de la frappe (Finbold, 28 décembre)",
    "u": "https://finbold.com/bitcoin-falls-under-48000-after-trump-announces-us-military-strike-on-cuba/"
   },
   {
-   "t": "Après la frappe : Brent monté jusqu'à 89,14 $, or vers 3 593 $ (−0,3 %), bitcoin au plus bas vers 47 800 $ à 8 h 20 de Paris (BeInCrypto, 28 décembre)",
-   "u": "https://beincrypto.com/oil-prices-trump-cuba-strike-bitcoin/"
+   "t": "Compte rendu de la Fed le 30 décembre à 20 h de Paris : hausse de décembre votée à l'unanimité, deux hausses prévues en 2027, environ 85 % de chances de hausse en janvier (Newsquawk)",
+   "u": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
   },
   {
-   "t": "Lundi vers midi de Paris : contrats sur le S&P 500 −0,6 %, Kospi −2,1 %, Hang Seng −1,4 % ; hausse du pétrole effacée, Brent à 90,87 $ à 9 h 21 de Paris selon Reuters (Unbiased Headlines, 28 décembre)",
-   "u": "https://unbiasedheadlines.com/article/cuba-calls-havana-strike-a-violation-of-international-law-as-oil-gains-fade"
-  },
-  {
-   "t": "Bitcoin à 47 767 $ sur Binance lundi à 8 h 19 de Paris, −1,35 % en une heure ; 17,67 millions $ de paris à la hausse liquidés dans l'heure (TokenPost, 28 décembre)",
-   "u": "https://www.tokenpost.com/news/investing/82879"
-  },
-  {
-   "t": "Liquidations : 40,24 millions $ en une heure lundi vers 8 h 14 de Paris, dont 38,15 millions $ de paris à la hausse (TokenPost, 28 décembre)",
-   "u": "https://www.tokenpost.com/news/investing/82874"
-  },
-  {
-   "t": "Lundi matin : contrats sur le Nasdaq 100 −0,8 % et sur le S&P 500 −0,4 %, taux à 10 ans à 5,01 %, dollar +0,2 %, or à 3 605 $ ; Londres fermée (FinancialJuice, 28 décembre)",
-   "u": "https://features.financialjuice.com/2026/12/28/stocks-fall-treasuries-gain-asia-market-wrap/"
-  },
-  {
-   "t": "Point du matin : indice du dollar à 105,99, Brent à 88,35 $, bitcoin à 48 332 $ ; aucune statistique majeure lundi, compte rendu de la Fed mercredi (XTB, 28 décembre)",
-   "u": "https://www.xtb.com/en/market-analysis/morning-wrap-28-12-2026"
-  },
-  {
-   "t": "Bitcoin à 48 094 $ lundi vers 9 h 45 de Paris, plus bas du jour à 47 726 $, indice de peur à 15 ; appui à 46 100 $, plus bas du 23 décembre (UkrMedia, 28 décembre)",
-   "u": "https://ukrmedia.news/en/economics/crypto-prices-december-28-2026/"
-  },
-  {
-   "t": "Prime Coinbase à −0,08 %, négative depuis 95 jours (WEEX, 27 décembre)",
-   "u": "https://www.weex.com/news/detail/coinbase-bitcoin-premium-index-posts-negative-readings-for-95-consecutive-days-now-at-008-zfritwffdp1h2g1752vvk53w"
-  },
-  {
-   "t": "Bitcoin à 48 244 $ après l'échec sous 50 000 $ : fourchette de 24 heures de 48 233 $ à 50 285 $, RSI à 44,8 ; ETF à +7,6 millions $ sur la semaine (crypto.news via Finwire, 28 décembre)",
-   "u": "https://finwire.io/news/crypto-news/why-is-bitcoin-price-down-today-after-failing-at-50k"
-  },
-  {
-   "t": "Rapport du 28 décembre : indice de peur à 13, volumes en baisse d'environ 40 % dimanche, carnets d'ordres 29 % plus minces en décembre (Kaiko), prime Coinbase négative depuis 95 jours, vol chez Coinbase estimé à 86 millions $ (KuCoin, 28 décembre)",
-   "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026"
-  },
-  {
-   "t": "Semaine : compte rendu de la Fed le 30, inscriptions au chômage le 31 à 14 h 30 de Paris, 1,56 milliard $ d'options Bitcoin échoient le 1er janvier, Bourses américaines fermées ce jour-là (Coinpedia, 28 décembre)",
-   "u": "https://coinpedia.org/news/crypto-events-this-week-fed-minutes-jobless-claims-and-options-expiry/"
-  },
-  {
-   "t": "Calendrier du 28 décembre au 1er janvier : Londres fermée lundi, compte rendu de la Fed mercredi à 20 h de Paris, PMI chinois et inscriptions au chômage jeudi, Allemagne et Japon fermés jeudi, marchés mondiaux fermés vendredi (Newsquawk)",
+   "t": "Calendrier du 28 décembre au 1er janvier : compte rendu de la Fed mercredi, PMI chinois et inscriptions au chômage jeudi, Allemagne et Japon fermés jeudi, marchés mondiaux fermés vendredi (Newsquawk)",
    "u": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
   },
   {
-   "t": "Fed : 85 % de chances de hausse en janvier et 62,6 % pour deux hausses d'ici mars selon FedWatch ; emploi le 8 janvier, inflation le 13, décision le 27 (HK MoneyClub, 28 décembre)",
+   "t": "Semaine : inscriptions au chômage le 31 à 14 h 30 de Paris, 1,56 milliard $ d'options Bitcoin échoient le 1er janvier, Bourses américaines fermées ce jour-là (Coinpedia, 28 décembre)",
+   "u": "https://coinpedia.org/news/crypto-events-this-week-fed-minutes-jobless-claims-and-options-expiry/"
+  },
+  {
+   "t": "Fed : 85 % de chances de hausse en janvier selon FedWatch ; emploi le 8 janvier, inflation le 13, décision le 27 (HK MoneyClub, 28 décembre)",
    "u": "https://www.hkmoneyclub.com/en/2026/12/28/what-signals-will-fed-minutes-send-as-markets-bet-on-consecutive-rate-hikes-in-1q-2027/"
   },
   {
-   "t": "Bitcoin : +7,74 % en 7 jours et −16,88 % en 30 jours dimanche après-midi ; plus bas de 44 468 $ le 21 décembre ; ETF : −2,51 milliards $ sur 20 séances (Bitcoin Sistemi, 27 décembre)",
-   "u": "https://en.bitcoinsistemi.com/bitcoin-rises-7-74-in-a-week-market-enters-new-week-with-extreme-fear-here-s-the-key-data/"
+   "t": "Banques centrales : Banque du Japon à 1,5 % le 18 décembre, Banque d'Angleterre maintenue à 4 % (5 voix contre 4) avec hausse possible en février, BCE relevée le 17 avec hausse possible en mars (BNN Bloomberg, 18 décembre)",
+   "u": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"
+  },
+  {
+   "t": "Lundi matin : contrats sur le Nasdaq 100 −0,92 %, Brent à 91,03 $, WTI à 81,3 $ ; Trump avait promis le 24 décembre de signer la loi sur les puces (TipRanks, 28 décembre)",
+   "u": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins"
+  },
+  {
+   "t": "Pétrole : attaques de pétroliers par l'Iran, guerre proche de la fin de son dixième mois, Brent en hausse de 49 % depuis janvier (The Nation, 21 décembre)",
+   "u": "https://www.nationthailand.com/news/40074861"
+  },
+  {
+   "t": "ETF Bitcoin : 7,55 milliards $ de sorties nettes en 2026, encours passé de 113,29 à environ 52,51 milliards $ (Crypto Briefing, 19 décembre)",
+   "u": "https://cryptobriefing.com/spot-bitcoin-etfs-net-outflows-2026/"
   },
   {
    "t": "ETF Bitcoin : −216,6 millions $ le 21, −77,3 le 22, +19,8 le 23, +281,7 le 24, soit +7,6 millions $ sur la semaine, après −902,4 millions $ du 14 au 18, données Farside (Cryptopolitan, 25 décembre)",
    "u": "https://www.cryptopolitan.com/bitcoin-etfs-holiday-week-green-282m-inflow/"
   },
   {
-   "t": "Options Deribit : 17 441 bitcoins échoient le 1er janvier, 1,33 option de vente pour 1 d'achat, « max pain » à 47 000 $ ; 84 289 bitcoins le 29 janvier ; volatilité DVOL à 61,6 contre 132,2 le 4 décembre (World Today Journal, 27 décembre)",
-   "u": "https://world-today-journal.com/bitcoin-steady-near-49-300-january-options-show-defensive/"
+   "t": "Prime Coinbase à −0,08 %, négative depuis 95 jours (WEEX, 27 décembre)",
+   "u": "https://www.weex.com/news/detail/coinbase-bitcoin-premium-index-posts-negative-readings-for-95-consecutive-days-now-at-008-zfritwffdp1h2g1752vvk53w"
   },
   {
-   "t": "Prix de revient moyen du marché : 49 490 $, en baisse de 6,8 % sur 30 jours ; celui des détenteurs de long terme : 46 360 $ ; 64,1 % des bitcoins des acheteurs récents en perte, données Glassnode (CryptoSlate, 25 décembre)",
-   "u": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/"
+   "t": "Bitcoin : +7,74 % en 7 jours et −16,88 % en 30 jours dimanche après-midi ; plus bas de 44 468 $ le 21 décembre (Bitcoin Sistemi, 27 décembre)",
+   "u": "https://en.bitcoinsistemi.com/bitcoin-rises-7-74-in-a-week-market-enters-new-week-with-extreme-fear-here-s-the-key-data/"
+  },
+  {
+   "t": "Options Deribit : 17 441 bitcoins échoient le 1er janvier, « max pain » à 47 000 $ ; volatilité DVOL à 61,6 contre 132,2 le 4 décembre (World Today Journal, 27 décembre)",
+   "u": "https://world-today-journal.com/bitcoin-steady-near-49-300-january-options-show-defensive/"
   },
   {
    "t": "Détenteurs de long terme : pertes brutes en baisse d'environ 95 % en 20 jours, données Glassnode (The Cryptonomist, 26 décembre)",
    "u": "https://en.cryptonomist.ch/2026/12/26/bitcoin-holder-losses/"
   },
   {
-   "t": "Sorties nettes des plateformes : 13 800 bitcoins en une semaine, contre 2 500 la semaine d'avant, données CryptoQuant (KuCoin, 23 décembre)",
-   "u": "https://www.kucoin.com/news/flash/bitcoin-net-exchange-outflow-hits-13-800-btc-in-a-week-spot-etfs-continue-to-lose-13-404-btc"
+   "t": "Prix de revient moyen du marché : 49 490 $ ; celui des détenteurs de long terme : 46 360 $, données Glassnode (CryptoSlate, 25 décembre)",
+   "u": "https://cryptoslate.com/bitcoins-christmas-rebound-above-50000-brings-56500-into-focus/"
   },
   {
-   "t": "Stablecoins : 277,37 milliards $, −0,45 % en 7 jours et −0,75 % en 30 jours ; USDT à 169,54 milliards $ (−1,96 milliard en 7 jours), USDC à 69,19 milliards $, données DeFiLlama (crypto.news, 25 décembre)",
-   "u": "https://crypto.news/usdt-market-cap-falls-1-96b-in-a-week-as-ethena-and-ripple-stablecoins-grow/"
+   "t": "Stablecoins : environ 281,23 milliards $, −0,46 % en 7 jours ; USDT à 169,54 milliards $ (−2 milliards), USDC à 69,14 milliards $, données DefiLlama (TechFlow, 25 décembre)",
+   "u": "https://techflowpost.com/en-US/newsletter/151183/stablecoin-market-cap-falls-1-29b-past-7-days-usdt-down-2b"
+  },
+  {
+   "t": "Régulation : loi CLARITY bloquée au Sénat le 15 septembre (49 voix contre 50) ; la SEC et la CFTC avancent leurs propres règles pour 2027 (Crypto Briefing, 11 décembre)",
+   "u": "https://cryptobriefing.com/sec-cftc-advance-crypto-rules-2027"
   }
  ],
- "recherches": 11,
+ "recherches": 24,
  "fond": {
-  "at": 1798297835,
+  "at": 1798470690,
   "points": [
-   "Krach du 2 au 5 décembre 2026 : le Bitcoin est passé de 58 900 $ à 40 800 $. Le 26, vers 49 400 $, il est 44 % sous sa clôture de fin 2025 (87 500 $) et environ 61 % sous son record d'octobre 2025. L'indice de peur est à 15 sur 100.",
-   "La Fed a relevé ses taux à 4,00–4,25 % le 9 décembre. Réunion suivante les 26 et 27 janvier 2027 : environ 85 % de chances de hausse (CME, 23 décembre). La plupart des grandes banques attendent des hausses en janvier et en mars. Compte rendu le 30 décembre.",
-   "Inflation américaine : l'indice PCE de novembre, publié le 23 décembre, est à 3,8 % sur un an et à 3,4 % hors énergie et alimentation, record de trois ans. La confiance des ménages (Conference Board) a chuté de 10,2 points en décembre, à 92,2.",
-   "Banques centrales : la BCE a porté son taux à 2,75 % le 17 décembre, la Banque d'Angleterre l'a laissé à 4,00 % (vote 5 contre 4) et la Banque du Japon l'a relevé à 1,5 % le 18, plus haut depuis 1995. Partout, la baisse des taux est terminée.",
-   "Marchés : taux américain à 10 ans à 5,03 % et dollar vers 106 le 24 décembre. La trêve commerciale avec la Chine court jusqu'au 10 juillet 2027. La loi limitant les exportations de puces d'IA, votée par la Chambre le 21, attend sa signature.",
-   "Pétrole : le Brent a fini à 90,80 $ le 24 décembre. Washington a suspendu de nouvelles opérations contre l'Iran, mais les attaques de navires continuent près du détroit d'Ormuz : 180 incidents confirmés depuis le début de la guerre (OMI, 23 décembre).",
-   "ETF Bitcoin américains : environ 7,8 milliards $ sortis en 2026, dont environ 2 milliards $ en décembre (SoSoValue, 24 décembre) ; première année de sorties nettes. Stablecoins : 277,4 milliards $ le 25 décembre, en baisse de 0,45 % sur 7 jours.",
-   "Strategy détient 855 000 bitcoins (21 décembre) ; Metaplanet s'autorise depuis le 4 décembre à vendre jusqu'à 15 % des siens et Smarter Web en a vendu 805 le 7. Loi CLARITY rejetée au Sénat le 15 septembre (49 contre 50) ; nouveau Congrès le 3 janvier 2027."
+   "Krach du 2 au 5 décembre 2026 : le Bitcoin est passé de 58 900 $ à 40 800 $. Le 28, vers 48 500 $, il est environ 45 % sous sa clôture de fin 2025 (87 500 $) et 61 % sous son record d'octobre 2025. L'indice de peur est à 13 sur 100.",
+   "La Fed a relevé ses taux à 4,00–4,25 % le 9 décembre, à l'unanimité, et prévoit deux hausses de plus en 2027. Réunion suivante les 26 et 27 janvier : environ 85 % de chances de hausse selon les marchés. Compte rendu le 30 décembre à 20 h de Paris.",
+   "Inflation américaine : l'indice PCE de novembre, publié le 23 décembre, est à 3,8 % sur un an et à 3,4 % hors énergie et alimentation, record de trois ans. Prochains chiffres : emploi le 8 janvier, inflation le 13 janvier.",
+   "Banques centrales : la BCE a porté son taux à 2,75 % le 17 décembre, la Banque d'Angleterre l'a laissé à 4,00 % (5 voix contre 4) et la Banque du Japon l'a relevé à 1,5 % le 18, plus haut depuis 1995. D'autres hausses sont possibles en février ou en mars.",
+   "Marchés : taux américain à 10 ans à 5,02 % le 28 décembre ; le dollar a gagné environ 8 % en 2026. La loi limitant les exportations de puces d'IA vers la Chine s'appliquera début janvier sans la signature de Trump ; Pékin menace de représailles.",
+   "Géopolitique : les États-Unis ont frappé La Havane le 28 décembre ; aucune autre frappe n'est prévue, mais Cuba promet de riposter à toute nouvelle attaque. La guerre avec l'Iran approche de dix mois ; le Brent est vers 91 $ le 28 décembre.",
+   "ETF Bitcoin américains : première année de sorties nettes, 7,55 milliards $ au 19 décembre ; leur encours est passé de 113,3 à 52,5 milliards $ en un an. Stablecoins : 281,2 milliards $ le 25 décembre, en baisse de 0,46 % sur 7 jours (DefiLlama).",
+   "Strategy détient 855 000 bitcoins (prix moyen 75 340 $) et n'en a acheté aucun du 21 au 27 décembre. Mt. Gox a déplacé 34 358 bitcoins le 28 ; ses remboursements doivent finir avant le 31 octobre 2027. Loi CLARITY rejetée au Sénat le 15 septembre."
   ]
  },
  "etf": [
@@ -144,87 +164,87 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 48 200 $ at midday on Monday, after a dip to 47 700 $: Mt. Gox moved 34,358 bitcoins and the United States struck Cuba. For the week, sellers at a loss are becoming scarce, which limits the downside. But US demand remains weak, and the Fed minutes on Wednesday followed by the January 1 options expiry fall in a quiet market that is closed on Friday. The most likely price on Monday, January 4 is around 47 600 $.",
+   "analyse": "Bitcoin is worth about 48 500 $ on Monday afternoon, after a low of 47 700 $: Mt. Gox moved 34,358 bitcoins and the United States struck Cuba. For the week, sellers at a loss are becoming scarce, which limits the downside. But Wall Street is falling, Strategy has stopped buying, and the Fed minutes on Wednesday followed by the January 1 options expiry fall in a quiet market that is closed on Friday. The most likely price on Monday, January 4 is around 47 600 $.",
    "raisons": [
-    "Trend: 48 200 $ at midday Monday, −3.2% in 24 hours, +7% over 7 days but −17% over 30 days. Rejected below 50 000 $ and 12% under its 50-day average (55 100 $): the underlying downtrend is still in place.",
-    "Mt. Gox: 34,358 bitcoins (1.66 billion $) moved on Sunday evening to unknown addresses, the first movement since June. No transfer to an exchange has been established, but the fear of selling weighs.",
-    "Cuba: US strike on Havana on Monday around 8 a.m. Paris time; Bitcoin touched 47 700 $ then recovered to 48 200 $. The operation is described as limited, but it is one more risk in a quiet market.",
-    "ETFs and on-chain: +7.6 million $ over Christmas week after −902 million $, Coinbase premium negative for 95 days; but selling at a loss is down 95% in 20 days and 13,800 bitcoins have left exchanges.",
-    "Derivatives and macro: 63% of accounts are betting on a rise, “max pain” at 47 000 $ on January 1, S&P 500 futures −0.6%, 10-year yield at 5.01%. Fed minutes on Wednesday, markets closed on Friday."
+    "Trend: 48 500 $ on Monday afternoon, −2.8% in 24 hours, +7.6% over 7 days but about −17% over 30 days. Rejected below 50 000 $ and 12% under its 50-day average (55 100 $): the underlying downtrend is still in place.",
+    "Mt. Gox: 34,358 bitcoins (1.66 billion $) moved to unknown addresses, nearly everything it has left. No transfer to an exchange has been established and the trustee is silent: the fear of selling weighs.",
+    "Cuba and Wall Street: after the US strike on Havana, Cuba vows to respond to any new attack. In early trading, the S&P 500 is down 0.7% and the Nasdaq 1.2%: risk appetite is fading.",
+    "Demand: Strategy bought no bitcoin from December 21 to 27, ETFs took in only 7.6 million $ over Christmas week and the Coinbase premium has been negative for 95 days. US buyers are missing.",
+    "Derivatives and macro: 64% of accounts are betting on a rise, “max pain” at 47 000 $ on January 1, 10-year yield at 5.02%. Fed minutes on Wednesday at 8 p.m. Paris time, markets closed on Friday."
    ],
-   "changement": "Mt. Gox moved 34,358 bitcoins and the United States struck Cuba: low at 47 700 $, forecast unchanged at 47 600 $.",
+   "changement": "Wall Street opened lower (Nasdaq −1.2%) and Strategy bought no bitcoin last week; forecast unchanged at 47 600 $.",
    "fond": [
-    "Crash of December 2 to 5, 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 26th, near 49 400 $, it is 44% below its end-2025 close (87 500 $) and about 61% below its October 2025 record. The fear index stands at 15 out of 100.",
-    "The Fed raised rates to 4.00–4.25% on December 9. Next meeting on January 26–27, 2027: about 85% odds of a hike (CME, December 23). Most big banks expect hikes in January and March. Minutes due on December 30.",
-    "US inflation: the November PCE index, released December 23, is at 3.8% year on year and 3.4% excluding food and energy, a three-year high. Consumer confidence (Conference Board) dropped 10.2 points in December, to 92.2.",
-    "Central banks: the ECB raised its rate to 2.75% on December 17, the Bank of England held at 4.00% (5–4 vote) and the Bank of Japan hiked to 1.5% on the 18th, the highest since 1995. Everywhere, rate cuts are over.",
-    "Markets: US 10-year yield at 5.03% and dollar near 106 on December 24. The trade truce with China runs until July 10, 2027. The bill limiting AI chip exports, passed by the House on the 21st, awaits signature.",
-    "Oil: Brent closed at 90.80 $ on December 24. Washington has paused new operations against Iran, but attacks on ships continue near the Strait of Hormuz: 180 confirmed incidents since the war began (IMO, December 23).",
-    "US Bitcoin ETFs: about 7.8 billion $ left in 2026, including about 2 billion $ in December (SoSoValue, December 24); first year of net outflows. Stablecoins: 277.4 billion $ on December 25, down 0.45% over 7 days.",
-    "Strategy holds 855,000 bitcoins (December 21); since December 4 Metaplanet has allowed itself to sell up to 15% of its own, and Smarter Web sold 805 on the 7th. CLARITY Act rejected in the Senate on September 15 (49 to 50); new Congress on January 3, 2027."
+    "Crash of December 2 to 5, 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 28th, near 48 500 $, it is about 45% below its end-2025 close (87 500 $) and 61% below its October 2025 record. The fear index stands at 13 out of 100.",
+    "The Fed raised rates to 4.00–4.25% on December 9, unanimously, and projects two more hikes in 2027. Next meeting on January 26–27: about 85% odds of a hike according to markets. Minutes due on December 30 at 8 p.m. Paris time.",
+    "US inflation: the November PCE index, released December 23, is at 3.8% year on year and 3.4% excluding food and energy, a three-year high. Next figures: jobs on January 8, inflation on January 13.",
+    "Central banks: the ECB raised its rate to 2.75% on December 17, the Bank of England held at 4.00% (5 votes to 4) and the Bank of Japan hiked to 1.5% on the 18th, the highest since 1995. Further hikes are possible in February or March.",
+    "Markets: US 10-year yield at 5.02% on December 28; the dollar gained about 8% in 2026. The law limiting AI chip exports to China will take effect in early January without Trump's signature; Beijing threatens retaliation.",
+    "Geopolitics: the United States struck Havana on December 28; no further strike is planned, but Cuba vows to respond to any new attack. The war with Iran is nearing ten months; Brent is near 91 $ on December 28.",
+    "US Bitcoin ETFs: first year of net outflows, 7.55 billion $ as of December 19; their assets went from 113.3 to 52.5 billion $ in a year. Stablecoins: 281.2 billion $ on December 25, down 0.46% over 7 days (DefiLlama).",
+    "Strategy holds 855,000 bitcoins (average price 75 340 $) and bought none from December 21 to 27. Mt. Gox moved 34,358 bitcoins on the 28th; its repayments must finish by October 31, 2027. CLARITY Act rejected in the Senate on September 15."
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 48 200 $ el lunes al mediodía, tras un mínimo de 47 700 $: Mt. Gox trasladó 34 358 bitcoins y Estados Unidos atacó Cuba. Para la semana, los vendedores con pérdidas escasean, lo que limita la caída. Pero la demanda estadounidense sigue débil, y las actas de la Fed el miércoles y luego el vencimiento de opciones del 1 de enero llegan en un mercado poco activo, cerrado el viernes. El precio más probable el lunes 4 de enero ronda los 47 600 $.",
+   "analyse": "El Bitcoin vale unos 48 500 $ el lunes por la tarde, tras un mínimo de 47 700 $: Mt. Gox trasladó 34 358 bitcoins y Estados Unidos atacó Cuba. Para la semana, los vendedores con pérdidas escasean, lo que limita la caída. Pero Wall Street retrocede, Strategy ha dejado de comprar, y las actas de la Fed el miércoles y luego el vencimiento de opciones del 1 de enero llegan en un mercado poco activo, cerrado el viernes. El precio más probable el lunes 4 de enero ronda los 47 600 $.",
    "raisons": [
-    "Tendencia: 48 200 $ el lunes al mediodía, −3,2 % en 24 horas, +7 % en 7 días pero −17 % en 30 días. Rechazado por debajo de 50 000 $ y un 12 % bajo su media de 50 días (55 100 $): la tendencia bajista de fondo sigue vigente.",
-    "Mt. Gox: 34 358 bitcoins (1660 millones $) trasladados el domingo por la noche a direcciones desconocidas, primer movimiento desde junio. No consta ningún envío a una plataforma, pero pesa el temor a ventas.",
-    "Cuba: ataque estadounidense contra La Habana el lunes hacia las 8 h de París; el Bitcoin tocó 47 700 $ y volvió a 48 200 $. La operación se presenta como limitada, pero es un riesgo más en un mercado poco activo.",
-    "ETF y cadena: +7,6 millones $ en la semana de Navidad tras −902 millones $, prima de Coinbase negativa desde hace 95 días; pero las ventas con pérdidas caen un 95 % en 20 días y 13 800 bitcoins salieron de las plataformas.",
-    "Derivados y macro: el 63 % de las cuentas apuesta al alza, «max pain» en 47 000 $ el 1 de enero, futuros del S&P 500 −0,6 %, tipo a 10 años en 5,01 %. Actas de la Fed el miércoles, mercados cerrados el viernes."
+    "Tendencia: 48 500 $ el lunes por la tarde, −2,8 % en 24 horas, +7,6 % en 7 días pero cerca de −17 % en 30 días. Rechazado por debajo de 50 000 $ y un 12 % bajo su media de 50 días (55 100 $): la tendencia bajista de fondo sigue vigente.",
+    "Mt. Gox: 34 358 bitcoins (1660 millones $) trasladados a direcciones desconocidas, casi todo lo que le queda. No consta ningún envío a una plataforma y el administrador guarda silencio: pesa el temor a ventas.",
+    "Cuba y Wall Street: tras el ataque estadounidense contra La Habana, Cuba promete responder a cualquier nuevo ataque. Al inicio de la sesión, el S&P 500 pierde un 0,7 % y el Nasdaq un 1,2 %: el apetito por el riesgo retrocede.",
+    "Demanda: Strategy no compró ningún bitcoin del 21 al 27 de diciembre, los ETF solo recibieron 7,6 millones $ en la semana de Navidad y la prima de Coinbase es negativa desde hace 95 días. Faltan compradores estadounidenses.",
+    "Derivados y macro: el 64 % de las cuentas apuesta al alza, «max pain» en 47 000 $ el 1 de enero, tipo a 10 años en 5,02 %. Actas de la Fed el miércoles a las 20 h de París, mercados cerrados el viernes."
    ],
-   "changement": "Mt. Gox trasladó 34 358 bitcoins y Estados Unidos atacó Cuba: mínimo de 47 700 $, previsión sin cambios en 47 600 $.",
+   "changement": "Wall Street abrió a la baja (Nasdaq −1,2 %) y Strategy no compró ningún bitcoin la semana pasada; previsión sin cambios en 47 600 $.",
    "fond": [
-    "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 26, cerca de 49 400 $, está un 44 % bajo su cierre de 2025 (87 500 $) y un 61 % bajo su récord de octubre de 2025. El índice de miedo está en 15 sobre 100.",
-    "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre. Próxima reunión el 26 y 27 de enero de 2027: cerca del 85 % de probabilidad de subida (CME, 23 de diciembre). La mayoría de los grandes bancos espera subidas en enero y marzo. Actas el 30 de diciembre.",
-    "Inflación de EE. UU.: el índice PCE de noviembre, publicado el 23 de diciembre, está en el 3,8 % anual y en el 3,4 % sin energía ni alimentos, récord de tres años. La confianza del consumidor (Conference Board) cayó 10,2 puntos en diciembre, hasta 92,2.",
-    "Bancos centrales: el BCE subió su tipo al 2,75 % el 17 de diciembre, el Banco de Inglaterra lo mantuvo en el 4,00 % (5 votos a 4) y el Banco de Japón lo subió al 1,5 % el 18, máximo desde 1995. En todas partes, las bajadas de tipos han terminado.",
-    "Mercados: bono estadounidense a 10 años en el 5,03 % y dólar cerca de 106 el 24 de diciembre. La tregua comercial con China dura hasta el 10 de julio de 2027. La ley que limita la exportación de chips de IA, aprobada por la Cámara el 21, espera la firma.",
-    "Petróleo: el Brent cerró en 90,80 $ el 24 de diciembre. Washington ha suspendido nuevas operaciones contra Irán, pero siguen los ataques a barcos cerca del estrecho de Ormuz: 180 incidentes confirmados desde el inicio de la guerra (OMI, 23 de diciembre).",
-    "ETF de Bitcoin de EE. UU.: unos 7 800 millones $ de salidas en 2026, de ellos unos 2 000 millones $ en diciembre (SoSoValue, 24 de diciembre); primer año de salidas netas. Stablecoins: 277 400 millones $ el 25 de diciembre, un 0,45 % menos en 7 días.",
-    "Strategy tiene 855 000 bitcoins (21 de diciembre); desde el 4 de diciembre Metaplanet puede vender hasta el 15 % de los suyos y Smarter Web vendió 805 el 7. Ley CLARITY rechazada en el Senado el 15 de septiembre (49 a 50); nuevo Congreso el 3 de enero de 2027."
+    "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 28, cerca de 48 500 $, está un 45 % bajo su cierre de 2025 (87 500 $) y un 61 % bajo su récord de octubre de 2025. El índice de miedo está en 13 sobre 100.",
+    "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre, por unanimidad, y prevé dos subidas más en 2027. Próxima reunión el 26 y 27 de enero: cerca del 85 % de probabilidad de subida según los mercados. Actas el 30 de diciembre a las 20 h de París.",
+    "Inflación de EE. UU.: el índice PCE de noviembre, publicado el 23 de diciembre, está en el 3,8 % anual y en el 3,4 % sin energía ni alimentos, récord de tres años. Próximos datos: empleo el 8 de enero, inflación el 13 de enero.",
+    "Bancos centrales: el BCE subió su tipo al 2,75 % el 17 de diciembre, el Banco de Inglaterra lo mantuvo en el 4,00 % (5 votos a 4) y el Banco de Japón lo subió al 1,5 % el 18, máximo desde 1995. Son posibles más subidas en febrero o marzo.",
+    "Mercados: bono estadounidense a 10 años en el 5,02 % el 28 de diciembre; el dólar ganó cerca de un 8 % en 2026. La ley que limita la exportación de chips de IA a China se aplicará a principios de enero sin la firma de Trump; Pekín amenaza con represalias.",
+    "Geopolítica: Estados Unidos atacó La Habana el 28 de diciembre; no hay más ataques previstos, pero Cuba promete responder a cualquier nuevo ataque. La guerra con Irán se acerca a los diez meses; el Brent ronda los 91 $ el 28 de diciembre.",
+    "ETF de Bitcoin de EE. UU.: primer año de salidas netas, 7 550 millones $ al 19 de diciembre; su patrimonio pasó de 113 300 a 52 500 millones $ en un año. Stablecoins: 281 200 millones $ el 25 de diciembre, un 0,46 % menos en 7 días (DefiLlama).",
+    "Strategy tiene 855 000 bitcoins (precio medio 75 340 $) y no compró ninguno del 21 al 27 de diciembre. Mt. Gox trasladó 34 358 bitcoins el 28; sus reembolsos deben terminar antes del 31 de octubre de 2027. Ley CLARITY rechazada en el Senado el 15 de septiembre."
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 48 200 $ na segunda-feira ao meio-dia, depois de uma mínima de 47 700 $: a Mt. Gox moveu 34 358 bitcoins e os Estados Unidos atacaram Cuba. Para a semana, os vendedores com prejuízo estão ficando raros, o que limita a queda. Mas a demanda americana segue fraca, e a ata do Fed na quarta-feira e depois o vencimento de opções de 1º de janeiro caem em um mercado pouco ativo, fechado na sexta-feira. O preço mais provável na segunda-feira, 4 de janeiro, fica em torno de 47 600 $.",
+   "analyse": "O Bitcoin vale cerca de 48 500 $ na segunda-feira à tarde, depois de uma mínima de 47 700 $: a Mt. Gox moveu 34 358 bitcoins e os Estados Unidos atacaram Cuba. Para a semana, os vendedores com prejuízo estão ficando raros, o que limita a queda. Mas Wall Street recua, a Strategy parou de comprar, e a ata do Fed na quarta-feira e depois o vencimento de opções de 1º de janeiro caem em um mercado pouco ativo, fechado na sexta-feira. O preço mais provável na segunda-feira, 4 de janeiro, fica em torno de 47 600 $.",
    "raisons": [
-    "Tendência: 48 200 $ na segunda ao meio-dia, −3,2 % em 24 horas, +7 % em 7 dias mas −17 % em 30 dias. Rejeitado abaixo de 50 000 $ e 12 % abaixo da média de 50 dias (55 100 $): a tendência de baixa de fundo continua.",
-    "Mt. Gox: 34 358 bitcoins (1,66 bilhão $) movidos no domingo à noite para endereços desconhecidos, primeiro movimento desde junho. Nenhum envio a uma corretora foi comprovado, mas o medo de vendas pesa.",
-    "Cuba: ataque americano a Havana na segunda por volta das 8 h de Paris; o Bitcoin tocou 47 700 $ e voltou a 48 200 $. A operação é descrita como limitada, mas é um risco a mais em um mercado pouco ativo.",
-    "ETFs e rede: +7,6 milhões $ na semana do Natal após −902 milhões $, prêmio da Coinbase negativo há 95 dias; mas as vendas com prejuízo caíram 95 % em 20 dias e 13 800 bitcoins saíram das corretoras.",
-    "Derivativos e macro: 63 % das contas apostam na alta, “max pain” em 47 000 $ em 1º de janeiro, futuros do S&P 500 −0,6 %, juro de 10 anos em 5,01 %. Ata do Fed na quarta-feira, mercados fechados na sexta-feira."
+    "Tendência: 48 500 $ na segunda à tarde, −2,8 % em 24 horas, +7,6 % em 7 dias mas cerca de −17 % em 30 dias. Rejeitado abaixo de 50 000 $ e 12 % abaixo da média de 50 dias (55 100 $): a tendência de baixa de fundo continua.",
+    "Mt. Gox: 34 358 bitcoins (1,66 bilhão $) movidos para endereços desconhecidos, quase tudo o que lhe resta. Nenhum envio a uma corretora foi comprovado e o administrador não se pronuncia: o medo de vendas pesa.",
+    "Cuba e Wall Street: após o ataque americano a Havana, Cuba promete responder a qualquer novo ataque. No início do pregão, o S&P 500 perde 0,7 % e o Nasdaq 1,2 %: o apetite por risco diminui.",
+    "Demanda: a Strategy não comprou nenhum bitcoin de 21 a 27 de dezembro, os ETFs receberam só 7,6 milhões $ na semana do Natal e o prêmio da Coinbase está negativo há 95 dias. Faltam compradores americanos.",
+    "Derivativos e macro: 64 % das contas apostam na alta, “max pain” em 47 000 $ em 1º de janeiro, juro de 10 anos em 5,02 %. Ata do Fed na quarta-feira às 20 h de Paris, mercados fechados na sexta-feira."
    ],
-   "changement": "A Mt. Gox moveu 34 358 bitcoins e os Estados Unidos atacaram Cuba: mínima de 47 700 $, previsão mantida em 47 600 $.",
+   "changement": "Wall Street abriu em queda (Nasdaq −1,2 %) e a Strategy não comprou nenhum bitcoin na semana passada; previsão mantida em 47 600 $.",
    "fond": [
-    "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 26, perto de 49 400 $, está 44 % abaixo do fechamento de 2025 (87 500 $) e cerca de 61 % abaixo do recorde de outubro de 2025. O índice de medo está em 15 de 100.",
-    "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro. Próxima reunião em 26 e 27 de janeiro de 2027: cerca de 85 % de chance de alta (CME, 23 de dezembro). A maioria dos grandes bancos espera altas em janeiro e março. Ata em 30 de dezembro.",
-    "Inflação dos EUA: o índice PCE de novembro, divulgado em 23 de dezembro, está em 3,8 % em um ano e em 3,4 % sem energia e alimentos, recorde de três anos. A confiança do consumidor (Conference Board) caiu 10,2 pontos em dezembro, para 92,2.",
-    "Bancos centrais: o BCE elevou sua taxa para 2,75 % em 17 de dezembro, o Banco da Inglaterra a manteve em 4,00 % (5 votos a 4) e o Banco do Japão a elevou para 1,5 % no dia 18, a maior desde 1995. Em toda parte, os cortes de juros acabaram.",
-    "Mercados: juro americano de 10 anos em 5,03 % e dólar perto de 106 em 24 de dezembro. A trégua comercial com a China vale até 10 de julho de 2027. A lei que limita a exportação de chips de IA, aprovada pela Câmara no dia 21, aguarda sanção.",
-    "Petróleo: o Brent fechou em 90,80 $ em 24 de dezembro. Washington suspendeu novas operações contra o Irã, mas os ataques a navios continuam perto do estreito de Ormuz: 180 incidentes confirmados desde o início da guerra (OMI, 23 de dezembro).",
-    "ETFs de Bitcoin dos EUA: cerca de 7,8 bilhões $ em saídas em 2026, sendo cerca de 2 bilhões $ em dezembro (SoSoValue, 24 de dezembro); primeiro ano de saídas líquidas. Stablecoins: 277,4 bilhões $ em 25 de dezembro, queda de 0,45 % em 7 dias.",
-    "A Strategy tem 855 000 bitcoins (21 de dezembro); a Metaplanet se permite desde 4 de dezembro vender até 15 % dos seus e a Smarter Web vendeu 805 no dia 7. Lei CLARITY rejeitada no Senado em 15 de setembro (49 a 50); novo Congresso em 3 de janeiro de 2027."
+    "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 28, perto de 48 500 $, está cerca de 45 % abaixo do fechamento de 2025 (87 500 $) e 61 % abaixo do recorde de outubro de 2025. O índice de medo está em 13 de 100.",
+    "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro, por unanimidade, e prevê mais duas altas em 2027. Próxima reunião em 26 e 27 de janeiro: cerca de 85 % de chance de alta segundo os mercados. Ata em 30 de dezembro às 20 h de Paris.",
+    "Inflação dos EUA: o índice PCE de novembro, divulgado em 23 de dezembro, está em 3,8 % em um ano e em 3,4 % sem energia e alimentos, recorde de três anos. Próximos dados: emprego em 8 de janeiro, inflação em 13 de janeiro.",
+    "Bancos centrais: o BCE elevou sua taxa para 2,75 % em 17 de dezembro, o Banco da Inglaterra a manteve em 4,00 % (5 votos a 4) e o Banco do Japão a elevou para 1,5 % no dia 18, a maior desde 1995. Novas altas são possíveis em fevereiro ou março.",
+    "Mercados: juro americano de 10 anos em 5,02 % em 28 de dezembro; o dólar subiu cerca de 8 % em 2026. A lei que limita a exportação de chips de IA para a China passa a valer no início de janeiro sem a assinatura de Trump; Pequim ameaça retaliar.",
+    "Geopolítica: os Estados Unidos atacaram Havana em 28 de dezembro; nenhum outro ataque está previsto, mas Cuba promete responder a qualquer novo ataque. A guerra com o Irã se aproxima de dez meses; o Brent está perto de 91 $ em 28 de dezembro.",
+    "ETFs de Bitcoin dos EUA: primeiro ano de saídas líquidas, 7,55 bilhões $ até 19 de dezembro; seu patrimônio foi de 113,3 para 52,5 bilhões $ em um ano. Stablecoins: 281,2 bilhões $ em 25 de dezembro, queda de 0,46 % em 7 dias (DefiLlama).",
+    "A Strategy tem 855 000 bitcoins (preço médio 75 340 $) e não comprou nenhum de 21 a 27 de dezembro. A Mt. Gox moveu 34 358 bitcoins no dia 28; seus reembolsos devem terminar até 31 de outubro de 2027. Lei CLARITY rejeitada no Senado em 15 de setembro."
    ]
   },
   "zh": {
-   "analyse": "周一中午比特币约为 48 200 $，此前一度跌至 47 700 $：Mt. Gox 转移了 34 358 枚比特币，美国打击了古巴。就本周而言，亏损卖出者越来越少，这限制了跌幅。但美国需求依然疲弱，周三的美联储会议纪要和 1 月 1 日的期权到期都落在交投清淡、周五休市的市场中。1 月 4 日周一最可能的价格在 47 600 $ 附近。",
+   "analyse": "周一下午比特币约为 48 500 $，此前一度跌至 47 700 $：Mt. Gox 转移了 34 358 枚比特币，美国打击了古巴。就本周而言，亏损卖出者越来越少，这限制了跌幅。但华尔街下跌，Strategy 已停止买入，周三的美联储会议纪要和 1 月 1 日的期权到期都落在交投清淡、周五休市的市场中。1 月 4 日周一最可能的价格在 47 600 $ 附近。",
    "raisons": [
-    "趋势：周一中午 48 200 $，24 小时 −3.2%，7 天 +7%，但 30 天 −17%。在 50 000 $ 下方受阻，比 50 日均线（55 100 $）低 12%：基本的下跌趋势仍在。",
-    "Mt. Gox：周日晚间 34 358 枚比特币（16.6 亿 $）被转入未知地址，为 6 月以来首次变动。目前没有证实转入交易所，但对抛售的担忧构成压力。",
-    "古巴：美国于周一巴黎时间 8 点左右打击哈瓦那；比特币一度触及 47 700 $，随后回到 48 200 $。行动据称是有限的，但在交投清淡的市场中又多了一项风险。",
-    "ETF 与链上：圣诞周 +760 万 $，此前一周 −9.02 亿 $，Coinbase 溢价已连续 95 天为负；但亏损卖出在 20 天内减少 95%，有 13 800 枚比特币流出交易所。",
-    "衍生品与宏观：63% 的账户押注上涨，1 月 1 日“最大痛点”在 47 000 $，标普 500 期货 −0.6%，10 年期收益率 5.01%。周三公布美联储会议纪要，周五休市。"
+    "趋势：周一下午 48 500 $，24 小时 −2.8%，7 天 +7.6%，但 30 天约 −17%。在 50 000 $ 下方受阻，比 50 日均线（55 100 $）低 12%：基本的下跌趋势仍在。",
+    "Mt. Gox：34 358 枚比特币（16.6 亿 $）被转入未知地址，几乎是其剩余的全部。目前没有证实转入交易所，受托人也未作说明：对抛售的担忧构成压力。",
+    "古巴与华尔街：美国打击哈瓦那后，古巴誓言对任何新的攻击作出回应。开盘初段，标普 500 下跌 0.7%，纳斯达克下跌 1.2%：风险偏好降温。",
+    "需求：Strategy 在 12 月 21 日至 27 日没有买入比特币，ETF 在圣诞周仅流入 760 万 $，Coinbase 溢价已连续 95 天为负。美国买家缺席。",
+    "衍生品与宏观：64% 的账户押注上涨，1 月 1 日“最大痛点”在 47 000 $，10 年期收益率 5.02%。美联储会议纪要周三巴黎时间 20 点公布，周五休市。"
    ],
-   "changement": "Mt. Gox 转移了 34 358 枚比特币，美国打击了古巴：低点 47 700 $，预测维持在 47 600 $ 不变。",
+   "changement": "华尔街低开（纳斯达克 −1.2%），Strategy 上周没有买入比特币；预测维持在 47 600 $ 不变。",
    "fond": [
-    "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。26 日约为 49 400 $，比 2025 年底收盘价（87 500 $）低 44%，比 2025 年 10 月的历史高点低约 61%。恐惧指数为 15（满分 100）。",
-    "美联储 12 月 9 日加息至 4.00–4.25%。下次会议在 2027 年 1 月 26 日至 27 日：加息概率约 85%（CME，12 月 23 日）。多数大型银行预计 1 月和 3 月都会加息。会议纪要将于 12 月 30 日公布。",
-    "美国通胀：12 月 23 日公布的 11 月 PCE 指数同比为 3.8%，剔除能源和食品后为 3.4%，创三年新高。12 月消费者信心指数（世界大型企业联合会）下跌 10.2 点，至 92.2。",
-    "各国央行：欧洲央行 12 月 17 日将利率上调至 2.75%，英国央行维持在 4.00%（5 票对 4 票），日本央行 18 日加息至 1.5%，为 1995 年以来最高。各地的降息周期都已结束。",
-    "市场：12 月 24 日美国 10 年期国债收益率为 5.03%，美元指数在 106 附近。中美贸易休战延长至 2027 年 7 月 10 日。限制 AI 芯片出口的法案已于 21 日在众议院通过，等待签署。",
-    "石油：布伦特原油 12 月 24 日收于 90.80 $。华盛顿已暂停对伊朗的新行动，但霍尔木兹海峡附近的船只袭击仍在继续：开战以来已确认 180 起事件（国际海事组织，12 月 23 日）。",
-    "美国比特币 ETF：2026 年流出约 78 亿 $，其中 12 月约 20 亿 $（SoSoValue，12 月 24 日）；这是首个全年净流出的年份。稳定币：12 月 25 日为 2 774 亿 $，7 天下降 0.45%。",
-    "Strategy 持有 855 000 枚比特币（12 月 21 日）；Metaplanet 自 12 月 4 日起允许自己出售最多 15% 的持仓，Smarter Web 在 7 日卖出 805 枚。CLARITY 法案 9 月 15 日在参议院被否决（49 票对 50 票）；新一届国会将于 2027 年 1 月 3 日开始。"
+    "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。28 日约为 48 500 $，比 2025 年底收盘价（87 500 $）低约 45%，比 2025 年 10 月的历史高点低 61%。恐惧指数为 13（满分 100）。",
+    "美联储 12 月 9 日一致同意加息至 4.00–4.25%，并预计 2027 年再加息两次。下次会议在 1 月 26 日至 27 日：市场认为加息概率约 85%。会议纪要将于 12 月 30 日巴黎时间 20 点公布。",
+    "美国通胀：12 月 23 日公布的 11 月 PCE 指数同比为 3.8%，剔除能源和食品后为 3.4%，创三年新高。接下来的数据：1 月 8 日就业，1 月 13 日通胀。",
+    "各国央行：欧洲央行 12 月 17 日将利率上调至 2.75%，英国央行维持在 4.00%（5 票对 4 票），日本央行 18 日加息至 1.5%，为 1995 年以来最高。2 月或 3 月可能再次加息。",
+    "市场：12 月 28 日美国 10 年期国债收益率为 5.02%；美元 2026 年上涨约 8%。限制向中国出口 AI 芯片的法律将在 1 月初生效，特朗普不予签署；北京威胁采取报复措施。",
+    "地缘政治：美国 12 月 28 日打击哈瓦那；目前没有计划再次打击，但古巴誓言对任何新的攻击作出回应。与伊朗的战争已接近十个月；12 月 28 日布伦特原油在 91 $ 附近。",
+    "美国比特币 ETF：首个全年净流出的年份，截至 12 月 19 日流出 75.5 亿 $；其资产规模一年内从 1 133 亿 $ 降至 525 亿 $。稳定币：12 月 25 日为 2 812 亿 $，7 天下降 0.46%（DefiLlama）。",
+    "Strategy 持有 855 000 枚比特币（平均成本 75 340 $），12 月 21 日至 27 日没有买入。Mt. Gox 在 28 日转移了 34 358 枚比特币；其偿付须在 2027 年 10 月 31 日前完成。CLARITY 法案 9 月 15 日在参议院被否决。"
    ]
   }
  }
