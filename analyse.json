@@ -1,18 +1,46 @@
 {
- "at": 1798412929,
+ "at": 1798427350,
  "direction": "baissier",
  "prix_estime": 48400,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 49 400 $ dans la nuit de dimanche à lundi, environ +6 % en 7 jours. Le cours est repassé sous 50 000 $ et reste 11 % sous sa moyenne de 50 jours (55 600 $) : le rebond n'a pas cassé la baisse du mois.",
+  "Tendance : 48 500 $ lundi vers 4 h de Paris, −1,7 % en 24 heures mais +7,6 % en 7 jours. Le cours reste 12 % sous sa moyenne de 50 jours (55 100 $) : le rebond de Noël s'effrite sans casser la baisse du mois.",
   "ETF et entreprises : +20,2 millions $ sur les 5 dernières séances, flux presque nul malgré 281,7 millions $ le 24. Paris à la baisse record sur l'ETF IBIT au 15 décembre. Strategy a acheté 1 500 bitcoins (annonce du 21).",
   "Chaîne : les ventes à perte ont fondu de 95 % en 20 jours (Glassnode, 25 décembre), 13 800 bitcoins ont quitté les plateformes en une semaine et la difficulté de minage a baissé de 5,94 % dimanche. Cela limite la baisse.",
-  "Dérivés, liquidités : financement près de zéro, options du 1er janvier penchant à la baisse (« max pain » à 47 000 $), gros ordres de vente entre 49 250 et 49 750 $ ; stablecoins −0,45 % en 7 jours. Rebond fragile.",
-  "Macro et calendrier : taux à 10 ans à 5,03 %, 86 % de chances de hausse de la Fed en janvier, Brent à 90,80 $, quatre pétroliers touchés près d'Ormuz selon l'Iran. Compte rendu de la Fed mercredi, marchés fermés le 1er."
+  "Dérivés, liquidités : financement près de zéro, options du 1er janvier penchant à la baisse (« max pain » à 47 000 $), gros ordres d'achat vers 48 000 $ et de vente vers 48 500 $ ; stablecoins −0,45 % en 7 jours. Rebond fragile.",
+  "Macro et calendrier : Trump laisse passer sans la signer la loi sur les puces (dimanche) : contrats sur le Nasdaq −0,8 %, Asie en baisse. Taux à 10 ans à 5,01 %, Brent à 90,50 $. Compte rendu de la Fed mercredi, marchés fermés le 1er."
  ],
- "analyse": "Le Bitcoin vaut environ 49 400 $ dans la nuit de dimanche à lundi, revenu sous 50 000 $ dans un marché de fêtes calme. Cette semaine, la pression des vendeurs faiblit : les ventes à perte ont fondu et les bitcoins quittent les plateformes. Mais le cours bute sous 50 800 $, le financement est proche de zéro, les stablecoins reculent et les taux restent élevés avant le compte rendu de la Fed mercredi. Le prix le plus probable le dimanche 3 janvier est vers 48 400 $.",
- "changement": "Cours revenu vers 49 400 $ dimanche soir ; l'Iran annonce quatre pétroliers touchés près d'Ormuz ; prévision inchangée.",
+ "analyse": "Le Bitcoin vaut environ 48 500 $ lundi avant l'aube, en recul de 1,7 % en 24 heures. Cette semaine, la pression des vendeurs faiblit : les ventes à perte ont fondu et les bitcoins quittent les plateformes. Mais la loi américaine sur les puces fait reculer les actions technologiques, le financement est proche de zéro, les stablecoins reculent et les taux restent élevés avant le compte rendu de la Fed mercredi. Le prix le plus probable le dimanche 3 janvier est vers 48 400 $.",
+ "changement": "Cours tombé vers 48 500 $ ; Trump laisse passer la loi sur les puces, contrats sur le Nasdaq à −0,8 % ; prévision inchangée.",
  "sources": [
+  {
+   "t": "Lundi vers 3 h de Paris : Asie-Pacifique −0,7 %, contrats sur le Nasdaq 100 −0,8 % et sur le S&P 500 −0,4 %, taux à 10 ans à 5,01 %, Brent à 90,50 $, or à 3 610,85 $, bitcoin à 48 794,95 $ ; Londres fermée (Bloomberg via Swissinfo, 28 décembre)",
+   "u": "https://www.swissinfo.ch/eng/asian-stocks,-nasdaq-futures-drop-on-chip-concerns:-markets-wrap/92602665"
+  },
+  {
+   "t": "Bitcoin à 48 498 $ lundi à 3 h 56 de Paris, −1,46 % en 24 heures ; 6,79 millions $ de paris à la hausse liquidés en une heure sur Binance, Bybit et OKX (EconoTimes, 28 décembre)",
+   "u": "https://econotimes.com/Bitcoin-Long-Liquidations-Hit-6-79-Million-Across-Three-Exchanges-1790037"
+  },
+  {
+   "t": "Bitcoin passé sous 49 000 $ lundi à 0 h 33 de Paris : 48 993,60 $ sur OKX, −1,90 % sur la journée (PANews, 28 décembre)",
+   "u": "https://panews.io/articles/01a2b9d9-d84f-7369-805f-ad74a3f93a55"
+  },
+  {
+   "t": "Trump laisse la loi sur les exportations de puces d'IA vers la Chine entrer en vigueur sans la signer ; dimanche à 0 h 32 de Paris, contrats sur le S&P 500 −0,3 % et sur le Nasdaq 100 −0,4 % (Investing.com, 27 décembre)",
+   "u": "https://ca.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5029216"
+  },
+  {
+   "t": "Contrats à terme dimanche soir : S&P 500 à 7 473,75 (−0,27 %), Nasdaq 100 −0,51 %, pétrole américain à 80,00 $ ; balance commerciale lundi, compte rendu de la Fed mercredi, Bourse fermée le 1er janvier (JBizNews, 27 décembre)",
+   "u": "https://jbiznews.com/stock-futures-slip-final-trading-week-2026-begins/"
+  },
+  {
+   "t": "Trump qualifie la Fed d'« ennemi le plus dangereux » du pays et réclame les taux les plus bas du monde, message du 27 décembre ; taux directeur à 4,25 % après la hausse de décembre (Malay Mail, 28 décembre)",
+   "u": "https://www.malaymail.com/news/world/2026/12/28/trump-says-us-should-have-worlds-lowest-interest-rate-brands-fed-countrys-most-dangerous-enemy/248694"
+  },
+  {
+   "t": "Pétrole : Brent passé sous 90 $ lundi matin en Asie, le pétrole américain vers 80 $ ; navires attaqués près d'Ormuz les 25 et 27 décembre selon l'UKMTO (Longbridge, 28 décembre)",
+   "u": "https://longbridge.com/en/news/309834232"
+  },
   {
    "t": "Bitcoin à 49 515 $ dimanche à 23 h 55 de Paris, +0,44 % ; ether à 1 584,66 $ (Business Upturn, 27 décembre)",
    "u": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-mixed-on-sunday-evening-as-bitcoin-holds-near-49-500/"
@@ -30,36 +58,12 @@
    "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-holds-near-49-000-041215645.html"
   },
   {
-   "t": "Contrats à terme sur actions, taux, pétrole et or rouverts dimanche à minuit, heure de Paris ; fermés le 1er janvier, réouverture le 3 (Nacionale, 26 décembre)",
-   "u": "https://www.nacionale.com/en/articles/when-do-stock-futures-open-sunday-december-27-2026-overnight-trading-new-years"
-  },
-  {
-   "t": "Paris à la baisse exposés : 25,4 millions $ à 50 625 $ ; paris à la hausse : 32,1 millions $ à 47 875 $, relevé de 11 h 30 de Paris sur cinq plateformes décentralisées ; cours à 49 815 $ (CryptoSlate, 27 décembre)",
-   "u": "https://cryptoslate.com/why-50625-mattered-more-than-50000-for-bitcoin-shorts-on-sunday/"
-  },
-  {
-   "t": "Bitcoin repassé au-dessus de 50 000 $ dimanche à 12 h 54 de Paris : 50 071,90 $ sur OKX, +1,40 % sur la journée (PANews, 27 décembre)",
-   "u": "https://panews.io/articles/01a2b759-d266-7389-8c56-ac6c77c001bc"
-  },
-  {
-   "t": "Sur les grandes plateformes : 476 millions $ de liquidations cumulées si le cours dépasse 51 000 $, 699 millions $ s'il passe sous 48 000 $ (KuCoin, 27 décembre, 11 h 34)",
-   "u": "https://kucoin.com/news/flash/btc-breaks-51-000-cex-short-liquidation-intensity-hits-476m"
-  },
-  {
    "t": "Clôture du 25 décembre à 49 907 $ sur Binance, 16e clôture de suite sous 50 000 $ ; samedi, achats au prix demandé en baisse de 48 % sur les 15 premières heures ; indicateur SOPR remonté de 0,927 le 23 à 0,998 le 25 (Startup Fortune, 27 décembre)",
    "u": "https://startupfortune.com/bitcoin-missed-a-50000-close-by-93-and-buyers-thinned-out-the-next-day/"
   },
   {
    "t": "Semaine du 28 décembre : loi sur les exportations de puces à signer au plus tard le 2 janvier ; emprunts du Trésor de 69, 70 et 44 milliards $ ; compte rendu de la Fed mercredi (Wallstreetcn via Longbridge, 27 décembre)",
    "u": "https://longbridge.com/en/news/309797543"
-  },
-  {
-   "t": "Contrats à terme sur le S&P 500 à 7 490,25 points à la clôture du 24 décembre, +0,66 % ; réouverture dimanche à minuit, heure de Paris ; inscriptions au chômage attendues à 185 000 jeudi (BBN Times, 25 décembre)",
-   "u": "https://www.bbntimes.com/financial/s-p-500-futures-rise-0-66-to-7-490-25-as-china-truce-lifts-wall-street-what-to-expect-when-markets-reopen-after-christmas"
-  },
-  {
-   "t": "Bitcoin à 49 799 $ dimanche à 14 h 06 de Paris, +1,03 % en 24 heures ; marché crypto à 1 810 milliards $ ; 51,5 millions $ de liquidations en 24 heures, dont 30,1 millions $ de paris à la baisse (TokenPost, 27 décembre)",
-   "u": "https://www.tokenpost.com/news/investing/82663"
   },
   {
    "t": "Financement du Bitcoin à 0,0007 % (pondéré par les positions) et −0,0002 % (pondéré par les volumes) par 8 heures dimanche à 15 h 33 de Paris (TokenPost, 27 décembre)",
@@ -76,10 +80,6 @@
   {
    "t": "Semaine du 28 décembre : emprunts du Trésor lundi et mardi, compte rendu de la Fed mercredi à 20 h de Paris, inscriptions au chômage jeudi, Bourse fermée le 1er janvier (HK MoneyClub, 27 décembre)",
    "u": "https://www.hkmoneyclub.com/en/2026/12/27/the-week-ahead-fed-december-minutes-due-tesla-deliveries-poised-for-record-as-us-stocks-wrap-up-year/"
-  },
-  {
-   "t": "Bitcoin vers 49 680 $ dimanche à 11 h 53 de Paris, environ +7 % sur la semaine ; volume de 13 milliards $ en 24 heures ; indice de peur à 13 sur 100 (crypto.news, 27 décembre)",
-   "u": "https://crypto.news/bitcoin-price-50000-pieverse-rally-weekend-watch/"
   },
   {
    "t": "Minage : difficulté en baisse de 5,94 % dimanche à 6 h 08 de Paris, deuxième baisse de suite, environ −12,7 % depuis fin novembre (NewsBTC, 27 décembre)",
@@ -202,11 +202,6 @@
  },
  "etf": [
   {
-   "date": "2026-12-18",
-   "flux_musd": 12.6,
-   "source": "https://www.kucoin.com/news/flash/us-spot-bitcoin-etf-sees-12-6m-net-inflow-ethereum-etf-gains-43m"
-  },
-  {
    "date": "2026-12-21",
    "flux_musd": -216.7,
    "source": "https://crypto.news/bitcoin-price-historic-annual-loss-etf-outflows/"
@@ -229,15 +224,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 49 400 $ in the night from Sunday to Monday, back below 50 000 $ in a quiet holiday market. This week, selling pressure is easing: loss-making sales have shrunk and bitcoins are leaving exchanges. But the price is stalling below 50 800 $, funding is close to zero, stablecoins are declining and interest rates remain high ahead of the Fed minutes on Wednesday. The most likely price on Sunday 3 January is around 48 400 $.",
+   "analyse": "Bitcoin is worth about 48 500 $ before dawn on Monday, down 1.7% in 24 hours. This week, selling pressure is easing: sales at a loss have melted away and bitcoins are leaving exchanges. But the US chip law is pushing tech stocks lower, funding is close to zero, stablecoins are shrinking and rates remain high ahead of the Fed minutes on Wednesday. The most likely price on Sunday, January 3 is around 48 400 $.",
    "raisons": [
-    "Trend: 49 400 $ in the night from Sunday to Monday, about +6% over 7 days. The price has slipped back below 50 000 $ and remains 11% below its 50-day average (55 600 $): the rebound has not broken the month's decline.",
+    "Trend: 48 500 $ on Monday around 4 a.m. Paris time, −1.7% in 24 hours but +7.6% in 7 days. The price is still 12% below its 50-day average (55 100 $): the Christmas rebound is fading without breaking the month's decline.",
     "ETFs and companies: +20.2 million $ over the last 5 sessions, an almost flat flow despite 281.7 million $ on the 24th. Record bets against the IBIT ETF as of 15 December. Strategy bought 1 500 bitcoins (announced on the 21st).",
     "On-chain: loss-making sales have shrunk by 95% in 20 days (Glassnode, 25 December), 13 800 bitcoins left exchanges in one week and mining difficulty fell 5.94% on Sunday. This limits the downside.",
-    "Derivatives and liquidity: funding close to zero, 1 January options tilted to the downside (“max pain” at 47 000 $), large sell orders between 49 250 and 49 750 $; stablecoins −0.45% over 7 days. A fragile rebound.",
-    "Macro and calendar: 10-year yield at 5.03%, 86% chance of a Fed hike in January, Brent at 90.80 $ and four tankers hit near Hormuz according to Iran on Sunday. Fed minutes on Wednesday, markets closed on the 1st."
+    "Derivatives, liquidity: funding near zero, January 1 options leaning bearish (“max pain” at 47 000 $), large buy orders near 48 000 $ and sell orders near 48 500 $; stablecoins −0.45% in 7 days. A fragile rebound.",
+    "Macro and calendar: Trump is letting the chip bill become law without signing it (Sunday): Nasdaq futures −0.8%, Asia lower. 10-year yield at 5.01%, Brent at 90.50 $. Fed minutes on Wednesday, markets closed on the 1st."
    ],
-   "changement": "Price back near 49 400 $ on Sunday evening; Iran reports four tankers hit near Hormuz; forecast unchanged.",
+   "changement": "Price fell to around 48 500 $; Trump lets the chip bill become law, Nasdaq futures at −0.8%; forecast unchanged.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 26th, near 49 400 $, it is 44% below its end-2025 close (87 500 $) and about 61% below its October 2025 record. The fear index stands at 15 out of 100.",
     "The Fed raised rates to 4.00–4.25% on December 9. Next meeting on January 26–27, 2027: about 85% odds of a hike (CME, December 23). Most big banks expect hikes in January and March. Minutes due on December 30.",
@@ -250,15 +245,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 49 400 $ en la noche del domingo al lunes, de nuevo por debajo de 50 000 $ en un mercado festivo tranquilo. Esta semana, la presión de los vendedores se debilita: las ventas con pérdidas se han reducido y los bitcoins salen de las plataformas. Pero el precio choca por debajo de 50 800 $, la financiación está cerca de cero, las stablecoins retroceden y los tipos siguen altos antes de las actas de la Fed del miércoles. El precio más probable el domingo 3 de enero ronda los 48 400 $.",
+   "analyse": "El Bitcoin vale unos 48 500 $ el lunes antes del amanecer, un 1,7 % menos en 24 horas. Esta semana, la presión de los vendedores se debilita: las ventas con pérdidas se han desplomado y los bitcoins salen de las plataformas. Pero la ley estadounidense de chips hace retroceder a las tecnológicas, la financiación está cerca de cero, las stablecoins retroceden y los tipos siguen altos antes de las actas de la Fed del miércoles. El precio más probable el domingo 3 de enero ronda los 48 400 $.",
    "raisons": [
-    "Tendencia: 49 400 $ en la noche del domingo al lunes, cerca de +6 % en 7 días. El precio ha vuelto a caer por debajo de 50 000 $ y sigue un 11 % por debajo de su media de 50 días (55 600 $): el rebote no ha roto la caída del mes.",
+    "Tendencia: 48 500 $ el lunes hacia las 4 h de París, −1,7 % en 24 horas pero +7,6 % en 7 días. El precio sigue un 12 % por debajo de su media de 50 días (55 100 $): el rebote de Navidad se desinfla sin romper la caída del mes.",
     "ETF y empresas: +20,2 millones $ en las últimas 5 sesiones, un flujo casi nulo pese a los 281,7 millones $ del día 24. Apuestas bajistas récord sobre el ETF IBIT al 15 de diciembre. Strategy compró 1 500 bitcoins (anuncio del 21).",
     "Cadena: las ventas con pérdidas se han reducido un 95 % en 20 días (Glassnode, 25 de diciembre), 13 800 bitcoins salieron de las plataformas en una semana y la dificultad de minado bajó un 5,94 % el domingo. Eso limita la caída.",
-    "Derivados y liquidez: financiación cerca de cero, opciones del 1 de enero inclinadas a la baja («max pain» en 47 000 $), grandes órdenes de venta entre 49 250 y 49 750 $; stablecoins −0,45 % en 7 días. Rebote frágil.",
-    "Macro y calendario: tipo a 10 años en 5,03 %, 86 % de probabilidad de subida de la Fed en enero, Brent en 90,80 $ y cuatro petroleros alcanzados cerca de Ormuz según Irán el domingo. Actas de la Fed el miércoles, mercados cerrados el día 1."
+    "Derivados, liquidez: financiación cerca de cero, opciones del 1 de enero inclinadas a la baja («max pain» en 47 000 $), grandes órdenes de compra hacia 48 000 $ y de venta hacia 48 500 $; stablecoins −0,45 % en 7 días. Rebote frágil.",
+    "Macro y calendario: Trump deja que la ley de chips entre en vigor sin firmarla (domingo): futuros del Nasdaq −0,8 %, Asia a la baja. Tipo a 10 años en 5,01 %, Brent a 90,50 $. Actas de la Fed el miércoles, mercados cerrados el día 1."
    ],
-   "changement": "Precio de vuelta hacia 49 400 $ el domingo por la noche; Irán anuncia cuatro petroleros alcanzados cerca de Ormuz; previsión sin cambios.",
+   "changement": "El precio cayó hacia 48 500 $; Trump deja pasar la ley de chips, futuros del Nasdaq en −0,8 %; previsión sin cambios.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 26, cerca de 49 400 $, está un 44 % bajo su cierre de 2025 (87 500 $) y un 61 % bajo su récord de octubre de 2025. El índice de miedo está en 15 sobre 100.",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre. Próxima reunión el 26 y 27 de enero de 2027: cerca del 85 % de probabilidad de subida (CME, 23 de diciembre). La mayoría de los grandes bancos espera subidas en enero y marzo. Actas el 30 de diciembre.",
@@ -271,15 +266,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 49 400 $ na madrugada de domingo para segunda, de volta abaixo de 50 000 $ em um mercado de fim de ano calmo. Nesta semana, a pressão dos vendedores diminui: as vendas com prejuízo encolheram e os bitcoins estão saindo das corretoras. Mas o preço esbarra abaixo de 50 800 $, o financiamento está perto de zero, as stablecoins recuam e os juros seguem altos antes da ata do Fed na quarta-feira. O preço mais provável no domingo, 3 de janeiro, fica em torno de 48 400 $.",
+   "analyse": "O Bitcoin vale cerca de 48 500 $ na segunda-feira antes do amanhecer, queda de 1,7 % em 24 horas. Nesta semana, a pressão dos vendedores diminui: as vendas com prejuízo despencaram e os bitcoins estão saindo das corretoras. Mas a lei americana dos chips derruba as ações de tecnologia, o financiamento está perto de zero, as stablecoins recuam e os juros seguem altos antes da ata do Fed na quarta-feira. O preço mais provável no domingo, 3 de janeiro, fica em torno de 48 400 $.",
    "raisons": [
-    "Tendência: 49 400 $ na madrugada de domingo para segunda, cerca de +6 % em 7 dias. O preço voltou a ficar abaixo de 50 000 $ e segue 11 % abaixo da média de 50 dias (55 600 $): a recuperação não quebrou a queda do mês.",
+    "Tendência: 48 500 $ na segunda-feira por volta das 4 h de Paris, −1,7 % em 24 horas, mas +7,6 % em 7 dias. O preço segue 12 % abaixo da média de 50 dias (55 100 $): a recuperação do Natal perde força sem romper a queda do mês.",
     "ETFs e empresas: +20,2 milhões $ nos últimos 5 pregões, fluxo quase nulo apesar dos 281,7 milhões $ do dia 24. Apostas na queda recordes no ETF IBIT em 15 de dezembro. A Strategy comprou 1 500 bitcoins (anúncio do dia 21).",
     "Rede: as vendas com prejuízo encolheram 95 % em 20 dias (Glassnode, 25 de dezembro), 13 800 bitcoins saíram das corretoras em uma semana e a dificuldade de mineração caiu 5,94 % no domingo. Isso limita a queda.",
-    "Derivativos e liquidez: financiamento perto de zero, opções de 1º de janeiro inclinadas para a queda (“max pain” em 47 000 $), grandes ordens de venda entre 49 250 e 49 750 $; stablecoins −0,45 % em 7 dias. Recuperação frágil.",
-    "Macro e calendário: juro de 10 anos em 5,03 %, 86 % de chance de alta do Fed em janeiro, Brent a 90,80 $ e quatro petroleiros atingidos perto de Ormuz segundo o Irã no domingo. Ata do Fed na quarta, mercados fechados no dia 1º."
+    "Derivativos, liquidez: financiamento perto de zero, opções de 1º de janeiro inclinadas para a baixa (“max pain” em 47 000 $), grandes ordens de compra perto de 48 000 $ e de venda perto de 48 500 $; stablecoins −0,45 % em 7 dias. Recuperação frágil.",
+    "Macro e calendário: Trump deixa a lei dos chips entrar em vigor sem assiná-la (domingo): futuros do Nasdaq −0,8 %, Ásia em queda. Juro de 10 anos em 5,01 %, Brent a 90,50 $. Ata do Fed na quarta-feira, mercados fechados no dia 1º."
    ],
-   "changement": "Preço de volta a cerca de 49 400 $ na noite de domingo; o Irã anuncia quatro petroleiros atingidos perto de Ormuz; previsão mantida.",
+   "changement": "O preço caiu para cerca de 48 500 $; Trump deixa passar a lei dos chips, futuros do Nasdaq em −0,8 %; previsão inalterada.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 26, perto de 49 400 $, está 44 % abaixo do fechamento de 2025 (87 500 $) e cerca de 61 % abaixo do recorde de outubro de 2025. O índice de medo está em 15 de 100.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro. Próxima reunião em 26 e 27 de janeiro de 2027: cerca de 85 % de chance de alta (CME, 23 de dezembro). A maioria dos grandes bancos espera altas em janeiro e março. Ata em 30 de dezembro.",
@@ -292,15 +287,15 @@
    ]
   },
   "zh": {
-   "analyse": "周日深夜至周一凌晨，比特币约为 49 400 $，在清淡的假期市场中重新跌破 50 000 $。本周，卖方压力正在减弱：亏损抛售大幅减少，比特币持续流出交易平台。但价格在 50 800 $ 下方受阻，资金费率接近零，稳定币在减少，而且在周三美联储会议纪要公布之前，利率仍处高位。1 月 3 日周日最可能的价格在 48 400 $ 左右。",
+   "analyse": "周一黎明前，比特币约为 48 500 $，24小时下跌1.7%。本周卖方压力减弱：亏损抛售大幅减少，比特币正从交易所流出。但美国芯片法案拖累科技股，资金费率接近零，稳定币规模缩减，在周三美联储会议纪要公布前利率仍处高位。1月3日（周日）最可能的价格在 48 400 $ 左右。",
    "raisons": [
-    "趋势：周日深夜至周一凌晨为 49 400 $，7 天上涨约 6%。价格重新跌破 50 000 $，仍比 50 日均线（55 600 $）低 11%：反弹并未扭转本月的跌势。",
+    "趋势：周一巴黎时间凌晨4点左右报 48 500 $，24小时下跌1.7%，但7天上涨7.6%。价格仍比50日均线（55 100 $）低12%：圣诞反弹正在消退，并未扭转本月的跌势。",
     "ETF 与企业：最近 5 个交易日净流入 20.2 百万 $，尽管 24 日流入 281.7 百万 $，整体几乎为零。截至 12 月 15 日，做空 IBIT ETF 的头寸创纪录。Strategy 买入 1 500 枚比特币（21 日公布）。",
     "链上：亏损抛售在 20 天内减少 95%（Glassnode，12 月 25 日），一周内有 13 800 枚比特币流出交易平台，周日挖矿难度下降 5.94%。这限制了下跌空间。",
-    "衍生品与流动性：资金费率接近零，1 月 1 日到期的期权偏向看跌（“最大痛点”在 47 000 $），49 250 至 49 750 $ 之间有大额卖单；稳定币 7 天下降 0.45%。反弹脆弱。",
-    "宏观与日程：10 年期利率 5.03%，美联储 1 月加息概率 86%，布伦特原油 90.80 $，伊朗称周日有四艘油轮在霍尔木兹附近遇袭。周三公布美联储会议纪要，1 日休市。"
+    "衍生品与流动性：资金费率接近零，1月1日到期的期权偏向看跌（“最大痛点”在 47 000 $），48 000 $ 附近有大额买单，48 500 $ 附近有大额卖单；稳定币7天减少0.45%。反弹脆弱。",
+    "宏观与日程：特朗普周日表示不签署芯片法案但任其生效：纳斯达克期货下跌0.8%，亚洲股市走低。10年期美债收益率5.01%，布伦特原油 90.50 $。美联储会议纪要周三公布，1日休市。"
    ],
-   "changement": "周日晚间价格回到 49 400 $ 附近；伊朗称四艘油轮在霍尔木兹附近遇袭；预测维持不变。",
+   "changement": "价格跌至 48 500 $ 附近；特朗普任芯片法案生效，纳斯达克期货下跌0.8%；预测不变。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。26 日约为 49 400 $，比 2025 年底收盘价（87 500 $）低 44%，比 2025 年 10 月的历史高点低约 61%。恐惧指数为 15（满分 100）。",
     "美联储 12 月 9 日加息至 4.00–4.25%。下次会议在 2027 年 1 月 26 日至 27 日：加息概率约 85%（CME，12 月 23 日）。多数大型银行预计 1 月和 3 月都会加息。会议纪要将于 12 月 30 日公布。",
