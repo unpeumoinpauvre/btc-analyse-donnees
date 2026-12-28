@@ -1,17 +1,17 @@
 {
- "at": 1798470690,
+ "at": 1798484980,
  "direction": "baissier",
  "prix_estime": 47600,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 48 500 $ lundi après-midi, −2,8 % en 24 heures, +7,6 % en 7 jours mais environ −17 % en 30 jours. Rejeté sous 50 000 $ et 12 % sous sa moyenne de 50 jours (55 100 $) : la baisse de fond reste en place.",
+  "Tendance : 48 400 $ lundi soir, −3,5 % en 24 heures, +7,5 % en 7 jours mais environ −17 % en 30 jours. Rejeté sous 50 000 $ et 12 % sous sa moyenne de 50 jours (55 100 $) : la baisse de fond reste en place.",
   "Mt. Gox : 34 358 bitcoins (1,66 milliard $) déplacés vers des adresses inconnues, presque tout ce qui lui reste. Aucun envoi vers une plateforme n'est établi et le syndic ne dit rien : la crainte de ventes pèse.",
-  "Cuba et Wall Street : après la frappe américaine sur La Havane, Cuba promet de riposter à toute nouvelle attaque. En début de séance, le S&P 500 perd 0,7 % et le Nasdaq 1,2 % : le goût du risque recule.",
+  "Cuba et Wall Street : Trump dit que la mission « n'est pas terminée », Cuba rompt ses relations avec Washington et saisit l'ONU. Vers 20 h de Paris, le S&P 500 perd 0,3 % et le Nasdaq 0,6 % : le goût du risque recule.",
   "Demande : Strategy n'a acheté aucun bitcoin du 21 au 27 décembre, les ETF n'ont reçu que 7,6 millions $ sur la semaine de Noël et la prime Coinbase est négative depuis 95 jours. Les acheteurs américains manquent.",
-  "Dérivés et macro : 64 % des comptes parient à la hausse, « max pain » à 47 000 $ le 1er janvier, taux à 10 ans à 5,02 %. Compte rendu de la Fed mercredi à 20 h de Paris, marchés fermés vendredi."
+  "Dérivés et macro : 63 % des comptes parient à la hausse, « max pain » à 47 000 $ le 1er janvier, taux à 10 ans à 5,04 %. Compte rendu de la Fed mercredi à 20 h de Paris, marchés fermés vendredi."
  ],
- "analyse": "Le Bitcoin vaut environ 48 500 $ lundi après-midi, après un creux à 47 700 $ : Mt. Gox a déplacé 34 358 bitcoins et les États-Unis ont frappé Cuba. Pour la semaine, les vendeurs à perte se font rares, ce qui limite la baisse. Mais Wall Street recule, Strategy a cessé ses achats, et le compte rendu de la Fed mercredi puis l'échéance d'options du 1er janvier tombent dans un marché peu actif, fermé vendredi. Le prix le plus probable le lundi 4 janvier est vers 47 600 $.",
- "changement": "Wall Street a ouvert en baisse (Nasdaq −1,2 %) et Strategy n'a acheté aucun bitcoin la semaine dernière ; prévision inchangée à 47 600 $.",
+ "analyse": "Le Bitcoin vaut environ 48 400 $ lundi soir : Mt. Gox a déplacé 34 358 bitcoins et les États-Unis ont frappé Cuba, qui rompt ses relations avec Washington. Pour la semaine, les vendeurs à perte se font rares, ce qui limite la baisse. Mais Trump dit que la mission n'est pas terminée, Strategy a cessé ses achats, et le compte rendu de la Fed mercredi tombe dans un marché peu actif, fermé vendredi. Le prix le plus probable le lundi 4 janvier est vers 47 600 $.",
+ "changement": "Trump dit que la mission à Cuba n'est pas terminée et La Havane rompt ses relations avec Washington ; prévision inchangée à 47 600 $.",
  "sources": [
   {
    "t": "Mt. Gox : environ 34 358 bitcoins (1,66 milliard $) déplacés en deux lots vers des adresses non identifiées ; premier mouvement depuis le 2 juin (The Block, 28 décembre)",
@@ -26,16 +26,28 @@
    "u": "https://cryptopotato.com/bitcoin-tanks-to-48k-as-mt-gox-moves-btc-again-and-us-cuba-tensions-escalate/"
   },
   {
-   "t": "Cuba dit qu'elle « répondra avec force » à toute nouvelle attaque ; aucune riposte armée signalée, une personne blessée ; aucune autre frappe prévue selon deux responsables américains (CBS News, 28 décembre, 14 h 31 de Paris)",
-   "u": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/"
-  },
-  {
-   "t": "Wall Street lundi vers 15 h 38 de Paris : S&P 500 −0,68 %, Nasdaq −1,22 %, Dow Jones −0,41 %, taux à 10 ans à 5,02 %, or à 3 602 $, bitcoin à 48 424 $ (Yahoo Finance, 28 décembre)",
-   "u": "https://finance.yahoo.com/markets/article/us-strikes-against-cuba-pushing-stocks-lower-at-market-open-143854144.html"
-  },
-  {
-   "t": "Séance du 28 décembre : Nvidia −2 %, Micron −3 % après le refus de Trump de signer la loi sur les puces, qui s'appliquera quand même ; dollar en hausse d'environ 8 % en 2026 ; vols vers Cuba annulés (Yahoo Finance, direct)",
+   "t": "Wall Street lundi vers 20 h de Paris : S&P 500 −0,28 %, Nasdaq −0,56 %, Dow Jones −0,10 %, taux à 10 ans à 5,04 %, or −1,35 % à 3 597 $, pétrole WTI à 80 $, bitcoin à 48 472 $ (Yahoo Finance, direct, 28 décembre)",
    "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+  },
+  {
+   "t": "Trump : « nous n'avons pas fini », force « sans précédent » promise si Cuba riposte ; Cuba demande des réunions d'urgence du Conseil de sécurité et de l'Assemblée générale de l'ONU (Daily Beirut, 28 décembre, 19 h 08 de Paris)",
+   "u": "https://dailybeirut.com/en/world/mission-not-over-yet-trump-threatens-cuba-unprecedented-force-retaliation-washin/"
+  },
+  {
+   "t": "Cuba rompt ses relations diplomatiques avec Washington ; son président dit vouloir éviter un conflit plus large ; 32 bombes guidées larguées ; aucune victime signalée (Fox News, direct, 28 décembre, 19 h 36 de Paris)",
+   "u": "https://www.foxnews.com/live-news/trump-announces-us-precision-strike-against-military-facility-naval-shipyard-in-cuba"
+  },
+  {
+   "t": "Mi-séance : S&P 500 −0,4 %, Nasdaq 100 −0,7 %, VIX à 16, taux à 10 ans à 5,03 %, Brent à 87,59 $ ; déficit commercial des biens de novembre à 162,7 milliards $, plus que prévu (Benzinga, 28 décembre, 18 h 39 de Paris)",
+   "u": "https://www.benzinga.com/markets/equities/26/12/64458985/stock-market-today-cuba-strike-china-chip-curbs-natural-gas"
+  },
+  {
+   "t": "Bitcoin à 48 531 $ vers midi à New York, −2,78 % sur la journée, creux à 47 751 $ ; le marché des cryptos perd environ 25,5 milliards $ ; indice de peur à 12 (Decrypt, 28 décembre)",
+   "u": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below"
+  },
+  {
+   "t": "Mt. Gox : les deux adresses ont redistribué l'essentiel des fonds en 22 minutes ; aucune étiquette de plateforme d'échange ; aucun versement de décembre dans les avis publics du syndic (The Cryptonomist, 28 décembre)",
+   "u": "https://en.cryptonomist.ch/2026/12/28/mt-gox-transfer/"
   },
   {
    "t": "Loi sur les exportations de puces d'IA : votée à l'unanimité par la Chambre le 21 décembre, Trump annonce le 27 qu'il la laissera s'appliquer sans la signer ; Pékin menace de « contre-mesures résolues » (TrendForce, 28 décembre)",
@@ -48,10 +60,6 @@
   {
    "t": "Strategy fait une pause après trois semaines d'achats et consacre 242,6 millions $ au rachat de ses actions STRC ; action MSTR vers −3,9 % avant l'ouverture (Bitcoin Magazine, 28 décembre)",
    "u": "https://bitcoinmagazine.com/news/strategy-mstr-pauses-bitcoin-purchases"
-  },
-  {
-   "t": "Bitcoin à 48 293 $ lundi vers 14 h 08 de Paris, −2,6 % en 24 heures et +7,3 % en 7 jours ; creux à 47 646 $ ; difficulté de minage en baisse de 5,94 % dimanche (The Company Chronicle, 28 décembre)",
-   "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
   },
   {
    "t": "Bitcoin : fourchette de 24 heures de 48 233 $ à 50 285 $, 216,75 millions $ de liquidations en 24 heures, dont environ 103 millions $ sur le bitcoin ; résistance de 48 700 $ à 51 000 $ selon Glassnode (Crypto Times, 28 décembre)",
@@ -80,10 +88,6 @@
   {
    "t": "Banques centrales : Banque du Japon à 1,5 % le 18 décembre, Banque d'Angleterre maintenue à 4 % (5 voix contre 4) avec hausse possible en février, BCE relevée le 17 avec hausse possible en mars (BNN Bloomberg, 18 décembre)",
    "u": "https://www.bnnbloomberg.ca/business/economics/2026/12/18/global-central-banks-enter-2027-at-different-hike-speeds/"
-  },
-  {
-   "t": "Lundi matin : contrats sur le Nasdaq 100 −0,92 %, Brent à 91,03 $, WTI à 81,3 $ ; Trump avait promis le 24 décembre de signer la loi sur les puces (TipRanks, 28 décembre)",
-   "u": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins"
   },
   {
    "t": "Pétrole : attaques de pétroliers par l'Iran, guerre proche de la fin de son dixième mois, Brent en hausse de 49 % depuis janvier (The Nation, 21 décembre)",
@@ -126,7 +130,7 @@
    "u": "https://cryptobriefing.com/sec-cftc-advance-crypto-rules-2027"
   }
  ],
- "recherches": 24,
+ "recherches": 11,
  "fond": {
   "at": 1798470690,
   "points": [
@@ -164,15 +168,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 48 500 $ on Monday afternoon, after a low of 47 700 $: Mt. Gox moved 34,358 bitcoins and the United States struck Cuba. For the week, sellers at a loss are becoming scarce, which limits the downside. But Wall Street is falling, Strategy has stopped buying, and the Fed minutes on Wednesday followed by the January 1 options expiry fall in a quiet market that is closed on Friday. The most likely price on Monday, January 4 is around 47 600 $.",
+   "analyse": "Bitcoin is worth about 48 400 $ on Monday evening: Mt. Gox moved 34,358 bitcoins and the United States struck Cuba, which is breaking off relations with Washington. For the week, sellers at a loss are becoming scarce, which limits the downside. But Trump says the mission is not over, Strategy has stopped buying, and the Fed minutes on Wednesday fall in a quiet market that is closed on Friday. The most likely price on Monday, January 4 is around 47 600 $.",
    "raisons": [
-    "Trend: 48 500 $ on Monday afternoon, −2.8% in 24 hours, +7.6% over 7 days but about −17% over 30 days. Rejected below 50 000 $ and 12% under its 50-day average (55 100 $): the underlying downtrend is still in place.",
+    "Trend: 48 400 $ on Monday evening, −3.5% in 24 hours, +7.5% in 7 days but about −17% in 30 days. Rejected below 50 000 $ and 12% under its 50-day average (55 100 $): the underlying decline remains in place.",
     "Mt. Gox: 34,358 bitcoins (1.66 billion $) moved to unknown addresses, nearly everything it has left. No transfer to an exchange has been established and the trustee is silent: the fear of selling weighs.",
-    "Cuba and Wall Street: after the US strike on Havana, Cuba vows to respond to any new attack. In early trading, the S&P 500 is down 0.7% and the Nasdaq 1.2%: risk appetite is fading.",
+    "Cuba and Wall Street: Trump says the mission “is not over”, Cuba breaks off relations with Washington and turns to the UN. Around 8 p.m. Paris time, the S&P 500 is down 0.3% and the Nasdaq 0.6%: risk appetite is fading.",
     "Demand: Strategy bought no bitcoin from December 21 to 27, ETFs took in only 7.6 million $ over Christmas week and the Coinbase premium has been negative for 95 days. US buyers are missing.",
-    "Derivatives and macro: 64% of accounts are betting on a rise, “max pain” at 47 000 $ on January 1, 10-year yield at 5.02%. Fed minutes on Wednesday at 8 p.m. Paris time, markets closed on Friday."
+    "Derivatives and macro: 63% of accounts are betting on a rise, “max pain” at 47 000 $ on January 1, 10-year yield at 5.04%. Fed minutes on Wednesday at 8 p.m. Paris time, markets closed on Friday."
    ],
-   "changement": "Wall Street opened lower (Nasdaq −1.2%) and Strategy bought no bitcoin last week; forecast unchanged at 47 600 $.",
+   "changement": "Trump says the mission in Cuba is not over and Havana breaks off relations with Washington; forecast unchanged at 47 600 $.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 28th, near 48 500 $, it is about 45% below its end-2025 close (87 500 $) and 61% below its October 2025 record. The fear index stands at 13 out of 100.",
     "The Fed raised rates to 4.00–4.25% on December 9, unanimously, and projects two more hikes in 2027. Next meeting on January 26–27: about 85% odds of a hike according to markets. Minutes due on December 30 at 8 p.m. Paris time.",
@@ -185,15 +189,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 48 500 $ el lunes por la tarde, tras un mínimo de 47 700 $: Mt. Gox trasladó 34 358 bitcoins y Estados Unidos atacó Cuba. Para la semana, los vendedores con pérdidas escasean, lo que limita la caída. Pero Wall Street retrocede, Strategy ha dejado de comprar, y las actas de la Fed el miércoles y luego el vencimiento de opciones del 1 de enero llegan en un mercado poco activo, cerrado el viernes. El precio más probable el lunes 4 de enero ronda los 47 600 $.",
+   "analyse": "El Bitcoin vale unos 48 400 $ el lunes por la noche: Mt. Gox trasladó 34 358 bitcoins y Estados Unidos atacó Cuba, que rompe relaciones con Washington. Para la semana, los vendedores con pérdidas escasean, lo que limita la caída. Pero Trump dice que la misión no ha terminado, Strategy ha dejado de comprar, y las actas de la Fed el miércoles llegan en un mercado poco activo, cerrado el viernes. El precio más probable el lunes 4 de enero ronda los 47 600 $.",
    "raisons": [
-    "Tendencia: 48 500 $ el lunes por la tarde, −2,8 % en 24 horas, +7,6 % en 7 días pero cerca de −17 % en 30 días. Rechazado por debajo de 50 000 $ y un 12 % bajo su media de 50 días (55 100 $): la tendencia bajista de fondo sigue vigente.",
+    "Tendencia: 48 400 $ el lunes por la noche, −3,5 % en 24 horas, +7,5 % en 7 días pero cerca de −17 % en 30 días. Rechazado por debajo de 50 000 $ y 12 % bajo su media de 50 días (55 100 $): la caída de fondo sigue vigente.",
     "Mt. Gox: 34 358 bitcoins (1660 millones $) trasladados a direcciones desconocidas, casi todo lo que le queda. No consta ningún envío a una plataforma y el administrador guarda silencio: pesa el temor a ventas.",
-    "Cuba y Wall Street: tras el ataque estadounidense contra La Habana, Cuba promete responder a cualquier nuevo ataque. Al inicio de la sesión, el S&P 500 pierde un 0,7 % y el Nasdaq un 1,2 %: el apetito por el riesgo retrocede.",
+    "Cuba y Wall Street: Trump dice que la misión «no ha terminado», Cuba rompe relaciones con Washington y acude a la ONU. Hacia las 20 h de París, el S&P 500 pierde 0,3 % y el Nasdaq 0,6 %: el apetito por el riesgo retrocede.",
     "Demanda: Strategy no compró ningún bitcoin del 21 al 27 de diciembre, los ETF solo recibieron 7,6 millones $ en la semana de Navidad y la prima de Coinbase es negativa desde hace 95 días. Faltan compradores estadounidenses.",
-    "Derivados y macro: el 64 % de las cuentas apuesta al alza, «max pain» en 47 000 $ el 1 de enero, tipo a 10 años en 5,02 %. Actas de la Fed el miércoles a las 20 h de París, mercados cerrados el viernes."
+    "Derivados y macro: el 63 % de las cuentas apuesta al alza, «max pain» en 47 000 $ el 1 de enero, tipo a 10 años en 5,04 %. Actas de la Fed el miércoles a las 20 h de París, mercados cerrados el viernes."
    ],
-   "changement": "Wall Street abrió a la baja (Nasdaq −1,2 %) y Strategy no compró ningún bitcoin la semana pasada; previsión sin cambios en 47 600 $.",
+   "changement": "Trump dice que la misión en Cuba no ha terminado y La Habana rompe relaciones con Washington; previsión sin cambios en 47 600 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 28, cerca de 48 500 $, está un 45 % bajo su cierre de 2025 (87 500 $) y un 61 % bajo su récord de octubre de 2025. El índice de miedo está en 13 sobre 100.",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre, por unanimidad, y prevé dos subidas más en 2027. Próxima reunión el 26 y 27 de enero: cerca del 85 % de probabilidad de subida según los mercados. Actas el 30 de diciembre a las 20 h de París.",
@@ -206,15 +210,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 48 500 $ na segunda-feira à tarde, depois de uma mínima de 47 700 $: a Mt. Gox moveu 34 358 bitcoins e os Estados Unidos atacaram Cuba. Para a semana, os vendedores com prejuízo estão ficando raros, o que limita a queda. Mas Wall Street recua, a Strategy parou de comprar, e a ata do Fed na quarta-feira e depois o vencimento de opções de 1º de janeiro caem em um mercado pouco ativo, fechado na sexta-feira. O preço mais provável na segunda-feira, 4 de janeiro, fica em torno de 47 600 $.",
+   "analyse": "O Bitcoin vale cerca de 48 400 $ na segunda-feira à noite: a Mt. Gox moveu 34 358 bitcoins e os Estados Unidos atacaram Cuba, que rompe relações com Washington. Para a semana, os vendedores com prejuízo estão ficando raros, o que limita a queda. Mas Trump diz que a missão não terminou, a Strategy parou de comprar, e a ata do Fed na quarta-feira cai em um mercado pouco ativo, fechado na sexta-feira. O preço mais provável na segunda-feira, 4 de janeiro, fica em torno de 47 600 $.",
    "raisons": [
-    "Tendência: 48 500 $ na segunda à tarde, −2,8 % em 24 horas, +7,6 % em 7 dias mas cerca de −17 % em 30 dias. Rejeitado abaixo de 50 000 $ e 12 % abaixo da média de 50 dias (55 100 $): a tendência de baixa de fundo continua.",
+    "Tendência: 48 400 $ na segunda-feira à noite, −3,5 % em 24 horas, +7,5 % em 7 dias, mas cerca de −17 % em 30 dias. Rejeitado abaixo de 50 000 $ e 12 % abaixo da média de 50 dias (55 100 $): a queda de fundo continua.",
     "Mt. Gox: 34 358 bitcoins (1,66 bilhão $) movidos para endereços desconhecidos, quase tudo o que lhe resta. Nenhum envio a uma corretora foi comprovado e o administrador não se pronuncia: o medo de vendas pesa.",
-    "Cuba e Wall Street: após o ataque americano a Havana, Cuba promete responder a qualquer novo ataque. No início do pregão, o S&P 500 perde 0,7 % e o Nasdaq 1,2 %: o apetite por risco diminui.",
+    "Cuba e Wall Street: Trump diz que a missão “não terminou”, Cuba rompe relações com Washington e recorre à ONU. Por volta das 20 h de Paris, o S&P 500 perde 0,3 % e o Nasdaq 0,6 %: o apetite por risco recua.",
     "Demanda: a Strategy não comprou nenhum bitcoin de 21 a 27 de dezembro, os ETFs receberam só 7,6 milhões $ na semana do Natal e o prêmio da Coinbase está negativo há 95 dias. Faltam compradores americanos.",
-    "Derivativos e macro: 64 % das contas apostam na alta, “max pain” em 47 000 $ em 1º de janeiro, juro de 10 anos em 5,02 %. Ata do Fed na quarta-feira às 20 h de Paris, mercados fechados na sexta-feira."
+    "Derivativos e macro: 63 % das contas apostam na alta, “max pain” em 47 000 $ em 1º de janeiro, juro de 10 anos em 5,04 %. Ata do Fed na quarta-feira às 20 h de Paris, mercados fechados na sexta-feira."
    ],
-   "changement": "Wall Street abriu em queda (Nasdaq −1,2 %) e a Strategy não comprou nenhum bitcoin na semana passada; previsão mantida em 47 600 $.",
+   "changement": "Trump diz que a missão em Cuba não terminou e Havana rompe relações com Washington; previsão inalterada em 47 600 $.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 28, perto de 48 500 $, está cerca de 45 % abaixo do fechamento de 2025 (87 500 $) e 61 % abaixo do recorde de outubro de 2025. O índice de medo está em 13 de 100.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro, por unanimidade, e prevê mais duas altas em 2027. Próxima reunião em 26 e 27 de janeiro: cerca de 85 % de chance de alta segundo os mercados. Ata em 30 de dezembro às 20 h de Paris.",
@@ -227,15 +231,15 @@
    ]
   },
   "zh": {
-   "analyse": "周一下午比特币约为 48 500 $，此前一度跌至 47 700 $：Mt. Gox 转移了 34 358 枚比特币，美国打击了古巴。就本周而言，亏损卖出者越来越少，这限制了跌幅。但华尔街下跌，Strategy 已停止买入，周三的美联储会议纪要和 1 月 1 日的期权到期都落在交投清淡、周五休市的市场中。1 月 4 日周一最可能的价格在 47 600 $ 附近。",
+   "analyse": "周一晚间比特币约为 48 400 $：Mt. Gox 转移了 34 358 枚比特币，美国打击了古巴，古巴宣布与华盛顿断交。就本周而言，亏损卖出者越来越少，这限制了跌幅。但特朗普称任务尚未结束，Strategy 已停止买入，周三的美联储会议纪要又落在交投清淡、周五休市的市场中。1 月 4 日周一最可能的价格在 47 600 $ 附近。",
    "raisons": [
-    "趋势：周一下午 48 500 $，24 小时 −2.8%，7 天 +7.6%，但 30 天约 −17%。在 50 000 $ 下方受阻，比 50 日均线（55 100 $）低 12%：基本的下跌趋势仍在。",
+    "趋势：周一晚间 48 400 $，24 小时 −3.5%，7 天 +7.5%，但 30 天约 −17%。在 50 000 $ 下方受阻，比 50 日均线（55 100 $）低 12%：中期跌势仍未改变。",
     "Mt. Gox：34 358 枚比特币（16.6 亿 $）被转入未知地址，几乎是其剩余的全部。目前没有证实转入交易所，受托人也未作说明：对抛售的担忧构成压力。",
-    "古巴与华尔街：美国打击哈瓦那后，古巴誓言对任何新的攻击作出回应。开盘初段，标普 500 下跌 0.7%，纳斯达克下跌 1.2%：风险偏好降温。",
+    "古巴与华尔街：特朗普称任务“尚未结束”，古巴与华盛顿断交并诉诸联合国。巴黎时间 20 点左右，标普 500 指数跌 0.3%，纳斯达克跌 0.6%：风险偏好回落。",
     "需求：Strategy 在 12 月 21 日至 27 日没有买入比特币，ETF 在圣诞周仅流入 760 万 $，Coinbase 溢价已连续 95 天为负。美国买家缺席。",
-    "衍生品与宏观：64% 的账户押注上涨，1 月 1 日“最大痛点”在 47 000 $，10 年期收益率 5.02%。美联储会议纪要周三巴黎时间 20 点公布，周五休市。"
+    "衍生品与宏观：63% 的账户押注上涨，1 月 1 日“最大痛点”在 47 000 $，10 年期收益率 5.04%。美联储会议纪要周三巴黎时间 20 点公布，周五休市。"
    ],
-   "changement": "华尔街低开（纳斯达克 −1.2%），Strategy 上周没有买入比特币；预测维持在 47 600 $ 不变。",
+   "changement": "特朗普称在古巴的任务尚未结束，哈瓦那与华盛顿断交；预测维持在 47 600 $ 不变。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。28 日约为 48 500 $，比 2025 年底收盘价（87 500 $）低约 45%，比 2025 年 10 月的历史高点低 61%。恐惧指数为 13（满分 100）。",
     "美联储 12 月 9 日一致同意加息至 4.00–4.25%，并预计 2027 年再加息两次。下次会议在 1 月 26 日至 27 日：市场认为加息概率约 85%。会议纪要将于 12 月 30 日巴黎时间 20 点公布。",
