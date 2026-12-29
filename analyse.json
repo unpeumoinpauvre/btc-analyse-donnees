@@ -1,29 +1,45 @@
 {
- "at": 1798556945,
+ "at": 1798571319,
  "direction": "baissier",
  "prix_estime": 48000,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 48 400 $ mardi à 16 h, +0,8 % en 7 jours mais environ −18 % en 30 jours. Le cours n'a pas tenu au-dessus de 50 000 $ depuis Noël et reste 11 % sous sa moyenne de 50 jours (54 600 $) : la baisse de fond domine.",
+  "Tendance : 47 900 $ mardi à 20 h, −0,2 % en 7 jours et environ −19 % en 30 jours. Le cours est repassé sous 48 000 $ et reste 12 % sous sa moyenne de 50 jours (54 500 $) : la baisse de fond domine.",
   "ETF et entreprises : 147,8 millions $ d'entrées lundi, troisième séance positive de suite (449,3 millions $ en trois séances). Strategy n'a rien acheté la semaine dernière et les mineurs cotés vendent : soutien fragile.",
   "Chaîne : 51 % des bitcoins sont en gain, contre 42,4 % une semaine plus tôt, et les ventes à perte de fin d'année sont au plus bas depuis 2014. Aucune vente des bitcoins de Mt. Gox n'est établie : baisse freinée.",
-  "Dérivés : positions ouvertes au plus haut depuis octobre 2025, 64 % des comptes parient à la hausse, prime Coinbase négative depuis 97 jours, record égalé. « Max pain » à 47 000 $ le 1er janvier : risque de repli.",
-  "Macro : taux américain à 10 ans à 5,10 % mardi, Wall Street ouvre en léger recul avant les restrictions sur les puces vers la Chine. Compte rendu de la Fed mercredi à 20 h, Bourses fermées vendredi : peu d'acheteurs."
+  "Dérivés : positions ouvertes au plus haut depuis octobre 2025, 65 % des comptes parient à la hausse, prime Coinbase négative depuis 97 jours, record égalé. « Max pain » à 47 000 $ le 1er janvier : risque de repli.",
+  "Macro : l'emprunt américain à 7 ans s'est mal vendu mardi (demande la plus faible depuis 2021), le taux à 10 ans reste au-dessus de 5 %, Wall Street recule. Compte rendu de la Fed mercredi à 20 h, Bourses fermées vendredi."
  ],
- "analyse": "Le Bitcoin vaut 48 400 $ mardi à 16 h, toujours sous sa moyenne de 50 jours. Pour la semaine, les ETF reçoivent de l'argent depuis trois séances et les vendeurs à perte se font rares, ce qui limite la baisse. Mais le taux américain à 10 ans atteint 5,10 %, Wall Street a ouvert en léger recul, les acheteurs américains manquent et le compte rendu de la Fed tombe mercredi dans un marché creux. Le prix le plus probable le mardi 5 janvier est vers 48 000 $.",
- "changement": "Prévision inchangée : cours vers 48 400 $, Wall Street a ouvert en léger recul et le taux à 10 ans touche 5,10 %.",
+ "analyse": "Le Bitcoin vaut 47 900 $ mardi à 20 h, repassé sous 48 000 $ et toujours sous sa moyenne de 50 jours. Pour la semaine, les ETF reçoivent de l'argent depuis trois séances et les vendeurs à perte se font rares, ce qui limite la baisse. Mais un emprunt américain à 7 ans s'est mal vendu mardi, le taux à 10 ans reste au-dessus de 5 %, Wall Street recule et le compte rendu de la Fed tombe mercredi dans un marché creux. Le prix le plus probable le mardi 5 janvier est vers 48 000 $.",
+ "changement": "Prévision inchangée : cours vers 47 900 $, emprunt américain à 7 ans mal vendu, Wall Street en recul, réunion de l'ONU sur Cuba sans décision.",
  "sources": [
   {
-   "t": "Wall Street ouvre en baisse mardi : Dow −0,05 % à 50 456, S&P 500 −0,16 % à 7 407, Nasdaq −0,14 % à 25 057 ; restrictions à venir sur les puces vers la Chine et hausse des taux (Reuters via Yahoo Finance, 29 décembre, 15 h 34 de Paris)",
-   "u": "https://finance.yahoo.com/markets/stocks/articles/wall-st-opens-lower-ai-143406668.html"
+   "t": "Adjudication de 44 milliards $ à 7 ans mardi : taux de 4,985 %, 1,5 point de base au-dessus de l'attendu (plus gros écart depuis décembre 2023), couverture de 2,296, acheteurs indirects à 50,53 %, plus bas depuis février 2021 (TokenPost, 29 décembre, 19 h 29 de Paris)",
+   "u": "https://www.tokenpost.com/news/investing/83718"
+  },
+  {
+   "t": "Wall Street recule mardi : à 17 h 45 de Paris, Dow −0,12 % à 50 419, S&P 500 −0,27 % à 7 399, Nasdaq −0,23 % à 25 033 ; Alphabet −1,4 % après le vol du code de deux modèles Gemini, Micron −2,4 % ; taux à 10 ans au-dessus de 5 % (Reuters via MarketScreener, 29 décembre)",
+   "u": "https://www.marketscreener.com/news/wall-st-slips-as-ai-jitters-rising-yields-curb-risk-appetite-ce7959d8dd88f427"
+  },
+  {
+   "t": "Bitcoin à 47 921 $ sur Binance mardi à 19 h 15 de Paris, repassé sous 48 000 $ (TokenPost, 29 décembre)",
+   "u": "https://www.tokenpost.com/news/investing/83711"
+  },
+  {
+   "t": "Cuba : le Conseil de sécurité de l'ONU clôt sa réunion d'urgence mardi sans prendre de mesure ; aucune nouvelle frappe annoncée, Cuba rompt ses relations diplomatiques avec les États-Unis (Clash Report, 29 décembre, 19 h 55 de Paris)",
+   "u": "https://clashreport.com/world/articles/waltz-defends-cuba-strikes-at-un-as-guterres-urges-both-sides-to-step-back-pu679dmbtj"
+  },
+  {
+   "t": "Mardi à 17 h 03 de Paris : S&P 500 −0,31 %, Nasdaq −0,24 %, taux à 10 ans à 5,06 % contre 5,036 % lundi soir ; Alphabet signale une intrusion informatique chez Google (Stock Titan, 29 décembre)",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+  },
+  {
+   "t": "Union européenne : à partir du 7 janvier 2027, interdiction de traiter avec les prestataires crypto du Kirghizistan (22e paquet de sanctions) ; indice de peur à 12 sur 100 (CryptoTicker, 29 décembre)",
+   "u": "https://cryptoticker.io/en/crypto-market-december-29-2026/"
   },
   {
    "t": "Taux américains mardi : 10 ans à 5,096 % (+6 points de base), 30 ans à 5,5 %, 2 ans à 4,893 % ; adjudication de 44 milliards $ à 7 ans mardi ; 83 % de chances de hausse de la Fed en janvier selon CME FedWatch (Cryptonomist, 29 décembre, 13 h 43 de Paris)",
    "u": "https://en.cryptonomist.ch/2026/12/29/treasury-yields-rise/"
-  },
-  {
-   "t": "Avant l'ouverture américaine mardi : taux à 10 ans à 5,08 %, or à 3 590 $ (−0,11 %), pétrole américain à 79,97 $, bitcoin à 48 315 $ ; indice de Chicago et compte rendu de la Fed mercredi, inscriptions au chômage jeudi (FX Broker Trust, 29 décembre)",
-   "u": "https://www.fxbrokertrust.com/insights/north-american-open-yields-rise-amid-growing-concerns"
   },
   {
    "t": "ETF Bitcoin : +147,8 millions $ lundi, 449,3 millions $ en trois séances ; décembre à environ −1,55 milliard $, année 2026 à environ −7,4 milliards $ ; encours d'IBIT à 34,16 milliards $, données Farside et BlackRock (FinanceFeeds, 29 décembre)",
@@ -32,14 +48,6 @@
   {
    "t": "Options sur le bitcoin : 21,60 milliards $ de positions ouvertes (−0,49 %), 54,81 % d'options d'achat ; bitcoin à 48 262 $ (TokenPost, 29 décembre, 13 h 06 de Paris)",
    "u": "https://tokenpost.com/news/investing/83497"
-  },
-  {
-   "t": "Cuba : Conseil de sécurité de l'ONU mardi à 16 h de Paris, à la demande de la Russie et de la Chine ; aucune nouvelle frappe ni riposte signalée depuis celle du 27 décembre (GSM Global, 29 décembre)",
-   "u": "https://gsmglobalnews.com/article/d20261229-sub16056-cubaunsc1.html"
-  },
-  {
-   "t": "Mardi à 11 h 02 de Paris : taux américain à 10 ans à 5,08 % contre 5,04 % lundi soir ; contrats Nasdaq +0,2 %, S&P 500 inchangé ; or +0,7 % à 3 618 $ ; aucune grande publication américaine mardi (Premarket Daily, 29 décembre)",
-   "u": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/"
   },
   {
    "t": "Bitcoin à 48 884 $ mardi à 8 h 06 de Paris, −17,6 % en 30 jours (59 331 $ le 29 novembre) ; ETF : environ −7,3 milliards $ en 2026 au 28 décembre, dont −1,6 milliard $ en décembre, données Farside (TechBullion, 29 décembre)",
@@ -201,15 +209,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth 48 400 $ on Tuesday at 4 p.m. Paris time, still below its 50-day average. For the week, ETFs have taken in money for three sessions and loss-driven sellers are scarce, which limits the downside. But the US 10-year yield has reached 5.10%, Wall Street opened slightly lower, American buyers are missing and the Fed minutes land on Wednesday in a thin market. The most likely price on Tuesday, January 5 is around 48 000 $.",
+   "analyse": "Bitcoin is worth 47 900 $ on Tuesday at 8 pm Paris time, back below 48 000 $ and still under its 50-day average. For the week, ETFs have taken in money for three sessions and loss-sellers are scarce, which limits the decline. But a US 7-year bond sale went poorly on Tuesday, the 10-year yield stays above 5%, Wall Street is falling and the Fed minutes land on Wednesday in a thin market. The most likely price on Tuesday 5 January is around 48 000 $.",
    "raisons": [
-    "Trend: 48 400 $ on Tuesday at 4 p.m., +0.8% over 7 days but about −18% over 30 days. The price has not held above 50 000 $ since Christmas and sits 11% below its 50-day average (54 600 $): the underlying decline dominates.",
+    "Trend: 47 900 $ on Tuesday at 8 pm Paris time, −0.2% over 7 days and about −19% over 30 days. The price is back below 48 000 $ and sits 12% under its 50-day average (54 500 $): the underlying decline dominates.",
     "ETFs and companies: 147.8 million $ of inflows on Monday, the third positive session in a row (449.3 million $ in three sessions). Strategy bought nothing last week and listed miners are selling: fragile support.",
     "On-chain: 51% of bitcoins are in profit, up from 42.4% a week earlier, and year-end loss selling is the lowest since 2014. No sale of Mt. Gox's bitcoins has been established: the decline is cushioned.",
-    "Derivatives: open interest at its highest since October 2025, 64% of accounts betting on a rise, Coinbase premium negative for 97 days, tying the record. \"Max pain\" at 47 000 $ on January 1: risk of a pullback.",
-    "Macro: US 10-year yield at 5.10% on Tuesday, Wall Street opens slightly lower ahead of chip export curbs on China. Fed minutes Wednesday at 8 p.m. Paris time, stock markets closed Friday: few buyers."
+    "Derivatives: open interest at its highest since October 2025, 65% of accounts bet on a rise, Coinbase premium negative for 97 days, tying the record. \"Max pain\" at 47 000 $ on 1 January: risk of a pullback.",
+    "Macro: the US 7-year bond sale went poorly on Tuesday (weakest demand since 2021), the 10-year yield stays above 5%, Wall Street is falling. Fed minutes Wednesday at 8 pm Paris time, stock markets closed Friday."
    ],
-   "changement": "Forecast unchanged: the price stays near 48 400 $, Wall Street opened slightly lower and the 10-year yield touches 5.10%.",
+   "changement": "Forecast unchanged: price near 47 900 $, poorly received US 7-year bond sale, Wall Street lower, UN meeting on Cuba ended without a decision.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 28th, near 48 500 $, it is about 45% below its end-2025 close (87 500 $) and 61% below its October 2025 record. The fear index stands at 13 out of 100.",
     "The Fed raised rates to 4.00–4.25% on December 9, unanimously, and projects two more hikes in 2027. Next meeting on January 26–27: about 85% odds of a hike according to markets. Minutes due on December 30 at 8 p.m. Paris time.",
@@ -222,15 +230,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale 48 400 $ el martes a las 16 h de París, todavía por debajo de su media de 50 días. Para la semana, los ETF reciben dinero desde hace tres sesiones y escasean los vendedores con pérdidas, lo que limita la caída. Pero el tipo estadounidense a 10 años alcanza el 5,10 %, Wall Street abrió con una ligera caída, faltan compradores estadounidenses y las actas de la Fed llegan el miércoles en un mercado con poca actividad. El precio más probable el martes 5 de enero ronda los 48 000 $.",
+   "analyse": "El Bitcoin vale 47 900 $ el martes a las 20 h de París, de nuevo bajo 48 000 $ y todavía por debajo de su media de 50 días. Para la semana, los ETF reciben dinero desde hace tres sesiones y escasean los vendedores con pérdidas, lo que limita la caída. Pero una emisión de deuda estadounidense a 7 años se colocó mal el martes, el tipo a 10 años sigue por encima del 5 %, Wall Street cae y las actas de la Fed llegan el miércoles en un mercado con poca actividad. El precio más probable el martes 5 de enero ronda los 48 000 $.",
    "raisons": [
-    "Tendencia: 48 400 $ el martes a las 16 h, +0,8 % en 7 días pero cerca de −18 % en 30 días. El precio no se ha mantenido por encima de 50 000 $ desde Navidad y sigue un 11 % por debajo de su media de 50 días (54 600 $): domina la caída de fondo.",
+    "Tendencia: 47 900 $ el martes a las 20 h de París, −0,2 % en 7 días y cerca de −19 % en 30 días. El precio ha vuelto a caer bajo 48 000 $ y sigue un 12 % por debajo de su media de 50 días (54 500 $): domina la caída de fondo.",
     "ETF y empresas: 147,8 millones $ de entradas el lunes, tercera sesión positiva seguida (449,3 millones $ en tres sesiones). Strategy no compró nada la semana pasada y los mineros cotizados venden: apoyo frágil.",
     "Cadena: el 51 % de los bitcoins está en ganancias, frente al 42,4 % una semana antes, y las ventas con pérdidas de fin de año son las más bajas desde 2014. No consta ninguna venta de los bitcoins de Mt. Gox: la caída se frena.",
-    "Derivados: posiciones abiertas en su nivel más alto desde octubre de 2025, el 64 % de las cuentas apuesta al alza, prima de Coinbase negativa desde hace 97 días, récord igualado. «Max pain» en 47 000 $ el 1 de enero: riesgo de retroceso.",
-    "Macro: tipo estadounidense a 10 años en el 5,10 % el martes, Wall Street abre con una ligera caída antes de las restricciones a los chips hacia China. Actas de la Fed el miércoles a las 20 h de París, bolsas cerradas el viernes: pocos compradores."
+    "Derivados: posiciones abiertas en máximos desde octubre de 2025, el 65 % de las cuentas apuesta al alza, prima de Coinbase negativa desde hace 97 días, récord igualado. «Max pain» en 47 000 $ el 1 de enero: riesgo de retroceso.",
+    "Macro: la deuda estadounidense a 7 años se colocó mal el martes (la demanda más débil desde 2021), el tipo a 10 años sigue por encima del 5 %, Wall Street cae. Actas de la Fed el miércoles a las 20 h de París, bolsas cerradas el viernes."
    ],
-   "changement": "Previsión sin cambios: el precio sigue cerca de 48 400 $, Wall Street abrió con una ligera caída y el tipo a 10 años toca el 5,10 %.",
+   "changement": "Previsión sin cambios: precio cerca de 47 900 $, deuda estadounidense a 7 años mal colocada, Wall Street a la baja, reunión de la ONU sobre Cuba sin decisión.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 28, cerca de 48 500 $, está un 45 % bajo su cierre de 2025 (87 500 $) y un 61 % bajo su récord de octubre de 2025. El índice de miedo está en 13 sobre 100.",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre, por unanimidad, y prevé dos subidas más en 2027. Próxima reunión el 26 y 27 de enero: cerca del 85 % de probabilidad de subida según los mercados. Actas el 30 de diciembre a las 20 h de París.",
@@ -243,15 +251,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale 48 400 $ na terça-feira às 16 h de Paris, ainda abaixo da média de 50 dias. Para a semana, os ETFs recebem dinheiro há três pregões e os vendedores com prejuízo estão raros, o que limita a queda. Mas o juro americano de 10 anos chega a 5,10 %, Wall Street abriu em leve queda, faltam compradores americanos e a ata do Fed sai na quarta-feira em um mercado esvaziado. O preço mais provável na terça-feira, 5 de janeiro, fica em torno de 48 000 $.",
+   "analyse": "O Bitcoin vale 47 900 $ na terça às 20 h de Paris, de volta abaixo de 48 000 $ e ainda abaixo da média de 50 dias. Para a semana, os ETFs recebem dinheiro há três pregões e os vendedores com prejuízo estão raros, o que limita a queda. Mas um leilão de títulos americanos de 7 anos foi mal na terça, o juro de 10 anos segue acima de 5 %, Wall Street cai e a ata do Fed sai na quarta em um mercado esvaziado. O preço mais provável na terça, 5 de janeiro, fica perto de 48 000 $.",
    "raisons": [
-    "Tendência: 48 400 $ na terça-feira às 16 h, +0,8 % em 7 dias, mas cerca de −18 % em 30 dias. O preço não se sustentou acima de 50 000 $ desde o Natal e segue 11 % abaixo da média de 50 dias (54 600 $): a queda de fundo predomina.",
+    "Tendência: 47 900 $ na terça às 20 h de Paris, −0,2 % em 7 dias e cerca de −19 % em 30 dias. O preço voltou a ficar abaixo de 48 000 $ e segue 12 % abaixo da média de 50 dias (54 500 $): a queda de fundo predomina.",
     "ETFs e empresas: 147,8 milhões $ de entradas na segunda-feira, terceiro pregão positivo seguido (449,3 milhões $ em três pregões). A Strategy não comprou nada na semana passada e as mineradoras listadas vendem: apoio frágil.",
     "Rede: 51 % dos bitcoins estão no lucro, contra 42,4 % uma semana antes, e as vendas no prejuízo de fim de ano são as menores desde 2014. Nenhuma venda dos bitcoins da Mt. Gox foi comprovada: a queda é amortecida.",
-    "Derivativos: posições em aberto no maior nível desde outubro de 2025, 64 % das contas apostam na alta, prêmio da Coinbase negativo há 97 dias, recorde igualado. «Max pain» em 47 000 $ em 1º de janeiro: risco de recuo.",
-    "Macro: juro americano de 10 anos em 5,10 % na terça-feira, Wall Street abre em leve queda antes das restrições aos chips para a China. Ata do Fed na quarta-feira às 20 h de Paris, bolsas fechadas na sexta-feira: poucos compradores."
+    "Derivativos: posições em aberto no maior nível desde outubro de 2025, 65 % das contas apostam na alta, prêmio da Coinbase negativo há 97 dias, recorde igualado. «Max pain» em 47 000 $ em 1º de janeiro: risco de recuo.",
+    "Macro: o leilão de títulos americanos de 7 anos foi mal na terça (demanda mais fraca desde 2021), o juro de 10 anos segue acima de 5 %, Wall Street cai. Ata do Fed na quarta às 20 h de Paris, bolsas fechadas na sexta."
    ],
-   "changement": "Previsão inalterada: o preço segue perto de 48 400 $, Wall Street abriu em leve queda e o juro de 10 anos toca 5,10 %.",
+   "changement": "Previsão inalterada: preço perto de 47 900 $, leilão de títulos americanos de 7 anos fraco, Wall Street em queda, reunião da ONU sobre Cuba sem decisão.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 28, perto de 48 500 $, está cerca de 45 % abaixo do fechamento de 2025 (87 500 $) e 61 % abaixo do recorde de outubro de 2025. O índice de medo está em 13 de 100.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro, por unanimidade, e prevê mais duas altas em 2027. Próxima reunião em 26 e 27 de janeiro: cerca de 85 % de chance de alta segundo os mercados. Ata em 30 de dezembro às 20 h de Paris.",
@@ -264,15 +272,15 @@
    ]
   },
   "zh": {
-   "analyse": "周二巴黎时间16时，比特币报48 400 $，仍低于50日均线。本周来看，ETF已连续三个交易日有资金流入，亏损抛售者很少，这限制了跌幅。但美国10年期国债收益率升至5.10%，华尔街小幅低开，美国买家缺席，美联储会议纪要将于周三在清淡的市场中公布。1月5日周二最可能的价格在48 000 $左右。",
+   "analyse": "周二巴黎时间20点，比特币报 47 900 $，重新跌破 48 000 $，仍低于50日均线。就本周而言，ETF已连续三个交易日有资金流入，亏损卖出者稀少，这限制了跌幅。但周二美国7年期国债拍卖遇冷，10年期收益率仍高于5%，华尔街下跌，美联储会议纪要将于周三在交投清淡的市场中公布。1月5日周二最可能的价格在 48 000 $ 附近。",
    "raisons": [
-    "趋势：周二16时报48 400 $，7天上涨0.8%，但30天下跌约18%。圣诞节以来价格始终未能站稳50 000 $，仍比50日均线（54 600 $）低11%：长期跌势占主导。",
+    "趋势：周二巴黎时间20点报 47 900 $，7天内−0.2%，30天内约−19%。价格重新跌破 48 000 $，仍比50日均线（54 500 $）低12%：中期下行趋势占主导。",
     "ETF 与企业：周一净流入 1.478 亿 $，连续第三个交易日为正（三个交易日共 4.493 亿 $）。Strategy 上周没有买入，上市矿企仍在卖出：支撑脆弱。",
     "链上：51% 的比特币处于盈利状态，一周前为 42.4%；年底的亏损抛售为 2014 年以来最低。Mt. Gox 的比特币尚无任何卖出迹象：跌势受到缓冲。",
-    "衍生品：未平仓合约为2025年10月以来最高，64%的账户押注上涨，Coinbase溢价已连续97天为负，平了纪录。1月1日的“最大痛点”在47 000 $：有回落风险。",
-    "宏观：周二美国10年期国债收益率为5.10%，在对华芯片出口限制生效前，华尔街小幅低开。美联储会议纪要将于周三巴黎时间20时公布，周五股市休市：买家稀少。"
+    "衍生品：未平仓合约为2025年10月以来最高，65%的账户押注上涨，Coinbase溢价已连续97天为负，平了纪录。1月1日到期期权的“最大痛点”在 47 000 $：有回落风险。",
+    "宏观：周二美国7年期国债拍卖遇冷（需求为2021年以来最弱），10年期收益率仍高于5%，华尔街下跌。美联储会议纪要周三巴黎时间20点公布，周五股市休市。"
    ],
-   "changement": "预测不变：价格仍在48 400 $附近，华尔街小幅低开，10年期收益率触及5.10%。",
+   "changement": "预测不变：价格在 47 900 $ 附近，美国7年期国债拍卖遇冷，华尔街下跌，联合国关于古巴的会议未作出决定。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。28 日约为 48 500 $，比 2025 年底收盘价（87 500 $）低约 45%，比 2025 年 10 月的历史高点低 61%。恐惧指数为 13（满分 100）。",
     "美联储 12 月 9 日一致同意加息至 4.00–4.25%，并预计 2027 年再加息两次。下次会议在 1 月 26 日至 27 日：市场认为加息概率约 85%。会议纪要将于 12 月 30 日巴黎时间 20 点公布。",
