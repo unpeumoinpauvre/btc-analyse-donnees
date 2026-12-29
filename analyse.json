@@ -1,5 +1,5 @@
 {
- "at": 1798571319,
+ "at": 1798571338,
  "direction": "baissier",
  "prix_estime": 48000,
  "confiance": "faible",
@@ -8,9 +8,9 @@
   "ETF et entreprises : 147,8 millions $ d'entrées lundi, troisième séance positive de suite (449,3 millions $ en trois séances). Strategy n'a rien acheté la semaine dernière et les mineurs cotés vendent : soutien fragile.",
   "Chaîne : 51 % des bitcoins sont en gain, contre 42,4 % une semaine plus tôt, et les ventes à perte de fin d'année sont au plus bas depuis 2014. Aucune vente des bitcoins de Mt. Gox n'est établie : baisse freinée.",
   "Dérivés : positions ouvertes au plus haut depuis octobre 2025, 65 % des comptes parient à la hausse, prime Coinbase négative depuis 97 jours, record égalé. « Max pain » à 47 000 $ le 1er janvier : risque de repli.",
-  "Macro : l'emprunt américain à 7 ans s'est mal vendu mardi (demande la plus faible depuis 2021), le taux à 10 ans reste au-dessus de 5 %, Wall Street recule. Compte rendu de la Fed mercredi à 20 h, Bourses fermées vendredi."
+  "Macro : l'emprunt américain à 7 ans s'est mal vendu mardi (demande au plus bas depuis 2021), le taux à 10 ans reste au-dessus de 5 %, Wall Street recule. Compte rendu de la Fed mercredi à 20 h, Bourses fermées vendredi."
  ],
- "analyse": "Le Bitcoin vaut 47 900 $ mardi à 20 h, repassé sous 48 000 $ et toujours sous sa moyenne de 50 jours. Pour la semaine, les ETF reçoivent de l'argent depuis trois séances et les vendeurs à perte se font rares, ce qui limite la baisse. Mais un emprunt américain à 7 ans s'est mal vendu mardi, le taux à 10 ans reste au-dessus de 5 %, Wall Street recule et le compte rendu de la Fed tombe mercredi dans un marché creux. Le prix le plus probable le mardi 5 janvier est vers 48 000 $.",
+ "analyse": "Le Bitcoin vaut 47 900 $ mardi à 20 h, repassé sous 48 000 $ et sous sa moyenne de 50 jours. Pour la semaine, les ETF reçoivent de l'argent depuis trois séances et les vendeurs à perte se font rares, ce qui limite la baisse. Mais un emprunt américain à 7 ans s'est mal vendu mardi, le taux à 10 ans dépasse 5 %, Wall Street recule et le compte rendu de la Fed tombe mercredi. Le prix le plus probable le mardi 5 janvier est vers 48 000 $.",
  "changement": "Prévision inchangée : cours vers 47 900 $, emprunt américain à 7 ans mal vendu, Wall Street en recul, réunion de l'ONU sur Cuba sans décision.",
  "sources": [
   {
@@ -209,7 +209,7 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth 47 900 $ on Tuesday at 8 pm Paris time, back below 48 000 $ and still under its 50-day average. For the week, ETFs have taken in money for three sessions and loss-sellers are scarce, which limits the decline. But a US 7-year bond sale went poorly on Tuesday, the 10-year yield stays above 5%, Wall Street is falling and the Fed minutes land on Wednesday in a thin market. The most likely price on Tuesday 5 January is around 48 000 $.",
+   "analyse": "Bitcoin is worth 47 900 $ on Tuesday at 8 pm Paris time, back below 48 000 $ and under its 50-day average. For the week, ETFs have taken in money for three sessions and loss-sellers are scarce, which limits the decline. But a US 7-year bond sale went poorly on Tuesday, the 10-year yield is above 5%, Wall Street is falling and the Fed minutes land on Wednesday. The most likely price on Tuesday 5 January is around 48 000 $.",
    "raisons": [
     "Trend: 47 900 $ on Tuesday at 8 pm Paris time, −0.2% over 7 days and about −19% over 30 days. The price is back below 48 000 $ and sits 12% under its 50-day average (54 500 $): the underlying decline dominates.",
     "ETFs and companies: 147.8 million $ of inflows on Monday, the third positive session in a row (449.3 million $ in three sessions). Strategy bought nothing last week and listed miners are selling: fragile support.",
@@ -230,7 +230,7 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale 47 900 $ el martes a las 20 h de París, de nuevo bajo 48 000 $ y todavía por debajo de su media de 50 días. Para la semana, los ETF reciben dinero desde hace tres sesiones y escasean los vendedores con pérdidas, lo que limita la caída. Pero una emisión de deuda estadounidense a 7 años se colocó mal el martes, el tipo a 10 años sigue por encima del 5 %, Wall Street cae y las actas de la Fed llegan el miércoles en un mercado con poca actividad. El precio más probable el martes 5 de enero ronda los 48 000 $.",
+   "analyse": "El Bitcoin vale 47 900 $ el martes a las 20 h de París, de nuevo bajo 48 000 $ y por debajo de su media de 50 días. Para la semana, los ETF reciben dinero desde hace tres sesiones y escasean los vendedores con pérdidas, lo que limita la caída. Pero una emisión de deuda estadounidense a 7 años se colocó mal el martes, el tipo a 10 años supera el 5 %, Wall Street cae y las actas de la Fed llegan el miércoles. El precio más probable el martes 5 de enero ronda los 48 000 $.",
    "raisons": [
     "Tendencia: 47 900 $ el martes a las 20 h de París, −0,2 % en 7 días y cerca de −19 % en 30 días. El precio ha vuelto a caer bajo 48 000 $ y sigue un 12 % por debajo de su media de 50 días (54 500 $): domina la caída de fondo.",
     "ETF y empresas: 147,8 millones $ de entradas el lunes, tercera sesión positiva seguida (449,3 millones $ en tres sesiones). Strategy no compró nada la semana pasada y los mineros cotizados venden: apoyo frágil.",
@@ -251,7 +251,7 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale 47 900 $ na terça às 20 h de Paris, de volta abaixo de 48 000 $ e ainda abaixo da média de 50 dias. Para a semana, os ETFs recebem dinheiro há três pregões e os vendedores com prejuízo estão raros, o que limita a queda. Mas um leilão de títulos americanos de 7 anos foi mal na terça, o juro de 10 anos segue acima de 5 %, Wall Street cai e a ata do Fed sai na quarta em um mercado esvaziado. O preço mais provável na terça, 5 de janeiro, fica perto de 48 000 $.",
+   "analyse": "O Bitcoin vale 47 900 $ na terça às 20 h de Paris, de volta abaixo de 48 000 $ e abaixo da média de 50 dias. Para a semana, os ETFs recebem dinheiro há três pregões e os vendedores com prejuízo estão raros, o que limita a queda. Mas um leilão de títulos americanos de 7 anos foi mal na terça, o juro de 10 anos passa de 5 %, Wall Street cai e a ata do Fed sai na quarta. O preço mais provável na terça, 5 de janeiro, fica perto de 48 000 $.",
    "raisons": [
     "Tendência: 47 900 $ na terça às 20 h de Paris, −0,2 % em 7 dias e cerca de −19 % em 30 dias. O preço voltou a ficar abaixo de 48 000 $ e segue 12 % abaixo da média de 50 dias (54 500 $): a queda de fundo predomina.",
     "ETFs e empresas: 147,8 milhões $ de entradas na segunda-feira, terceiro pregão positivo seguido (449,3 milhões $ em três pregões). A Strategy não comprou nada na semana passada e as mineradoras listadas vendem: apoio frágil.",
@@ -272,7 +272,7 @@
    ]
   },
   "zh": {
-   "analyse": "周二巴黎时间20点，比特币报 47 900 $，重新跌破 48 000 $，仍低于50日均线。就本周而言，ETF已连续三个交易日有资金流入，亏损卖出者稀少，这限制了跌幅。但周二美国7年期国债拍卖遇冷，10年期收益率仍高于5%，华尔街下跌，美联储会议纪要将于周三在交投清淡的市场中公布。1月5日周二最可能的价格在 48 000 $ 附近。",
+   "analyse": "周二巴黎时间20点，比特币报 47 900 $，重新跌破 48 000 $，低于50日均线。就本周而言，ETF已连续三个交易日有资金流入，亏损卖出者稀少，这限制了跌幅。但周二美国7年期国债拍卖遇冷，10年期收益率高于5%，华尔街下跌，美联储会议纪要将于周三公布。1月5日周二最可能的价格在 48 000 $ 附近。",
    "raisons": [
     "趋势：周二巴黎时间20点报 47 900 $，7天内−0.2%，30天内约−19%。价格重新跌破 48 000 $，仍比50日均线（54 500 $）低12%：中期下行趋势占主导。",
     "ETF 与企业：周一净流入 1.478 亿 $，连续第三个交易日为正（三个交易日共 4.493 亿 $）。Strategy 上周没有买入，上市矿企仍在卖出：支撑脆弱。",
