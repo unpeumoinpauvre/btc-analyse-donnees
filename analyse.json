@@ -1,5 +1,5 @@
 {
- "at": 1798628935,
+ "at": 1798628956,
  "direction": "neutre",
  "prix_estime": 48000,
  "confiance": "faible",
@@ -10,7 +10,7 @@
   "Dérivés : prime Coinbase négative depuis 98 jours, un record ; 66 % des comptes parient à la hausse ; « max pain » à 48 000 $ pour les échéances du 1er et du 8 janvier : le cours est attiré vers 48 000 $.",
   "Macro : dollar près de son plus haut depuis mars 2025, taux à 10 ans à 5,08 % mercredi, près de 90 % de chances de hausse de la Fed en janvier. Bourses fermées vendredi, ISM le 5 janvier : vent contraire."
  ],
- "analyse": "Le Bitcoin vaut 48 800 $ mercredi midi, toujours sous 50 000 $ et sous sa moyenne de 50 jours. Pour la semaine, les ETF restent acheteurs sur cinq séances malgré une petite sortie mardi, et les bitcoins quittent les plateformes, ce qui freine la baisse. En face, le dollar reste fort, le taux à 10 ans dépasse 5 % et les échanges seront rares autour du Nouvel An, avec le compte rendu de la Fed ce soir à 20 h. Le prix le plus probable le mercredi 6 janvier est vers 48 000 $.",
+ "analyse": "Le Bitcoin vaut 48 800 $ mercredi midi, sous 50 000 $ et sous sa moyenne de 50 jours. Pour la semaine, les ETF restent acheteurs sur cinq séances malgré une petite sortie mardi, et les bitcoins quittent les plateformes, ce qui freine la baisse. En face, le dollar reste fort, le taux à 10 ans dépasse 5 % et les échanges seront rares autour du Nouvel An, avec le compte rendu de la Fed ce soir. Le prix le plus probable le mercredi 6 janvier est vers 48 000 $.",
  "changement": "Farside confirme 12,7 millions $ de sorties des ETF mardi ; le cours remonte vers 48 800 $ avant le compte rendu de la Fed.",
  "sources": [
   {
@@ -190,10 +190,10 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth 48 800 $ at midday Wednesday, still below 50 000 $ and below its 50-day average. For the week ahead, ETFs remain net buyers over five sessions despite a small outflow on Tuesday, and bitcoins are leaving exchanges, which slows the decline. On the other side, the dollar stays strong, the 10-year yield is above 5% and trading will be thin around New Year, with the Fed minutes due tonight at 8 p.m. Paris time. The most likely price on Wednesday, January 6 is around 48 000 $.",
+   "analyse": "Bitcoin is worth 48 800 $ at midday Wednesday, below 50 000 $ and below its 50-day average. For the week ahead, ETFs remain net buyers over five sessions despite a small outflow on Tuesday, and bitcoins are leaving exchanges, which slows the decline. On the other side, the dollar stays strong, the 10-year yield is above 5% and trading will be thin around New Year, with the Fed minutes due tonight. The most likely price on Wednesday, January 6 is around 48 000 $.",
    "raisons": [
-    "Trend: 48 800 $ at midday Wednesday, +3.6% over 7 days but about −19% over 30 days. The price is 10% below its 50-day average (54 000 $) and has stayed capped under 50 000 $ since Christmas: the underlying downtrend dominates.",
-    "ETFs: 12.7 million $ of outflows on Tuesday (Farside) after 449 million $ of inflows over three sessions, or about 360 million $ of inflows over five sessions. Strategy bought nothing from the 21st to the 27th: modest support.",
+    "Trend: 48 800 $ at midday Wednesday, +3.6% over 7 days but about −19% over 30 days. The price is 10% below its 50-day average (54 000 $) and capped under 50 000 $ since Christmas: the underlying downtrend dominates.",
+    "ETFs: 12.7 million $ of outflows on Tuesday (Farside) after 449 million $ of inflows over three sessions, about 360 million $ of inflows over five sessions. Strategy bought nothing from the 21st to the 27th: modest support.",
     "On-chain: from 21 to 27 December, the largest outflow of bitcoins from exchanges since May 2024. But long-term holders have been selling for 13 weeks and the market's average cost price (49 500 $) acts as a ceiling.",
     "Derivatives: Coinbase premium negative for 98 days, a record; 66% of accounts are betting on a rise; “max pain” at 48 000 $ for the 1 and 8 January expiries: the price is pulled towards 48 000 $.",
     "Macro: dollar near its highest since March 2025, 10-year yield at 5.08% on Wednesday, nearly 90% odds of a Fed hike in January. Stock markets closed on Friday, ISM on January 5: a headwind."
@@ -211,9 +211,9 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale 48 800 $ el miércoles a mediodía, todavía por debajo de 50 000 $ y de su media de 50 días. Para la semana, los ETF siguen siendo compradores en cinco sesiones pese a una pequeña salida el martes, y los bitcoins salen de las plataformas, lo que frena la caída. Enfrente, el dólar sigue fuerte, el tipo a 10 años supera el 5 % y habrá poca actividad en torno a Año Nuevo, con las actas de la Fed esta noche a las 20 h de París. El precio más probable el miércoles 6 de enero ronda los 48 000 $.",
+   "analyse": "El Bitcoin vale 48 800 $ el miércoles a mediodía, por debajo de 50 000 $ y de su media de 50 días. Para la semana, los ETF siguen siendo compradores en cinco sesiones pese a una pequeña salida el martes, y los bitcoins salen de las plataformas, lo que frena la caída. Enfrente, el dólar sigue fuerte, el tipo a 10 años supera el 5 % y habrá poca actividad en torno a Año Nuevo, con las actas de la Fed esta noche. El precio más probable el miércoles 6 de enero ronda los 48 000 $.",
    "raisons": [
-    "Tendencia: 48 800 $ el miércoles a mediodía, +3,6 % en 7 días pero cerca de −19 % en 30 días. El precio está un 10 % por debajo de su media de 50 días (54 000 $) y sigue frenado bajo 50 000 $ desde Navidad: domina la baja de fondo.",
+    "Tendencia: 48 800 $ el miércoles a mediodía, +3,6 % en 7 días pero cerca de −19 % en 30 días. El precio está un 10 % bajo su media de 50 días (54 000 $) y sigue frenado bajo 50 000 $ desde Navidad: domina la baja de fondo.",
     "ETF: 12,7 millones $ de salidas el martes (Farside) tras 449 millones $ de entradas en tres sesiones, es decir, unos 360 millones $ de entradas en cinco sesiones. Strategy no compró nada del 21 al 27: apoyo modesto.",
     "Cadena: del 21 al 27 de diciembre, la mayor salida de bitcoins de las plataformas desde mayo de 2024. Pero los tenedores de largo plazo venden desde hace 13 semanas y el precio de coste medio (49 500 $) hace de techo.",
     "Derivados: prima de Coinbase negativa desde hace 98 días, un récord; el 66 % de las cuentas apuesta al alza; «max pain» en 48 000 $ para los vencimientos del 1 y del 8 de enero: el precio es atraído hacia 48 000 $.",
@@ -232,9 +232,9 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale 48 800 $ na quarta-feira ao meio-dia, ainda abaixo de 50 000 $ e da média de 50 dias. Para a semana, os ETFs continuam compradores em cinco pregões, apesar de uma pequena saída na terça-feira, e os bitcoins estão saindo das corretoras, o que freia a queda. Do outro lado, o dólar segue forte, o juro de 10 anos passa de 5 % e os negócios serão escassos perto do Ano-Novo, com a ata do Fed hoje às 20 h de Paris. O preço mais provável na quarta-feira, 6 de janeiro, fica em torno de 48 000 $.",
+   "analyse": "O Bitcoin vale 48 800 $ na quarta-feira ao meio-dia, abaixo de 50 000 $ e da média de 50 dias. Para a semana, os ETFs continuam compradores em cinco pregões, apesar de uma pequena saída na terça-feira, e os bitcoins estão saindo das corretoras, o que freia a queda. Do outro lado, o dólar segue forte, o juro de 10 anos passa de 5 % e os negócios serão escassos perto do Ano-Novo, com a ata do Fed hoje à noite. O preço mais provável na quarta-feira, 6 de janeiro, fica em torno de 48 000 $.",
    "raisons": [
-    "Tendência: 48 800 $ na quarta-feira ao meio-dia, +3,6 % em 7 dias, mas cerca de −19 % em 30 dias. O preço está 10 % abaixo da média de 50 dias (54 000 $) e segue barrado abaixo de 50 000 $ desde o Natal: a queda de fundo predomina.",
+    "Tendência: 48 800 $ na quarta-feira ao meio-dia, +3,6 % em 7 dias, mas cerca de −19 % em 30 dias. O preço está 10 % abaixo da média de 50 dias (54 000 $) e segue abaixo de 50 000 $ desde o Natal: a queda de fundo predomina.",
     "ETFs: 12,7 milhões $ de saídas na terça-feira (Farside) após 449 milhões $ de entradas em três pregões, ou cerca de 360 milhões $ de entradas em cinco pregões. A Strategy não comprou nada de 21 a 27: apoio modesto.",
     "Rede: de 21 a 27 de dezembro, a maior saída de bitcoins das corretoras desde maio de 2024. Mas os detentores de longo prazo vendem há 13 semanas e o preço de custo médio (49 500 $) funciona como teto.",
     "Derivativos: prêmio da Coinbase negativo há 98 dias, um recorde; 66 % das contas apostam na alta; «max pain» em 48 000 $ para os vencimentos de 1º e 8 de janeiro: o preço é atraído para 48 000 $.",
@@ -253,7 +253,7 @@
    ]
   },
   "zh": {
-   "analyse": "比特币周三中午报 48 800 $，仍低于 50 000 $ 和 50 日均线。未来一周，尽管周二有小幅流出，ETF 在五个交易日内仍为净买入，比特币也在流出交易所，这减缓了跌势。另一方面，美元依然强势，10 年期美债收益率高于 5%，新年前后交易清淡，美联储会议纪要将于今晚巴黎时间 20 点公布。1 月 6 日周三最可能的价格在 48 000 $ 左右。",
+   "analyse": "比特币周三中午报 48 800 $，低于 50 000 $ 和 50 日均线。未来一周，尽管周二有小幅流出，ETF 在五个交易日内仍为净买入，比特币也在流出交易所，这减缓了跌势。另一方面，美元依然强势，10 年期美债收益率高于 5%，新年前后交易清淡，美联储会议纪要将于今晚公布。1 月 6 日周三最可能的价格在 48 000 $ 左右。",
    "raisons": [
     "趋势：周三中午报 48 800 $，7 天上涨 3.6%，但 30 天下跌约 19%。价格比 50 日均线（54 000 $）低 10%，圣诞节以来一直被压在 50 000 $ 下方：中期下跌趋势占主导。",
     "ETF：周二净流出 1270 万 $（Farside），此前三个交易日净流入 4.49 亿 $，五个交易日合计净流入约 3.6 亿 $。Strategy 在 21 日至 27 日没有买入：支撑有限。",
