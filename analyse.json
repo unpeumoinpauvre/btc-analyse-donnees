@@ -1,192 +1,120 @@
 {
- "at": 1798600139,
- "direction": "baissier",
+ "at": 1798614624,
+ "direction": "neutre",
  "prix_estime": 48000,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 48 200 $ mercredi avant l'aube, +2,5 % en 7 jours et environ −19 % en 30 jours. Le cours reste 11 % sous sa moyenne de 50 jours (54 000 $) et bute sous 50 000 $ : la baisse de fond domine.",
-  "ETF : 147,8 millions $ d'entrées lundi, troisième séance positive (449,3 millions $ en trois séances) ; chiffre de mardi pas encore publié. Strategy n'a rien acheté la semaine dernière : soutien fragile.",
-  "Chaîne : 51 % des bitcoins sont en gain, contre 42,4 % une semaine plus tôt, et les ventes à perte de fin d'année sont au plus bas depuis 2014. Aucune vente des bitcoins de Mt. Gox n'est établie : baisse freinée.",
-  "Dérivés : positions ouvertes au plus haut depuis octobre 2025, 67 % des comptes parient à la hausse, prime Coinbase négative depuis 97 jours, record égalé. « Max pain » à 47 000 $ le 1er janvier : risque de repli.",
-  "Macro : les Bourses d'Asie reculent mercredi (Corée −1,3 %), le dollar est proche d'un plus haut de 22 mois, le taux à 10 ans vers 5,06 %. Compte rendu de la Fed mercredi à 20 h, Bourses fermées vendredi : prudence."
+  "Tendance : 48 600 $ mercredi matin, +3,3 % en 7 jours mais −19 % en 30 jours. Le cours est 11 % sous sa moyenne de 50 jours (54 000 $) et a été repoussé sous 50 000 $ depuis Noël : la baisse de fond domine.",
+  "ETF : 12,6 millions $ de sorties mardi (SoSoValue) après 449 millions $ d'entrées en trois séances, soit environ 360 millions $ d'entrées sur cinq séances. Strategy n'a rien acheté du 21 au 27 : soutien modeste.",
+  "Chaîne : du 21 au 27 décembre, plus grosse sortie de bitcoins des plateformes depuis mai 2024. Mais les détenteurs de long terme vendent depuis 13 semaines et le prix de revient moyen (49 500 $) fait plafond.",
+  "Dérivés : prime Coinbase négative depuis 98 jours, un record ; 66 % des comptes parient à la hausse ; « max pain » à 48 000 $ pour les échéances du 1er et du 8 janvier : le cours est attiré vers 48 000 $.",
+  "Macro : dollar au plus haut depuis mars 2025, taux à 10 ans vers 5,1 % après neuf séances de hausse, plus de 80 % de chances de hausse de la Fed en janvier. Bourses fermées vendredi, ISM le 5 janvier : vent contraire."
  ],
- "analyse": "Le Bitcoin vaut 48 200 $ mercredi avant l'aube, sous 50 000 $ et sous sa moyenne de 50 jours. Pour la semaine, les ETF ont reçu de l'argent trois séances de suite et les vendeurs à perte se font rares, ce qui limite la baisse. Mais le dollar est proche d'un plus haut de 22 mois, le taux américain à 10 ans dépasse 5 % et le compte rendu de la Fed tombe mercredi soir. Le prix le plus probable le mardi 5 janvier est vers 48 000 $.",
- "changement": "Prévision inchangée : cours vers 48 200 $, Bourses d'Asie en baisse mercredi, dollar proche d'un plus haut de 22 mois.",
+ "analyse": "Le Bitcoin vaut 48 600 $ mercredi matin, sous 50 000 $ et sous sa moyenne de 50 jours. Pour la semaine, les ETF restent légèrement acheteurs et les bitcoins quittent les plateformes, ce qui freine la baisse. En face, le dollar est au plus haut depuis mars 2025, le taux à 10 ans dépasse 5 % et les échanges seront rares autour du Nouvel An, avec le compte rendu de la Fed mercredi soir. Le prix le plus probable le mercredi 6 janvier est vers 48 000 $.",
+ "changement": "Prévision du jour : 48 000 $ le 6 janvier, direction neutre ; les ETF ont perdu 12,6 millions $ mardi.",
  "sources": [
   {
-   "t": "Bourses d'Asie mercredi matin : indice MSCI Asie-Pacifique hors Japon −0,55 %, Nikkei −0,23 %, Kospi −1,3 % ; dollar proche d'un plus haut de 22 mois, Brent −0,9 % à 88,57 $, or à 3 536 $ ; taux à 10 ans à 5,06 % ; compte rendu de la Fed attendu mercredi (Reuters via Yahoo Finance, 30 décembre, 2 h 33 de Paris)",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-stumble-dollar-steady-013311436.html"
+   "t": "ETF Bitcoin : 12,62 millions $ de sorties nettes mardi 29 décembre (IBIT −14,09, FBTC +13,53), fin de trois séances d'entrées ; 10 ans vers 5,10 %, neuvième hausse de suite ; bitcoin à 48 740 $ à 7 h 25 de Paris ; 82,7 % de chances de hausse de la Fed en janvier (Investing.com, 30 décembre, données SoSoValue)",
+   "u": "https://investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108"
   },
   {
-   "t": "ETF Bitcoin, tableau des flux : −216,6 millions $ le 21 décembre, −77,3 le 22, +19,8 le 23, +281,7 le 24, +147,8 le 28 ; la séance du 29 n'est pas encore renseignée (Farside Investors, consulté le 30 décembre)",
+   "t": "ETF Bitcoin : 12,62 millions $ de sorties le 29 décembre, après 449,3 millions $ d'entrées en trois séances (TokenPost, 30 décembre, 7 h 01 de Paris)",
+   "u": "https://www.tokenpost.com/news/investing/83919"
+  },
+  {
+   "t": "ETF Bitcoin, tableau des flux : −216,6 millions $ le 21 décembre, −77,3 le 22, +19,8 le 23, +281,7 le 24, +147,8 le 28 ; séance du 29 pas encore renseignée (Farside Investors, consulté le 30 décembre)",
    "u": "https://farside.co.uk/btc/"
   },
   {
-   "t": "ETF Bitcoin : 449 millions $ d'entrées en trois séances, du 23 au 28 décembre ; IBIT et FBTC en reçoivent 486 millions $, les dix autres fonds perdent 37 millions $ (Bloomingbit, 29 décembre, 17 h 46 de Paris)",
-   "u": "https://en.bloomingbit.io/feed/news/127615"
+   "t": "Bitcoin à 48 698 $ mercredi, +3,36 % en 7 jours, −18,99 % en 30 jours ; moyennes exponentielles : 20 jours 48 738 $, 50 jours 54 734 $, 200 jours 67 448 $ ; RSI 44,1 ; indice de peur à 10 (Cryptonomist, 30 décembre, 7 h 05 de Paris)",
+   "u": "https://en.cryptonomist.ch/2026/12/30/bitcoin-price-s-monthly-drop-overshadows-short-december-30-2026/"
   },
   {
-   "t": "Clôture de Wall Street mardi : S&P 500 −0,34 % à 7 393,40, Nasdaq −0,61 % à 24 936,33, Dow −0,05 % à 50 455,94 ; taux à 10 ans à 5,07 % contre 5,04 % lundi, dollar vers 106,4, or −1,37 % ; inscriptions au chômage jeudi (The Company Chronicle, 29 décembre, 22 h 45 de Paris)",
-   "u": "https://thecompanychronicle.com/story/stocks-close-death-cross-sp500-dow-yields-5-07-december-29-2026"
+   "t": "Bitcoin vers 48 061 $ mercredi à l'aube après près de 2 % de baisse mardi ; résistance à 51 821 $, moyenne de 50 jours à 54 477 $, de 200 jours à 67 438 $, RSI à 44 (FXStreet, 30 décembre, 5 h 49 de Paris)",
+   "u": "https://www.fxstreet.com/cryptocurrencies/news/top-3-price-predictions-bitcoin-ethereum-ripple-btc-eth-and-xrp-bulls-are-losing-steam-202612300449"
   },
   {
-   "t": "Indices américains à la clôture du mardi 29 décembre : S&P 500 7 393,40 (−25,57 points), Dow 50 455,94, Nasdaq 24 936,33 (−154,30 points), Russell 2000 2 686,33 (Associated Press via Yahoo Finance)",
-   "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html"
+   "t": "Bitcoin vers 48 100 $ mardi ; ordres de vente entre 50 000 $ et 52 000 $ selon Glassnode, ordres d'achat entre 40 000 $ et 42 000 $ ; fourchette de décembre 41 000 $ à 51 000 $ (FXStreet, 30 décembre, 2 h 03 de Paris)",
+   "u": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-eyes-51k-breakout-as-etf-inflows-and-spot-demand-recover-202612300103"
   },
   {
-   "t": "Bitcoin à 48 054 $ mardi à 22 h 06 de Paris, −1,39 % en 24 heures ; valeur totale des cryptomonnaies 1 780 milliards $ (−3,86 %) ; 173,9 millions $ de liquidations, dont 97,3 millions $ de paris à la hausse (TokenPost, 29 décembre)",
-   "u": "https://tokenpost.com/news/investing/83762"
+   "t": "Dollar : indice vers 106,80 mercredi matin ; clôture de mardi la plus haute depuis mars 2025 ; or sous 3 600 $ ; contrats sur indices américains +0,1 % à +0,5 % ; compte rendu de la Fed mercredi (FXStreet, 30 décembre, 7 h 58 de Paris)",
+   "u": "https://fxstreet.com/news/forex-today-us-dollar-index-holds-near-22-month-high-ahead-of-fomc-minutes-202612300658"
   },
   {
-   "t": "Bitcoin vers 47 880 $ mardi, plus bas du jour vers 47 750 $ ; valeur d'achat totale des bitcoins (Glassnode) à 994,7 milliards $ lundi, environ 3 % au-dessus de la valeur de marché ; ETF : environ −1,55 milliard $ en décembre (FinancialMarkets, 29 décembre, 20 h 42 de Paris)",
-   "u": "https://www.financialmarkets.com/article/bitcoin-is-up-17-from-its-december-low-by-one-measure-its-holders-are-still-unde"
+   "t": "Clôture de mardi : S&P 500 à 7 393,40 (−0,3 %), « croix de la mort » ; 10 ans à 5,06 % après 5,105 % ; or vers 3 540 $ ; Brent à 89,37 $ ; confiance des ménages américains en baisse de 10,2 points en décembre (Saxo, 30 décembre)",
+   "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--30-december-2026-30122026"
   },
   {
-   "t": "Taux américain à 10 ans jusqu'à 5,10 % mardi, plus haut depuis plus de trois semaines ; les taux montent aussi au Royaume-Uni, en Allemagne et au Japon ; 85 % de chances de hausse de la Fed en janvier selon CME FedWatch (BeInCrypto, 29 décembre, 17 h 12 de Paris)",
-   "u": "https://beincrypto.com/bitcoin-global-bond-selloff-treasury-yields/"
+   "t": "Asie mercredi : indice MSCI Asie-Pacifique −0,2 %, Corée en tête des baisses ; 10 ans à 5,06 % ; bitcoin à 48 077 $ ; près de 90 % de chances de hausse de la Fed en janvier selon les swaps (Bloomberg via Swissinfo, 30 décembre)",
+   "u": "https://www.swissinfo.ch/eng/asian-equities-decline,-treasuries-hold-losses:-markets-wrap/92612489"
   },
   {
-   "t": "Adjudication de 44 milliards $ à 7 ans mardi : taux de 4,985 %, 1,5 point de base au-dessus de l'attendu (plus gros écart depuis décembre 2023), couverture de 2,296, acheteurs indirects à 50,53 %, plus bas depuis février 2021 (TokenPost, 29 décembre, 19 h 29 de Paris)",
-   "u": "https://www.tokenpost.com/news/investing/83718"
+   "t": "Bitcoin à 48 138 $ mardi à 23 h 52 de Paris, entre 47 736 $ et 49 300 $ sur la journée ; indice de peur à 12 ; compte rendu de la Fed le 30 décembre à 20 h de Paris (agentic-blog, 30 décembre)",
+   "u": "https://github.com/elixirevo/agentic-blog/releases/tag/post-2026-12-30-crypto-briefing"
   },
   {
-   "t": "Cuba : le Conseil de sécurité de l'ONU clôt sa réunion d'urgence mardi sans prendre de mesure ; aucune nouvelle frappe annoncée, Cuba rompt ses relations diplomatiques avec les États-Unis (Clash Report, 29 décembre, 19 h 55 de Paris)",
-   "u": "https://clashreport.com/world/articles/waltz-defends-cuba-strikes-at-un-as-guterres-urges-both-sides-to-step-back-pu679dmbtj"
+   "t": "Liquidations : 317 millions $ en 24 heures sur les contrats à terme crypto, dont 89,43 millions $ sur le bitcoin (KuCoin, 30 décembre)",
+   "u": "https://www.kucoin.com/news/flash/data-317m-in-crypto-futures-liquidations-in-24-hours"
   },
   {
-   "t": "Union européenne : à partir du 7 janvier 2027, interdiction de traiter avec les prestataires crypto du Kirghizistan (22e paquet de sanctions) ; indice de peur à 12 sur 100 (CryptoTicker, 29 décembre)",
-   "u": "https://cryptoticker.io/en/crypto-market-december-29-2026/"
+   "t": "Prime Coinbase à −0,10 %, négative depuis 98 jours de suite, record ; moyenne de 30 jours à −0,10 % (Bloomingbit, 30 décembre, 6 h 05 de Paris)",
+   "u": "https://en.bloomingbit.io/feed/news/127660"
   },
   {
-   "t": "Taux américains mardi : 10 ans à 5,096 % (+6 points de base), 30 ans à 5,5 %, 2 ans à 4,893 % ; adjudication de 44 milliards $ à 7 ans mardi ; 83 % de chances de hausse de la Fed en janvier selon CME FedWatch (Cryptonomist, 29 décembre, 13 h 43 de Paris)",
-   "u": "https://en.cryptonomist.ch/2026/12/29/treasury-yields-rise/"
-  },
-  {
-   "t": "ETF Bitcoin : +147,8 millions $ lundi, 449,3 millions $ en trois séances ; décembre à environ −1,55 milliard $, année 2026 à environ −7,4 milliards $ ; encours d'IBIT à 34,16 milliards $, données Farside et BlackRock (FinanceFeeds, 29 décembre)",
-   "u": "https://financefeeds.com/bitcoin-etfs-attract-449-million-in-three-sessions-but-face-first-annual-outflows-as-blackrocks-fund-assets-halve/"
-  },
-  {
-   "t": "Options sur le bitcoin : 21,60 milliards $ de positions ouvertes (−0,49 %), 54,81 % d'options d'achat ; bitcoin à 48 262 $ (TokenPost, 29 décembre, 13 h 06 de Paris)",
-   "u": "https://tokenpost.com/news/investing/83497"
-  },
-  {
-   "t": "Bitcoin à 48 884 $ mardi à 8 h 06 de Paris, −17,6 % en 30 jours (59 331 $ le 29 novembre) ; ETF : environ −7,3 milliards $ en 2026 au 28 décembre, dont −1,6 milliard $ en décembre, données Farside (TechBullion, 29 décembre)",
-   "u": "https://techbullion.com/crypto-markets-today-bitcoin-etf-first-yearly-outflow-29-december-2026/"
-  },
-  {
-   "t": "Cuba : le président Díaz-Canel refuse de céder mais reste ouvert au dialogue ; Conseil de sécurité de l'ONU mardi à 10 h de New York ; Brésil, Canada et Mexique appellent à éviter toute nouvelle action militaire (Il Sole 24 Ore, 29 décembre)",
-   "u": "https://en.ilsole24ore.com/art/cuba-crisis-latest-news-us-congress-democratic-leadership-challenge-to-trump-china-opposes-the-arbitrary-use-of-force-AJlRKYzC"
-  },
-  {
-   "t": "ETF Bitcoin : +147,8 millions $ le lundi 28 décembre (IBIT +78,1, FBTC +67,6, Mini Trust +2,1), troisième séance d'entrées de suite, données Farside (Bloomingbit, 28 décembre)",
-   "u": "https://en.bloomingbit.io/feed/news/127569"
-  },
-  {
-   "t": "Bitcoin à 49 114 $ mardi à 6 h 58 de Paris, +1,6 % en 24 heures ; ETF : 449,3 millions $ en trois séances ; achats nets au comptant de 68,6 millions $ sur la semaine (crypto.news, 29 décembre)",
-   "u": "https://crypto.news/why-is-bitcoin-price-up-today-spot-demand-etf-inflows/"
-  },
-  {
-   "t": "Glassnode, semaine 53 : positions ouvertes 539 000 bitcoins (533 400 une semaine plus tôt), part des bitcoins en gain 51,0 % (42,4 %), adresses actives 580 600, biais des options 14,9 % (19,3 %) (Glassnode, 28 décembre)",
-   "u": "https://research.glassnode.com/btc-market-pulse-week-53-2026/"
-  },
-  {
-   "t": "Positions ouvertes sur les contrats à terme au plus haut depuis octobre 2025 ; adresses actives au plus bas depuis 2020 ; frais au niveau de janvier 2020 (Stocktwits via Yahoo Finance, 28 décembre)",
-   "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-futures-open-interest-hits-025805452.html"
-  },
-  {
-   "t": "Prime Coinbase à −0,12 %, négative depuis 97 jours, record égalé ; moyenne de 30 jours à −0,10 % (TokenPost, 29 décembre, 2 h 30 de Paris)",
-   "u": "https://www.tokenpost.com/news/investing/83259"
-  },
-  {
-   "t": "Options Deribit au 28 décembre : 867,9 millions $ échoient le 1er janvier (« max pain » 47 000 $), 329,1 millions $ le 8 janvier (48 000 $), 4,08 milliards $ le 29 janvier (52 000 $) ; DVOL à 64,2 ; prime à terme de trois mois à 3,6 % contre 2,6 % le 21 (Castle Labs)",
+   "t": "Options Deribit au 29 décembre : 874,6 millions $ échoient le 1er janvier (« max pain » 48 000 $), 349,9 millions $ le 8 janvier (48 000 $), 4,15 milliards $ le 29 janvier (52 000 $) ; DVOL à 62,5 le 27 ; prime à terme de trois mois à 3,6 % (Castle Labs)",
    "u": "https://castlelabs.io/research/bitcoin-options"
   },
   {
-   "t": "Options du 1er janvier : 17 441 bitcoins, 1,33 option de vente pour une d'achat ; financement OKX à 0,0042 % par 8 heures ; moyenne exponentielle de 50 jours vers 55 400 $, de 200 jours vers 67 800 $ (CryptoTicker, 27 décembre)",
-   "u": "https://cryptoticker.io/en/new-year-options-put-skew-bitcoin-price-49300/"
+   "t": "Dérivés mardi : financement à +0,0006 %, DVOL à 61,6 contre 132,2 le 4 décembre, part du CME 12,7 % des positions ouvertes ; indice du dollar à 106,40 ; emploi le 8 janvier, inflation le 13, Fed les 26 et 27 (Au79, 29 décembre)",
+   "u": "https://martyau79.substack.com/p/29dec2026-au79-daily-market-intelligence"
   },
   {
-   "t": "Stablecoins : 281,55 milliards $ le 28 décembre, +0,02 % en 7 jours ; USDT 169,31 milliards $ (−672 millions), USDC 69,25 milliards $ (−50 millions), données DefiLlama (Stablecoin Insider, 28 décembre)",
-   "u": "https://stablecoininsider.org/stablecoin-supply-snapshot-2026-12-28/"
+   "t": "Semaine du 21 au 27 décembre : prix de revient moyen du marché vers 49 500 $, détenteurs de long terme 46 400 $, récents 57 000 $ ; plus grosse sortie hebdomadaire des plateformes depuis mai 2024 ; 13e semaine de baisse des avoirs de long terme (CEX.IO, 29 décembre)",
+   "u": "https://blog.cex.io/ecosystem/bitcoin-impact-index-week-52-2026-35863"
   },
   {
-   "t": "Ventes à perte de fin d'année : 4 306 bitcoins envoyés aux plateformes du 18 au 24 décembre contre 11 388 un an plus tôt, plus bas depuis au moins 2014, données CryptoQuant (KuCoin, 26 décembre)",
-   "u": "https://www.kucoin.com/news/flash/bitcoin-tax-loss-selling-activity-remains-low-in-december-2026"
+   "t": "Bitcoins détenus depuis 6 à 12 mois : 1,46 million le 28 décembre contre 2,05 millions le 28 novembre (TokenPost, 29 décembre, 20 h 59 de Paris)",
+   "u": "https://www.tokenpost.com/news/investing/83740"
   },
   {
-   "t": "Mineurs : dix sociétés cotées ont vendu plus de 17 000 bitcoins en 22 jours de décembre, pour environ 9 300 produits dans le monde (TokenPost, 28 décembre)",
-   "u": "https://www.tokenpost.com/news/investing/83157"
+   "t": "Minage : difficulté en baisse de 5,94 % le 27 décembre après −7,18 % le 12 ; puissance de calcul sous 870 EH/s ; prochain ajustement vers le 10 janvier (CoinAlertNews, 27 décembre)",
+   "u": "https://coinalertnews.com/news/2026/12/27/bitcoin-difficulty-second-straight-cut"
   },
   {
-   "t": "Entreprises : Bitmax annonce le 22 décembre la vente de ses 551,5 bitcoins ; Strategy a acheté 1 500 bitcoins du 14 au 20 décembre ; CleanSpark en a vendu environ 7 442 (AMBCrypto, 27 décembre)",
-   "u": "https://ambcrypto.com/one-market-two-strategies-why-bitcoin-treasuries-are-moving-in-opposite-directions/"
+   "t": "Stablecoins au 29 décembre : 279,01 milliards $ au total ; USDT 169,34 milliards $ (−0,5 % en 7 jours), USDC 69,22 milliards $ (+0,2 %) (Castle Labs)",
+   "u": "https://castlelabs.io/research/stablecoins"
   },
   {
-   "t": "Strategy : aucun achat ni vente de bitcoins du 21 au 27 décembre ; 855 000 bitcoins détenus, prix moyen d'environ 75 340 $ (document 8-K déposé à la SEC, 28 décembre)",
-   "u": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
+   "t": "USDT : 169,11 milliards $ en circulation le 29 décembre, −2,5 % en 30 jours ; USDC 69,16 milliards $ ; total des stablecoins vers 277 milliards $ (CoinDesk, 29 décembre, 12 h 15 de Paris)",
+   "u": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin"
   },
   {
-   "t": "Mt. Gox : 34 358 bitcoins répartis sur huit adresses ; lundi à 10 h 37 de Paris, aucun n'avait été dépensé : ni vente, ni dépôt sur une plateforme, ni versement aux créanciers ; le syndic n'a rien dit (Unchained, 28 décembre)",
-   "u": "https://unchainedcrypto.com/1-66-billion-bitcoin-transfer-tied-to-mt-gox-shows-no-sign-of-a-sale-so-far/"
+   "t": "Entreprises : Strategy n'a rien acheté ni vendu du 21 au 27 décembre (855 000 bitcoins) ; Strive a acheté 94 bitcoins du 19 au 24 décembre ; Metaplanet abandonne son objectif de 100 000 bitcoins (QUE.com, 29 décembre)",
+   "u": "https://que.com/strategy-made-about-81-of-2026s-net-bitcoin-buying-by-public-treasury-companies-but-paused-purchases-over-christmas-while-gamestop-sold-out-and-metaplanet-dropped-its-100000-btc-goal/"
   },
   {
-   "t": "Mt. Gox : environ 34 358 bitcoins (1,66 milliard $) déplacés vers des adresses non identifiées ; premier mouvement depuis le 2 juin (The Block, 28 décembre)",
-   "u": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+   "t": "ETF Bitcoin : −7,45 milliards $ en 2026 au 24 décembre, −1,70 milliard $ en décembre ; +7,6 millions $ sur la semaine de Noël, données Farside (Cryptonews via Yahoo Finance, 26 décembre)",
+   "u": "https://finance.yahoo.com/markets/crypto/articles/us-spot-bitcoin-etfs-head-162950203.html"
   },
   {
-   "t": "Prix de revient moyen du marché vers 49 900 $, celui des détenteurs de long terme à 46 741 $, celui des détenteurs récents à 57 887 $, semaine du 14 au 20 décembre (CEX.IO, 22 décembre)",
-   "u": "https://blog.cex.io/ecosystem/bitcoin-impact-index-week-51-short-term-holders-sell-at-their-deepest-losses-since-march-2020-35859"
+   "t": "Calendrier : New York ouvert le 31 décembre, toutes les Bourses fermées le 1er janvier, réouverture le 4 ; ISM manufacturier et JOLTS le 5, inflation de la zone euro le 6, ISM des services le 7, emploi américain le 8 (Admiral Markets, 24 décembre)",
+   "u": "https://admiralmarkets.com/analytics/traders-blog/first-trading-day-2027-stock-markets-reopen"
   },
   {
-   "t": "Lundi : indice du dollar à 106,44 (+0,27 %), taux à 10 ans à 5,03 %, Nasdaq −0,37 %, or −1,18 % à 3 594 $, bitcoin −1,87 % à 48 620 $ (Babypips, 28 décembre)",
-   "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28"
+   "t": "Fin d'année : dernières séances des 30 et 31 décembre à faible liquidité ; 1er janvier, échéance de la loi sur les exportations de puces, Pékin menace de représailles ; environ 85 % de chances de hausse de la Fed le 27 janvier (GetLeveraged, 29 décembre)",
+   "u": "https://getleveraged.com/reviews/29-12-26/"
   },
   {
-   "t": "Dollar : indice à 106,40, +2,3 % en un mois et +8,2 % en 2026 ; S&P 500 à 7 419, Nasdaq à 25 091 lundi ; adjudication de titres du Trésor à 7 ans mardi (Saxo, 29 décembre)",
-   "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-29-december-2026-29122026"
+   "t": "Saisonnalité : de 2017 à 2026, janvier a monté six fois et baissé quatre fois, variation médiane +0,7 % ; janvier 2026 : −10,2 % (Admiral Markets, 25 décembre)",
+   "u": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-january-2027"
   },
   {
-   "t": "Depuis le 18 décembre : S&P 500 +1,8 %, Nasdaq +1,2 %, taux à 10 ans de 4,98 % à 5,04 %, or −0,7 % ; marché obligataire fermé plus tôt le 31, Bourses fermées le 1er janvier ; ISM le 5 janvier, emploi le 8 (The Company Chronicle, 27 décembre)",
-   "u": "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-december-27-2026"
-  },
-  {
-   "t": "Semaine : indice PMI de Chicago et compte rendu de la Fed mercredi, inscriptions au chômage jeudi (189 000 à 190 000 attendues), marchés fermés vendredi (CMS Investments, 28 décembre)",
-   "u": "https://cmsinvestments.substack.com/p/week-ahead-minutes-supply-and-a-5"
-  },
-  {
-   "t": "Du 4 au 8 janvier : PMI européens lundi ; inflation allemande, ISM manufacturier et offres d'emploi JOLTS mardi 5 à 16 h de Paris ; emploi américain vendredi 8 (Admiral Markets)",
-   "u": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
-  },
-  {
-   "t": "Compte rendu de la Fed le 30 décembre à 20 h de Paris : hausse de décembre votée à l'unanimité, deux hausses prévues en 2027, environ 85 % de chances de hausse en janvier (Newsquawk)",
-   "u": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
-  },
-  {
-   "t": "Fed : 88 % de chances de hausse en janvier selon les parieurs de Kalshi ; or sous 3 600 $ lundi (Kalshi News, 28 décembre)",
-   "u": "https://news.kalshi.com/p/perps-roundup-bitcoin-gold-silver-fall"
-  },
-  {
-   "t": "Pétrole : Brent +1,2 % à 91,21 $ mardi ; deux pétroliers touchés lundi près d'Oman ; l'effet de la frappe sur Cuba a été bref (Arab News, 29 décembre)",
-   "u": "https://www.arabnews.com/business/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern-3018119"
-  },
-  {
-   "t": "Saisonnalité : sur 11 fins d'année, le Bitcoin a monté 6 fois pendant la période des fêtes, avec un gain médian de 0,2 % (CoinDesk, 26 décembre)",
-   "u": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
-  },
-  {
-   "t": "Saisonnalité : le Bitcoin a baissé du 24 au 31 décembre cinq années de suite (de 2021 à 2025) ; après huit mois de décembre perdants, janvier a monté quatre fois et baissé quatre fois (24/7 Wall St. via Yahoo Finance, 19 décembre)",
-   "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fallen-last-week-5-204936185.html"
-  },
-  {
-   "t": "Bitcoin : +7,74 % en 7 jours et −16,88 % en 30 jours dimanche après-midi ; plus bas de 44 468 $ le 21 décembre (Bitcoin Sistemi, 27 décembre)",
-   "u": "https://en.bitcoinsistemi.com/bitcoin-rises-7-74-in-a-week-market-enters-new-week-with-extreme-fear-here-s-the-key-data/"
-  },
-  {
-   "t": "Dernière semaine de 2026 : 1,7 milliard $ de sorties des ETF en décembre après 6,2 milliards $ en novembre ; inscriptions au chômage jeudi à 14 h 30 de Paris (Coinpedia via TradingView)",
-   "u": "https://www.tradingview.com/news/coinpedia:f52427415094b:0-bitcoin-market-outlook-five-key-events-to-watch-in-the-final-week-of-2026/"
+   "t": "Saisonnalité : dans les 30 jours après Noël, de 2013 à 2025, le Bitcoin a monté 6 fois et baissé 7 fois, médiane −1,0 % (24/7 Wall St., 25 décembre)",
+   "u": "https://247wallst.com/investing/cryptocurrency/2026/12/25/what-has-bitcoin-historically-done-in-the-30-days-after-christmas/"
   }
  ],
- "recherches": 12,
+ "recherches": 30,
  "fond": {
   "at": 1798470690,
   "points": [
@@ -229,15 +157,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth 48 200 $ before dawn on Wednesday, below 50 000 $ and below its 50-day average. For the week ahead, ETFs took in money three sessions in a row and loss-driven sellers are becoming scarce, which limits the decline. But the dollar is near a 22-month high, the US 10-year yield is above 5% and the Fed minutes are due Wednesday evening. The most likely price on Tuesday, January 5 is around 48 000 $.",
+   "analyse": "Bitcoin is worth 48 600 $ on Wednesday morning, below 50 000 $ and below its 50-day average. For the week ahead, ETFs remain slight buyers and bitcoins are leaving exchanges, which slows the decline. On the other side, the dollar is at its highest since March 2025, the 10-year yield is above 5% and trading will be thin around New Year, with the Fed minutes due Wednesday evening. The most likely price on Wednesday 6 January is around 48 000 $.",
    "raisons": [
-    "Trend: 48 200 $ before dawn on Wednesday, +2.5% over 7 days and about −19% over 30 days. The price is still 11% below its 50-day average (54 000 $) and stalls under 50 000 $: the underlying decline dominates.",
-    "ETFs and companies: 147.8 million $ of inflows on Monday, the third positive session in a row (449.3 million $ over three sessions); Tuesday's figure is not out yet. Strategy bought nothing last week: fragile support.",
-    "On-chain: 51% of bitcoins are in profit, up from 42.4% a week earlier, and year-end loss selling is at its lowest since 2014. No sale of the Mt. Gox bitcoins has been established: the decline is slowed.",
-    "Derivatives: open interest at its highest since October 2025, 67% of accounts bet on a rise, Coinbase premium negative for 97 days, matching the record. \"Max pain\" at 47 000 $ on January 1: risk of a pullback.",
-    "Macro: Asian stock markets fall on Wednesday morning (Korea −1.3%), the dollar is near a 22-month high and the 10-year yield is around 5.06%. Fed minutes Wednesday at 8 p.m. Paris time, markets closed Friday: caution."
+    "Trend: 48 600 $ on Wednesday morning, +3.3% over 7 days but −19% over 30 days. The price is 11% below its 50-day average (54 000 $) and has been pushed back under 50 000 $ since Christmas: the underlying decline dominates.",
+    "ETFs: 12.6 million $ of outflows on Tuesday (SoSoValue) after 449 million $ of inflows over three sessions, about 360 million $ of inflows over five sessions. Strategy bought nothing from 21 to 27 December: modest support.",
+    "On-chain: from 21 to 27 December, the largest outflow of bitcoins from exchanges since May 2024. But long-term holders have been selling for 13 weeks and the market's average cost price (49 500 $) acts as a ceiling.",
+    "Derivatives: Coinbase premium negative for 98 days, a record; 66% of accounts are betting on a rise; “max pain” at 48 000 $ for the 1 and 8 January expiries: the price is pulled towards 48 000 $.",
+    "Macro: dollar at its highest since March 2025, 10-year yield near 5.1% after nine sessions of rises, more than 80% odds of a Fed hike in January. Markets closed Friday, ISM on 5 January: a headwind."
    ],
-   "changement": "Forecast unchanged: price around 48 200 $, Asian stock markets down on Wednesday, dollar near a 22-month high.",
+   "changement": "Today's forecast: 48 000 $ on 6 January, neutral direction; ETFs lost 12.6 million $ on Tuesday.",
    "fond": [
     "Crash of December 2 to 5, 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 28th, near 48 500 $, it is about 45% below its end-2025 close (87 500 $) and 61% below its October 2025 record. The fear index stands at 13 out of 100.",
     "The Fed raised rates to 4.00–4.25% on December 9, unanimously, and projects two more hikes in 2027. Next meeting on January 26–27: about 85% odds of a hike according to markets. Minutes due on December 30 at 8 p.m. Paris time.",
@@ -250,15 +178,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale 48 200 $ el miércoles antes del amanecer, por debajo de 50 000 $ y de su media de 50 días. Para la semana, los ETF recibieron dinero tres sesiones seguidas y los vendedores con pérdidas escasean, lo que limita la caída. Pero el dólar está cerca de un máximo de 22 meses, el tipo estadounidense a 10 años supera el 5 % y las actas de la Fed llegan el miércoles por la noche. El precio más probable el martes 5 de enero ronda los 48 000 $.",
+   "analyse": "El Bitcoin vale 48 600 $ el miércoles por la mañana, por debajo de 50 000 $ y de su media de 50 días. Para la semana, los ETF siguen siendo ligeramente compradores y los bitcoins salen de las plataformas, lo que frena la caída. En contra, el dólar está en su nivel más alto desde marzo de 2025, el tipo a 10 años supera el 5 % y habrá poca actividad en torno al Año Nuevo, con las actas de la Fed el miércoles por la noche. El precio más probable el miércoles 6 de enero ronda los 48 000 $.",
    "raisons": [
-    "Tendencia: 48 200 $ el miércoles antes del amanecer, +2,5 % en 7 días y cerca de −19 % en 30 días. El precio sigue un 11 % por debajo de su media de 50 días (54 000 $) y no supera los 50 000 $: domina la caída de fondo.",
-    "ETF y empresas: 147,8 millones $ de entradas el lunes, tercera sesión positiva seguida (449,3 millones $ en tres sesiones); la cifra del martes aún no se ha publicado. Strategy no compró nada la semana pasada: apoyo frágil.",
-    "Cadena: el 51 % de los bitcoins está en ganancias, frente al 42,4 % una semana antes, y las ventas con pérdidas de fin de año están en mínimos desde 2014. No consta ninguna venta de los bitcoins de Mt. Gox: caída frenada.",
-    "Derivados: posiciones abiertas en máximos desde octubre de 2025, el 67 % de las cuentas apuesta al alza, prima de Coinbase negativa desde hace 97 días, récord igualado. «Max pain» en 47 000 $ el 1 de enero: riesgo de retroceso.",
-    "Macro: las Bolsas de Asia caen el miércoles por la mañana (Corea −1,3 %), el dólar está cerca de un máximo de 22 meses y el tipo a 10 años ronda el 5,06 %. Actas de la Fed el miércoles a las 20 h de París, Bolsas cerradas el viernes: prudencia."
+    "Tendencia: 48 600 $ el miércoles por la mañana, +3,3 % en 7 días pero −19 % en 30 días. El precio está un 11 % por debajo de su media de 50 días (54 000 $) y ha sido rechazado bajo 50 000 $ desde Navidad: domina la caída de fondo.",
+    "ETF: 12,6 millones $ de salidas el martes (SoSoValue) tras 449 millones $ de entradas en tres sesiones, es decir, unos 360 millones $ de entradas en cinco sesiones. Strategy no compró nada del 21 al 27: apoyo modesto.",
+    "Cadena: del 21 al 27 de diciembre, la mayor salida de bitcoins de las plataformas desde mayo de 2024. Pero los tenedores de largo plazo venden desde hace 13 semanas y el precio de coste medio (49 500 $) hace de techo.",
+    "Derivados: prima de Coinbase negativa desde hace 98 días, un récord; el 66 % de las cuentas apuesta al alza; «max pain» en 48 000 $ para los vencimientos del 1 y del 8 de enero: el precio es atraído hacia 48 000 $.",
+    "Macro: dólar en máximos desde marzo de 2025, tipo a 10 años cerca del 5,1 % tras nueve sesiones de subida, más del 80 % de probabilidad de subida de la Fed en enero. Bolsas cerradas el viernes, ISM el 5 de enero: viento en contra."
    ],
-   "changement": "Previsión sin cambios: precio en torno a 48 200 $, Bolsas de Asia a la baja el miércoles, dólar cerca de un máximo de 22 meses.",
+   "changement": "Previsión del día: 48 000 $ el 6 de enero, dirección neutral; los ETF perdieron 12,6 millones $ el martes.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 28, cerca de 48 500 $, está un 45 % bajo su cierre de 2025 (87 500 $) y un 61 % bajo su récord de octubre de 2025. El índice de miedo está en 13 sobre 100.",
     "La Fed subió los tipos al 4,00–4,25 % el 9 de diciembre, por unanimidad, y prevé dos subidas más en 2027. Próxima reunión el 26 y 27 de enero: cerca del 85 % de probabilidad de subida según los mercados. Actas el 30 de diciembre a las 20 h de París.",
@@ -271,15 +199,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale 48 200 $ na quarta-feira antes do amanhecer, abaixo de 50 000 $ e da média de 50 dias. Para a semana, os ETFs receberam dinheiro por três pregões seguidos e os vendedores com prejuízo estão raros, o que limita a queda. Mas o dólar está perto de uma máxima de 22 meses, o juro americano de 10 anos passa de 5 % e a ata do Fed sai na quarta-feira à noite. O preço mais provável na terça-feira, 5 de janeiro, fica em torno de 48 000 $.",
+   "analyse": "O Bitcoin vale 48 600 $ na manhã de quarta-feira, abaixo de 50 000 $ e da sua média de 50 dias. Para a semana, os ETFs seguem levemente compradores e os bitcoins estão saindo das corretoras, o que freia a queda. Do outro lado, o dólar está no nível mais alto desde março de 2025, o juro de 10 anos passa de 5 % e os negócios serão escassos perto do Ano-Novo, com a ata do Fed na noite de quarta-feira. O preço mais provável na quarta-feira, 6 de janeiro, fica em torno de 48 000 $.",
    "raisons": [
-    "Tendência: 48 200 $ na quarta-feira antes do amanhecer, +2,5 % em 7 dias e cerca de −19 % em 30 dias. O preço segue 11 % abaixo da média de 50 dias (54 000 $) e trava abaixo de 50 000 $: a queda de fundo predomina.",
-    "ETFs e empresas: 147,8 milhões $ de entradas na segunda-feira, terceiro pregão positivo seguido (449,3 milhões $ em três pregões); o número de terça-feira ainda não saiu. A Strategy não comprou nada na semana passada: apoio frágil.",
-    "Rede: 51 % dos bitcoins estão no lucro, contra 42,4 % uma semana antes, e as vendas com prejuízo de fim de ano estão no menor nível desde 2014. Nenhuma venda dos bitcoins da Mt. Gox foi comprovada: queda freada.",
-    "Derivativos: posições em aberto no maior nível desde outubro de 2025, 67 % das contas apostam na alta, prêmio da Coinbase negativo há 97 dias, recorde igualado. «Max pain» em 47 000 $ em 1º de janeiro: risco de recuo.",
-    "Macro: as Bolsas da Ásia caem na manhã de quarta-feira (Coreia −1,3 %), o dólar está perto de uma máxima de 22 meses e o juro de 10 anos em torno de 5,06 %. Ata do Fed na quarta-feira às 20 h de Paris, Bolsas fechadas na sexta: cautela."
+    "Tendência: 48 600 $ na manhã de quarta-feira, +3,3 % em 7 dias, mas −19 % em 30 dias. O preço está 11 % abaixo da média de 50 dias (54 000 $) e foi rejeitado abaixo de 50 000 $ desde o Natal: a queda de fundo domina.",
+    "ETFs: 12,6 milhões $ de saídas na terça-feira (SoSoValue) após 449 milhões $ de entradas em três pregões, ou cerca de 360 milhões $ de entradas em cinco pregões. A Strategy não comprou nada de 21 a 27: apoio modesto.",
+    "Rede: de 21 a 27 de dezembro, a maior saída de bitcoins das corretoras desde maio de 2024. Mas os detentores de longo prazo vendem há 13 semanas e o preço de custo médio (49 500 $) funciona como teto.",
+    "Derivativos: prêmio da Coinbase negativo há 98 dias, um recorde; 66 % das contas apostam na alta; «max pain» em 48 000 $ para os vencimentos de 1º e 8 de janeiro: o preço é atraído para 48 000 $.",
+    "Macro: dólar no nível mais alto desde março de 2025, juro de 10 anos perto de 5,1 % após nove pregões de alta, mais de 80 % de chance de alta do Fed em janeiro. Bolsas fechadas na sexta-feira, ISM em 5 de janeiro: vento contrário."
    ],
-   "changement": "Previsão inalterada: preço em torno de 48 200 $, Bolsas da Ásia em queda na quarta-feira, dólar perto de uma máxima de 22 meses.",
+   "changement": "Previsão do dia: 48 000 $ em 6 de janeiro, direção neutra; os ETFs perderam 12,6 milhões $ na terça-feira.",
    "fond": [
     "Queda de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 28, perto de 48 500 $, está cerca de 45 % abaixo do fechamento de 2025 (87 500 $) e 61 % abaixo do recorde de outubro de 2025. O índice de medo está em 13 de 100.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro, por unanimidade, e prevê mais duas altas em 2027. Próxima reunião em 26 e 27 de janeiro: cerca de 85 % de chance de alta segundo os mercados. Ata em 30 de dezembro às 20 h de Paris.",
@@ -292,15 +220,15 @@
    ]
   },
   "zh": {
-   "analyse": "周三黎明前比特币价格为 48 200 $，低于 50 000 $，也低于 50 日均线。就本周而言，ETF 连续三个交易日有资金流入，亏损卖出的人越来越少，这限制了跌幅。但美元接近 22 个月高点，美国 10 年期收益率高于 5%，美联储会议纪要将于周三晚间公布。1 月 5 日周二最可能的价格在 48 000 $ 附近。",
+   "analyse": "周三上午比特币报 48 600 $，低于 50 000 $，也低于 50 日均线。未来一周，ETF 仍有小幅买入，比特币持续流出交易所，这减缓了跌势。另一方面，美元处于 2025 年 3 月以来最高，10 年期国债收益率超过 5%，新年前后交易将很清淡，美联储会议纪要将于周三晚间公布。1 月 6 日（周三）最可能的价格在 48 000 $ 附近。",
    "raisons": [
-    "趋势：周三黎明前为 48 200 $，7 天上涨 2.5%，30 天下跌约 19%。价格仍比 50 日均线（54 000 $）低 11%，并在 50 000 $ 下方受阻：中期跌势占主导。",
-    "ETF 与企业：周一流入 1.478 亿 $，连续第三个交易日为正（三个交易日共 4.493 亿 $）；周二的数据尚未公布。Strategy 上周没有买入：支撑脆弱。",
-    "链上：51% 的比特币处于盈利状态，一周前为 42.4%；年末亏损抛售降至 2014 年以来最低。没有证据显示 Mt. Gox 的比特币已被卖出：跌势受到抑制。",
-    "衍生品：未平仓合约为 2025 年 10 月以来最高，67% 的账户押注上涨，Coinbase 溢价连续 97 天为负，平了纪录。1 月 1 日的“最大痛点”在 47 000 $：有回落风险。",
-    "宏观：亚洲股市周三早盘下跌（韩国 −1.3%），美元接近 22 个月高点，10 年期收益率在 5.06% 左右。美联储会议纪要周三巴黎时间 20 点公布，周五股市休市：宜谨慎看待。"
+    "趋势：周三上午 48 600 $，7 天上涨 3.3%，但 30 天下跌 19%。价格比 50 日均线（54 000 $）低 11%，圣诞节以来一直被压在 50 000 $ 以下：下跌的大趋势占主导。",
+    "ETF：周二流出 1 260 万 $（SoSoValue），此前三个交易日流入 4.49 亿 $，即五个交易日合计流入约 3.6 亿 $。Strategy 在 12 月 21 日至 27 日没有买入：支撑有限。",
+    "链上：12 月 21 日至 27 日，交易所比特币流出量为 2024 年 5 月以来最大。但长期持有者已连续 13 周卖出，市场平均成本价（49 500 $）构成上方压力。",
+    "衍生品：Coinbase 溢价连续 98 天为负，创纪录；66% 的账户押注上涨；1 月 1 日和 8 日到期期权的“最大痛点”均为 48 000 $：价格被吸向 48 000 $。",
+    "宏观：美元处于 2025 年 3 月以来最高，10 年期收益率连涨九个交易日后接近 5.1%，美联储 1 月加息的概率超过 80%。周五股市休市，1 月 5 日公布 ISM：构成逆风。"
    ],
-   "changement": "预测不变：价格在 48 200 $ 附近，亚洲股市周三下跌，美元接近 22 个月高点。",
+   "changement": "今日预测：1 月 6 日 48 000 $，方向中性；ETF 周二流出 1 260 万 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。28 日约为 48 500 $，比 2025 年底收盘价（87 500 $）低约 45%，比 2025 年 10 月的历史高点低 61%。恐惧指数为 13（满分 100）。",
     "美联储 12 月 9 日一致同意加息至 4.00–4.25%，并预计 2027 年再加息两次。下次会议在 1 月 26 日至 27 日：市场认为加息概率约 85%。会议纪要将于 12 月 30 日巴黎时间 20 点公布。",
