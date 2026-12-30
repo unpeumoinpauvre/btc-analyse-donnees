@@ -1,5 +1,5 @@
 {
- "at": 1798657743,
+ "at": 1798657762,
  "direction": "neutre",
  "prix_estime": 48000,
  "confiance": "faible",
@@ -10,8 +10,8 @@
   "Dérivés : prime Coinbase négative depuis 98 jours, un record ; 66 % des comptes parient à la hausse ; « max pain » à 48 000 $ pour les échéances du 1er et du 8 janvier : le cours est attiré vers 48 000 $.",
   "Macro : compte rendu de la Fed mercredi soir : presque tous ses responsables prévoient d'autres hausses de taux. Dollar au plus haut de 22 mois, taux à 10 ans vers 5,06 %, Bourses fermées vendredi : vent contraire."
  ],
- "analyse": "Le Bitcoin vaut 48 300 $ mercredi soir, sous 50 000 $ et sous sa moyenne de 50 jours. Le compte rendu de la Fed, publié à 20 h, confirme que presque tous ses responsables prévoient d'autres hausses de taux, ce qui pèse sur la semaine avec un dollar fort et un taux à 10 ans au-dessus de 5 %. En face, les ETF restent acheteurs sur cinq séances et les bitcoins quittent les plateformes, dans des échanges rares autour du Nouvel An. Le prix le plus probable le mercredi 6 janvier est vers 48 000 $.",
- "changement": "Compte rendu de la Fed : presque tous les responsables prévoient d'autres hausses de taux ; le cours recule de 49 200 $ à 48 300 $.",
+ "analyse": "Le Bitcoin vaut 48 300 $ mercredi soir, sous 50 000 $ et sous sa moyenne de 50 jours. Le compte rendu de la Fed confirme que presque tous ses responsables prévoient d'autres hausses de taux, ce qui pèse sur la semaine avec un dollar fort et un taux à 10 ans au-dessus de 5 %. En face, les ETF restent acheteurs sur cinq séances et les bitcoins quittent les plateformes. Le prix le plus probable le mercredi 6 janvier est vers 48 000 $.",
+ "changement": "La Fed confirme d'autres hausses de taux à venir ; le cours recule de 49 200 $ à 48 300 $.",
  "sources": [
   {
    "t": "Compte rendu de la Fed (réunion des 8 et 9 décembre) : presque tous les responsables jugent d'autres hausses probables ; deux évoquent des hausses de plus d'un quart de point ; progrès sur l'inflation à l'arrêt (JBizNews, 30 décembre, 20 h 02 de Paris)",
@@ -214,7 +214,7 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth 48 300 $ on Wednesday evening, below 50 000 $ and below its 50-day average. The Fed minutes, released at 8 pm Paris time, confirm that almost all officials expect further rate hikes, which weighs on the week along with a strong dollar and a 10-year yield above 5%. On the other side, ETFs remain net buyers over five sessions and bitcoins are leaving exchanges, in thin trading around New Year. The most likely price on Wednesday 6 January is around 48 000 $.",
+   "analyse": "Bitcoin is worth 48 300 $ on Wednesday evening, below 50 000 $ and below its 50-day average. The Fed minutes confirm that almost all officials expect further rate hikes, which weighs on the week along with a strong dollar and a 10-year yield above 5%. On the other side, ETFs remain net buyers over five sessions and bitcoins are leaving exchanges. The most likely price on Wednesday 6 January is around 48 000 $.",
    "raisons": [
     "Trend: 48 300 $ on Wednesday at 8 pm Paris time, +2.7% over 7 days but about −19% over 30 days. The price is still nearly 11% below its 50-day average (54 000 $) and has stalled under 50 000 $ since Christmas: the underlying decline dominates.",
     "ETFs: 12.7 million $ of outflows on Tuesday (Farside) after 449 million $ of inflows over three sessions, or about 360 million $ of inflows over five sessions. Strategy bought nothing from the 21st to the 27th: modest support.",
@@ -222,7 +222,7 @@
     "Derivatives: Coinbase premium negative for 98 days, a record; 66% of accounts are betting on a rise; “max pain” at 48 000 $ for the 1 and 8 January expiries: the price is pulled towards 48 000 $.",
     "Macro: according to the Fed minutes released on Wednesday evening, almost all officials expect further rate hikes. Dollar at a 22-month high, 10-year yield around 5.06%, stock markets closed on Friday: a headwind."
    ],
-   "changement": "Fed minutes: almost all officials expect further rate hikes; the price slips from 49 200 $ to 48 300 $.",
+   "changement": "The Fed confirms further rate hikes ahead; the price slips from 49 200 $ to 48 300 $.",
    "fond": [
     "Crash of 2 to 5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 30th, around 48 900 $, it is 44% below its end-2025 close (87 500 $), its worst year since 2022. The fear index stands at 10 out of 100.",
     "The Fed raised rates to 4.00–4.25% on 9 December and expects further hikes in 2027. Next decision on 27 January: nearly 90% odds of a hike according to markets on 30 December. The December minutes are released on the 30th at 8 pm Paris time.",
@@ -235,7 +235,7 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale 48 300 $ el miércoles por la noche, por debajo de 50 000 $ y de su media de 50 días. Las actas de la Fed, publicadas a las 20 h de París, confirman que casi todos sus responsables prevén más subidas de tipos, lo que pesa sobre la semana junto con un dólar fuerte y un tipo a 10 años por encima del 5 %. Enfrente, los ETF siguen comprando en cinco sesiones y los bitcoins salen de las plataformas, con pocas operaciones en torno a Año Nuevo. El precio más probable el miércoles 6 de enero ronda los 48 000 $.",
+   "analyse": "El Bitcoin vale 48 300 $ el miércoles por la noche, por debajo de 50 000 $ y de su media de 50 días. Las actas de la Fed confirman que casi todos sus responsables prevén más subidas de tipos, lo que pesa sobre la semana junto con un dólar fuerte y un tipo a 10 años por encima del 5 %. Enfrente, los ETF siguen comprando en cinco sesiones y los bitcoins salen de las plataformas. El precio más probable el miércoles 6 de enero ronda los 48 000 $.",
    "raisons": [
     "Tendencia: 48 300 $ el miércoles a las 20 h de París, +2,7 % en 7 días pero cerca de −19 % en 30 días. El precio sigue casi un 11 % por debajo de su media de 50 días (54 000 $) y choca bajo los 50 000 $ desde Navidad: domina la caída de fondo.",
     "ETF: 12,7 millones $ de salidas el martes (Farside) tras 449 millones $ de entradas en tres sesiones, es decir, unos 360 millones $ de entradas en cinco sesiones. Strategy no compró nada del 21 al 27: apoyo modesto.",
@@ -243,7 +243,7 @@
     "Derivados: prima de Coinbase negativa desde hace 98 días, un récord; el 66 % de las cuentas apuesta al alza; «max pain» en 48 000 $ para los vencimientos del 1 y del 8 de enero: el precio se ve atraído hacia 48 000 $.",
     "Macro: según las actas de la Fed publicadas el miércoles por la noche, casi todos sus responsables prevén más subidas de tipos. Dólar en máximos de 22 meses, tipo a 10 años hacia el 5,06 %, Bolsas cerradas el viernes: viento en contra."
    ],
-   "changement": "Actas de la Fed: casi todos los responsables prevén más subidas de tipos; el precio retrocede de 49 200 $ a 48 300 $.",
+   "changement": "La Fed confirma que habrá más subidas de tipos; el precio retrocede de 49 200 $ a 48 300 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 30, hacia 48 900 $, está un 44 % por debajo de su cierre de finales de 2025 (87 500 $), su peor año desde 2022. El índice de miedo está en 10 sobre 100.",
     "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre y prevé más subidas en 2027. Próxima decisión el 27 de enero: casi un 90 % de probabilidad de subida según los mercados el 30 de diciembre. Las actas de diciembre salen el 30 a las 20 h de París.",
@@ -256,7 +256,7 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale 48 300 $ na noite de quarta-feira, abaixo de 50 000 $ e da sua média de 50 dias. A ata do Fed, divulgada às 20 h de Paris, confirma que quase todos os dirigentes preveem novas altas de juros, o que pesa sobre a semana, junto com um dólar forte e um juro de 10 anos acima de 5 %. Do outro lado, os ETFs continuam compradores em cinco pregões e os bitcoins estão saindo das corretoras, com poucos negócios perto do Ano-Novo. O preço mais provável na quarta-feira, 6 de janeiro, fica em torno de 48 000 $.",
+   "analyse": "O Bitcoin vale 48 300 $ na noite de quarta-feira, abaixo de 50 000 $ e da sua média de 50 dias. A ata do Fed confirma que quase todos os dirigentes preveem novas altas de juros, o que pesa sobre a semana, junto com um dólar forte e um juro de 10 anos acima de 5 %. Do outro lado, os ETFs continuam compradores em cinco pregões e os bitcoins estão saindo das corretoras. O preço mais provável na quarta-feira, 6 de janeiro, fica em torno de 48 000 $.",
    "raisons": [
     "Tendência: 48 300 $ na quarta às 20 h de Paris, +2,7 % em 7 dias, mas cerca de −19 % em 30 dias. O preço segue quase 11 % abaixo da média de 50 dias (54 000 $) e esbarra nos 50 000 $ desde o Natal: a queda de fundo predomina.",
     "ETFs: 12,7 milhões $ de saídas na terça (Farside) após 449 milhões $ de entradas em três pregões, ou cerca de 360 milhões $ de entradas em cinco pregões. A Strategy não comprou nada de 21 a 27: apoio modesto.",
@@ -264,7 +264,7 @@
     "Derivativos: prêmio da Coinbase negativo há 98 dias, um recorde; 66 % das contas apostam na alta; “max pain” em 48 000 $ nos vencimentos de 1º e 8 de janeiro: o preço é atraído para 48 000 $.",
     "Macro: segundo a ata do Fed divulgada na noite de quarta, quase todos os dirigentes preveem novas altas de juros. Dólar na máxima de 22 meses, juro de 10 anos perto de 5,06 %, Bolsas fechadas na sexta: vento contrário."
    ],
-   "changement": "Ata do Fed: quase todos os dirigentes preveem novas altas de juros; o preço recua de 49 200 $ para 48 300 $.",
+   "changement": "O Fed confirma novas altas de juros à frente; o preço recua de 49 200 $ para 48 300 $.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 30, perto de 48 900 $, está 44 % abaixo do fechamento do fim de 2025 (87 500 $), seu pior ano desde 2022. O índice de medo está em 10 de 100.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro e prevê novas altas em 2027. Próxima decisão em 27 de janeiro: quase 90 % de chance de alta segundo os mercados em 30 de dezembro. A ata de dezembro sai no dia 30 às 20 h de Paris.",
@@ -277,7 +277,7 @@
    ]
   },
   "zh": {
-   "analyse": "周三晚间比特币报 48 300 $，低于 50 000 $，也低于 50 日均线。巴黎时间 20 点公布的美联储会议纪要证实，几乎所有官员都预计还将继续加息，加上美元走强、10 年期美债收益率高于 5%，对未来一周构成压力。另一方面，ETF 近五个交易日仍为净买入，比特币也在流出交易所，而新年前后交易清淡。1 月 6 日（周三）最可能的价格在 48 000 $ 左右。",
+   "analyse": "周三晚间比特币报 48 300 $，低于 50 000 $，也低于 50 日均线。美联储会议纪要证实，几乎所有官员都预计还将继续加息，加上美元走强、10 年期美债收益率高于 5%，对未来一周构成压力。另一方面，ETF 近五个交易日仍为净买入，比特币也在流出交易所。1 月 6 日（周三）最可能的价格在 48 000 $ 左右。",
    "raisons": [
     "趋势：周三巴黎时间 20 点报 48 300 $，7 天上涨 2.7%，但 30 天下跌约 19%。价格仍比 50 日均线（54 000 $）低近 11%，圣诞节以来一直受阻于 50 000 $ 下方：长期跌势占主导。",
     "ETF：周二流出 1270 万 $（Farside），此前三个交易日流入 4.49 亿 $，五个交易日合计流入约 3.6 亿 $。Strategy 在 21 日至 27 日没有买入：支撑有限。",
@@ -285,7 +285,7 @@
     "衍生品：Coinbase 溢价连续 98 天为负，创纪录；66% 的账户看涨；1 月 1 日和 8 日到期期权的“最大痛点”为 48 000 $：价格被吸引向 48 000 $。",
     "宏观：周三晚公布的美联储会议纪要显示，几乎所有官员都预计还将继续加息。美元处于 22 个月高位，10 年期美债收益率约 5.06%，周五股市休市：构成逆风。"
    ],
-   "changement": "美联储会议纪要：几乎所有官员都预计还将继续加息；价格从 49 200 $ 回落至 48 300 $。",
+   "changement": "美联储确认未来还将继续加息；价格从 49 200 $ 回落至 48 300 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。30 日约为 48 900 $，比 2025 年底收盘价（87 500 $）低 44%，为 2022 年以来最差的一年。恐惧指数为 10（满分 100）。",
     "美联储 12 月 9 日将利率上调至 4.00–4.25%，并预计 2027 年继续加息。下次决议在 1 月 27 日：12 月 30 日市场认为加息概率接近 90%。12 月会议纪要于 30 日巴黎时间 20 点公布。",
