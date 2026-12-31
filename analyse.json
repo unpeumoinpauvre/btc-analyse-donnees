@@ -1,5 +1,5 @@
 {
- "at": 1798701036,
+ "at": 1798701053,
  "direction": "neutre",
  "prix_estime": 50300,
  "confiance": "faible",
@@ -10,8 +10,8 @@
   "Liquidités et chaîne : USDT −0,3 % en 7 jours, stablecoins à l'arrêt ; mineurs vendeurs en décembre (17 021 bitcoins du 1er au 22). Mais 51 % des bitcoins sont redevenus gagnants (Glassnode) : effet partagé.",
   "Macro : Fed attendue en hausse fin janvier (85 %), dollar au plus haut de 22 mois, 10 ans à 5,07 %, pétrole +3,7 % jeudi. Bourses fermées vendredi ; ISM le 5 janvier, emploi le 8 : frein et échanges minces."
  ],
- "analyse": "Le Bitcoin vaut 50 900 $ jeudi matin, après un bond nourri par des paris à la baisse liquidés et un accord entre développeurs sur le risque quantique. Pour la semaine, les entrées dans les ETF et le retour au-dessus de 50 000 $ soutiennent le cours, mais la Fed, le dollar fort, la moyenne de 50 jours à 53 600 $ et des échanges minces freinent la hausse. Les éléments se contredisent : un léger tassement est le scénario central. Le prix le plus probable le jeudi 7 janvier est vers 50 300 $.",
- "changement": "Prévision du jour : 50 300 $ le jeudi 7 janvier contre 50 000 $, direction neutre après le retour au-dessus de 50 000 $.",
+ "analyse": "Le Bitcoin vaut 50 900 $ jeudi matin, après un bond nourri par des paris à la baisse liquidés et un accord entre développeurs sur le risque quantique. Cette semaine, les entrées dans les ETF et le retour au-dessus de 50 000 $ soutiennent le cours, mais la Fed, le dollar fort et des échanges minces freinent la hausse. Les éléments se contredisent : un léger tassement est le scénario central. Le prix le plus probable le jeudi 7 janvier est vers 50 300 $.",
+ "changement": "Prévision relevée de 50 000 $ à 50 300 $ pour le jeudi 7 janvier ; direction désormais neutre.",
  "sources": [
   {
    "t": "Bitcoin à 51 253 $ à 6 h 40 de Paris (+7 % en 24 heures, +8,4 % en 7 jours), pic à 51 577 $ ; 343 millions $ de paris à la baisse liquidés ; RSI 54 ; ETF +53,2 millions $ le 30, chiffre incomplet (crypto.news, 31 décembre)",
@@ -213,7 +213,7 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin trades at 50 900 $ on Thursday morning, after a jump fuelled by liquidated short bets and an agreement among developers on quantum risk. For the week ahead, ETF inflows and the return above 50 000 $ support the price, but the Fed, the strong dollar, the 50-day average at 53 600 $ and thin trading hold back the rise. The signals contradict each other: a slight pullback is the central scenario. The most likely price on Thursday, January 7 is around 50 300 $.",
+   "analyse": "Bitcoin trades at 50 900 $ on Thursday morning, after a jump fuelled by liquidated short bets and an agreement among developers on quantum risk. For the week ahead, ETF inflows and the return above 50 000 $ support the price, but the Fed, the strong dollar and thin trading hold back the rise. The signals contradict each other: a slight pullback is the central scenario. The most likely price on Thursday, January 7 is around 50 300 $.",
    "raisons": [
     "Trend: 50 900 $ on Thursday around 8 a.m. Paris time, +3.5% in 7 days, peak at 51 700 $. The price is back above 50 000 $ but still 5% under its 50-day average (53 600 $), the first resistance: a fragile rise.",
     "ETFs: about 360 million $ of net inflows over the five sessions from December 22 to 29 (Farside); Wednesday still provisional. Strategy bought nothing from December 21 to 27: real but modest support.",
@@ -221,7 +221,7 @@
     "Liquidity and on-chain: USDT −0.3% in 7 days, stablecoins flat; miners were sellers in December (17,021 bitcoins from the 1st to the 22nd). But 51% of bitcoins are back in profit (Glassnode): mixed effect.",
     "Macro: Fed expected to hike in late January (85%), dollar at a 22-month high, 10-year yield at 5.07%, oil +3.7% on Thursday. Markets closed Friday; ISM on January 5, jobs on the 8th: a drag, with thin trading."
    ],
-   "changement": "Today's forecast: 50 300 $ on Thursday, January 7 versus 50 000 $, neutral direction after the return above 50 000 $.",
+   "changement": "Forecast raised from 50 000 $ to 50 300 $ for Thursday, January 7; direction now neutral.",
    "fond": [
     "Crash of 2 to 5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 30th, around 48 900 $, it is 44% below its end-2025 close (87 500 $), its worst year since 2022. The fear index stands at 10 out of 100.",
     "The Fed raised rates to 4.00–4.25% on 9 December and expects further hikes in 2027. Next decision on 27 January: nearly 90% odds of a hike according to markets on 30 December. The December minutes are released on the 30th at 8 pm Paris time.",
@@ -234,7 +234,7 @@
    ]
   },
   "es": {
-   "analyse": "Bitcoin vale 50 900 $ el jueves por la mañana, tras un salto alimentado por apuestas bajistas liquidadas y un acuerdo entre desarrolladores sobre el riesgo cuántico. Para la semana, las entradas en los ETF y la vuelta por encima de 50 000 $ sostienen el precio, pero la Fed, el dólar fuerte, la media de 50 días en 53 600 $ y un mercado con poco volumen frenan la subida. Las señales se contradicen: un ligero retroceso es el escenario central. El precio más probable el jueves 7 de enero ronda los 50 300 $.",
+   "analyse": "Bitcoin vale 50 900 $ el jueves por la mañana, tras un salto alimentado por apuestas bajistas liquidadas y un acuerdo entre desarrolladores sobre el riesgo cuántico. Para la semana, las entradas en los ETF y la vuelta por encima de 50 000 $ sostienen el precio, pero la Fed, el dólar fuerte y un mercado con poco volumen frenan la subida. Las señales se contradicen: un ligero retroceso es el escenario central. El precio más probable el jueves 7 de enero ronda los 50 300 $.",
    "raisons": [
     "Tendencia: 50 900 $ el jueves hacia las 8 h de París, +3,5 % en 7 días, pico en 51 700 $. El precio recuperó los 50 000 $ pero sigue un 5 % por debajo de su media de 50 días (53 600 $), primera resistencia: subida frágil.",
     "ETF: unos 360 millones $ de entradas netas en las cinco sesiones del 22 al 29 de diciembre (Farside); el miércoles sigue siendo provisional. Strategy no compró nada del 21 al 27 de diciembre: apoyo real pero modesto.",
@@ -242,7 +242,7 @@
     "Liquidez y cadena: USDT −0,3 % en 7 días, stablecoins estancadas; mineros vendedores en diciembre (17 021 bitcoins del 1 al 22). Pero el 51 % de los bitcoins vuelve a estar en ganancia (Glassnode): efecto mixto.",
     "Macro: se espera una subida de la Fed a finales de enero (85 %), dólar en máximos de 22 meses, bono a 10 años en 5,07 %, petróleo +3,7 % el jueves. Bolsas cerradas el viernes; ISM el 5 de enero, empleo el 8: freno y poco volumen."
    ],
-   "changement": "Previsión del día: 50 300 $ el jueves 7 de enero frente a 50 000 $, dirección neutral tras la vuelta por encima de 50 000 $.",
+   "changement": "Previsión elevada de 50 000 $ a 50 300 $ para el jueves 7 de enero; la dirección pasa a neutral.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 30, hacia 48 900 $, está un 44 % por debajo de su cierre de finales de 2025 (87 500 $), su peor año desde 2022. El índice de miedo está en 10 sobre 100.",
     "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre y prevé más subidas en 2027. Próxima decisión el 27 de enero: casi un 90 % de probabilidad de subida según los mercados el 30 de diciembre. Las actas de diciembre salen el 30 a las 20 h de París.",
@@ -255,7 +255,7 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale 50 900 $ na manhã de quinta-feira, depois de um salto alimentado por apostas de baixa liquidadas e por um acordo entre desenvolvedores sobre o risco quântico. Para a semana, as entradas nos ETFs e a volta acima de 50 000 $ sustentam o preço, mas o Fed, o dólar forte, a média de 50 dias em 53 600 $ e o mercado com pouco volume freiam a alta. Os sinais se contradizem: um leve recuo é o cenário central. O preço mais provável na quinta-feira, 7 de janeiro, fica perto de 50 300 $.",
+   "analyse": "O Bitcoin vale 50 900 $ na manhã de quinta-feira, depois de um salto alimentado por apostas de baixa liquidadas e por um acordo entre desenvolvedores sobre o risco quântico. Para a semana, as entradas nos ETFs e a volta acima de 50 000 $ sustentam o preço, mas o Fed, o dólar forte e o mercado com pouco volume freiam a alta. Os sinais se contradizem: um leve recuo é o cenário central. O preço mais provável na quinta-feira, 7 de janeiro, fica perto de 50 300 $.",
    "raisons": [
     "Tendência: 50 900 $ na quinta-feira por volta das 8 h de Paris, +3,5 % em 7 dias, pico em 51 700 $. O preço retomou os 50 000 $, mas segue 5 % abaixo da média de 50 dias (53 600 $), primeira resistência: alta frágil.",
     "ETFs: cerca de 360 milhões $ de entradas líquidas nos cinco pregões de 22 a 29 de dezembro (Farside); quarta-feira ainda provisória. A Strategy não comprou nada de 21 a 27 de dezembro: apoio real, mas modesto.",
@@ -263,7 +263,7 @@
     "Liquidez e rede: USDT −0,3 % em 7 dias, stablecoins paradas; mineradores vendedores em dezembro (17 021 bitcoins de 1º a 22). Mas 51 % dos bitcoins voltaram a estar no lucro (Glassnode): efeito misto.",
     "Macro: alta de juros do Fed esperada no fim de janeiro (85 %), dólar no maior nível em 22 meses, título de 10 anos em 5,07 %, petróleo +3,7 % na quinta-feira. Bolsas fechadas na sexta; ISM em 5 de janeiro, emprego no dia 8: freio e pouco volume."
    ],
-   "changement": "Previsão do dia: 50 300 $ na quinta-feira, 7 de janeiro, contra 50 000 $, direção neutra após a volta acima de 50 000 $.",
+   "changement": "Previsão elevada de 50 000 $ para 50 300 $ na quinta-feira, 7 de janeiro; a direção passa a neutra.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 30, perto de 48 900 $, está 44 % abaixo do fechamento do fim de 2025 (87 500 $), seu pior ano desde 2022. O índice de medo está em 10 de 100.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro e prevê novas altas em 2027. Próxima decisão em 27 de janeiro: quase 90 % de chance de alta segundo os mercados em 30 de dezembro. A ata de dezembro sai no dia 30 às 20 h de Paris.",
@@ -276,7 +276,7 @@
    ]
   },
   "zh": {
-   "analyse": "周四上午比特币报 50 900 $，此前空头仓位被强平，加上开发者就量子风险达成一致，推动价格跳涨。就未来一周而言，ETF 资金流入和重回 50 000 $ 上方对价格构成支撑，但美联储、强势美元、位于 53 600 $ 的 50 日均线以及清淡的成交抑制了涨势。各项信号相互矛盾：小幅回落是基准情形。1 月 7 日周四最可能的价格在 50 300 $ 附近。",
+   "analyse": "周四上午比特币报 50 900 $，此前空头仓位被强平，加上开发者就量子风险达成一致，推动价格跳涨。就未来一周而言，ETF 资金流入和重回 50 000 $ 上方对价格构成支撑，但美联储、强势美元以及清淡的成交抑制了涨势。各项信号相互矛盾：小幅回落是基准情形。1 月 7 日周四最可能的价格在 50 300 $ 附近。",
    "raisons": [
     "趋势：周四巴黎时间 8 点左右报 50 900 $，7 天上涨 3.5%，高点 51 700 $。价格重回 50 000 $ 上方，但仍比 50 日均线（53 600 $）低 5%，那是第一道阻力：涨势脆弱。",
     "ETF：12 月 22 日至 29 日五个交易日净流入约 3.6 亿 $（Farside）；周三数据仍为初步数字。Strategy 在 12 月 21 日至 27 日没有买入：支撑真实但有限。",
@@ -284,7 +284,7 @@
     "流动性与链上：USDT 7 天减少 0.3%，稳定币停滞；矿工 12 月为卖方（1 日至 22 日卖出 17 021 枚比特币）。但 51% 的比特币重新盈利（Glassnode）：影响不一。",
     "宏观：市场预计美联储 1 月底加息（85%），美元处于 22 个月高位，10 年期美债收益率 5.07%，周四油价上涨 3.7%。周五股市休市；1 月 5 日公布 ISM，8 日公布就业数据：构成拖累，成交清淡。"
    ],
-   "changement": "今日预测：1 月 7 日周四为 50 300 $，此前为 50 000 $；价格重回 50 000 $ 上方后方向为中性。",
+   "changement": "1 月 7 日周四的预测由 50 000 $ 上调至 50 300 $；方向转为中性。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。30 日约为 48 900 $，比 2025 年底收盘价（87 500 $）低 44%，为 2022 年以来最差的一年。恐惧指数为 10（满分 100）。",
     "美联储 12 月 9 日将利率上调至 4.00–4.25%，并预计 2027 年继续加息。下次决议在 1 月 27 日：12 月 30 日市场认为加息概率接近 90%。12 月会议纪要于 30 日巴黎时间 20 点公布。",
