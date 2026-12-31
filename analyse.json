@@ -1,25 +1,49 @@
 {
- "at": 1798729753,
+ "at": 1798744182,
  "direction": "neutre",
  "prix_estime": 50300,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 50 600 $ jeudi vers 16 h à Paris, +2,8 % en 7 jours, pic à 51 700 $. Le cours tient au-dessus de 50 000 $ mais reste près de 6 % sous sa moyenne de 50 jours (53 600 $), première résistance : hausse fragile.",
+  "Tendance : 49 100 $ jeudi vers 20 h à Paris, après un pic à 51 700 $ dans la nuit et un creux à 48 700 $ ; −0,2 % en 7 jours. Le cours est repassé sous 50 000 $, 8 % sous sa moyenne de 50 jours (53 600 $) : fragile.",
   "ETF : environ 490 millions $ d'entrées nettes sur les cinq séances du 23 au 30 décembre (Farside), dont +53,2 millions $ mercredi. Strategy n'a rien acheté du 21 au 27 décembre : soutien réel mais modeste.",
-  "Dérivés : 350 millions $ de paris à la baisse liquidés en 24 heures, positions ouvertes au plus haut depuis octobre 2025. « Max pain » à 48 000 $ les 1er et 8 janvier, prime Coinbase négative : repli possible.",
+  "Dérivés : après 350 millions $ de paris à la baisse liquidés mercredi soir, 188 millions $ de paris à la hausse l'ont été jeudi. « Max pain » à 48 000 $ les 1er et 8 janvier, prime Coinbase négative : repli possible.",
   "Liquidités et chaîne : USDT −0,3 % en 7 jours, stablecoins à l'arrêt ; mineurs vendeurs en décembre (17 021 bitcoins du 1er au 22). Mais 51 % des bitcoins sont redevenus gagnants (Glassnode) : effet partagé.",
-  "Macro : Fed attendue en hausse fin janvier (85 %), 10 ans américain à 5,15 % jeudi, Brent +5,5 % vers 89 $, contrats S&P 500 −0,3 % avant l'ouverture. Bourses fermées vendredi ; ISM le 5 janvier, emploi le 8 : frein."
+  "Macro : Wall Street perd 1,3 % jeudi, 10 ans américain à 5,19 %, Brent +6 % vers 89 $, Trump n'a pas tranché sur l'Iran. Fed attendue en hausse fin janvier. Bourses fermées vendredi ; ISM le 5, emploi le 8 : frein."
  ],
- "analyse": "Le Bitcoin vaut 50 600 $ jeudi après-midi, en léger repli après son pic à 51 700 $ de la nuit. Cette semaine, les entrées dans les ETF, confirmées mercredi, et le maintien au-dessus de 50 000 $ soutiennent le cours, mais la Fed, le taux à 10 ans à 5,15 %, le pétrole et des échanges minces freinent la hausse. Les éléments se contredisent : un léger tassement reste le scénario central. Le prix le plus probable le jeudi 7 janvier est vers 50 300 $.",
- "changement": "Prévision inchangée ; le flux des ETF du 30 décembre est confirmé à +53,2 millions $ et le cours revient vers 50 600 $.",
+ "analyse": "Le Bitcoin vaut 49 100 $ jeudi soir : il a rendu une bonne partie de sa hausse de la nuit, entraîné par la baisse de Wall Street, le taux à 10 ans à 5,19 % et le pétrole. Cette semaine, les entrées dans les ETF soutiennent le cours, mais la Fed, l'Iran et des échanges minces pèsent. Les éléments se contredisent : le cours devrait rester proche de 50 000 $. Le prix le plus probable le jeudi 7 janvier est vers 50 300 $.",
+ "changement": "Prévision inchangée ; le cours retombe vers 49 100 $ avec la baisse de Wall Street et un taux à 10 ans à 5,19 %.",
  "sources": [
+  {
+   "t": "Wall Street à 19 h 05 de Paris : S&P 500 à 7 232,44 (−1,35 %), Nasdaq −1,58 %, Dow −1,28 % ; 10 ans à 5,193 % ; Brent à 89,45 $ (+6,08 %) ; bitcoin vers 49 040 $ ; le ministre iranien Araghchi : « Ne nous menacez pas » (Stock Titan, 31 décembre)",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "t": "Séance de jeudi vers 19 h 30 de Paris : S&P 500 à 7 241,60 (−1,23 %), Nasdaq −1,41 %, Dow −1,18 % ; 10 ans à 5,20 % ; bitcoin à 49 144 $ ; marché obligataire fermé à 20 h, Bourses fermées vendredi (Yahoo Finance, 31 décembre)",
+   "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+  },
+  {
+   "t": "Mi-séance : S&P 500 à 7 246 (−1,17 %) à 17 h 31 de Paris, 10 ans à 5,19 % (+0,13 point), or à 3 572,70 $ (+1,42 %), bitcoin à 49 025 $ ; causes citées : hausses de taux attendues, pétrole et Iran (Yahoo Finance, 31 décembre, 18 h 39 de Paris)",
+   "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-31-173925812.html"
+  },
+  {
+   "t": "Bitcoin : de 51 740 $ à 48 744 $ jeudi (−5,8 %) ; environ 188 millions $ de paris à la hausse liquidés en 13 heures ; Brent près de 90 $, 10 ans à 5,19 % ; Trump n'a pas pris de décision finale sur l'Iran (Bitcoin Sistemi, 31 décembre)",
+   "u": "https://en.bitcoinsistemi.com/why-is-bitcoin-falling-trump-s-iran-move-shakes-markets/"
+  },
+  {
+   "t": "Iran : le ministre Araghchi dit le pays « prêt à la guerre, plus que jamais » ; Trump a réuni son équipe de sécurité mercredi, sans décision finale ; aucune reprise des combats signalée ; Israël relève son niveau d'alerte (Fox News, 31 décembre, 17 h de Paris)",
+   "u": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes"
+  },
+  {
+   "t": "Taux américain à 10 ans à 5,139 % jeudi contre 5,07 % mercredi ; il devrait finir l'année au-dessus de 5 % pour la première fois depuis 2001 (Quartz, 31 décembre, 14 h de Paris)",
+   "u": "https://qz.com/treasury-10-year-yield-end-2026-above-5-123126"
+  },
+  {
+   "t": "Pétrole : l'armée iranienne dit que sept pétroliers ont heurté des mines près du détroit d'Ormuz, non confirmé ; Trump a déjà renoncé plusieurs fois cette année selon le New York Times (Al Jazeera, 31 décembre)",
+   "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
+  },
   {
    "t": "Inscriptions hebdomadaires au chômage aux États-Unis : 188 000 contre 190 000 attendues ; 10 ans américain à 5,146 % (+9 points de base), 2 ans à 4,908 % ; contrats S&P 500 −24 points avant l'ouverture (investingLive, 31 décembre, 14 h 30 de Paris)",
    "u": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/"
-  },
-  {
-   "t": "Avant l'ouverture de Wall Street : contrats S&P 500 −0,34 % ; 10 ans à 5,142 % contre 5,056 % mercredi ; Brent à 88,92 $ (+5,46 %) ; cuivre +10 % après le droit de douane de 15 % applicable le 1er janvier (Stock Titan, 31 décembre, 15 h 12 de Paris)",
-   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
   },
   {
    "t": "Bitcoin à 50 858 $ sur Coinbase vers 14 h 08 de Paris : +4,3 % en 24 heures, +3,4 % en 7 jours, −41,9 % en 2026, −14,6 % en décembre ; adresses actives au plus bas depuis janvier 2019 (The Company Chronicle, 31 décembre)",
@@ -66,7 +90,7 @@
    "u": "https://en.bloomingbit.io/feed/news/127736"
   },
   {
-   "t": "ETF Bitcoin, tableau des flux : −77,3 millions $ le 22 décembre, +19,8 le 23, +281,7 le 24, +147,8 le 28, −12,7 le 29, +53,2 le 30 (IBIT −8,7, FBTC +56,7, tous les fonds renseignés) (Farside Investors, consulté le 31 décembre à 16 h de Paris)",
+   "t": "ETF Bitcoin, tableau des flux : −77,3 millions $ le 22 décembre, +19,8 le 23, +281,7 le 24, +147,8 le 28, −12,7 le 29, +53,2 le 30 (IBIT −8,7, FBTC +56,7, tous les fonds renseignés) (Farside Investors, consulté le 31 décembre à 20 h de Paris ; pas encore de chiffre pour le 31)",
    "u": "https://farside.co.uk/btc/"
   },
   {
@@ -198,7 +222,7 @@
    "u": "https://admiralmarkets.com/analytics/traders-blog/first-trading-day-2027-stock-markets-reopen"
   }
  ],
- "recherches": 12,
+ "recherches": 11,
  "fond": {
   "at": 1798643484,
   "points": [
@@ -246,15 +270,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth 50 600 $ on Thursday afternoon, slightly down after its overnight peak at 51 700 $. This week, ETF inflows, confirmed on Wednesday, and the hold above 50 000 $ support the price, but the Fed, the 10-year yield at 5.15%, oil and thin trading are holding back the rise. The elements contradict each other: a slight dip remains the central scenario. The most likely price on Thursday, January 7 is around 50 300 $.",
+   "analyse": "Bitcoin is worth 49 100 $ on Thursday evening: it has given back much of its overnight rise, dragged down by the fall on Wall Street, the 10-year yield at 5.19% and oil. This week, ETF inflows support the price, but the Fed, Iran and thin trading weigh on it. The signals contradict each other: the price should stay close to 50 000 $. The most likely price on Thursday, January 7 is around 50 300 $.",
    "raisons": [
-    "Trend: 50 600 $ on Thursday around 4 p.m. Paris time, +2.8% over 7 days, after a peak at 51 700 $. The price holds above 50 000 $ but is still nearly 6% below its 50-day average (53 600 $), the first resistance: a fragile rise.",
+    "Trend: 49 100 $ on Thursday around 8 p.m. Paris time, after an overnight peak at 51 700 $ and a low at 48 700 $; −0.2% over 7 days. The price is back below 50 000 $, 8% under its 50-day average (53 600 $): fragile.",
     "ETFs: about 490 million $ of net inflows over the five sessions from December 23 to 30 (Farside), including +53.2 million $ on Wednesday. Strategy bought nothing from December 21 to 27: real but modest support.",
-    "Derivatives: 350 million $ of short bets liquidated in 24 hours, open interest at its highest since October 2025. \"Max pain\" at 48 000 $ on January 1 and 8, Coinbase premium negative: a pullback is possible.",
+    "Derivatives: after 350 million $ of bearish bets were liquidated on Wednesday evening, 188 million $ of bullish bets were wiped out on Thursday. \"Max pain\" at 48 000 $ on January 1 and 8, negative Coinbase premium: a pullback is possible.",
     "Liquidity and on-chain: USDT −0.3% in 7 days, stablecoins flat; miners were sellers in December (17,021 bitcoins from the 1st to the 22nd). But 51% of bitcoins are back in profit (Glassnode): mixed effect.",
-    "Macro: Fed expected to hike in late January (85%), US 10-year yield at 5.15% on Thursday, Brent +5.5% near 89 $, S&P 500 futures −0.3% before the open. Markets closed Friday; ISM on January 5, jobs on the 8th: a brake."
+    "Macro: Wall Street loses 1.3% on Thursday, US 10-year yield at 5.19%, Brent +6% near 89 $, Trump has not decided on Iran. Fed expected to hike in late January. Markets closed Friday; ISM on the 5th, jobs on the 8th: a drag."
    ],
-   "changement": "Forecast unchanged; the ETF flow for December 30 is confirmed at +53.2 million $ and the price is back near 50 600 $.",
+   "changement": "Forecast unchanged; the price falls back to around 49 100 $ as Wall Street drops and the 10-year yield reaches 5.19%.",
    "fond": [
     "Crash of 2 to 5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 30th, around 48 900 $, it is 44% below its end-2025 close (87 500 $), its worst year since 2022. The fear index stands at 10 out of 100.",
     "The Fed raised rates to 4.00–4.25% on 9 December and expects further hikes in 2027. Next decision on 27 January: nearly 90% odds of a hike according to markets on 30 December. The December minutes are released on the 30th at 8 pm Paris time.",
@@ -267,15 +291,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale 50 600 $ el jueves por la tarde, con un ligero retroceso tras su pico nocturno en 51 700 $. Esta semana, las entradas en los ETF, confirmadas el miércoles, y el mantenimiento por encima de 50 000 $ sostienen el precio, pero la Fed, el tipo a 10 años al 5,15 %, el petróleo y un volumen escaso frenan la subida. Los elementos se contradicen: un ligero descenso sigue siendo el escenario central. El precio más probable el jueves 7 de enero ronda los 50 300 $.",
+   "analyse": "El Bitcoin vale 49 100 $ el jueves por la noche: ha devuelto buena parte de su subida nocturna, arrastrado por la caída de Wall Street, el tipo a 10 años en 5,19 % y el petróleo. Esta semana, las entradas en los ETF sostienen el precio, pero la Fed, Irán y el escaso volumen pesan. Los elementos se contradicen: el precio debería seguir cerca de 50 000 $. El precio más probable el jueves 7 de enero ronda los 50 300 $.",
    "raisons": [
-    "Tendencia: 50 600 $ el jueves hacia las 16 h de París, +2,8 % en 7 días, tras un pico en 51 700 $. El precio aguanta por encima de 50 000 $ pero sigue casi un 6 % por debajo de su media de 50 días (53 600 $), primera resistencia: subida frágil.",
+    "Tendencia: 49 100 $ el jueves hacia las 20 h de París, tras un pico de 51 700 $ por la noche y un mínimo de 48 700 $; −0,2 % en 7 días. El precio vuelve a estar bajo 50 000 $, un 8 % por debajo de su media de 50 días (53 600 $): frágil.",
     "ETF: unos 490 millones $ de entradas netas en las cinco sesiones del 23 al 30 de diciembre (Farside), de ellos +53,2 millones $ el miércoles. Strategy no compró nada del 21 al 27 de diciembre: apoyo real pero modesto.",
-    "Derivados: 350 millones $ de apuestas bajistas liquidadas en 24 horas, posiciones abiertas en máximos desde octubre de 2025. «Max pain» en 48 000 $ el 1 y el 8 de enero, prima de Coinbase negativa: posible retroceso.",
+    "Derivados: tras 350 millones $ de apuestas bajistas liquidadas el miércoles por la noche, 188 millones $ de apuestas alcistas lo fueron el jueves. «Max pain» en 48 000 $ el 1 y el 8 de enero, prima de Coinbase negativa: posible retroceso.",
     "Liquidez y cadena: USDT −0,3 % en 7 días, stablecoins estancadas; mineros vendedores en diciembre (17 021 bitcoins del 1 al 22). Pero el 51 % de los bitcoins vuelve a estar en ganancia (Glassnode): efecto mixto.",
-    "Macro: se espera que la Fed suba tipos a finales de enero (85 %), bono de EE. UU. a 10 años al 5,15 % el jueves, Brent +5,5 % cerca de 89 $, futuros del S&P 500 −0,3 % antes de la apertura. Bolsas cerradas el viernes; ISM el 5 de enero, empleo el 8: freno."
+    "Macro: Wall Street pierde un 1,3 % el jueves, bono estadounidense a 10 años en 5,19 %, Brent +6 % hacia 89 $, Trump no ha decidido sobre Irán. Se espera subida de la Fed a finales de enero. Bolsas cerradas el viernes; ISM el 5, empleo el 8: freno."
    ],
-   "changement": "Previsión sin cambios; el flujo de los ETF del 30 de diciembre se confirma en +53,2 millones $ y el precio vuelve hacia 50 600 $.",
+   "changement": "Previsión sin cambios; el precio vuelve hacia 49 100 $ con la caída de Wall Street y un tipo a 10 años en 5,19 %.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 30, hacia 48 900 $, está un 44 % por debajo de su cierre de finales de 2025 (87 500 $), su peor año desde 2022. El índice de miedo está en 10 sobre 100.",
     "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre y prevé más subidas en 2027. Próxima decisión el 27 de enero: casi un 90 % de probabilidad de subida según los mercados el 30 de diciembre. Las actas de diciembre salen el 30 a las 20 h de París.",
@@ -288,15 +312,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale 50 600 $ na tarde de quinta-feira, em leve recuo depois do pico de 51 700 $ durante a noite. Nesta semana, as entradas nos ETFs, confirmadas na quarta-feira, e a permanência acima de 50 000 $ sustentam o preço, mas o Fed, o juro de 10 anos a 5,15 %, o petróleo e o baixo volume de negócios freiam a alta. Os elementos se contradizem: uma leve queda continua sendo o cenário central. O preço mais provável na quinta-feira, 7 de janeiro, fica perto de 50 300 $.",
+   "analyse": "O Bitcoin vale 49 100 $ na noite de quinta-feira: devolveu boa parte da alta da madrugada, puxado pela queda de Wall Street, pelo juro de 10 anos a 5,19 % e pelo petróleo. Nesta semana, as entradas nos ETF sustentam o preço, mas o Fed, o Irã e o baixo volume pesam. Os sinais se contradizem: o preço deve ficar perto de 50 000 $. O preço mais provável na quinta-feira, 7 de janeiro, é de cerca de 50 300 $.",
    "raisons": [
-    "Tendência: 50 600 $ na quinta-feira por volta das 16 h de Paris, +2,8 % em 7 dias, depois de um pico em 51 700 $. O preço se mantém acima de 50 000 $, mas segue quase 6 % abaixo da média de 50 dias (53 600 $), primeira resistência: alta frágil.",
+    "Tendência: 49 100 $ na quinta-feira por volta das 20 h de Paris, após um pico de 51 700 $ durante a noite e uma mínima de 48 700 $; −0,2 % em 7 dias. O preço voltou a ficar abaixo de 50 000 $, 8 % sob a média de 50 dias (53 600 $): frágil.",
     "ETFs: cerca de 490 milhões $ de entradas líquidas nos cinco pregões de 23 a 30 de dezembro (Farside), sendo +53,2 milhões $ na quarta-feira. A Strategy não comprou nada de 21 a 27 de dezembro: apoio real, mas modesto.",
-    "Derivativos: 350 milhões $ em apostas de baixa liquidadas em 24 horas, posições em aberto no maior nível desde outubro de 2025. «Max pain» em 48 000 $ em 1º e 8 de janeiro, prêmio da Coinbase negativo: recuo possível.",
+    "Derivativos: depois de 350 milhões $ em apostas de baixa liquidadas na quarta à noite, 188 milhões $ em apostas de alta foram liquidados na quinta. «Max pain» em 48 000 $ em 1º e 8 de janeiro, prêmio da Coinbase negativo: recuo possível.",
     "Liquidez e rede: USDT −0,3 % em 7 dias, stablecoins paradas; mineradores vendedores em dezembro (17 021 bitcoins de 1º a 22). Mas 51 % dos bitcoins voltaram a estar no lucro (Glassnode): efeito misto.",
-    "Macro: o Fed deve subir os juros no fim de janeiro (85 %), título americano de 10 anos a 5,15 % na quinta, Brent +5,5 % perto de 89 $, futuros do S&P 500 −0,3 % antes da abertura. Bolsas fechadas na sexta; ISM em 5 de janeiro, emprego no dia 8: freio."
+    "Macro: Wall Street perde 1,3 % na quinta, título americano de 10 anos a 5,19 %, Brent +6 % perto de 89 $, Trump não decidiu sobre o Irã. Alta do Fed esperada no fim de janeiro. Bolsas fechadas na sexta; ISM dia 5, emprego dia 8: freio."
    ],
-   "changement": "Previsão inalterada; o fluxo dos ETFs de 30 de dezembro foi confirmado em +53,2 milhões $ e o preço volta para perto de 50 600 $.",
+   "changement": "Previsão inalterada; o preço recua para perto de 49 100 $ com a queda de Wall Street e o juro de 10 anos a 5,19 %.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 30, perto de 48 900 $, está 44 % abaixo do fechamento do fim de 2025 (87 500 $), seu pior ano desde 2022. O índice de medo está em 10 de 100.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro e prevê novas altas em 2027. Próxima decisão em 27 de janeiro: quase 90 % de chance de alta segundo os mercados em 30 de dezembro. A ata de dezembro sai no dia 30 às 20 h de Paris.",
@@ -309,15 +333,15 @@
    ]
   },
   "zh": {
-   "analyse": "周四下午比特币报 50 600 $，在夜间触及 51 700 $ 的高点后小幅回落。本周，周三得到确认的ETF资金流入以及价格守住 50 000 $ 提供了支撑，但美联储、5.15%的10年期收益率、油价和清淡的成交抑制了涨势。各项因素相互矛盾：小幅回落仍是最可能的情形。1月7日周四最可能的价格在 50 300 $ 左右。",
+   "analyse": "周四晚间比特币报 49 100 $：受华尔街下跌、10年期收益率升至5.19%以及油价拖累，夜间涨幅已回吐大半。本周，ETF 资金流入支撑价格，但美联储、伊朗和清淡的成交构成压力。各项因素相互矛盾：价格应会维持在 50 000 $ 附近。1月7日周四最可能的价格约为 50 300 $。",
    "raisons": [
-    "趋势：周四巴黎时间16点左右报 50 600 $，7天上涨2.8%，此前最高触及 51 700 $。价格守在 50 000 $ 上方，但仍比50日均线（53 600 $）低近6%，那是第一道阻力：涨势脆弱。",
+    "趋势：周四巴黎时间20点左右报 49 100 $，此前夜间冲高至 51 700 $，低点 48 700 $；7天内 −0.2%。价格重回 50 000 $ 下方，比50日均线（53 600 $）低8%：走势脆弱。",
     "ETF：12月23日至30日五个交易日净流入约4.9亿 $（Farside），其中周三为 +5320万 $。Strategy 在12月21日至27日没有买入：支撑真实但有限。",
-    "衍生品：24 小时内 3.5 亿 $ 空头仓位被强平，未平仓合约升至 2025 年 10 月以来最高。1 月 1 日和 8 日的“最大痛点”在 48 000 $，Coinbase 溢价为负：可能回落。",
+    "衍生品：周三晚间有3.5亿 $ 空头仓位被强平后，周四有1.88亿 $ 多头仓位被强平。1月1日和8日的“最大痛点”在 48 000 $，Coinbase 溢价为负：可能回落。",
     "流动性与链上：USDT 7 天减少 0.3%，稳定币停滞；矿工 12 月为卖方（1 日至 22 日卖出 17 021 枚比特币）。但 51% 的比特币重新盈利（Glassnode）：影响不一。",
-    "宏观：市场预计美联储1月底加息（85%），美国10年期国债收益率周四为5.15%，布伦特原油上涨5.5%至约 89 $，标普500期货开盘前下跌0.3%。周五股市休市；1月5日公布ISM，8日公布就业数据：构成拖累。"
+    "宏观：周四华尔街下跌1.3%，美国10年期国债收益率5.19%，布伦特原油上涨6%至约 89 $，特朗普尚未就伊朗问题作出决定。市场预期美联储1月底加息。周五股市休市；5日公布ISM，8日公布就业数据：构成压力。"
    ],
-   "changement": "预测不变；12月30日的ETF资金流确认为 +5320万 $，价格回到 50 600 $ 附近。",
+   "changement": "预测不变；随着华尔街下跌、10年期收益率升至5.19%，价格回落至 49 100 $ 附近。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。30 日约为 48 900 $，比 2025 年底收盘价（87 500 $）低 44%，为 2022 年以来最差的一年。恐惧指数为 10（满分 100）。",
     "美联储 12 月 9 日将利率上调至 4.00–4.25%，并预计 2027 年继续加息。下次决议在 1 月 27 日：12 月 30 日市场认为加息概率接近 90%。12 月会议纪要于 30 日巴黎时间 20 点公布。",
