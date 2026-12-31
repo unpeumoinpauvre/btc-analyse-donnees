@@ -1,18 +1,54 @@
 {
- "at": 1798672183,
- "direction": "neutre",
- "prix_estime": 48000,
+ "at": 1798686571,
+ "direction": "baissier",
+ "prix_estime": 50000,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 49 600 $ jeudi vers minuit, +5,5 % en 7 jours, après un pic à 49 900 $ mercredi soir. Le cours reste 8 % sous sa moyenne de 50 jours (54 100 $) et bute sous 50 000 $ depuis Noël : la baisse de fond domine.",
-  "ETF : 12,7 millions $ de sorties mardi (Farside) après 449 millions $ d'entrées en trois séances, soit environ 360 millions $ d'entrées sur cinq séances. Le chiffre de mercredi n'est pas encore publié : soutien modeste.",
-  "Chaîne : du 21 au 27 décembre, plus grosse sortie de bitcoins des plateformes depuis mai 2024. Mais les détenteurs de long terme vendent depuis 13 semaines et le prix de revient moyen (49 500 $) fait plafond.",
-  "Dérivés : 32 millions $ de paris à la baisse liquidés mercredi soir (1,4 million $ à la hausse) ; 64 % des comptes parient à la hausse ; « max pain » à 48 000 $ les 1er et 8 janvier : rebond fragile.",
-  "Macro : la Fed prévoit d'autres hausses de taux (compte rendu de mercredi). S&P 500 −0,8 % à 7 331, troisième baisse de suite ; 10 ans à 5,06 %, dollar au plus haut de 22 mois ; Bourses fermées vendredi : vent contraire."
+  "Tendance : 51 100 $ jeudi vers 4 h de Paris, +6 % en 24 heures, après un pic à 51 600 $. Le cours repasse au-dessus de 50 000 $ mais reste 5 % sous sa moyenne de 50 jours (53 600 $) : la baisse de fond n'est pas effacée.",
+  "Dérivés : environ 350 millions $ de paris à la baisse liquidés en 24 heures (CoinGlass) ont nourri la hausse. Ce carburant s'épuise vite ; « max pain » à 48 000 $ les 1er et 8 janvier : repli partiel plausible.",
+  "Risque quantique : les développeurs ont rapproché mercredi les projets rivaux Waystone et Hashstone, sans gel de bitcoins. Aucune date d'activation, mais une inquiétude propre au Bitcoin recule : soutien.",
+  "ETF : 12,7 millions $ de sorties mardi (Farside), environ 360 millions $ d'entrées sur cinq séances ; chiffre de mercredi encore incomplet. Ordres de vente signalés entre 50 000 $ et 52 000 $ (Glassnode) : frein.",
+  "Macro : la Fed prévoit d'autres hausses de taux ; 10 ans à 5,07 %, S&P 500 −0,8 % mercredi, dollar au plus haut de 22 mois. Bourses fermées vendredi, échanges minces : mouvements amplifiés dans les deux sens."
  ],
- "analyse": "Le Bitcoin vaut 49 600 $ dans la nuit de mercredi à jeudi, après un rebond jusqu'à 49 900 $ porté par des paris à la baisse liquidés, mais il reste sous 50 000 $. La semaine reste freinée par une Fed qui prévoit d'autres hausses de taux, un dollar fort et un taux à 10 ans au-dessus de 5 %. En face, les ETF restent acheteurs sur cinq séances et les bitcoins quittent les plateformes. Le prix le plus probable le mercredi 6 janvier est vers 48 000 $.",
- "changement": "Le cours remonte de 48 300 $ à 49 600 $ mercredi soir malgré une Fed ferme ; prévision inchangée.",
+ "analyse": "Le Bitcoin vaut 51 100 $ jeudi avant l'aube, 6 % de plus en 24 heures, après un pic à 51 600 $. La hausse vient de paris à la baisse liquidés et d'un accord entre développeurs sur la protection contre l'ordinateur quantique. La semaine reste freinée par une Fed qui prévoit d'autres hausses de taux, un dollar fort et des échanges minces autour du Nouvel An : un repli partiel est plausible. Le prix le plus probable le mercredi 6 janvier est vers 50 000 $.",
+ "changement": "Bond à 51 100 $ sur des paris baissiers liquidés : prévision relevée de 48 000 $ à 50 000 $.",
  "sources": [
+  {
+   "t": "Bitcoin à 50 979 $ à 3 h 45 de Paris (+6,2 % en 24 heures), pic à 51 629 $ ; environ 350 millions $ de paris à la baisse liquidés sur 424,8 millions $ en 24 heures ; résistance Glassnode à 51 000 $ (FinScans, 31 décembre)",
+   "u": "https://finscans.com/news/2026/12/31/bitcoin-rallies-past-51000-as-350-million-in-shorts"
+  },
+  {
+   "t": "Liquidations Bitcoin sur 24 heures : 424,8 millions $, dont 82,4 % de paris à la baisse (CoinGlass) ; pic à 51 629 $ puis repli à 50 649 $ (Crypto Breaking News, 31 décembre, 3 h 35 de Paris)",
+   "u": "https://www.cryptobreaking.com/bitcoin-short-liquidations-hit-350m/"
+  },
+  {
+   "t": "Bitcoin à 51 372 $ à 2 h 06 de Paris, pic vers 51 657 $ ; 118 millions $ liquidés en quatre heures, dont 110 à la baisse ; indice de peur à 19 contre 10 ; aucun déclencheur confirmé (CryptoTicker, 31 décembre)",
+   "u": "https://cryptoticker.io/en/bitcoin-short-squeeze-crypto-news-51000-dollars/"
+  },
+  {
+   "t": "Bitcoin de 48 200 $ à 51 331 $ en quatre heures mercredi soir après le compromis Waystone publié à 21 h 41 de Paris : plus de gel de bitcoins prévu, aucune méthode d'activation fixée (ZeroHedge, 30 décembre)",
+   "u": "https://www.zerohedge.com/crypto/bitcoin-soars-above-51000-rival-developers-agree-quantum-fix"
+  },
+  {
+   "t": "Waystone reprend des éléments du projet rival Hashstone ; trois brouillons déposés le 30 décembre ; la protection renforcée devient facultative ; activation renvoyée à plus tard (Bitcoin Magazine, 30 décembre, 23 h 34 de Paris)",
+   "u": "https://bitcoinmagazine.com/news/waystone-compromise-bitcoin-post-quantum-upgrade"
+  },
+  {
+   "t": "Asie jeudi matin : MSCI Asie-Pacifique −0,1 %, contrats S&P 500 −0,1 %, 10 ans américain à 5,07 %, or 3 520,72 $, WTI 77,27 $, bitcoin 49 951 $ ; Japon et Corée fermés (Bloomberg via Swissinfo, 31 décembre)",
+   "u": "https://www.swissinfo.ch/eng/asian-stocks-dip-in-thin-trading,-dollar-steadies:-markets-wrap/92616744"
+  },
+  {
+   "t": "Chine : PMI manufacturier officiel de décembre à 49,5 contre 49,4 en novembre, troisième mois sous 50 (Xinhua, 31 décembre)",
+   "u": "https://english.news.cn/20261231/64b40a5a12b349f387c595199e51de31/c.html"
+  },
+  {
+   "t": "Calendrier du 31 décembre : PMI chinois attendu à 49,5 ; Japon et Corée du Sud fermés ; droits de douane américains de 15 % sur le cuivre raffiné au 1er janvier (investingLive, 30 décembre)",
+   "u": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/"
+  },
+  {
+   "t": "ETF Bitcoin, tableau des flux : +19,8 millions $ le 23 décembre, +281,7 le 24, +147,8 le 28, −12,7 le 29 ; ligne du 30 encore incomplète (Farside Investors, consulté le 31 décembre)",
+   "u": "https://farside.co.uk/btc/"
+  },
   {
    "t": "Bitcoin : creux à 48 128 $ mercredi à 19 h 14 de Paris, pic à 49 946 $ à 23 h 11, soit +3,8 % ; environ 32,3 millions $ de paris à la baisse liquidés contre 1,4 million $ à la hausse ; cause pas claire (Bitcoin Magazine, 30 décembre, 23 h 36 de Paris)",
    "u": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
@@ -50,10 +86,6 @@
    "u": "https://dailyletter.us/story/fed-minutes-show-officials-saw-inflation-progress-stalled-further-rate-increases-likely"
   },
   {
-   "t": "Bitcoin : de 47 877 $ à 48 663 $ entre 6 h et 6 h 30 de Paris ; après les sept comptes rendus de la Fed de 2026, le cours a bougé de moins de 0,9 % en deux heures (CryptoSlate, 30 décembre, 17 h de Paris)",
-   "u": "https://cryptoslate.com/bitcoins-30-minute-rally-beat-every-two-hour-net-move-after-fed-minutes-this-year/"
-  },
-  {
    "t": "PMI de Chicago de décembre : 53,9 contre 56,0 attendu et 57,4 en novembre (TokenPost, 30 décembre, 15 h 52 de Paris)",
    "u": "https://www.tokenpost.com/news/investing/84194"
   },
@@ -64,22 +96,6 @@
   {
    "t": "ETF Bitcoin : environ 7,31 milliards $ de sorties nettes en 2026 au 29 décembre ; −12,7 millions $ le 29, +147,8 le 28, +281,7 le 24 (CoinTurk, 30 décembre)",
    "u": "https://en.coin-turk.com/us-spot-bitcoin-etfs-see-7-31-billion-annual-net-outflow-in-2026/"
-  },
-  {
-   "t": "Avant l'ouverture : 10 ans à 5,08 %, 2 ans à 4,86 % ; bitcoin +1,2 % vers 48 600 $ ; Brent 87,07 $ ; vol de code des modèles Gemini chez Google les 24 et 25 décembre ; Trump envisage de nouvelles frappes sur l'Iran ; près de 90 % de chances de hausse de la Fed (ZeroHedge, 30 décembre)",
-   "u": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides"
-  },
-  {
-   "t": "Marchés mercredi : 10 ans à 5,09 % ; contrats Nasdaq 100 +0,5 % ; bitcoin +1 % à 48 564 $ ; or 3 525 $ ; Brent 87,45 $ ; près de 90 % de chances de hausse de la Fed en janvier (Bloomberg via Swissinfo, 30 décembre, 14 h 29)",
-   "u": "https://www.swissinfo.ch/eng/stocks-drift-into-year-end-with-fed-minutes-ahead:-markets-wrap/92612489"
-  },
-  {
-   "t": "Liquidations : plus de 225 millions $ en 24 heures, dont 143 millions $ de paris à la hausse (Coinglass) ; bitcoin entre 47 700 $ et 49 300 $ ; indice du dollar à 106,81 (Crypto Daily, 30 décembre, 14 h de Paris)",
-   "u": "https://cryptodaily.co.uk/2026/12/bitcoin-dips-as-225m-in-crypto-positions-are-liquidated-ahead-of-fed-minutes"
-  },
-  {
-   "t": "Bitcoin vers 48 000 $ mercredi à l'aube ; indice de peur à 10 ; un juge de New York suspend mardi les contrats perpétuels sur actions autorisés par la CFTC le 3 novembre (CryptoTicker, 30 décembre, 9 h 25 de Paris)",
-   "u": "https://cryptoticker.io/en/crypto-market-december-30-2026/"
   },
   {
    "t": "Demande au comptant en hausse la semaine de Noël selon Glassnode ; positions ouvertes à 539 000 bitcoins, plus haut depuis octobre 2025 ; plus haut du 27 décembre à 50 285 $ ; Mt. Gox a déplacé 34 358 bitcoins (crypto.news, 29 décembre)",
@@ -126,16 +142,8 @@
    "u": "https://crypto.news/bitcoin-etfs-end-449m-inflow-streak-blackrock/"
   },
   {
-   "t": "ETF Bitcoin, tableau des flux : −216,6 millions $ le 21 décembre, −77,3 le 22, +19,8 le 23, +281,7 le 24, +147,8 le 28 ; séance du 29 pas encore renseignée (Farside Investors, consulté le 30 décembre)",
-   "u": "https://farside.co.uk/btc/"
-  },
-  {
    "t": "Bitcoin à 48 698 $ mercredi, +3,36 % en 7 jours, −18,99 % en 30 jours ; moyennes exponentielles : 20 jours 48 738 $, 50 jours 54 734 $, 200 jours 67 448 $ ; RSI 44,1 ; indice de peur à 10 (Cryptonomist, 30 décembre, 7 h 05 de Paris)",
    "u": "https://en.cryptonomist.ch/2026/12/30/bitcoin-price-s-monthly-drop-overshadows-short-december-30-2026/"
-  },
-  {
-   "t": "Dollar : indice vers 106,80 mercredi matin ; clôture de mardi la plus haute depuis mars 2025 ; or sous 3 600 $ ; contrats sur indices américains +0,1 % à +0,5 % ; compte rendu de la Fed mercredi (FXStreet, 30 décembre, 7 h 58 de Paris)",
-   "u": "https://fxstreet.com/news/forex-today-us-dollar-index-holds-near-22-month-high-ahead-of-fomc-minutes-202612300658"
   },
   {
    "t": "Clôture de mardi : S&P 500 à 7 393,40 (−0,3 %), « croix de la mort » ; 10 ans à 5,06 % après 5,105 % ; or vers 3 540 $ ; Brent à 89,37 $ ; confiance des ménages américains en baisse de 10,2 points en décembre (Saxo, 30 décembre)",
@@ -186,11 +194,6 @@
  },
  "etf": [
   {
-   "date": "2026-12-21",
-   "flux_musd": -216.7,
-   "source": "https://crypto.news/bitcoin-price-historic-annual-loss-etf-outflows/"
-  },
-  {
    "date": "2026-12-22",
    "flux_musd": -77.4,
    "source": "https://www.tokenpost.com/news/investing/80994"
@@ -218,15 +221,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth 49 600 $ in the night from Wednesday to Thursday, after a rebound up to 49 900 $ driven by liquidated bearish bets, but it remains below 50 000 $. The week is still held back by a Fed that expects further rate hikes, a strong dollar and a 10-year yield above 5%. On the other side, ETFs remain net buyers over five sessions and bitcoins are leaving exchanges. The most likely price on Wednesday 6 January is around 48 000 $.",
+   "analyse": "Bitcoin is worth 51 100 $ before dawn on Thursday, 6% more than 24 hours ago, after a peak at 51 600 $. The rise comes from liquidated bearish bets and from an agreement among developers on protection against quantum computers. The week is still held back by a Fed that expects further rate hikes, a strong dollar and thin trading around New Year, so a partial pullback is plausible. The most likely price on Wednesday 6 January is around 50 000 $.",
    "raisons": [
-    "Trend: 49 600 $ around midnight on Thursday, +5.5% in 7 days, after a peak at 49 900 $ on Wednesday evening. The price is still 8% below its 50-day average (54 100 $) and stalls under 50 000 $ since Christmas: the underlying decline dominates.",
-    "ETFs: 12.7 million $ of outflows on Tuesday (Farside) after 449 million $ of inflows in three sessions, about 360 million $ of inflows over five sessions. Wednesday's figure is not yet published: modest support.",
-    "On-chain: from 21 to 27 December, the largest outflow of bitcoins from exchanges since May 2024. But long-term holders have been selling for 13 weeks and the market's average cost price (49 500 $) acts as a ceiling.",
-    "Derivatives: 32 million $ of bearish bets liquidated on Wednesday evening (1.4 million $ of bullish ones); 64% of accounts bet on a rise; “max pain” at 48 000 $ on 1 and 8 January: a fragile rebound.",
-    "Macro: the Fed expects further rate hikes (Wednesday's minutes). S&P 500 −0.8% at 7 331, a third straight fall; 10-year yield at 5.06%, dollar at a 22-month high; stock markets closed on Friday: a headwind."
+    "Trend: 51 100 $ around 4 a.m. Paris time on Thursday, +6% in 24 hours, after a peak at 51 600 $. The price is back above 50 000 $ but still 5% below its 50-day average (53 600 $): the underlying decline is not erased.",
+    "Derivatives: about 350 million $ of bearish bets liquidated in 24 hours (CoinGlass) fuelled the rise. That fuel runs out fast; “max pain” at 48 000 $ on 1 and 8 January: a partial pullback is plausible.",
+    "Quantum risk: on Wednesday developers brought the rival Waystone and Hashstone projects closer together, with no freezing of bitcoins. No activation date, but a Bitcoin-specific worry is easing: support.",
+    "ETFs: 12.7 million $ of outflows on Tuesday (Farside), about 360 million $ of inflows over five sessions; Wednesday's figure is still incomplete. Sell orders reported between 50 000 $ and 52 000 $ (Glassnode): a brake.",
+    "Macro: the Fed expects further rate hikes; 10-year yield at 5.07%, S&P 500 −0.8% on Wednesday, dollar at a 22-month high. Stock markets closed on Friday, thin trading: moves amplified in both directions."
    ],
-   "changement": "The price climbs from 48 300 $ to 49 600 $ on Wednesday evening despite a firm Fed; forecast unchanged.",
+   "changement": "Jump to 51 100 $ on liquidated bearish bets: forecast raised from 48 000 $ to 50 000 $.",
    "fond": [
     "Crash of 2 to 5 December 2026: Bitcoin fell from 58 900 $ to 40 800 $. On the 30th, around 48 900 $, it is 44% below its end-2025 close (87 500 $), its worst year since 2022. The fear index stands at 10 out of 100.",
     "The Fed raised rates to 4.00–4.25% on 9 December and expects further hikes in 2027. Next decision on 27 January: nearly 90% odds of a hike according to markets on 30 December. The December minutes are released on the 30th at 8 pm Paris time.",
@@ -239,15 +242,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale 49 600 $ en la noche del miércoles al jueves, tras un rebote hasta 49 900 $ impulsado por la liquidación de apuestas bajistas, pero sigue por debajo de 50 000 $. La semana sigue frenada por una Fed que prevé más subidas de tipos, un dólar fuerte y un tipo a 10 años por encima del 5 %. En el otro lado, los ETF siguen comprando en cinco sesiones y los bitcoins salen de las plataformas. El precio más probable el miércoles 6 de enero ronda los 48 000 $.",
+   "analyse": "El Bitcoin vale 51 100 $ el jueves antes del amanecer, un 6 % más que hace 24 horas, tras un pico de 51 600 $. La subida viene de apuestas bajistas liquidadas y de un acuerdo entre desarrolladores sobre la protección frente al ordenador cuántico. La semana sigue frenada por una Fed que prevé más subidas de tipos, un dólar fuerte y poco volumen en torno a Año Nuevo: un retroceso parcial es plausible. El precio más probable el miércoles 6 de enero ronda los 50 000 $.",
    "raisons": [
-    "Tendencia: 49 600 $ el jueves hacia medianoche, +5,5 % en 7 días, tras un pico de 49 900 $ el miércoles por la noche. El precio sigue un 8 % por debajo de su media de 50 días (54 100 $) y choca bajo 50 000 $ desde Navidad: domina la baja de fondo.",
-    "ETF: 12,7 millones $ de salidas el martes (Farside) tras 449 millones $ de entradas en tres sesiones, es decir, unos 360 millones $ de entradas en cinco sesiones. La cifra del miércoles aún no se ha publicado: apoyo modesto.",
-    "Cadena: del 21 al 27 de diciembre, la mayor salida de bitcoins de las plataformas desde mayo de 2024. Pero los tenedores de largo plazo venden desde hace 13 semanas y el precio medio de coste (49 500 $) hace de techo.",
-    "Derivados: 32 millones $ de apuestas bajistas liquidadas el miércoles por la noche (1,4 millones $ alcistas); el 64 % de las cuentas apuesta al alza; «max pain» en 48 000 $ el 1 y el 8 de enero: rebote frágil.",
-    "Macro: la Fed prevé más subidas de tipos (actas del miércoles). S&P 500 −0,8 % a 7 331, tercera caída seguida; el 10 años en 5,06 %, dólar en máximos de 22 meses; Bolsas cerradas el viernes: viento en contra."
+    "Tendencia: 51 100 $ el jueves hacia las 4 h de París, +6 % en 24 horas, tras un pico de 51 600 $. El precio vuelve a superar los 50 000 $ pero sigue un 5 % por debajo de su media de 50 días (53 600 $): la caída de fondo no se ha borrado.",
+    "Derivados: unos 350 millones $ de apuestas bajistas liquidadas en 24 horas (CoinGlass) alimentaron la subida. Ese combustible se agota rápido; «max pain» en 48 000 $ el 1 y el 8 de enero: retroceso parcial plausible.",
+    "Riesgo cuántico: los desarrolladores acercaron el miércoles los proyectos rivales Waystone y Hashstone, sin congelar bitcoins. No hay fecha de activación, pero una inquietud propia del Bitcoin retrocede: apoyo.",
+    "ETF: 12,7 millones $ de salidas el martes (Farside), unos 360 millones $ de entradas en cinco sesiones; la cifra del miércoles sigue incompleta. Órdenes de venta señaladas entre 50 000 $ y 52 000 $ (Glassnode): freno.",
+    "Macro: la Fed prevé más subidas de tipos; bono a 10 años en 5,07 %, S&P 500 −0,8 % el miércoles, dólar en máximos de 22 meses. Bolsas cerradas el viernes, poco volumen: movimientos amplificados en ambos sentidos."
    ],
-   "changement": "El precio sube de 48 300 $ a 49 600 $ el miércoles por la noche pese a una Fed firme; previsión sin cambios.",
+   "changement": "Salto a 51 100 $ por apuestas bajistas liquidadas: previsión elevada de 48 000 $ a 50 000 $.",
    "fond": [
     "Desplome del 2 al 5 de diciembre de 2026: el Bitcoin pasó de 58 900 $ a 40 800 $. El 30, hacia 48 900 $, está un 44 % por debajo de su cierre de finales de 2025 (87 500 $), su peor año desde 2022. El índice de miedo está en 10 sobre 100.",
     "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre y prevé más subidas en 2027. Próxima decisión el 27 de enero: casi un 90 % de probabilidad de subida según los mercados el 30 de diciembre. Las actas de diciembre salen el 30 a las 20 h de París.",
@@ -260,15 +263,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale 49 600 $ na noite de quarta para quinta-feira, depois de uma recuperação até 49 900 $ puxada pela liquidação de apostas na queda, mas continua abaixo de 50 000 $. A semana segue travada por um Fed que prevê novas altas de juros, um dólar forte e uma taxa de 10 anos acima de 5 %. Do outro lado, os ETFs continuam compradores em cinco pregões e os bitcoins saem das corretoras. O preço mais provável na quarta-feira, 6 de janeiro, fica perto de 48 000 $.",
+   "analyse": "O Bitcoin vale 51 100 $ na quinta-feira antes do amanhecer, 6 % a mais que 24 horas atrás, depois de um pico de 51 600 $. A alta vem de apostas na queda liquidadas e de um acordo entre desenvolvedores sobre a proteção contra o computador quântico. A semana continua freada por um Fed que prevê novas altas de juros, um dólar forte e pouco volume em torno do Ano-Novo: um recuo parcial é plausível. O preço mais provável na quarta-feira, 6 de janeiro, fica perto de 50 000 $.",
    "raisons": [
-    "Tendência: 49 600 $ na quinta-feira por volta da meia-noite, +5,5 % em 7 dias, depois de um pico de 49 900 $ na quarta à noite. O preço segue 8 % abaixo da média de 50 dias (54 100 $) e trava sob 50 000 $ desde o Natal: a queda de fundo domina.",
-    "ETFs: 12,7 milhões $ de saídas na terça-feira (Farside) depois de 449 milhões $ de entradas em três pregões, cerca de 360 milhões $ de entradas em cinco pregões. O número de quarta ainda não foi publicado: apoio modesto.",
-    "Rede: de 21 a 27 de dezembro, a maior saída de bitcoins das corretoras desde maio de 2024. Mas os detentores de longo prazo vendem há 13 semanas e o preço médio de custo do mercado (49 500 $) funciona como teto.",
-    "Derivativos: 32 milhões $ em apostas na queda liquidadas na quarta à noite (1,4 milhão $ na alta); 64 % das contas apostam na alta; «max pain» em 48 000 $ em 1º e 8 de janeiro: recuperação frágil.",
-    "Macro: o Fed prevê novas altas de juros (ata de quarta-feira). S&P 500 −0,8 % a 7 331, terceira queda seguida; taxa de 10 anos em 5,06 %, dólar na máxima de 22 meses; Bolsas fechadas na sexta: vento contrário."
+    "Tendência: 51 100 $ na quinta-feira por volta das 4 h de Paris, +6 % em 24 horas, depois de um pico de 51 600 $. O preço volta a ficar acima de 50 000 $, mas segue 5 % abaixo da média de 50 dias (53 600 $): a queda de fundo não foi apagada.",
+    "Derivativos: cerca de 350 milhões $ em apostas na queda liquidadas em 24 horas (CoinGlass) alimentaram a alta. Esse combustível acaba rápido; «max pain» em 48 000 $ em 1º e 8 de janeiro: recuo parcial plausível.",
+    "Risco quântico: os desenvolvedores aproximaram na quarta-feira os projetos rivais Waystone e Hashstone, sem congelar bitcoins. Não há data de ativação, mas uma preocupação própria do Bitcoin diminui: apoio.",
+    "ETFs: 12,7 milhões $ de saídas na terça-feira (Farside), cerca de 360 milhões $ de entradas em cinco pregões; o número de quarta ainda está incompleto. Ordens de venda apontadas entre 50 000 $ e 52 000 $ (Glassnode): freio.",
+    "Macro: o Fed prevê novas altas de juros; título de 10 anos a 5,07 %, S&P 500 −0,8 % na quarta-feira, dólar na máxima de 22 meses. Bolsas fechadas na sexta-feira, pouco volume: movimentos ampliados nos dois sentidos."
    ],
-   "changement": "O preço sobe de 48 300 $ para 49 600 $ na quarta à noite apesar de um Fed firme; previsão inalterada.",
+   "changement": "Salto para 51 100 $ com apostas na queda liquidadas: previsão elevada de 48 000 $ para 50 000 $.",
    "fond": [
     "Queda brusca de 2 a 5 de dezembro de 2026: o Bitcoin foi de 58 900 $ para 40 800 $. No dia 30, perto de 48 900 $, está 44 % abaixo do fechamento do fim de 2025 (87 500 $), seu pior ano desde 2022. O índice de medo está em 10 de 100.",
     "O Fed elevou os juros para 4,00–4,25 % em 9 de dezembro e prevê novas altas em 2027. Próxima decisão em 27 de janeiro: quase 90 % de chance de alta segundo os mercados em 30 de dezembro. A ata de dezembro sai no dia 30 às 20 h de Paris.",
@@ -281,15 +284,15 @@
    ]
   },
   "zh": {
-   "analyse": "周三夜间至周四凌晨，比特币报 49 600 $，此前在看跌仓位被强平的推动下一度反弹至 49 900 $，但仍低于 50 000 $。美联储预计继续加息、美元走强、10 年期美债收益率高于 5%，本周行情依然受压。另一方面，ETF 近五个交易日仍为净买入，比特币也在流出交易所。1 月 6 日（周三）最可能的价格在 48 000 $ 附近。",
+   "analyse": "周四黎明前比特币报 51 100 $，24 小时上涨 6%，此前一度触及 51 600 $。上涨来自空头仓位被强制平仓，以及开发者就抵御量子计算机的方案达成一致。本周仍受多重因素压制：美联储预计继续加息、美元走强、新年前后交易清淡，因此部分回落是有可能的。1 月 6 日（周三）最可能的价格在 50 000 $ 附近。",
    "raisons": [
-    "趋势：周四午夜前后报 49 600 $，7 天上涨 5.5%，周三晚间曾触及 49 900 $ 的高点。价格仍比 50 日均线（54 100 $）低 8%，圣诞节以来一直受阻于 50 000 $ 下方：中期下跌趋势占主导。",
-    "ETF：周二净流出 1270 万 $（Farside），此前三个交易日流入 4.49 亿 $，五个交易日合计流入约 3.6 亿 $。周三的数据尚未公布：支撑有限。",
-    "链上：12 月 21 日至 27 日，交易所出现 2024 年 5 月以来最大的比特币流出。但长期持有者已连续 13 周卖出，市场平均成本价（49 500 $）构成上方阻力。",
-    "衍生品：周三晚间有 3200 万 $ 看跌仓位被强平，看涨仓位仅 140 万 $；64% 的账户押注上涨；1 月 1 日和 8 日到期期权的“最大痛点”在 48 000 $：反弹脆弱。",
-    "宏观：美联储预计继续加息（周三公布的会议纪要）。标普 500 指数下跌 0.8% 至 7 331 点，连续第三天下跌；10 年期收益率 5.06%，美元处于 22 个月高位；周五股市休市：构成逆风。"
+    "趋势：周四巴黎时间凌晨 4 点左右报 51 100 $，24 小时上涨 6%，此前高点为 51 600 $。价格重回 50 000 $ 上方，但仍比 50 日均线（53 600 $）低 5%：长期跌势尚未扭转。",
+    "衍生品：24 小时内约 3.5 亿 $ 空头仓位被强制平仓（CoinGlass），推动了上涨。这种动力消耗得很快；1 月 1 日和 8 日的“最大痛点”在 48 000 $：部分回落是有可能的。",
+    "量子风险：周三开发者让相互竞争的 Waystone 与 Hashstone 方案趋于一致，且不冻结比特币。尚无激活日期，但比特币特有的一项担忧有所缓解：构成支撑。",
+    "ETF：周二净流出 1270 万 $（Farside），五个交易日合计净流入约 3.6 亿 $；周三数据仍不完整。Glassnode 指出 50 000 $ 至 52 000 $ 之间有卖单：构成阻力。",
+    "宏观：美联储预计继续加息；10 年期美债收益率 5.07%，标普 500 周三下跌 0.8%，美元处于 22 个月高位。周五股市休市，交易清淡：涨跌都会被放大。"
    ],
-   "changement": "尽管美联储立场强硬，周三晚间价格仍从 48 300 $ 回升至 49 600 $；预测不变。",
+   "changement": "空头被强制平仓，价格跃升至 51 100 $：预测由 48 000 $ 上调至 50 000 $。",
    "fond": [
     "2026 年 12 月 2 日至 5 日暴跌：比特币从 58 900 $ 跌至 40 800 $。30 日约为 48 900 $，比 2025 年底收盘价（87 500 $）低 44%，为 2022 年以来最差的一年。恐惧指数为 10（满分 100）。",
     "美联储 12 月 9 日将利率上调至 4.00–4.25%，并预计 2027 年继续加息。下次决议在 1 月 27 日：12 月 30 日市场认为加息概率接近 90%。12 月会议纪要于 30 日巴黎时间 20 点公布。",
