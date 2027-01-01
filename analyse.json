@@ -1,18 +1,42 @@
 {
- "at": 1798830653,
+ "at": 1798844974,
  "direction": "baissier",
- "prix_estime": 48600,
+ "prix_estime": 46000,
  "confiance": "faible",
  "raisons": [
-  "Tendance : vers 49 300 $ vendredi à 19 h à Paris, après un creux à 48 964 $ l'après-midi. Le cours reste près de 7 % sous sa moyenne de 50 jours (53 100 $) et 27 % sous celle de 200 jours : pèse.",
+  "Iran : selon Axios, les États-Unis et Israël ont repris vendredi soir des frappes majeures ; explosions signalées à Téhéran et dans d'autres villes. Le cours a perdu près de 4 % en quelques heures : pèse.",
+  "Tendance : vers 47 500 $ samedi vers minuit à Paris, −3,9 % en 24 heures et −4,9 % en 7 jours. Le cours est près de 11 % sous sa moyenne de 50 jours (53 100 $) et 30 % sous celle de 200 jours : pèse.",
   "ETF : 32,4 millions $ de sorties le 31 décembre, soit environ 440 millions $ d'entrées nettes sur les cinq séances du 24 au 31 (Farside). Strategy n'a rien acheté du 21 au 27, prime Coinbase négative : soutien mince.",
-  "Chaîne : près de 234 000 bitcoins envoyés vers Binance en décembre, plus haut depuis novembre 2025 (CryptoQuant), et mineurs vendeurs. Le cours bute sur le prix de revient moyen du marché, vers 49 400 $ : pèse.",
-  "Dérivés : positions ouvertes −7,8 % en 24 heures vendredi midi (TokenPost), financement proche de zéro, 65 % des comptes acheteurs. Options du 8 janvier : « max pain » à 48 000 $ : tire plutôt vers le bas.",
-  "Macro : taux américain à 10 ans à 5,21 %, dollar à 107,4, Brent à 90,33 $ ; hausse de la Fed jugée probable à 88 % le 27 janvier. Emploi américain le 8 ; quatre pétroliers touchés près d'Ormuz selon l'Iran : frein."
+  "Dérivés : 68 % des comptes parient encore sur la hausse et les positions ouvertes remontent de 3,6 %, financement un peu négatif. Options du 8 janvier : « max pain » à 48 000 $ : risque de nouvelles ventes forcées.",
+  "Macro : taux américain à 10 ans à 5,21 %, dollar à 107,4, Brent à 90,33 $ avant les frappes ; hausse de la Fed jugée probable à 88 % le 27 janvier. Pétrole et Bourses rouvrent lundi, emploi américain le 8 : frein."
  ],
- "analyse": "Le Bitcoin vaut environ 49 300 $ ce vendredi 1er janvier vers 19 h, sans direction depuis l'après-midi. Pour la semaine, les ETF ont fini 2026 sur une petite sortie, le taux américain à 10 ans est à 5,2 %, le dollar reste fort, le pétrole est à 90 $ et l'Iran reste une inconnue. Les Bourses rouvrent lundi et l'emploi américain paraît vendredi 8 : le cours devrait glisser un peu. Le prix le plus probable le vendredi 8 janvier est vers 48 600 $.",
- "changement": "ETF : 32,4 millions $ de sorties le 31 décembre (Farside) ; le cours reste vers 49 300 $, prévision inchangée.",
+ "analyse": "Le Bitcoin vaut environ 47 500 $ ce samedi 2 janvier vers minuit, après avoir perdu près de 4 % en quelques heures. Selon Axios, les États-Unis et Israël ont repris vendredi soir des frappes majeures sur l'Iran, et des explosions sont signalées à Téhéran. Ce retour de la guerre s'ajoute à des taux élevés, un dollar fort et un pétrole vers 90 $ avant la réouverture des Bourses lundi : le cours devrait encore reculer. Le prix le plus probable le vendredi 8 janvier est vers 46 000 $.",
+ "changement": "Frappes majeures américaines et israéliennes sur l'Iran vendredi soir (Axios) ; le cours tombe vers 47 500 $, prévision abaissée à 46 000 $.",
  "sources": [
+  {
+   "t": "États-Unis et Israël frappent plusieurs cibles en Iran vendredi, selon des responsables américains et israéliens ; Trump aurait décidé jeudi soir de reprendre les combats (Axios, 1er janvier, 23 h 43 de Paris)",
+   "u": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat"
+  },
+  {
+   "t": "Iran : la télévision d'État signale des explosions dans tout le pays, dont Téhéran ; ni Washington ni Israël ne revendiquent dans l'immédiat, le Pentagone ne répond pas (AP via KWTX, 1er janvier, 23 h 59 de Paris)",
+   "u": "https://kwtx.com/2027/01/01/iranian-state-media-reports-explosions-tehran-other-cities-us-iran-tensions-ratchet-up"
+  },
+  {
+   "t": "Explosions signalées à Téhéran, Qom, Tabriz, Khorramshahr et Zanjan ; reprise d'opérations de grande ampleur attribuée à des responsables cités par Axios (The New Arab, 1er janvier, 23 h 04 de Paris)",
+   "u": "https://www.newarab.com/news/us-israel-resume-large-scale-strikes-against-iran"
+  },
+  {
+   "t": "Bitcoin tombé vers 47 500 $ le 1er janvier après être passé au-dessus de 49 500 $ dans la journée ; plus de 4 000 $ sous le pic de 51 600 $ du 31 décembre (TokenPost, 1er janvier, 23 h de Paris)",
+   "u": "https://www.tokenpost.com/news/investing/85204"
+  },
+  {
+   "t": "Bitcoin à 47 765 $ (−3,16 % sur la journée), ether sous 1 600 $, après les informations sur des frappes en Iran (GlobalEye24, 1er janvier, 23 h 09 de Paris)",
+   "u": "https://globaleye24.com/news/bitcoin-slides-below-48-000-as-iran-strike-reports-trigger-liquidations-7966"
+  },
+  {
+   "t": "Indice de peur à 19 ; contrats Bitcoin liquidés : 90,1 millions $ de paris à la hausse contre 12,5 millions à la baisse ; hausse de la Fed en mars jugée probable à 73,4 % (AltcoinBuzz, 1er janvier, 19 h 28 de Paris)",
+   "u": "https://www.altcoinbuzz.io/why-is-crypto-down-today-bitcoin-fed"
+  },
   {
    "t": "Bitcoin à 49 299,40 $ (+0,1 %) affiché vers 19 h de Paris ; 49 508 $ plus tôt dans la journée ; sorties des ETF à la dernière séance de décembre (KuCoin, 1er janvier)",
    "u": "https://www.kucoin.com/news/insight/BTC/6b37cc557f54ca0007a1d22f"
@@ -210,15 +234,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth about 49 300 $ this Friday, January 1, around 7 pm, with no clear direction since the afternoon. For the week ahead, ETFs ended 2026 with a small outflow, the US 10-year yield is at 5.2%, the dollar remains strong, oil is at 90 $ and Iran remains an unknown. Stock markets reopen on Monday and US jobs data is due on Friday the 8th: the price should slip a little. The most likely price on Friday, January 8 is around 48 600 $.",
+   "analyse": "Bitcoin is worth about 47 500 $ this Saturday, January 2, around midnight, after losing nearly 4% within a few hours. According to Axios, the United States and Israel resumed major strikes on Iran on Friday evening, and explosions are reported in Tehran. This return of the war comes on top of high rates, a strong dollar and oil near 90 $ before stock markets reopen on Monday: the price should fall further. The most likely price on Friday, January 8 is around 46 000 $.",
    "raisons": [
-    "Trend: about 49 300 $ on Friday at 7 pm Paris time, after a low of 48 964 $ in the afternoon. The price is still nearly 7% below its 50-day average (53 100 $) and 27% below its 200-day average: weighs.",
-    "ETFs: 32.4 million $ of outflows on December 31, leaving about 440 million $ of net inflows over the five sessions from the 24th to the 31st (Farside). Strategy bought nothing from the 21st to the 27th, Coinbase premium negative: thin support.",
-    "On-chain: nearly 234,000 bitcoins sent to Binance in December, the most since November 2025 (CryptoQuant), and miners are selling. The price is stalling at the market's average cost basis, around 49 400 $: a drag.",
-    "Derivatives: open interest down 7.8% in 24 hours at midday Friday (TokenPost), funding close to zero, 65% of accounts positioned long. Options expiry on January 8: “max pain” at 48 000 $: pulls slightly lower.",
-    "Macro: US 10-year yield at 5.21%, dollar index at 107.4, Brent at 90.33 $; a Fed hike on January 27 is seen as 88% likely. US jobs report on January 8; four tankers hit near Hormuz according to Iran: a brake."
+    "Iran: according to Axios, the United States and Israel resumed major strikes on Friday evening; explosions reported in Tehran and other cities. The price lost nearly 4% within a few hours: weighs on it.",
+    "Trend: around 47 500 $ on Saturday near midnight Paris time, −3.9% in 24 hours and −4.9% in 7 days. The price is nearly 11% below its 50-day average (53 100 $) and 30% below its 200-day average: weighs on it.",
+    "ETFs: 32.4 million $ of outflows on December 31, or about 440 million $ of net inflows over the five sessions from the 24th to the 31st (Farside). Strategy bought nothing from the 21st to the 27th, Coinbase premium negative: thin support.",
+    "Derivatives: 68% of accounts are still betting on a rise and open interest is back up 3.6%, with slightly negative funding. January 8 options: “max pain” at 48 000 $: risk of further forced selling.",
+    "Macro: US 10-year yield at 5.21%, dollar at 107.4, Brent at 90.33 $ before the strikes; a Fed hike on January 27 seen as 88% likely. Oil and stock markets reopen on Monday, US jobs report on the 8th: a brake."
    ],
-   "changement": "ETFs: 32.4 million $ of outflows on December 31 (Farside); the price stays near 49 300 $, forecast unchanged.",
+   "changement": "Major US and Israeli strikes on Iran on Friday evening (Axios); the price falls to around 47 500 $, forecast lowered to 46 000 $.",
    "fond": [
     "2026 in review: Bitcoin lost 43.6% over the year, including 17.2% in December (Cointelegraph). Crash of December 2–5: from 58 900 $ to 40 800 $. On January 1, around 49 100 $, it is about 60% below its October 2025 peak.",
     "The Fed raised rates to 4.00–4.25% on December 9, by 12 votes to 0. Its minutes of December 30 say “almost all” members see further hikes as appropriate. Decision on January 27: a hike was about 88% likely as of December 31.",
@@ -231,15 +255,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale unos 49 300 $ este viernes 1 de enero hacia las 19 h, sin dirección desde la tarde. Para la semana, los ETF cerraron 2026 con una pequeña salida, el tipo estadounidense a 10 años está en el 5,2 %, el dólar sigue fuerte, el petróleo está en 90 $ e Irán sigue siendo una incógnita. Las Bolsas reabren el lunes y el empleo estadounidense se publica el viernes 8: el precio debería ceder un poco. El precio más probable el viernes 8 de enero ronda los 48 600 $.",
+   "analyse": "El Bitcoin vale unos 47 500 $ este sábado 2 de enero hacia la medianoche, tras perder cerca de un 4 % en pocas horas. Según Axios, Estados Unidos e Israel reanudaron el viernes por la noche ataques de gran escala contra Irán, y se informa de explosiones en Teherán. Este regreso de la guerra se suma a unos tipos altos, un dólar fuerte y un petróleo cerca de 90 $ antes de la reapertura de las Bolsas el lunes: el precio debería seguir bajando. El precio más probable el viernes 8 de enero ronda los 46 000 $.",
    "raisons": [
-    "Tendencia: cerca de 49 300 $ el viernes a las 19 h de París, tras un mínimo de 48 964 $ por la tarde. El precio sigue casi un 7 % por debajo de su media de 50 días (53 100 $) y un 27 % por debajo de la de 200 días: pesa.",
-    "ETF: 32,4 millones $ de salidas el 31 de diciembre, lo que deja unos 440 millones $ de entradas netas en las cinco sesiones del 24 al 31 (Farside). Strategy no compró nada del 21 al 27, prima de Coinbase negativa: apoyo escaso.",
-    "Cadena: casi 234 000 bitcoins enviados a Binance en diciembre, máximo desde noviembre de 2025 (CryptoQuant), y mineros vendedores. El precio choca con el coste medio del mercado, hacia 49 400 $: pesa.",
-    "Derivados: posiciones abiertas −7,8 % en 24 horas el viernes a mediodía (TokenPost), financiación cercana a cero, 65 % de las cuentas compradoras. Opciones del 8 de enero: «max pain» en 48 000 $: tira algo a la baja.",
-    "Macro: tipo estadounidense a 10 años en el 5,21 %, dólar en 107,4, Brent a 90,33 $; subida de la Fed el 27 de enero probable al 88 %. Empleo de EE. UU. el 8; cuatro petroleros alcanzados cerca de Ormuz según Irán: freno."
+    "Irán: según Axios, Estados Unidos e Israel reanudaron el viernes por la noche ataques de gran escala; se informa de explosiones en Teherán y otras ciudades. El precio perdió cerca de un 4 % en pocas horas: pesa.",
+    "Tendencia: hacia 47 500 $ el sábado cerca de la medianoche de París, −3,9 % en 24 horas y −4,9 % en 7 días. El precio está casi un 11 % por debajo de su media de 50 días (53 100 $) y un 30 % por debajo de la de 200 días: pesa.",
+    "ETF: 32,4 millones $ de salidas el 31 de diciembre, es decir, unos 440 millones $ de entradas netas en las cinco sesiones del 24 al 31 (Farside). Strategy no compró nada del 21 al 27, prima de Coinbase negativa: apoyo escaso.",
+    "Derivados: el 68 % de las cuentas sigue apostando al alza y las posiciones abiertas suben un 3,6 %, con una financiación ligeramente negativa. Opciones del 8 de enero: «max pain» en 48 000 $: riesgo de nuevas ventas forzadas.",
+    "Macro: bono estadounidense a 10 años al 5,21 %, dólar en 107,4, Brent a 90,33 $ antes de los ataques; subida de la Fed el 27 de enero vista como probable al 88 %. Petróleo y Bolsas reabren el lunes, empleo estadounidense el 8: freno."
    ],
-   "changement": "ETF: 32,4 millones $ de salidas el 31 de diciembre (Farside); el precio sigue cerca de 49 300 $, previsión sin cambios.",
+   "changement": "Ataques de gran escala de Estados Unidos e Israel contra Irán el viernes por la noche (Axios); el precio cae hacia 47 500 $, previsión rebajada a 46 000 $.",
    "fond": [
     "Balance de 2026: el Bitcoin perdió un 43,6 % en el año, de ello un 17,2 % en diciembre (Cointelegraph). Desplome del 2 al 5 de diciembre: de 58 900 $ a 40 800 $. El 1 de enero, hacia 49 100 $, está un 60 % por debajo de su máximo de octubre de 2025.",
     "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre, por 12 votos a 0. Sus actas del 30 de diciembre dicen que «casi todos» sus miembros ven apropiadas más subidas. Decisión el 27 de enero: subida probable en torno al 88 % el 31 de diciembre.",
@@ -252,15 +276,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale cerca de 49 300 $ nesta sexta-feira, 1º de janeiro, por volta das 19 h, sem direção desde a tarde. Para a semana, os ETFs fecharam 2026 com uma pequena saída, o juro americano de 10 anos está em 5,2 %, o dólar segue forte, o petróleo está em 90 $ e o Irã continua sendo uma incógnita. As Bolsas reabrem na segunda-feira e o emprego americano sai na sexta-feira, dia 8: o preço deve ceder um pouco. O preço mais provável na sexta-feira, 8 de janeiro, fica em torno de 48 600 $.",
+   "analyse": "O Bitcoin vale cerca de 47 500 $ neste sábado, 2 de janeiro, por volta da meia-noite, depois de perder quase 4 % em poucas horas. Segundo o Axios, os Estados Unidos e Israel retomaram na sexta à noite ataques de grande escala contra o Irã, e há relatos de explosões em Teerã. Essa volta da guerra se soma a juros altos, dólar forte e petróleo perto de 90 $ antes da reabertura das Bolsas na segunda: o preço deve recuar mais. O preço mais provável na sexta-feira, 8 de janeiro, fica perto de 46 000 $.",
    "raisons": [
-    "Tendência: perto de 49 300 $ na sexta-feira às 19 h de Paris, depois de uma mínima de 48 964 $ à tarde. O preço segue quase 7 % abaixo da média de 50 dias (53 100 $) e 27 % abaixo da de 200 dias: pesa.",
-    "ETFs: 32,4 milhões $ de saídas em 31 de dezembro, o que deixa cerca de 440 milhões $ de entradas líquidas nos cinco pregões de 24 a 31 (Farside). A Strategy não comprou nada de 21 a 27, prêmio da Coinbase negativo: apoio fraco.",
-    "Rede: quase 234 000 bitcoins enviados à Binance em dezembro, maior volume desde novembro de 2025 (CryptoQuant), e mineradores vendendo. O preço esbarra no custo médio do mercado, perto de 49 400 $: pesa.",
-    "Derivativos: posições em aberto −7,8 % em 24 horas na sexta ao meio-dia (TokenPost), financiamento perto de zero, 65 % das contas compradas. Opções de 8 de janeiro: «max pain» em 48 000 $: puxa um pouco para baixo.",
-    "Macro: juro americano de 10 anos em 5,21 %, dólar em 107,4, Brent a 90,33 $; alta do Fed em 27 de janeiro 88 % provável. Emprego dos EUA no dia 8; quatro petroleiros atingidos perto de Ormuz segundo o Irã: freio."
+    "Irã: segundo o Axios, os Estados Unidos e Israel retomaram na sexta à noite ataques de grande escala; há relatos de explosões em Teerã e em outras cidades. O preço perdeu quase 4 % em poucas horas: pesa.",
+    "Tendência: perto de 47 500 $ no sábado por volta da meia-noite em Paris, −3,9 % em 24 horas e −4,9 % em 7 dias. O preço está quase 11 % abaixo da média de 50 dias (53 100 $) e 30 % abaixo da de 200 dias: pesa.",
+    "ETFs: 32,4 milhões $ de saídas em 31 de dezembro, ou cerca de 440 milhões $ de entradas líquidas nos cinco pregões de 24 a 31 (Farside). A Strategy não comprou nada de 21 a 27, prêmio da Coinbase negativo: apoio fraco.",
+    "Derivativos: 68 % das contas ainda apostam na alta e as posições em aberto voltam a subir 3,6 %, com financiamento levemente negativo. Opções de 8 de janeiro: «max pain» em 48 000 $: risco de novas vendas forçadas.",
+    "Macro: juro americano de 10 anos em 5,21 %, dólar em 107,4, Brent a 90,33 $ antes dos ataques; alta do Fed em 27 de janeiro vista como 88 % provável. Petróleo e Bolsas reabrem na segunda, emprego americano no dia 8: freio."
    ],
-   "changement": "ETFs: 32,4 milhões $ de saídas em 31 de dezembro (Farside); o preço segue perto de 49 300 $, previsão inalterada.",
+   "changement": "Ataques de grande escala dos Estados Unidos e de Israel contra o Irã na sexta à noite (Axios); o preço cai para perto de 47 500 $, previsão reduzida para 46 000 $.",
    "fond": [
     "Balanço de 2026: o Bitcoin perdeu 43,6 % no ano, sendo 17,2 % em dezembro (Cointelegraph). Queda de 2 a 5 de dezembro: de 58 900 $ para 40 800 $. Em 1º de janeiro, perto de 49 100 $, está cerca de 60 % abaixo do pico de outubro de 2025.",
     "O Fed subiu os juros para 4,00–4,25 % em 9 de dezembro, por 12 votos a 0. A ata de 30 de dezembro diz que «quase todos» os membros veem novas altas como adequadas. Decisão em 27 de janeiro: alta com cerca de 88 % de chance em 31 de dezembro.",
@@ -273,15 +297,15 @@
    ]
   },
   "zh": {
-   "analyse": "1月1日周五19时左右，比特币约为 49 300 $，下午以来没有明确方向。未来一周，ETF 以小幅流出结束2026年，美国10年期国债收益率为5.2%，美元依然强势，油价在 90 $，伊朗局势仍是未知数。股市周一恢复交易，美国就业数据将于8日周五公布：价格可能小幅回落。1月8日周五最可能的价格在 48 600 $ 附近。",
+   "analyse": "1月2日周六午夜前后，比特币约为47 500 $，几小时内下跌近4%。据Axios报道，美国和以色列周五晚间恢复对伊朗的大规模空袭，德黑兰传出爆炸声。战事重启，加上利率偏高、美元走强、油价接近90 $，而股市要到周一才重新开市：价格料将继续回落。1月8日周五最可能的价格在46 000 $附近。",
    "raisons": [
-    "趋势：巴黎时间周五19时约为 49 300 $，下午曾下探至 48 964 $。价格仍比50日均线（53 100 $）低近7%，比200日均线低27%：构成压力。",
-    "ETF：12月31日净流出3240万 $，12月24日至31日五个交易日合计净流入约4.4亿 $（Farside）。Strategy 在21日至27日没有买入，Coinbase 溢价为负：支撑薄弱。",
-    "链上：12月约有23.4万枚比特币转入币安，为2025年11月以来最高（CryptoQuant），矿工也在卖出。价格受阻于市场平均成本价，约 49 400 $：构成压力。",
-    "衍生品：周五中午未平仓合约24小时内下降7.8%（TokenPost），资金费率接近零，65%的账户做多。1月8日期权到期的“最大痛点”在 48 000 $：略偏向下行。",
-    "宏观：美国10年期收益率5.21%，美元指数107.4，布伦特原油 90.33 $；市场认为美联储1月27日加息的概率为88%。美国就业报告1月8日公布；伊朗称四艘油轮在霍尔木兹附近被击中：构成拖累。"
+    "伊朗：据Axios报道，美国和以色列周五晚间恢复大规模空袭；德黑兰等多个城市传出爆炸声。比特币在几小时内下跌近4%：构成压力。",
+    "趋势：巴黎时间周六午夜前后约47 500 $，24小时下跌3.9%，7天下跌4.9%。价格比50日均线（53 100 $）低近11%，比200日均线低30%：构成压力。",
+    "ETF：12月31日净流出3240万美元，24日至31日五个交易日合计净流入约4.4亿美元（Farside）。Strategy在21日至27日没有买入，Coinbase溢价为负：支撑薄弱。",
+    "衍生品：68%的账户仍在做多，未平仓合约回升3.6%，资金费率略为负值。1月8日到期期权的“最大痛点”在48 000 $：存在再度被迫平仓的风险。",
+    "宏观：空袭前美国10年期国债收益率为5.21%，美元指数107.4，布伦特原油90.33 $；市场认为美联储1月27日加息的概率为88%。原油和股市周一重新开市，美国就业数据8日公布：形成拖累。"
    ],
-   "changement": "ETF：12月31日净流出3240万 $（Farside）；价格仍在 49 300 $ 附近，预测不变。",
+   "changement": "美国和以色列周五晚间对伊朗发动大规模空袭（Axios）；价格跌至47 500 $附近，预测下调至46 000 $。",
    "fond": [
     "2026年回顾：比特币全年下跌43.6%，其中12月下跌17.2%（Cointelegraph）。12月2日至5日暴跌：从 58 900 $ 跌至 40 800 $。1月1日约 49 100 $，比2025年10月的高点低约60%。",
     "美联储12月9日以12票对0票加息至4.00–4.25%。12月30日公布的会议纪要称，“几乎所有”委员认为进一步加息是合适的。1月27日议息：截至12月31日，加息概率约为88%。",
