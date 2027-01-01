@@ -1,18 +1,46 @@
 {
- "at": 1798816261,
+ "at": 1798830653,
  "direction": "baissier",
  "prix_estime": 48600,
  "confiance": "faible",
  "raisons": [
-  "Tendance : 49 100 $ vendredi à 16 h à Paris, −1,2 % en 24 heures et −1,7 % en 7 jours, avec un creux à 48 964 $. Le cours reste près de 8 % sous sa moyenne de 50 jours (53 100 $) et 28 % sous celle de 200 jours : pèse.",
-  "ETF : environ 490 millions $ d'entrées nettes sur les cinq séances du 23 au 30 décembre (Farside) ; le chiffre du 31 est encore incomplet. Strategy n'a rien acheté du 21 au 27, prime Coinbase négative : soutien mince.",
+  "Tendance : vers 49 300 $ vendredi à 19 h à Paris, après un creux à 48 964 $ l'après-midi. Le cours reste près de 7 % sous sa moyenne de 50 jours (53 100 $) et 27 % sous celle de 200 jours : pèse.",
+  "ETF : 32,4 millions $ de sorties le 31 décembre, soit environ 440 millions $ d'entrées nettes sur les cinq séances du 24 au 31 (Farside). Strategy n'a rien acheté du 21 au 27, prime Coinbase négative : soutien mince.",
   "Chaîne : près de 234 000 bitcoins envoyés vers Binance en décembre, plus haut depuis novembre 2025 (CryptoQuant), et mineurs vendeurs. Le cours bute sur le prix de revient moyen du marché, vers 49 400 $ : pèse.",
   "Dérivés : positions ouvertes −7,8 % en 24 heures vendredi midi (TokenPost), financement proche de zéro, 65 % des comptes acheteurs. Options du 8 janvier : « max pain » à 48 000 $ : tire plutôt vers le bas.",
   "Macro : taux américain à 10 ans à 5,21 %, dollar à 107,4, Brent à 90,33 $ ; hausse de la Fed jugée probable à 88 % le 27 janvier. Emploi américain le 8 ; quatre pétroliers touchés près d'Ormuz selon l'Iran : frein."
  ],
- "analyse": "Le Bitcoin vaut 49 100 $ ce vendredi 1er janvier à 16 h, après un bref passage sous 49 000 $. Pour la semaine, les ETF ont peu collecté, le taux américain à 10 ans finit 2026 à 5,2 %, le dollar reste fort, le pétrole est à 90 $ et l'Iran reste une inconnue. Les Bourses rouvrent lundi et l'emploi américain paraît vendredi 8 : le cours devrait glisser un peu. Le prix le plus probable le vendredi 8 janvier est vers 48 600 $.",
- "changement": "Le Bitcoin est repassé brièvement sous 49 000 $ vendredi après-midi ; la prévision de la semaine ne change pas.",
+ "analyse": "Le Bitcoin vaut environ 49 300 $ ce vendredi 1er janvier vers 19 h, sans direction depuis l'après-midi. Pour la semaine, les ETF ont fini 2026 sur une petite sortie, le taux américain à 10 ans est à 5,2 %, le dollar reste fort, le pétrole est à 90 $ et l'Iran reste une inconnue. Les Bourses rouvrent lundi et l'emploi américain paraît vendredi 8 : le cours devrait glisser un peu. Le prix le plus probable le vendredi 8 janvier est vers 48 600 $.",
+ "changement": "ETF : 32,4 millions $ de sorties le 31 décembre (Farside) ; le cours reste vers 49 300 $, prévision inchangée.",
  "sources": [
+  {
+   "t": "Bitcoin à 49 299,40 $ (+0,1 %) affiché vers 19 h de Paris ; 49 508 $ plus tôt dans la journée ; sorties des ETF à la dernière séance de décembre (KuCoin, 1er janvier)",
+   "u": "https://www.kucoin.com/news/insight/BTC/6b37cc557f54ca0007a1d22f"
+  },
+  {
+   "t": "ETF Bitcoin : 32,4 millions $ de sorties nettes le 31 décembre selon Farside (FBTC −25,7, IBIT −6,7) ; +155,9 millions $ sur les quatre séances du 28 au 31 (The Crypto Basic, 1er janvier, 15 h 45 de Paris)",
+   "u": "https://thecryptobasic.com/2027/01/01/bitcoin-etfs-end-2026-with-32-4-million-in-outflows-as-fidelity-leads-withdrawals/"
+  },
+  {
+   "t": "ETF Bitcoin : 1 543,1 millions $ de sorties nettes en décembre sur 22 séances et 7,29 milliards $ sur 2026, d'après les totaux quotidiens de Farside (BSCN via CryptoNews.net, 1er janvier, 18 h 03 de Paris)",
+   "u": "https://cryptonews.net/news/bitcoin/33974155/"
+  },
+  {
+   "t": "Bitcoin à 49 468 $ (−2,95 %) à 14 h 06 de Paris ; capitalisation totale 1 800 milliards $ ; 145,6 millions $ de liquidations en 24 heures dont 105,2 millions de paris à la hausse (TokenPost, 1er janvier)",
+   "u": "https://www.tokenpost.com/news/investing/85102"
+  },
+  {
+   "t": "Liquidations : 236,94 millions $ en 24 heures dont 77,1 % de paris à la hausse ; indice de peur à 15 ; positions ouvertes −3,02 % (CoinGlass via ActuCrypto, 1er janvier, 12 h 38 de Paris)",
+   "u": "https://actucrypto.info/finance/marches/marche-crypto-cours-cryptomonnaies-bitcoin-liquidations-janvier-2027/"
+  },
+  {
+   "t": "Iran : explosions signalées vers Bandar Abbas, Qeshm et Ispahan dans la nuit du Nouvel An ; le commandement américain dément toute opération, Téhéran nie toute attaque (Euronews, 1er janvier, 13 h 12)",
+   "u": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving"
+  },
+  {
+   "t": "Ormuz : trafic maritime environ 75 % sous son niveau d'avant le conflit ; 14 incidents récents signalés par l'UKMTO ; Trump : pas de frappes imminentes (Gulf News, 1er janvier, soir)",
+   "u": "https://gulfnews.com/world/mena/middle-east-war-6-things-uae-residents-need-to-know-this-evening-january-1-2027-1.500802751"
+  },
   {
    "t": "Bitcoin sous 49 000 $ à 48 964,50 $, −1,38 % sur la journée, données OKX (PANews, 1er janvier, 15 h 33 de Paris)",
    "u": "https://panews.io/articles/01a2d1ab-ae5f-7218-9e04-c7aebadc26e3"
@@ -28,10 +56,6 @@
   {
    "t": "Options Bitcoin : positions ouvertes à 22,37 milliards $ (−5,53 %), 55 % d'options d'achat ; bitcoin à 49 517 $ (TokenPost, 1er janvier, 13 h 07 de Paris)",
    "u": "https://www.tokenpost.com/news/investing/85086"
-  },
-  {
-   "t": "ETF Bitcoin : environ 7,3 milliards $ de sorties en 2026 au 30 décembre (SoSoValue), 7,26 milliards $ selon Farside ; 1,51 milliard $ de sorties en décembre ; chiffre du 31 décembre partiel et incomplet (HedgeCo, 1er janvier)",
-   "u": "https://hedgeco.net/news/us-spot-bitcoin-etfs-close-2026-with-first-year-of-net-outflows-after-about-7-3-billion-in-withdrawals"
   },
   {
    "t": "Iran : la marine iranienne dit que quatre pétroliers ont heurté des mines près du détroit d'Ormuz ; les ministres du Pakistan, de Turquie, d'Égypte, d'Arabie saoudite et du Qatar attendus à Téhéran dimanche (Al Jazeera, 1er janvier, mis à jour à 14 h 43)",
@@ -138,7 +162,7 @@
    "u": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
   }
  ],
- "recherches": 24,
+ "recherches": 12,
  "fond": {
   "at": 1798816261,
   "points": [
@@ -177,19 +201,24 @@
    "date": "2026-12-30",
    "flux_musd": 53.2,
    "source": "https://farside.co.uk/btc/"
+  },
+  {
+   "date": "2026-12-31",
+   "flux_musd": -32.4,
+   "source": "https://thecryptobasic.com/2027/01/01/bitcoin-etfs-end-2026-with-32-4-million-in-outflows-as-fidelity-leads-withdrawals/"
   }
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth 49 100 $ this Friday, January 1, at 4 p.m. Paris time, after briefly slipping below 49 000 $. For the week, ETFs have taken in little, the US 10-year yield ended 2026 at 5.2%, the dollar remains strong, oil is at 90 $ and Iran remains an unknown. Stock markets reopen on Monday and US jobs data is due on Friday the 8th: the price should drift a little lower. The most likely price on Friday, January 8 is around 48 600 $.",
+   "analyse": "Bitcoin is worth about 49 300 $ this Friday, January 1, around 7 pm, with no clear direction since the afternoon. For the week ahead, ETFs ended 2026 with a small outflow, the US 10-year yield is at 5.2%, the dollar remains strong, oil is at 90 $ and Iran remains an unknown. Stock markets reopen on Monday and US jobs data is due on Friday the 8th: the price should slip a little. The most likely price on Friday, January 8 is around 48 600 $.",
    "raisons": [
-    "Trend: 49 100 $ on Friday at 4 p.m. Paris time, −1.2% in 24 hours and −1.7% in 7 days, with a low of 48 964 $. The price is still nearly 8% below its 50-day average (53 100 $) and 28% below its 200-day average: a drag.",
-    "ETFs: about 490 million $ of net inflows over the five sessions of December 23–30 (Farside); the 31st is still incomplete. Strategy bought nothing from the 21st to the 27th, Coinbase premium negative: thin support.",
+    "Trend: about 49 300 $ on Friday at 7 pm Paris time, after a low of 48 964 $ in the afternoon. The price is still nearly 7% below its 50-day average (53 100 $) and 27% below its 200-day average: weighs.",
+    "ETFs: 32.4 million $ of outflows on December 31, leaving about 440 million $ of net inflows over the five sessions from the 24th to the 31st (Farside). Strategy bought nothing from the 21st to the 27th, Coinbase premium negative: thin support.",
     "On-chain: nearly 234,000 bitcoins sent to Binance in December, the most since November 2025 (CryptoQuant), and miners are selling. The price is stalling at the market's average cost basis, around 49 400 $: a drag.",
     "Derivatives: open interest down 7.8% in 24 hours at midday Friday (TokenPost), funding close to zero, 65% of accounts positioned long. Options expiry on January 8: “max pain” at 48 000 $: pulls slightly lower.",
     "Macro: US 10-year yield at 5.21%, dollar index at 107.4, Brent at 90.33 $; a Fed hike on January 27 is seen as 88% likely. US jobs report on January 8; four tankers hit near Hormuz according to Iran: a brake."
    ],
-   "changement": "Bitcoin briefly slipped back below 49 000 $ on Friday afternoon; the forecast for the week is unchanged.",
+   "changement": "ETFs: 32.4 million $ of outflows on December 31 (Farside); the price stays near 49 300 $, forecast unchanged.",
    "fond": [
     "2026 in review: Bitcoin lost 43.6% over the year, including 17.2% in December (Cointelegraph). Crash of December 2–5: from 58 900 $ to 40 800 $. On January 1, around 49 100 $, it is about 60% below its October 2025 peak.",
     "The Fed raised rates to 4.00–4.25% on December 9, by 12 votes to 0. Its minutes of December 30 say “almost all” members see further hikes as appropriate. Decision on January 27: a hike was about 88% likely as of December 31.",
@@ -202,15 +231,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale 49 100 $ este viernes 1 de enero a las 16 h de París, tras caer brevemente por debajo de 49 000 $. Para la semana, los ETF han captado poco, el tipo estadounidense a 10 años cierra 2026 en el 5,2 %, el dólar sigue fuerte, el petróleo está en 90 $ e Irán sigue siendo una incógnita. Las Bolsas reabren el lunes y el empleo estadounidense se publica el viernes 8: el precio debería ceder un poco. El precio más probable el viernes 8 de enero ronda los 48 600 $.",
+   "analyse": "El Bitcoin vale unos 49 300 $ este viernes 1 de enero hacia las 19 h, sin dirección desde la tarde. Para la semana, los ETF cerraron 2026 con una pequeña salida, el tipo estadounidense a 10 años está en el 5,2 %, el dólar sigue fuerte, el petróleo está en 90 $ e Irán sigue siendo una incógnita. Las Bolsas reabren el lunes y el empleo estadounidense se publica el viernes 8: el precio debería ceder un poco. El precio más probable el viernes 8 de enero ronda los 48 600 $.",
    "raisons": [
-    "Tendencia: 49 100 $ el viernes a las 16 h de París, −1,2 % en 24 horas y −1,7 % en 7 días, con un mínimo de 48 964 $. Sigue casi un 8 % bajo su media de 50 días (53 100 $) y un 28 % bajo la de 200 días: pesa.",
-    "ETF: unos 490 millones $ de entradas netas en las cinco sesiones del 23 al 30 de diciembre (Farside); la cifra del 31 aún está incompleta. Strategy no compró nada del 21 al 27, prima de Coinbase negativa: apoyo escaso.",
+    "Tendencia: cerca de 49 300 $ el viernes a las 19 h de París, tras un mínimo de 48 964 $ por la tarde. El precio sigue casi un 7 % por debajo de su media de 50 días (53 100 $) y un 27 % por debajo de la de 200 días: pesa.",
+    "ETF: 32,4 millones $ de salidas el 31 de diciembre, lo que deja unos 440 millones $ de entradas netas en las cinco sesiones del 24 al 31 (Farside). Strategy no compró nada del 21 al 27, prima de Coinbase negativa: apoyo escaso.",
     "Cadena: casi 234 000 bitcoins enviados a Binance en diciembre, máximo desde noviembre de 2025 (CryptoQuant), y mineros vendedores. El precio choca con el coste medio del mercado, hacia 49 400 $: pesa.",
     "Derivados: posiciones abiertas −7,8 % en 24 horas el viernes a mediodía (TokenPost), financiación cercana a cero, 65 % de las cuentas compradoras. Opciones del 8 de enero: «max pain» en 48 000 $: tira algo a la baja.",
     "Macro: tipo estadounidense a 10 años en el 5,21 %, dólar en 107,4, Brent a 90,33 $; subida de la Fed el 27 de enero probable al 88 %. Empleo de EE. UU. el 8; cuatro petroleros alcanzados cerca de Ormuz según Irán: freno."
    ],
-   "changement": "El Bitcoin volvió a caer brevemente por debajo de 49 000 $ el viernes por la tarde; la previsión de la semana no cambia.",
+   "changement": "ETF: 32,4 millones $ de salidas el 31 de diciembre (Farside); el precio sigue cerca de 49 300 $, previsión sin cambios.",
    "fond": [
     "Balance de 2026: el Bitcoin perdió un 43,6 % en el año, de ello un 17,2 % en diciembre (Cointelegraph). Desplome del 2 al 5 de diciembre: de 58 900 $ a 40 800 $. El 1 de enero, hacia 49 100 $, está un 60 % por debajo de su máximo de octubre de 2025.",
     "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre, por 12 votos a 0. Sus actas del 30 de diciembre dicen que «casi todos» sus miembros ven apropiadas más subidas. Decisión el 27 de enero: subida probable en torno al 88 % el 31 de diciembre.",
@@ -223,15 +252,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale 49 100 $ nesta sexta-feira, 1º de janeiro, às 16 h de Paris, depois de cair brevemente abaixo de 49 000 $. Para a semana, os ETFs captaram pouco, o juro americano de 10 anos fecha 2026 em 5,2 %, o dólar segue forte, o petróleo está em 90 $ e o Irã continua sendo uma incógnita. As Bolsas reabrem na segunda e o emprego americano sai na sexta, dia 8: o preço deve ceder um pouco. O preço mais provável na sexta-feira, 8 de janeiro, fica perto de 48 600 $.",
+   "analyse": "O Bitcoin vale cerca de 49 300 $ nesta sexta-feira, 1º de janeiro, por volta das 19 h, sem direção desde a tarde. Para a semana, os ETFs fecharam 2026 com uma pequena saída, o juro americano de 10 anos está em 5,2 %, o dólar segue forte, o petróleo está em 90 $ e o Irã continua sendo uma incógnita. As Bolsas reabrem na segunda-feira e o emprego americano sai na sexta-feira, dia 8: o preço deve ceder um pouco. O preço mais provável na sexta-feira, 8 de janeiro, fica em torno de 48 600 $.",
    "raisons": [
-    "Tendência: 49 100 $ na sexta às 16 h de Paris, −1,2 % em 24 horas e −1,7 % em 7 dias, com mínima de 48 964 $. O preço segue quase 8 % abaixo da média de 50 dias (53 100 $) e 28 % abaixo da de 200 dias: pesa.",
-    "ETFs: cerca de 490 milhões $ de entradas líquidas nos cinco pregões de 23 a 30 de dezembro (Farside); o dia 31 segue incompleto. A Strategy não comprou nada de 21 a 27, prêmio da Coinbase negativo: apoio fraco.",
+    "Tendência: perto de 49 300 $ na sexta-feira às 19 h de Paris, depois de uma mínima de 48 964 $ à tarde. O preço segue quase 7 % abaixo da média de 50 dias (53 100 $) e 27 % abaixo da de 200 dias: pesa.",
+    "ETFs: 32,4 milhões $ de saídas em 31 de dezembro, o que deixa cerca de 440 milhões $ de entradas líquidas nos cinco pregões de 24 a 31 (Farside). A Strategy não comprou nada de 21 a 27, prêmio da Coinbase negativo: apoio fraco.",
     "Rede: quase 234 000 bitcoins enviados à Binance em dezembro, maior volume desde novembro de 2025 (CryptoQuant), e mineradores vendendo. O preço esbarra no custo médio do mercado, perto de 49 400 $: pesa.",
     "Derivativos: posições em aberto −7,8 % em 24 horas na sexta ao meio-dia (TokenPost), financiamento perto de zero, 65 % das contas compradas. Opções de 8 de janeiro: «max pain» em 48 000 $: puxa um pouco para baixo.",
     "Macro: juro americano de 10 anos em 5,21 %, dólar em 107,4, Brent a 90,33 $; alta do Fed em 27 de janeiro 88 % provável. Emprego dos EUA no dia 8; quatro petroleiros atingidos perto de Ormuz segundo o Irã: freio."
    ],
-   "changement": "O Bitcoin voltou a cair brevemente abaixo de 49 000 $ na sexta à tarde; a previsão da semana não muda.",
+   "changement": "ETFs: 32,4 milhões $ de saídas em 31 de dezembro (Farside); o preço segue perto de 49 300 $, previsão inalterada.",
    "fond": [
     "Balanço de 2026: o Bitcoin perdeu 43,6 % no ano, sendo 17,2 % em dezembro (Cointelegraph). Queda de 2 a 5 de dezembro: de 58 900 $ para 40 800 $. Em 1º de janeiro, perto de 49 100 $, está cerca de 60 % abaixo do pico de outubro de 2025.",
     "O Fed subiu os juros para 4,00–4,25 % em 9 de dezembro, por 12 votos a 0. A ata de 30 de dezembro diz que «quase todos» os membros veem novas altas como adequadas. Decisão em 27 de janeiro: alta com cerca de 88 % de chance em 31 de dezembro.",
@@ -244,15 +273,15 @@
    ]
   },
   "zh": {
-   "analyse": "1月1日周五巴黎时间16点，比特币报 49 100 $，此前曾短暂跌破 49 000 $。就本周而言，ETF 流入有限，美国10年期国债收益率以5.2%结束2026年，美元依然强势，油价在 90 $，伊朗局势仍是未知数。股市周一恢复交易，美国就业数据将于8日周五公布：价格可能小幅走低。1月8日周五最可能的价格在 48 600 $ 附近。",
+   "analyse": "1月1日周五19时左右，比特币约为 49 300 $，下午以来没有明确方向。未来一周，ETF 以小幅流出结束2026年，美国10年期国债收益率为5.2%，美元依然强势，油价在 90 $，伊朗局势仍是未知数。股市周一恢复交易，美国就业数据将于8日周五公布：价格可能小幅回落。1月8日周五最可能的价格在 48 600 $ 附近。",
    "raisons": [
-    "趋势：周五巴黎时间16点报 49 100 $，24小时跌1.2%，7天跌1.7%，低点 48 964 $。价格仍比50日均线（53 100 $）低近8%，比200日均线低28%：构成压力。",
-    "ETF：12月23日至30日五个交易日净流入约4.9亿 $（Farside）；31日的数据尚不完整。Strategy 在12月21日至27日没有买入，Coinbase 溢价为负：支撑薄弱。",
+    "趋势：巴黎时间周五19时约为 49 300 $，下午曾下探至 48 964 $。价格仍比50日均线（53 100 $）低近7%，比200日均线低27%：构成压力。",
+    "ETF：12月31日净流出3240万 $，12月24日至31日五个交易日合计净流入约4.4亿 $（Farside）。Strategy 在21日至27日没有买入，Coinbase 溢价为负：支撑薄弱。",
     "链上：12月约有23.4万枚比特币转入币安，为2025年11月以来最高（CryptoQuant），矿工也在卖出。价格受阻于市场平均成本价，约 49 400 $：构成压力。",
     "衍生品：周五中午未平仓合约24小时内下降7.8%（TokenPost），资金费率接近零，65%的账户做多。1月8日期权到期的“最大痛点”在 48 000 $：略偏向下行。",
     "宏观：美国10年期收益率5.21%，美元指数107.4，布伦特原油 90.33 $；市场认为美联储1月27日加息的概率为88%。美国就业报告1月8日公布；伊朗称四艘油轮在霍尔木兹附近被击中：构成拖累。"
    ],
-   "changement": "比特币周五下午再度短暂跌破 49 000 $；本周预测不变。",
+   "changement": "ETF：12月31日净流出3240万 $（Farside）；价格仍在 49 300 $ 附近，预测不变。",
    "fond": [
     "2026年回顾：比特币全年下跌43.6%，其中12月下跌17.2%（Cointelegraph）。12月2日至5日暴跌：从 58 900 $ 跌至 40 800 $。1月1日约 49 100 $，比2025年10月的高点低约60%。",
     "美联储12月9日以12票对0票加息至4.00–4.25%。12月30日公布的会议纪要称，“几乎所有”委员认为进一步加息是合适的。1月27日议息：截至12月31日，加息概率约为88%。",
