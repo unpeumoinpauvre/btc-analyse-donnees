@@ -1,18 +1,42 @@
 {
- "at": 1798873838,
+ "at": 1798888152,
  "direction": "baissier",
  "prix_estime": 45500,
  "confiance": "moyenne",
  "raisons": [
-  "Iran : Israël dit aux États-Unis croire le guide suprême tué (Axios), sans confirmation. Les Gardiens interdisent les pétroliers dans les ports du Golfe dès samedi 14 h 30 de Paris : choc pétrolier possible lundi : pèse.",
-  "Tendance : 46 900 $ samedi vers 8 h, −4,9 % en 7 jours et près de −20 % en 30 jours. Cours 11 % sous sa moyenne de 50 jours, 31 % sous celle de 200 jours et sous le prix de revient moyen du marché (49 200 $) : pèse.",
+  "Iran : l'armée israélienne confirme avoir visé le guide suprême, sort inconnu. QatarEnergy ferme ses ports de Ras Laffan et Mesaieed, l'armée américaine suspend son appui aux navires à Ormuz : choc d'énergie lundi : pèse.",
+  "Tendance : 47 200 $ samedi vers midi, −4,4 % en 7 jours et près de −20 % en 30 jours. Cours 10 % sous sa moyenne de 50 jours, 31 % sous celle de 200 jours et sous le prix de revient moyen du marché (49 200 $) : pèse.",
   "ETF : environ 440 millions $ d'entrées nettes sur les cinq séances du 24 au 31 décembre (Farside), Bourse fermée le 1er janvier. Strategy n'a rien acheté du 21 au 27 et la prime Coinbase reste négative : soutien mince.",
-  "Dérivés et liquidités : 68 % des comptes parient sur la hausse, 174 millions $ de positions liquidables entre 45 000 $ et 46 100 $. USDT −0,3 % et USDC −0,5 % en 7 jours : peu d'argent frais, risque de ventes forcées.",
+  "Dérivés et liquidités : 69 % des comptes parient sur la hausse, environ 185 millions $ de positions liquidables vers 44 250–44 500 $. USDT −0,3 % et USDC −0,5 % en 7 jours : peu d'argent frais, risque de ventes forcées.",
   "Macro : Brent à 95,66 $ sur Hyperliquid contre 90,33 $ jeudi ; 10 ans américain à 5,18 % (+18 points sur la semaine), dollar au plus haut depuis avril 2025. Bourses lundi, ISM mardi, emploi américain vendredi 8 : frein."
  ],
- "analyse": "Le Bitcoin vaut 46 900 $ ce samedi 2 janvier vers 8 h, en baisse de 4,9 % sur sept jours. La semaine sera dominée par la guerre avec l'Iran : sort du guide suprême incertain, pétroliers interdits dans le Golfe, puis réouverture lundi des Bourses et du pétrole avec des taux américains déjà élevés. Les entrées dans les ETF et une peur extrême (indice à 12) peuvent amortir la baisse, sans l'inverser. Le prix le plus probable le samedi 9 janvier est vers 45 500 $.",
- "changement": "Pétroliers interdits dans le Golfe et guide suprême peut-être tué : prévision abaissée de 46 000 $ à 45 500 $, pour le 9 janvier.",
+ "analyse": "Le Bitcoin vaut 47 200 $ ce samedi 2 janvier vers midi, en baisse de 4,4 % sur sept jours. La semaine sera dominée par la guerre avec l'Iran : sort du guide suprême inconnu, ports d'énergie du Qatar fermés, navires sans protection à Ormuz, puis réouverture lundi des Bourses et du pétrole avec des taux américains déjà élevés. Les entrées dans les ETF et une peur extrême (indice à 12) peuvent amortir la baisse, sans l'inverser. Le prix le plus probable le samedi 9 janvier est vers 45 500 $.",
+ "changement": "Prévision inchangée : le Qatar ferme deux ports d'énergie et l'armée américaine suspend son appui à Ormuz ; le Bitcoin tient vers 47 200 $.",
  "sources": [
+  {
+   "t": "QatarEnergy suspend toutes les opérations des ports de Ras Laffan et Mesaieed « jusqu'à nouvel ordre » et ordonne aux méthaniers et pétroliers de partir (Türkiye Today, 2 janvier, 10 h 19 de Paris)",
+   "u": "https://www.turkiyetoday.com/region/qatarenergy-halts-ras-laffan-mesaieed-ports-orders-all-vessels-out-3235738"
+  },
+  {
+   "t": "L'armée américaine suspend son soutien de sécurité aux navires qui traversent le détroit d'Ormuz et déconseille le passage, sans date de reprise (Reuters d'après Bloomberg, via Investing.com, 2 janvier)",
+   "u": "https://www.investing.com/news/world-news/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports-5109738"
+  },
+  {
+   "t": "Direct : l'armée israélienne dit avoir visé Mojtaba Khamenei à Mashhad sans préciser son sort ; ambassade américaine de Riyad touchée ; le port omanais de Sohar demande aux navires de gagner le large (Iran International, 2 janvier, 10 h 39 de Paris)",
+   "u": "https://iranintl.com/en/liveblog/202701023937"
+  },
+  {
+   "t": "Pétrole : le WTI bondit de près de 8 % en séance de week-end chez IG (Reuters) ; Brent à 90,33 $ et WTI à 80,87 $ en clôture le 31 décembre (Bloomingbit, 2 janvier)",
+   "u": "https://en.bloomingbit.io/feed/news/127863"
+  },
+  {
+   "t": "Bitcoin : 48 801 $ vendredi à 22 h de Paris, creux à 46 346 $ à 1 h 26, vers 47 300 $ à 4 h 51 ; indice de peur passé de 19 à 12 (CryptoTicker, 2 janvier, 9 h 12 de Paris)",
+   "u": "https://cryptoticker.io/en/crypto-market-january-2-2027/"
+  },
+  {
+   "t": "Liquidations : 305 millions $ depuis minuit à New York dont environ 265 millions de paris à la hausse ; bitcoin à 47 279 $ après près de 49 600 $ dans la journée (BeInCrypto, 2 janvier, 0 h 36 de Paris)",
+   "u": "https://beincrypto.com/bitcoin-price-crash-us-israel-iran-strikes-2027/"
+  },
   {
    "t": "Axios : Israël a dit aux États-Unis croire que le guide suprême Mojtaba Khamenei a été tué à Mashhad ; ni Washington ni Téhéran ne confirment (BNO News, 2 janvier, 5 h 39 de Paris)",
    "u": "https://bnonews.com/index.php/2027/01/israel-tells-u-s-it-believes-irans-supreme-leader-mojtaba-khamenei-was-killed-axios/"
@@ -294,7 +318,7 @@
    "u": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526509243/mstr-20261228.htm"
   }
  ],
- "recherches": 29,
+ "recherches": 11,
  "fond": {
   "at": 1798816261,
   "points": [
@@ -337,15 +361,15 @@
  ],
  "i18n": {
   "en": {
-   "analyse": "Bitcoin is worth 46 900 $ this Saturday, January 2, around 8 a.m. Paris time, down 4.9% over seven days. The week will be dominated by the war with Iran: the supreme leader's fate is unclear, tankers are banned from Gulf ports, and stock and oil markets reopen on Monday with US rates already high. ETF inflows and extreme fear (index at 12) may cushion the fall without reversing it. The most likely price on Saturday, January 9 is around 45 500 $.",
+   "analyse": "Bitcoin is worth 47 200 $ this Saturday, January 2, around noon Paris time, down 4.4% over seven days. The week will be dominated by the war with Iran: the supreme leader's fate is unknown, Qatar's energy ports are closed, ships have no protection in Hormuz, and stock and oil markets reopen on Monday with US rates already high. ETF inflows and extreme fear (index at 12) may cushion the fall without reversing it. The most likely price on Saturday, January 9 is around 45 500 $.",
    "raisons": [
-    "Iran: Israel has told the US it believes the supreme leader was killed (Axios), with no confirmation. The Guards are banning tankers from Gulf ports from Saturday 2:30 p.m. Paris time: risk of an oil shock on Monday: weighs.",
-    "Trend: 46 900 $ on Saturday around 8 a.m., −4.9% over 7 days and about −20% over 30 days. The price is 11% below its 50-day average, 31% below its 200-day average and below the market's average cost basis (49 200 $): weighs.",
+    "Iran: the Israeli army confirms it targeted the supreme leader, fate unknown. QatarEnergy closes its Ras Laffan and Mesaieed ports, and the US military suspends its support for ships in Hormuz: energy shock on Monday: weighs.",
+    "Trend: 47 200 $ on Saturday around noon, −4.4% over 7 days and about −20% over 30 days. The price is 10% below its 50-day average, 31% below its 200-day average and below the market's average cost basis (49 200 $): weighs.",
     "ETFs: about 440 million $ of net inflows over the five sessions from December 24 to 31 (Farside), markets closed on January 1. Strategy bought nothing from December 21 to 27 and the Coinbase premium is still negative: thin support.",
-    "Derivatives and liquidity: 68% of accounts are betting on a rise, with 174 million $ of positions liquidatable between 45 000 $ and 46 100 $. USDT −0.3% and USDC −0.5% over 7 days: little fresh money, risk of forced selling.",
+    "Derivatives and liquidity: 69% of accounts are betting on a rise, with about 185 million $ of positions liquidatable around 44 250–44 500 $. USDT −0.3% and USDC −0.5% over 7 days: little fresh money, risk of forced selling.",
     "Macro: Brent at 95.66 $ on Hyperliquid versus 90.33 $ on Thursday; US 10-year yield at 5.18% (+18 points over the week), dollar at its highest since April 2025. Stocks Monday, ISM Tuesday, US jobs Friday the 8th: a brake."
    ],
-   "changement": "Tankers banned from the Gulf and the supreme leader possibly killed: forecast lowered from 46 000 $ to 45 500 $, for January 9.",
+   "changement": "Forecast unchanged: Qatar closes two energy ports and the US military suspends its support in Hormuz; Bitcoin is holding around 47 200 $.",
    "fond": [
     "2026 in review: Bitcoin lost 43.6% over the year, including 17.2% in December (Cointelegraph). Crash of December 2–5: from 58 900 $ to 40 800 $. On January 1, around 49 100 $, it is about 60% below its October 2025 peak.",
     "The Fed raised rates to 4.00–4.25% on December 9, by 12 votes to 0. Its minutes of December 30 say “almost all” members see further hikes as appropriate. Decision on January 27: a hike was about 88% likely as of December 31.",
@@ -358,15 +382,15 @@
    ]
   },
   "es": {
-   "analyse": "El Bitcoin vale 46 900 $ este sábado 2 de enero hacia las 8 h de París, con una caída del 4,9 % en siete días. La semana estará dominada por la guerra con Irán: destino incierto del líder supremo, petroleros prohibidos en el Golfo y reapertura el lunes de las Bolsas y del petróleo con tipos estadounidenses ya elevados. Las entradas en los ETF y un miedo extremo (índice en 12) pueden amortiguar la caída, sin invertirla. El precio más probable el sábado 9 de enero ronda los 45 500 $.",
+   "analyse": "El Bitcoin vale 47 200 $ este sábado 2 de enero hacia el mediodía de París, con una caída del 4,4 % en siete días. La semana estará dominada por la guerra con Irán: destino desconocido del líder supremo, puertos energéticos de Catar cerrados, barcos sin protección en Ormuz y reapertura el lunes de las Bolsas y del petróleo con tipos estadounidenses ya elevados. Las entradas en los ETF y un miedo extremo (índice en 12) pueden amortiguar la caída, sin invertirla. El precio más probable el sábado 9 de enero ronda los 45 500 $.",
    "raisons": [
-    "Irán: Israel dice a Estados Unidos que cree muerto al líder supremo (Axios), sin confirmación. Los Guardianes prohíben los petroleros en los puertos del Golfo desde el sábado a las 14:30 de París: riesgo de choque petrolero el lunes: pesa.",
-    "Tendencia: 46 900 $ el sábado hacia las 8 h, −4,9 % en 7 días y cerca de −20 % en 30 días. El precio está un 11 % bajo su media de 50 días, un 31 % bajo la de 200 días y bajo el coste medio del mercado (49 200 $): pesa.",
+    "Irán: el ejército israelí confirma que atacó al líder supremo, destino desconocido. QatarEnergy cierra sus puertos de Ras Laffan y Mesaieed y el ejército estadounidense suspende su apoyo a los barcos en Ormuz: choque energético el lunes: pesa.",
+    "Tendencia: 47 200 $ el sábado hacia el mediodía, −4,4 % en 7 días y cerca de −20 % en 30 días. El precio está un 10 % bajo su media de 50 días, un 31 % bajo la de 200 días y bajo el coste medio del mercado (49 200 $): pesa.",
     "ETF: unos 440 millones $ de entradas netas en las cinco sesiones del 24 al 31 de diciembre (Farside), Bolsa cerrada el 1 de enero. Strategy no compró nada del 21 al 27 y la prima de Coinbase sigue negativa: apoyo escaso.",
-    "Derivados y liquidez: el 68 % de las cuentas apuesta al alza, con 174 millones $ de posiciones liquidables entre 45 000 $ y 46 100 $. USDT −0,3 % y USDC −0,5 % en 7 días: poco dinero nuevo, riesgo de ventas forzadas.",
+    "Derivados y liquidez: el 69 % de las cuentas apuesta al alza, con unos 185 millones $ de posiciones liquidables hacia 44 250–44 500 $. USDT −0,3 % y USDC −0,5 % en 7 días: poco dinero nuevo, riesgo de ventas forzadas.",
     "Macro: Brent a 95,66 $ en Hyperliquid frente a 90,33 $ el jueves; bono estadounidense a 10 años al 5,18 % (+18 puntos en la semana), dólar en máximos desde abril de 2025. Bolsas el lunes, ISM el martes, empleo de EE. UU. el viernes 8: freno."
    ],
-   "changement": "Petroleros prohibidos en el Golfo y líder supremo quizá muerto: previsión rebajada de 46 000 $ a 45 500 $, para el 9 de enero.",
+   "changement": "Previsión sin cambios: Catar cierra dos puertos energéticos y el ejército estadounidense suspende su apoyo en Ormuz; el Bitcoin aguanta en torno a 47 200 $.",
    "fond": [
     "Balance de 2026: el Bitcoin perdió un 43,6 % en el año, de ello un 17,2 % en diciembre (Cointelegraph). Desplome del 2 al 5 de diciembre: de 58 900 $ a 40 800 $. El 1 de enero, hacia 49 100 $, está un 60 % por debajo de su máximo de octubre de 2025.",
     "La Fed subió sus tipos al 4,00–4,25 % el 9 de diciembre, por 12 votos a 0. Sus actas del 30 de diciembre dicen que «casi todos» sus miembros ven apropiadas más subidas. Decisión el 27 de enero: subida probable en torno al 88 % el 31 de diciembre.",
@@ -379,15 +403,15 @@
    ]
   },
   "pt": {
-   "analyse": "O Bitcoin vale 46 900 $ neste sábado, 2 de janeiro, por volta das 8 h de Paris, em queda de 4,9 % em sete dias. A semana será dominada pela guerra com o Irã: destino incerto do líder supremo, petroleiros proibidos no Golfo e reabertura na segunda-feira das Bolsas e do petróleo com juros americanos já elevados. As entradas nos ETFs e um medo extremo (índice em 12) podem amortecer a queda, sem revertê-la. O preço mais provável no sábado, 9 de janeiro, fica em torno de 45 500 $.",
+   "analyse": "O Bitcoin vale 47 200 $ neste sábado, 2 de janeiro, por volta do meio-dia de Paris, em queda de 4,4 % em sete dias. A semana será dominada pela guerra com o Irã: destino desconhecido do líder supremo, portos de energia do Catar fechados, navios sem proteção em Ormuz e reabertura na segunda-feira das Bolsas e do petróleo com juros americanos já elevados. As entradas nos ETFs e um medo extremo (índice em 12) podem amortecer a queda, sem revertê-la. O preço mais provável no sábado, 9 de janeiro, fica em torno de 45 500 $.",
    "raisons": [
-    "Irã: Israel diz aos Estados Unidos acreditar que o líder supremo foi morto (Axios), sem confirmação. Os Guardiões proíbem petroleiros nos portos do Golfo a partir de sábado, 14h30 de Paris: risco de choque do petróleo na segunda: pesa.",
-    "Tendência: 46 900 $ no sábado por volta das 8 h, −4,9 % em 7 dias e cerca de −20 % em 30 dias. O preço está 11 % abaixo da média de 50 dias, 31 % abaixo da de 200 dias e abaixo do custo médio do mercado (49 200 $): pesa.",
+    "Irã: o exército israelense confirma ter visado o líder supremo, destino desconhecido. A QatarEnergy fecha os portos de Ras Laffan e Mesaieed e as forças armadas americanas suspendem o apoio aos navios em Ormuz: choque de energia na segunda: pesa.",
+    "Tendência: 47 200 $ no sábado por volta do meio-dia, −4,4 % em 7 dias e cerca de −20 % em 30 dias. O preço está 10 % abaixo da média de 50 dias, 31 % abaixo da de 200 dias e abaixo do custo médio do mercado (49 200 $): pesa.",
     "ETFs: cerca de 440 milhões $ de entradas líquidas nos cinco pregões de 24 a 31 de dezembro (Farside), Bolsa fechada em 1º de janeiro. A Strategy não comprou nada de 21 a 27 e o prêmio da Coinbase segue negativo: apoio fraco.",
-    "Derivativos e liquidez: 68 % das contas apostam na alta, com 174 milhões $ de posições liquidáveis entre 45 000 $ e 46 100 $. USDT −0,3 % e USDC −0,5 % em 7 dias: pouco dinheiro novo, risco de vendas forçadas.",
+    "Derivativos e liquidez: 69 % das contas apostam na alta, com cerca de 185 milhões $ de posições liquidáveis perto de 44 250–44 500 $. USDT −0,3 % e USDC −0,5 % em 7 dias: pouco dinheiro novo, risco de vendas forçadas.",
     "Macro: Brent a 95,66 $ na Hyperliquid contra 90,33 $ na quinta; título americano de 10 anos a 5,18 % (+18 pontos na semana), dólar no nível mais alto desde abril de 2025. Bolsas na segunda, ISM na terça, emprego nos EUA na sexta, dia 8: freio."
    ],
-   "changement": "Petroleiros proibidos no Golfo e líder supremo talvez morto: previsão reduzida de 46 000 $ para 45 500 $, para 9 de janeiro.",
+   "changement": "Previsão inalterada: o Catar fecha dois portos de energia e as forças armadas americanas suspendem o apoio em Ormuz; o Bitcoin se mantém perto de 47 200 $.",
    "fond": [
     "Balanço de 2026: o Bitcoin perdeu 43,6 % no ano, sendo 17,2 % em dezembro (Cointelegraph). Queda de 2 a 5 de dezembro: de 58 900 $ para 40 800 $. Em 1º de janeiro, perto de 49 100 $, está cerca de 60 % abaixo do pico de outubro de 2025.",
     "O Fed subiu os juros para 4,00–4,25 % em 9 de dezembro, por 12 votos a 0. A ata de 30 de dezembro diz que «quase todos» os membros veem novas altas como adequadas. Decisão em 27 de janeiro: alta com cerca de 88 % de chance em 31 de dezembro.",
@@ -400,15 +424,15 @@
    ]
   },
   "zh": {
-   "analyse": "1月2日周六巴黎时间8点左右，比特币报 46 900 $，七天内下跌4.9%。未来一周将由伊朗战事主导：最高领袖生死不明，油轮被禁止停靠海湾港口，周一股市和原油市场重新开盘，而美国利率本已处于高位。ETF资金流入和极度恐慌（指数为12）可能缓冲跌势，但难以扭转。1月9日周六最可能的价格在 45 500 $ 附近。",
+   "analyse": "1月2日周六巴黎时间中午前后，比特币报 47 200 $，七天内下跌4.4%。未来一周将由伊朗战事主导：最高领袖生死不明，卡塔尔能源港口关闭，霍尔木兹海峡的船只失去保护，周一股市和原油市场重新开盘，而美国利率本已处于高位。ETF资金流入和极度恐慌（指数为12）可能缓冲跌势，但难以扭转。1月9日周六最可能的价格在 45 500 $ 附近。",
    "raisons": [
-    "伊朗：以色列告知美国，认为最高领袖已身亡（Axios），尚未证实。革命卫队宣布自周六巴黎时间14点30分起禁止油轮停靠海湾港口：周一可能出现石油冲击：利空。",
-    "趋势：周六8点左右报 46 900 $，7天下跌4.9%，30天下跌约20%。价格比50日均线低11%，比200日均线低31%，也低于市场平均持仓成本（49 200 $）：利空。",
+    "伊朗：以色列军方证实曾袭击最高领袖，其生死不明。卡塔尔能源公司关闭拉斯拉凡和梅赛义德港口，美军暂停对霍尔木兹海峡船只的支持：周一可能出现能源冲击：利空。",
+    "趋势：周六中午前后报 47 200 $，7天下跌4.4%，30天下跌约20%。价格比50日均线低10%，比200日均线低31%，也低于市场平均持仓成本（49 200 $）：利空。",
     "ETF：12月24日至31日五个交易日净流入约4.4亿 $（Farside），1月1日休市。Strategy 在12月21日至27日没有买入，Coinbase 溢价仍为负：支撑薄弱。",
-    "衍生品与流动性：68%的账户押注上涨，45 000 $ 至 46 100 $ 之间有1.74亿 $ 的仓位可能被强平。USDT 7天减少0.3%，USDC 减少0.5%：新增资金少，存在被迫抛售风险。",
+    "衍生品与流动性：69%的账户押注上涨，44 250–44 500 $ 附近约有1.85亿 $ 的仓位可能被强平。USDT 7天减少0.3%，USDC 减少0.5%：新增资金少，存在被迫抛售风险。",
     "宏观：Hyperliquid 上布伦特原油报 95.66 $，周四为 90.33 $；美国10年期国债收益率为5.18%（一周上升18个基点），美元处于2025年4月以来最高。周一股市开盘，周二ISM，8日周五美国就业数据：构成拖累。"
    ],
-   "changement": "油轮被禁止进入海湾，最高领袖可能身亡：对1月9日的预测由 46 000 $ 下调至 45 500 $。",
+   "changement": "预测不变：卡塔尔关闭两座能源港口，美军暂停在霍尔木兹的护航支持；比特币守在 47 200 $ 附近。",
    "fond": [
     "2026年回顾：比特币全年下跌43.6%，其中12月下跌17.2%（Cointelegraph）。12月2日至5日暴跌：从 58 900 $ 跌至 40 800 $。1月1日约 49 100 $，比2025年10月的高点低约60%。",
     "美联储12月9日以12票对0票加息至4.00–4.25%。12月30日公布的会议纪要称，“几乎所有”委员认为进一步加息是合适的。1月27日议息：截至12月31日，加息概率约为88%。",
